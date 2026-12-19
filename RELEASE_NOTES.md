@@ -1,3 +1,58 @@
+# Polestar Farsi 0.1.33 (test, unpublished)
+
+- Fix: Persian rows ellipsised / client-wrapped where English
+  wrapped full (screenshot pair: goal row "... A Mysterious" with
+  Drop chance under it; While-here hand-in with the quest name's
+  tail "(9" on the top line and its head below, guillemets
+  scrambled). Measured width can read narrow against the drawn
+  line, so wrapping now keeps a 4% safety margin; a wrapping
+  string the client still ellipsises retries narrower and
+  pre-wraps logically while another line is allowed (never past
+  upstream maxLines, never in a fixed-height box); the exact-fit
+  guard no longer keeps a client-truncated visual, and a
+  truncated row rewraps once even when its layout read unchanged.
+  Audited the other truncation paths: single-line and maxLines
+  ellipsis stay exactly upstream's limit.
+
+# Polestar Farsi 0.1.32 (test, unpublished)
+
+- Fix: the hero card's gold Continue button drew ادامه reversed
+  (screenshot: step line above it shaped, button label logical).
+  Widgets buttons carry their label as a child FontString
+  (b.Label), not the button's own font string, and direct
+  b.Label:SetText calls bypass SetButtonText. Button labels are
+  now detected via parent.Label too, SetButtonText and
+  Widgets.Button force-shape a label still logical after the set,
+  and a native Button:SetText also fixes a distinct child label.
+  Audited every button path: native, Widgets, direct child label,
+  dropdown/tab/template labels.
+
+# Polestar Farsi 0.1.31 (test, unpublished)
+
+- Fix: guillemets drew reversed (screenshot: «برادری دیفیاس» with
+  the chevrons pointing the wrong way). « » are bidi-mirrored like
+  parentheses, but Shape.lua's mirror table only had ASCII
+  brackets; they (and single ‹ ›) now flip in RTL runs, so the
+  opening mark shows as » on the right and the closing as « on
+  the left, around Persian and Latin names alike. Audited every
+  mirrored character in the data: () [] {} <> already mirrored,
+  guillemets were the only gap.
+
+# Polestar Farsi 0.1.30 (test, unpublished)
+
+- The «فا» button tooltip is now two tidy lines instead of one long
+  line: left-click with the Persian state coloured green «روشن» /
+  red «خاموش», and right-click with «تنظیمات فارسی» in teal.
+
+# Polestar Farsi 0.1.29 (test, unpublished)
+
+- New: right-clicking the «فا» button under the guide window opens
+  the settings window straight on the «فارسی» section (Setup >
+  General > فارسی), scrolled to its first row and lit, via
+  upstream ShowOptions("language") + Options.Jump on the section's
+  first control. Left-click still toggles Persian/English; the
+  tooltip now says so.
+
 # Polestar Farsi 0.1.28 (test, unpublished)
 
 - Fix: the collect row still ellipsised in game in 0.1.27

@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.29"
+local VERSION = "0.1.33"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1048,7 +1048,12 @@ local function buildVisual(fs, text, factor)
 		maxLines or 0, wordWrap and 1 or 0, nonSpaceWrap and 1 or 0, points, text }, "\0")
 	local hit = visualCache[cacheKey]
 	if hit then return hit[1], hit[2], hit[3] end
-	local wrapWidth = math.max((width - 2) * factor, 4)
+	-- 4% safety margin: measured width can read narrow against the
+	-- drawn line (shadow/outline ink, mixed Latin names), and a line
+	-- we think fits one line is then wrapped/ellipsised by the client
+	-- in visual order -- tail on top, head below, or "..." where
+	-- English wrapped full (goal + While-here rows, 2026-12-19).
+	local wrapWidth = math.max((width - 2) * factor * 0.96, 4)
 	-- logical entries: { s = placeholdered or plain line, atoms = atoms|nil }
 	local logical, prewrapped = {}, false
 	for _, para in ipairs(paras) do
@@ -1175,6 +1180,32 @@ local function clientRewrapped(fs, produced, visual)
 			if ok and tr == true then return true end
 		end
 		return false
+	end
+	-- Wrapping string the client still ellipsises (measured fit, drawn
+	-- overflow: goal row "… A Mysterious" where English wrapped full,
+	-- 2026-12-19): retry narrower so we pre-wrap logically instead.
+	-- Only while another line is allowed -- at maxLines the ellipsis
+	-- is upstream's own limit (collect row), and a genuinely fixed
+	-- top+bottom box clips by height, where more lines only spill.
+	if fs.IsTruncated and (not maxLines or produced < maxLines)
+		and not (visual and visual:find("\226\128\166", 1, true)) then
+		local ok, tr = pcall(fs.IsTruncated, fs)
+		if ok and tr == true then
+			local top, bottom = false, false
+			if fs.GetNumPoints and fs.GetPoint then
+				local pok, np = pcall(fs.GetNumPoints, fs)
+				if pok and type(np) == "number" then
+					for i = 1, np do
+						local gok, point = pcall(fs.GetPoint, fs, i)
+						if gok and type(point) == "string" then
+							if point:find("TOP") then top = true end
+							if point:find("BOTTOM") then bottom = true end
+						end
+					end
+				end
+			end
+			if not (top and bottom) then return true end
+		end
 	end
 	if fs.GetWidth then
 		local ok, w = pcall(fs.GetWidth, fs)
@@ -1345,10 +1376,16 @@ local buttonLabelFs = setmetatable({}, { __mode = "k" })
 local function markButtonLabel(fs)
 	if buttonLabelFs[fs] or not fs.GetParent then return end
 	local ok, parent = pcall(fs.GetParent, fs)
-	if not ok or not parent or not parent.GetObjectType
-		or not parent.GetFontString then return end
+	if not ok or not parent or not parent.GetObjectType then return end
 	local tok, kind = pcall(parent.GetObjectType, parent)
 	if not tok or kind ~= "Button" then return end
+	-- Widgets buttons carry their label as a child FontString in
+	-- b.Label, not as the button's own font string; direct
+	-- b.Label:SetText calls (Skip/Undo/tabs/dropdown) bypass
+	-- SetButtonText, so detect that label too (2026-12-19).
+	local lok, lab = pcall(function() return parent.Label end)
+	if lok and lab == fs then buttonLabelFs[fs] = true return end
+	if not parent.GetFontString then return end
 	local fok, label = pcall(parent.GetFontString, parent)
 	if fok and label == fs then buttonLabelFs[fs] = true end
 end
@@ -1970,7 +2007,18 @@ reflow = function(fs)
 		if ok and type(w) == "number" and not isSecret(w) then width = w end
 	end
 	local layout = layoutOf(fs)
-	if layout == entry.layout then return end
+	if layout == entry.layout then
+		-- Same layout, but the client ellipsises the drawn line
+		-- (reserve/anchor settled without a layout change we read):
+		-- one narrower rewrap, not a loop on every layout call.
+		local trunc = false
+		if fs.IsTruncated and not entry.truncRetried then
+			local ok, tr = pcall(fs.IsTruncated, fs)
+			trunc = ok and tr == true
+		end
+		if not trunc then return end
+		entry.truncRetried = true
+	end
 	-- Exact-fit guard: upstream shrinks a string to its measured width
 	-- (own tooltip, compact rows, tabs); if every visual line already
 	-- fits the new width, keep it -- re-wrapping at width-2 would add
@@ -1981,13 +2029,22 @@ reflow = function(fs)
 	local ellipsised = entry.visual
 		and entry.visual:find("\226\128\166", 1, true)
 		and not (entry.logical or ""):find("\226\128\166", 1, true)
+	-- A client-truncated visual is not an exact fit either: the box
+	-- settled narrower than the drawn line (While-here row wrapped by
+	-- the client in visual order, quest-name tail on top). Rewrap.
+	local clientTrunc = false
+	if fs.IsTruncated then
+		local ok, tr = pcall(fs.IsTruncated, fs)
+		clientTrunc = ok and tr == true
+	end
 	if width and width >= 12 and entry.visual and not ellipsised
+		and not clientTrunc
 		and (not entry.width or width < entry.width) then
 		local fkey, size = fontKeyOf(fs)
 		local fits = true
 		for line in (entry.visual .. "\n"):gmatch("([^\n]*)\n") do
 			if line ~= "" and line ~= " "
-				and measureWidth(fs, line, fkey, size, true) > width - 1 then
+				and measureWidth(fs, line, fkey, size, true) > (width - 1) * 0.96 then
 				fits = false
 				break
 			end
@@ -2382,6 +2439,20 @@ local function installButtonHook()
 				local fok, forbidden = pcall(button.IsForbidden, button)
 				if fok and forbidden then return end
 			end
+			-- A Widgets button's real label is the child b.Label,
+			-- distinct from the button's own font string; a native
+			-- SetText on such a button must not leave it logical.
+			local lok, lab = pcall(function() return button.Label end)
+			if lok and lab and lab.GetText then
+				local lgok, ltext = pcall(lab.GetText, lab)
+				if lgok and type(ltext) == "string" and hasLogical(ltext)
+					and not hasPresentation(ltext) then
+					buttonLabelFs[lab] = true
+					installInstanceHook(lab)
+					busy[lab] = nil
+					onSetText(lab)
+				end
+			end
 			local fs = button.GetFontString and button:GetFontString()
 			if not fs or not fs.GetText then return end
 			local gok, text = pcall(fs.GetText, fs)
@@ -2684,9 +2755,17 @@ local function installFaToggle()
 			btn:SetScript("OnEnter", function(self)
 				if GameTooltip and GameTooltip.SetOwner then
 					GameTooltip:SetOwner(self, "ANCHOR_TOP")
+					-- Two tidy lines (Mohammad, 2026-12-19): left-click
+					-- state coloured green on / red off, right-click
+					-- settings in its own teal.
 					if GameTooltip.SetText then
-						GameTooltip:SetText(shapeText(faSelected()
-							and "فارسی روشن است؛ کلیک: انگلیسی؛ راست‌کلیک: تنظیمات فارسی" or "Persian off; click: فارسی؛ راست‌کلیک: تنظیمات فارسی"))
+						GameTooltip:SetText(shapeText("چپ‌کلیک: فارسی "
+							.. (faSelected() and "|cff3ddc84روشن|r"
+								or "|cffff5252خاموش|r")))
+					end
+					if GameTooltip.AddLine then
+						GameTooltip:AddLine(shapeText(
+							"راست‌کلیک: |cff4fd1c5تنظیمات فارسی|r"))
 					end
 					if GameTooltip.Show then GameTooltip:Show() end
 				end
@@ -3022,7 +3101,43 @@ local function patchTheme()
 						pcall(b.Label.SetWidth, b.Label, math.max(12, fixed - 16))
 					end
 				end
-				return origSetButtonText(b, text)
+				local r = origSetButtonText(b, text)
+				-- Belt and braces (hero Continue button drew ادامه
+				-- reversed in game, 2026-12-19, while the step line
+				-- above it shaped): if the label still holds logical
+				-- Persian after the set, the SetText hook never ran
+				-- for it (instance-hook shadowing / busy leak), so
+				-- shape it directly now.
+				if b and b.Label and b.Label.GetText then
+					installInstanceHook(b.Label)
+					local gok, cur = pcall(b.Label.GetText, b.Label)
+					if gok and type(cur) == "string" and hasLogical(cur)
+						and not hasPresentation(cur) then
+						busy[b.Label] = nil
+						onSetText(b.Label)
+					end
+				end
+				return r
+			end
+		end
+		if type(Widgets.Button) == "function" then
+			local origButton = Widgets.Button
+			function Widgets.Button(...)
+				local b = origButton(...)
+				if b and b.Label then
+					buttonLabelFs[b.Label] = true
+					installInstanceHook(b.Label)
+					if b.Label.GetText then
+						local gok, cur = pcall(b.Label.GetText, b.Label)
+						if gok and type(cur) == "string"
+							and hasLogical(cur)
+							and not hasPresentation(cur) then
+							busy[b.Label] = nil
+							onSetText(b.Label)
+						end
+					end
+				end
+				return b
 			end
 		end
 	end

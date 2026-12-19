@@ -1331,6 +1331,40 @@ collectNarrow:SetText("Suspicious Industrial Supplies را از Suspicious Crate
 check("collect row ellipsis only past maxLines",
 	collectNarrow:GetNumLines() == 2
 	and collectNarrow:GetText():find("\226\128\166", 1, true) ~= nil)
+-- Screenshot pair (2026-12-19): goal row (wordWrap, NO maxLines)
+-- ellipsised "... A Mysterious" in Persian while English wrapped
+-- full in two lines; the While-here hand-in below it was wrapped by
+-- the client in visual order, so the quest name's tail "(9" sat on
+-- the top line and its head on the line under, guillemets scrambled.
+local goalRow = host:CreateFontString()
+goalRow.width, goalRow.wordWrap = 240, true
+goalRow:SetText("|cffb0a0ffA Mysterious Message|r را برای پیک دیفیاس بکش")
+-- logical order as upstream builds it in Persian:
+goalRow:SetText("پیک دیفیاس را برای |cffb0a0ffA Mysterious Message|r بکش")
+check("goal row wraps full, no ellipsis, item name whole",
+	goalRow:GetNumLines() >= 2
+	and goalRow:GetText():find("\226\128\166", 1, true) == nil
+	and goalRow:GetText():find("A Mysterious", 1, true) ~= nil
+	and goalRow:GetText():find("Message", 1, true) ~= nil)
+-- Same row when the client ellipsises a line we measured as fitting:
+-- retry narrower and pre-wrap logically, never leave the ellipsis.
+local goalTrunc = host:CreateFontString()
+goalTrunc.width, goalTrunc.wordWrap, goalTrunc.truncated = 400, true, true
+goalTrunc:SetText("پیک دیفیاس را برای |cffb0a0ffA Mysterious Message|r بکش")
+check("client-ellipsised goal row rewraps full",
+	goalTrunc:GetNumLines() >= 2
+	and goalTrunc:GetText():find("\226\128\166", 1, true) == nil
+	and goalTrunc:GetText():find("Message", 1, true) ~= nil)
+local hereRow = host:CreateFontString()
+hereRow.width, hereRow.wordWrap = 240, true
+hereRow:SetText("«خاک زهرآلود (بخش ۹)» \226\136\158 را به آلبا ماه‌زیبا تحویل بده")
+local hereFirst = hereRow:GetText():match("^([^\n]*)")
+check("while-here hand-in wraps in logical order, head first",
+	hereRow:GetNumLines() >= 2
+	and hereFirst:find("\219\185", 1, true) ~= nil -- ۹ stays with بخش on line 1
+	and hereRow:GetText():find("\226\128\166", 1, true) == nil
+	and hereRow:GetText():find("\194\187", 1, true) ~= nil -- » opening, mirrored
+	and hereRow:GetText():find("\194\171", 1, true) ~= nil) -- « closing, mirrored
 GameTooltip.width = 180
 GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت", "12")
 local tipLeft = GameTooltipTextLeft1
@@ -1549,7 +1583,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.29", PolestarFarsi.version, "0.1.29")
+eq("version 0.1.33", PolestarFarsi.version, "0.1.33")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
@@ -1582,6 +1616,21 @@ if faBtn then
 		jumped ~= nil and jumped.label == "اسم NPCها")
 	eq("fa right-click does not toggle language", PolestarLanguage, "faIR")
 	eq("fa right-click does not reload", reloads, reloadsBeforeRight)
+	-- Tooltip: two tidy lines, state green on / red off, settings teal.
+	faBtn.scripts.OnEnter(faBtn)
+	eq("fa tooltip two lines", GameTooltip:NumLines(), 2)
+	local tip1 = GameTooltipTextLeft1:GetText() or ""
+	local tip2 = GameTooltipTextLeft2:GetText() or ""
+	check("fa tooltip on state green", tip1:find("|cff3ddc84", 1, true) ~= nil
+		and PolestarFarsi.hasPresentation(tip1))
+	check("fa tooltip settings teal", tip2:find("|cff4fd1c5", 1, true) ~= nil
+		and PolestarFarsi.hasPresentation(tip2))
+	Polestar.Language.Set("enUS")
+	faBtn.scripts.OnEnter(faBtn)
+	eq("fa tooltip off two lines", GameTooltip:NumLines(), 2)
+	check("fa tooltip off state red",
+		(GameTooltipTextLeft1:GetText() or ""):find("|cffff5252", 1, true) ~= nil)
+	Polestar.Language.Set("faIR")
 end
 
 -- Bidi percent/paren: the sign stays with its Latin number, the
@@ -1604,7 +1653,7 @@ local function visualHas(line, needle)
 	return WoWFA_Shape.line(line):find(needle, 1, true) ~= nil
 end
 check("screenshot paren closes left of persian digit",
-	visualHas("قبول کن «خاک زهرآلود (بخش ۴)» ∞", "»(۴"))
+	visualHas("قبول کن «خاک زهرآلود (بخش ۴)» ∞", "«(۴"))
 check("screenshot no unmirrored closing paren",
 	not visualHas("قبول کن «خاک زهرآلود (بخش ۴)» ∞", "۴)"))
 check("bracket pair persian digit mirrors",
@@ -1619,8 +1668,19 @@ check("paren pure number stays",
 	and visualHas("سلام (۵۴) خداحافظ", "(۵۴)"))
 check("paren nested persian digit",
 	visualHas("سلام (بخش (۴)) خداحافظ", "((۴)"))
-check("guillemets around persian digit",
-	visualHas("سلام «بخش ۴» خداحافظ", "»۴"))
+check("guillemets around persian digit mirror",
+	visualHas("سلام «بخش ۴» خداحافظ", "«۴")
+	and not visualHas("سلام «بخش ۴» خداحافظ", "»۴"))
+-- Screenshot 2026-12-19: «برادری دیفیاس» drew chevrons reversed.
+-- Mirrored like parentheses: opening « shows as » on the right,
+-- closing » as « on the left, around Persian and Latin alike.
+check("guillemets screenshot mirror",
+	visualHas("تحویل بده «برادری دیفیاس»", "«")
+	and WoWFA_Shape.line("تحویل بده «برادری دیفیاس»"):find("»", 1, true) ~= nil
+	and WoWFA_Shape.line("تحویل بده «برادری دیفیاس»"):find("«", 1, true)
+		< WoWFA_Shape.line("تحویل بده «برادری دیفیاس»"):find("»", 1, true))
+check("guillemets around latin mirror",
+	visualHas("سلام «Sea Wolf» خداحافظ", "«Sea Wolf»"))
 check("braces around persian digit",
 	visualHas("سلام {بخش ۴} خداحافظ", "{۴"))
 
@@ -1673,6 +1733,28 @@ check("direct button label shaped",
 	and not PolestarFarsi.hasLogical(directBtn:GetFontString():GetText()))
 eq("direct button label CENTER",
 	directBtn:GetFontString():GetJustifyH(), "CENTER")
+-- Widgets child label set directly (b.Label:SetText, Skip/hero style):
+-- shaped and CENTER via parent.Label detection.
+local childBtn = CreateFrame("Button", nil, host)
+childBtn.Label = host:CreateFontString()
+childBtn.Label.parent = childBtn
+childBtn.Label:SetJustifyH("LEFT")
+childBtn.Label:SetText("ادامه")
+check("child button label shaped",
+	PolestarFarsi.hasPresentation(childBtn.Label:GetText())
+	and not PolestarFarsi.hasLogical(childBtn.Label:GetText()))
+eq("child button label CENTER", childBtn.Label:GetJustifyH(), "CENTER")
+-- Hero Continue regression: label left logical (hook never ran for it),
+-- a later native SetText on the button must shape the child label.
+local heroBtn = CreateFrame("Button", nil, host)
+heroBtn.width = 120
+heroBtn.Label = host:CreateFontString()
+heroBtn.Label.parent = heroBtn
+heroBtn.Label.text = "ادامه"
+heroBtn:SetText("Continue")
+check("hero child label force-shaped",
+	PolestarFarsi.hasPresentation(heroBtn.Label:GetText())
+	and not PolestarFarsi.hasLogical(heroBtn.Label:GetText()))
 
 -- Presentation text font: owned string/tooltip ensured, foreign not.
 local presFs = host:CreateFontString()
