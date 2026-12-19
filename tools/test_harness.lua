@@ -1645,6 +1645,26 @@ upTip:SetWordWrap(true)
 check("upstream tip re-expand shows whole note again",
 	upTip:GetNumLines() >= 2
 	and upTip:GetText():find("\226\128\166", 1, true) == nil)
+-- Screenshot 2026-12-19 23:18: expanded tip drew as a narrow long
+-- column (~40% of the box, 25 lines) instead of full width like
+-- English. The folded SetText(full note) runs while wrap is still
+-- off and the client reports truncated; the narrowing factor that
+-- state earns must not carry into the expanded wrapping state.
+local narrowTip = host:CreateFontString()
+narrowTip:SetWordWrap(false)
+narrowTip:SetJustifyV("TOP")
+narrowTip:SetSpacing(3)
+narrowTip:SetPoint("TOPLEFT", host, "TOPLEFT", 39, -6)
+narrowTip.truncated = true -- client: folded note does not fit
+narrowTip:SetWidth(282)
+narrowTip:SetText(tipNote) -- layoutCard open, wrap still off here
+narrowTip.truncated = nil -- expanded: height grows, nothing clipped
+narrowTip:SetWordWrap(true) -- expand arrow
+local narrowLines = narrowTip:GetNumLines()
+check("expanded tip wraps at full box width, not a narrow column",
+	narrowLines >= 2 and narrowLines <= 4
+	and narrowTip:GetText():find("\226\128\166", 1, true) == nil
+	and narrowTip:GetText():find("Maestra's Post", 1, true) ~= nil)
 -- cardLine / still-to-do / XP: wrap + maxLines 2 at creation, text
 -- before width, SetWidth in layout, twoLines height.
 local upCard = host:CreateFontString()
@@ -1897,7 +1917,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.37", PolestarFarsi.version, "0.1.37")
+eq("version 0.1.38", PolestarFarsi.version, "0.1.38")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

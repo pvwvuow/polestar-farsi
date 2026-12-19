@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.37"
+local VERSION = "0.1.38"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1079,6 +1079,19 @@ local function healWrapState(fs, wordWrap, maxLines)
 	end
 	return wordWrap, maxLines
 end
+-- Identity of the wrap state a shaped visual was fitted under. A
+-- narrowing factor earned in one state must never carry into
+-- another: the folded tip's SetText(full note) runs with wrap off
+-- and the client reporting truncated, so applyVisual narrows to
+-- ~0.35; carrying that factor into the expanded wrapping state
+-- drew the opened tip as a narrow long column at ~40% of the box
+-- (screenshot 2026-12-19 23:18) instead of full width like English.
+local function wrapKeyOf(fs)
+	local wordWrap, maxLines, nonSpaceWrap = readWrapState(fs)
+	wordWrap, maxLines = healWrapState(fs, wordWrap, maxLines)
+	return table.concat({ tostring(wordWrap), tostring(maxLines),
+		tostring(nonSpaceWrap) }, "|")
+end
 -- Preserve wrap/maxLines around a SetFont: the face change itself
 -- must not reset the row's wrapping (see above).
 local function setFontPreservingWrap(fs, path, size, flags)
@@ -1287,10 +1300,15 @@ local function clientRewrapped(fs, produced, visual)
 	-- Wrapping string the client still ellipsises (measured fit, drawn
 	-- overflow: goal row "… A Mysterious" where English wrapped full,
 	-- 2026-12-19): retry narrower so we pre-wrap logically instead.
-	-- Only while another line is allowed -- at maxLines the ellipsis
-	-- is upstream's own limit (collect row), and a genuinely fixed
+	-- Only while another line is allowed and only from one line:
+	-- narrowing a multi-line visual only adds lines, so truncation
+	-- there is height clipping it can never fix (the expanded tip
+	-- narrowed ten times into a column, 2026-12-19). At maxLines
+	-- the ellipsis is upstream's own limit (collect row), and a
+	-- genuinely fixed
 	-- top+bottom box clips by height, where more lines only spill.
-	if fs.IsTruncated and (not maxLines or produced < maxLines)
+	if fs.IsTruncated and produced == 1
+		and (not maxLines or produced < maxLines)
 		and not (visual and visual:find("\226\128\166", 1, true)) then
 		local ok, tr = pcall(fs.IsTruncated, fs)
 		if ok and tr == true then
@@ -1529,7 +1547,7 @@ local function applyVisual(fs, text, startFactor)
 	-- and pooled-row reuse (overflow audit 0.1.9).
 	fs:SetText(visual)
 	local factor, tries = factor0, 0
-	while tries < 10 and clientRewrapped(fs, lineCount, visual) do
+	while tries < 4 and clientRewrapped(fs, lineCount, visual) do
 		factor = factor * 0.9
 		tries = tries + 1
 		visual, lineCount, prewrapped = buildVisual(fs, text, factor)
@@ -1576,9 +1594,13 @@ local function rememberShaped(fs, text, factor)
 		if ok and type(w) == "number" and not isSecret(w) then width = w end
 	end
 	local prev = shapedByFs[fs]
+	local wrapKey = wrapKeyOf(fs)
+	local sameState = prev and prev.logical == text
+		and prev.wrapKey == wrapKey
 	shapedByFs[fs] = { logical = text, width = width, fkey = (fontKeyOf(fs)),
-		factor = factor or (prev and prev.logical == text and prev.factor) or 1,
-		truncRetried = prev and prev.logical == text and prev.truncRetried or nil,
+		wrapKey = wrapKey,
+		factor = factor or (sameState and prev.factor) or 1,
+		truncRetried = sameState and prev.truncRetried or nil,
 		layout = layoutOf(fs),
 		visual = fs.GetText and select(2, pcall(fs.GetText, fs)) or nil }
 	-- Upstream FitCounts compares GetText() to fs.psFitted (logical);
@@ -2093,7 +2115,9 @@ local function onSetText(fs)
 		ensureFont(fs, text)
 		adjustJustify(fs, text)
 		local applied, factor = applyVisual(fs, text,
-			known and known.logical == text and known.factor or nil)
+			known and known.logical == text
+				and known.wrapKey == wrapKeyOf(fs)
+				and known.factor or nil)
 		if applied then rememberShaped(fs, text, factor); queueRecheck(fs) end
 	end)
 	busy[fs] = nil
@@ -2252,10 +2276,13 @@ reflow = function(fs)
 			if fok and forbidden then return end
 		end
 		ensureFont(fs, entry.logical)
+		local wrapKey = wrapKeyOf(fs)
 		local _, factor = applyVisual(fs, entry.logical,
-			(width and entry.width and width <= entry.width)
+			(width and entry.width and width <= entry.width
+				and entry.wrapKey == wrapKey)
 				and entry.factor or nil)
 		if factor then entry.factor = factor end
+		entry.wrapKey = wrapKey
 		entry.width, entry.fkey = width, fontKeyOf(fs)
 		entry.layout = layoutOf(fs) -- after apply: autosize may have moved
 		if fs.GetText then

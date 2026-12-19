@@ -1,3 +1,7 @@
+# Polestar Farsi 0.1.38
+
+- Fix (screenshot 2026-12-19 23:18): the opened step tip no longer draws as a narrow long column. The folded tip's text is set while wrap is still off and the client reports it truncated, which earned a narrowing factor of ~0.35 that then carried into the expanded wrapping state. A narrowing factor now only survives within the same wrap state, truncation retries only fire from a single line (narrowing a multi-line visual only adds lines), and the retry loop is capped.
+
 # Polestar Farsi 0.1.37
 
 - Fix (screenshot pair, Collect Bathran's Hair; 0.1.36 did not fix it): Persian guide rows wrap to the next line like English instead of truncating to one ellipsised line, and the step tip's expand arrow shows the whole note. Root cause: the Forever client has no GetWordWrap/GetMaxLines getters (upstream never calls them), so the addon read every row as single-line and truncated it; wrap state is now tracked from the SetWordWrap/SetMaxLines setters themselves and re-applied after face changes.
