@@ -1,3 +1,7 @@
+# Polestar Farsi 0.1.39
+
+- Fix (screenshots 2026-12-19 23:25): wrapped Persian lines no longer sit so close they touch/overlap. Guide goal/sub rows carry line spacing 0 and the step tip 3, sized for the Latin face, while Vazirmatn's ascenders/descenders are far taller. Persian text now gets WoWFA's proven gap for this face, floor(size * 0.45 + 0.5), as a floor: a larger upstream/player spacing is never lowered, an upstream repaint resetting spacing is re-raised, and a string reused for English gets its exact original spacing back. Row heights include the gap, so rows grow instead of clipping.
+
 # Polestar Farsi 0.1.38
 
 - Fix (screenshot 2026-12-19 23:18): the opened step tip no longer draws as a narrow long column. The folded tip's text is set while wrap is still off and the client reports it truncated, which earned a narrowing factor of ~0.35 that then carried into the expanded wrapping state. A narrowing factor now only survives within the same wrap state, truncation retries only fire from a single line (narrowing a multi-line visual only adds lines), and the retry loop is capped.

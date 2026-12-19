@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.38"
+local VERSION = "0.1.39"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1475,6 +1475,9 @@ local tooltipFs = setmetatable({}, { __mode = "k" })
 -- fs -> { path, size, flags } before we first gave it Vazirmatn, so a
 -- tooltip line reused for English text gets its game face back.
 local origFont = setmetatable({}, { __mode = "k" })
+-- fs -> spacing before our Persian leading bump / the bump we applied.
+local origSpacing = setmetatable({}, { __mode = "k" })
+local faSpacing = setmetatable({}, { __mode = "k" })
 -- fs -> {width, wordWrap} before we sized a tooltip line for wrapping.
 local tipOrigLayout = setmetatable({}, { __mode = "k" })
 -- fs -> {origWidth, setWidth} for a button label we bounded.
@@ -1622,10 +1625,54 @@ end
 -- toasts, tracker rows), bypassing Theme.Font/ScriptFont, so shaped Persian
 -- drew in Inter as diamonds (2026-12-18). Any font string holding Arabic
 -- script gets Vazirmatn, size/flags preserved.
+-- Persian leading: Vazirmatn's ascenders/descenders are far taller
+-- than the Latin face upstream sized its spacing for (guide goal/sub
+-- rows carry spacing 0, the step tip 3), so wrapped Persian lines
+-- touched/overlapped (screenshots 2026-12-19 23:25). WoWFA's proven
+-- gap for this face is floor(size * 0.45 + 0.5); apply it as a floor,
+-- never lowering a larger upstream spacing, and restore the exact
+-- upstream value when the string goes back to English. GetStringHeight
+-- includes the gap, so upstream rows grow by it instead of clipping.
+local function ensureSpacing(fs, size)
+	if not (fs.GetSpacing and fs.SetSpacing) then return end
+	local ok, cur = pcall(fs.GetSpacing, fs)
+	if not ok or type(cur) ~= "number" or isSecret(cur) then return end
+	local want = math.floor(((type(size) == "number" and size > 0)
+		and size or 12) * 0.45 + 0.5)
+	if cur >= want then
+		-- A larger spacing set after our bump is upstream's own
+		-- (player lineSpacing, a roomier surface): it becomes the
+		-- value to restore, and we leave it alone.
+		if faSpacing[fs] ~= nil and cur ~= faSpacing[fs] then
+			origSpacing[fs] = cur
+			faSpacing[fs] = nil
+		end
+		return
+	end
+	if faSpacing[fs] == nil or cur ~= faSpacing[fs] then
+		origSpacing[fs] = cur
+	end
+	faSpacing[fs] = want
+	pcall(fs.SetSpacing, fs, want)
+end
+
+local function restoreSpacing(fs)
+	if faSpacing[fs] == nil then return end
+	if fs.GetSpacing and fs.SetSpacing then
+		local ok, cur = pcall(fs.GetSpacing, fs)
+		if ok and cur == faSpacing[fs] then
+			pcall(fs.SetSpacing, fs, origSpacing[fs] or 0)
+		end
+	end
+	faSpacing[fs] = nil
+	origSpacing[fs] = nil
+end
+
 local function ensureFont(fs, text)
 	if not hasArabicScript(text) or not (fs.GetFont and fs.SetFont) then return end
 	local ok, path, size, flags = pcall(fs.GetFont, fs)
 	if not ok or isSecret(path) then return end
+	ensureSpacing(fs, size)
 	if type(path) == "string" and path:lower():find("vazirmatn", 1, true) then return end
 	if origFont[fs] == nil and type(path) == "string" then
 		origFont[fs] = { path, (type(size) == "number" and size > 0) and size or 12,
@@ -1638,6 +1685,7 @@ end
 -- A tooltip line reused for non-Arabic text: give back the face and
 -- justify we took, so English item lines keep the game's own look.
 local function restoreFont(fs)
+	restoreSpacing(fs)
 	local orig = origFont[fs]
 	if not orig or not (fs.GetFont and fs.SetFont) then return end
 	local ok, path = pcall(fs.GetFont, fs)
@@ -2072,7 +2120,7 @@ local function onSetText(fs)
 		if not hasLogical(text) and not isOwned(fs) and not tooltipFs[fs] then
 			-- Pooled foreign row reused for English: drop our state and
 			-- restore justify/font/layout.
-			if shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs]
+			if shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs] or faSpacing[fs] ~= nil
 				or tipOrigLayout[fs] or buttonOrigWidth[fs] then
 				restorePooled(fs)
 			end
@@ -2438,7 +2486,7 @@ local function fixTooltipLine(tip, fs, rightFs)
 	if text == "" or mode == "off" or not hasArabicScript(text) then
 		-- Pooled line reused for English/empty (or mode off): restore
 		-- font/justify/layout we took for a previous Persian line.
-		local had = shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs]
+		local had = shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs] or faSpacing[fs] ~= nil
 			or tipOrigLayout[fs] or buttonOrigWidth[fs]
 		if had then restorePooled(fs) end
 		return had and true or false
@@ -2719,7 +2767,7 @@ local function installButtonHook()
 			-- (WoWFA) label is hands-off unless we touched it before
 			-- or it is Polestar's / the Recorder panel's own.
 			local touched = shapedByFs[fs] or origJustify[fs] ~= nil
-				or origFont[fs] or buttonOrigWidth[fs]
+				or origFont[fs] or faSpacing[fs] ~= nil or buttonOrigWidth[fs]
 			if not hasLogical(text) and not touched
 				and not isOwned(button) and not inRecorderPanel(button) then
 				return
@@ -2752,7 +2800,7 @@ local function installButtonHook()
 			if mode == "off" or not hasLogical(text) then
 				-- Pooled label reused for English (or mode off):
 				-- restore font/justify/label width we took.
-				if shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs]
+				if shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs] or faSpacing[fs] ~= nil
 					or buttonOrigWidth[fs] then
 					restorePooled(fs)
 				end

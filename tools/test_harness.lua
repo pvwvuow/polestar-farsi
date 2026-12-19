@@ -1665,6 +1665,45 @@ check("expanded tip wraps at full box width, not a narrow column",
 	narrowLines >= 2 and narrowLines <= 4
 	and narrowTip:GetText():find("\226\128\166", 1, true) == nil
 	and narrowTip:GetText():find("Maestra's Post", 1, true) ~= nil)
+
+-- Persian leading (screenshots 2026-12-19 23:25): wrapped Persian
+-- lines touched/overlapped -- guide goal/sub rows carry spacing 0
+-- and the tip 3, sized for the Latin face, while Vazirmatn's
+-- ascenders/descenders are far taller. WoWFA's gap for this face,
+-- floor(size * 0.45 + 0.5), is the floor; a larger upstream spacing
+-- is never lowered, and English reuse restores the exact original.
+check("goal/sub Persian spacing raised from 0 to WoWFA gap",
+	upGoal:GetSpacing() == 5 and upSub:GetSpacing() == 5)
+check("tip Persian spacing raised from 3 to WoWFA gap",
+	upTip:GetSpacing() == 5 and narrowTip:GetSpacing() == 5)
+local leadRow = host:CreateFontString()
+leadRow:SetWordWrap(true)
+leadRow:SetWidth(240)
+leadRow:SetSpacing(0)
+leadRow:SetText("قبول کن خواب‌رفته بیدار شد و بعد از قبول اسکورت اگر آنجا نیست منتظر رسیدن شدنش بمان")
+local leadH = leadRow:GetStringHeight()
+check("Persian row height includes the leading gap",
+	leadRow:GetSpacing() == 5 and leadRow:GetNumLines() >= 2
+	and leadH >= leadRow:GetNumLines() * leadRow:GetLineHeight()
+		+ (leadRow:GetNumLines() - 1) * 5 - 0.5)
+leadRow:SetSpacing(0) -- upstream repaint resets it (SizeOne gap)
+check("upstream spacing reset re-raised for Persian",
+	leadRow:GetSpacing() == 5)
+leadRow:SetSpacing(9) -- roomier upstream/player spacing wins
+leadRow:SetText("قبول کن خواب‌رفته بیدار شد")
+check("larger upstream spacing never lowered",
+	leadRow:GetSpacing() == 9)
+leadRow:SetText("Accept the quest and wait here")
+check("English reuse restores upstream spacing",
+	leadRow:GetSpacing() == 9)
+local leadTip = host:CreateFontString()
+leadTip:SetWordWrap(true)
+leadTip:SetWidth(240)
+leadTip:SetSpacing(3)
+leadTip:SetText("هو باتران دیگر در لاگ کوئستت نیست راهنمایی تا وقتی انتخاب کنی اینجا می‌ماند")
+check("tip-like spacing 3 raised to 5", leadTip:GetSpacing() == 5)
+leadTip:SetText("Bathran is no longer in your quest log")
+check("English reuse restores spacing 3", leadTip:GetSpacing() == 3)
 -- cardLine / still-to-do / XP: wrap + maxLines 2 at creation, text
 -- before width, SetWidth in layout, twoLines height.
 local upCard = host:CreateFontString()
@@ -1917,7 +1956,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.38", PolestarFarsi.version, "0.1.38")
+eq("version 0.1.39", PolestarFarsi.version, "0.1.39")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
