@@ -1687,7 +1687,13 @@ check("Persian row height includes the leading gap",
 	and leadH >= leadRow:GetNumLines() * leadRow:GetLineHeight()
 		+ (leadRow:GetNumLines() - 1) * 5 - 0.5)
 leadRow:SetSpacing(0) -- upstream repaint resets it (SizeOne gap)
-check("upstream spacing reset re-raised for Persian",
+-- 0.1.40 loading-hang guard: a spacing change alone must not drive
+-- reflow/re-raise (that ping-pong froze the loading screen); the
+-- floor is re-raised on the next text/layout pass instead.
+check("spacing reset alone does not re-raise (no hook loop)",
+	leadRow:GetSpacing() == 0)
+leadRow:SetText("قبول کن خواب‌رفته بیدار شد و بعد از قبول اسکورت اگر آنجا نیست منتظر رسیدن شدنش بمان")
+check("upstream spacing reset re-raised on next text pass",
 	leadRow:GetSpacing() == 5)
 leadRow:SetSpacing(9) -- roomier upstream/player spacing wins
 leadRow:SetText("قبول کن خواب‌رفته بیدار شد")
@@ -1956,7 +1962,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.39", PolestarFarsi.version, "0.1.39")
+eq("version 0.1.40", PolestarFarsi.version, "0.1.40")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

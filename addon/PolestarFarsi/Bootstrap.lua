@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.39"
+local VERSION = "0.1.40"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1653,7 +1653,14 @@ local function ensureSpacing(fs, size)
 		origSpacing[fs] = cur
 	end
 	faSpacing[fs] = want
+	-- Busy-guard: our own SetSpacing must never re-enter the layout
+	-- hooks (0.1.39 loading-screen hang: bump -> SetSpacing hook ->
+	-- reflow -> ensureFont -> bump, ping-ponging with upstream
+	-- resets that set spacing back to 0/3 in layout).
+	local wasBusy = busy[fs]
+	busy[fs] = true
 	pcall(fs.SetSpacing, fs, want)
+	busy[fs] = wasBusy
 end
 
 local function restoreSpacing(fs)
@@ -1661,7 +1668,10 @@ local function restoreSpacing(fs)
 	if fs.GetSpacing and fs.SetSpacing then
 		local ok, cur = pcall(fs.GetSpacing, fs)
 		if ok and cur == faSpacing[fs] then
+			local wasBusy = busy[fs]
+			busy[fs] = true
 			pcall(fs.SetSpacing, fs, origSpacing[fs] or 0)
+			busy[fs] = wasBusy
 		end
 	end
 	faSpacing[fs] = nil
@@ -2378,7 +2388,7 @@ local function installHook()
 	end
 	-- Layout set after text (pooled rows flip anchors/spacing):
 	-- reflow at the settled state instead of client-wrapping visual lines.
-	for _, method in ipairs({ "SetSize", "SetSpacing", "SetPoint",
+	for _, method in ipairs({ "SetSize", "SetPoint",
 		"ClearAllPoints", "SetAllPoints", "SetParent", "SetHeight",
 		"SetScale", "SetJustifyH", "SetJustifyV" }) do
 		if type(index[method]) == "function" then
@@ -2411,7 +2421,7 @@ local function installInstanceHook(fs)
 		pcall(hooksecurefunc, fs, method, onWrapSetter(field))
 	end
 	for _, method in ipairs({ "SetWidth", "SetFont", "SetFontObject",
-		"SetSize", "SetSpacing", "SetPoint", "ClearAllPoints",
+		"SetSize", "SetPoint", "ClearAllPoints",
 		"SetAllPoints", "SetParent", "SetHeight", "SetScale",
 		"SetJustifyH", "SetJustifyV" }) do
 		pcall(hooksecurefunc, fs, method, reflow)

@@ -1,3 +1,7 @@
+# Polestar Farsi 0.1.40
+
+- Urgent fix: 0.1.39 could hang the game on the loading screen. The new Persian leading bump called SetSpacing, which was hooked into reflow, so bump -> hook -> reflow -> ensureFont -> bump ping-ponged against upstream layout resetting spacing to 0/3. Spacing changes no longer drive reflow at all, and our own SetSpacing calls are busy-guarded so they can never re-enter the hooks. The leading floor itself is unchanged and is re-raised on the next text/layout pass.
+
 # Polestar Farsi 0.1.39
 
 - Fix (screenshots 2026-12-19 23:25): wrapped Persian lines no longer sit so close they touch/overlap. Guide goal/sub rows carry line spacing 0 and the step tip 3, sized for the Latin face, while Vazirmatn's ascenders/descenders are far taller. Persian text now gets WoWFA's proven gap for this face, floor(size * 0.45 + 0.5), as a floor: a larger upstream/player spacing is never lowered, an upstream repaint resetting spacing is re-raised, and a string reused for English gets its exact original spacing back. Row heights include the gap, so rows grow instead of clipping.
