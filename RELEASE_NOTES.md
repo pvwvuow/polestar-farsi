@@ -1,3 +1,7 @@
+# Polestar Farsi 0.1.37
+
+- Fix (screenshot pair, Collect Bathran's Hair; 0.1.36 did not fix it): Persian guide rows wrap to the next line like English instead of truncating to one ellipsised line, and the step tip's expand arrow shows the whole note. Root cause: the Forever client has no GetWordWrap/GetMaxLines getters (upstream never calls them), so the addon read every row as single-line and truncated it; wrap state is now tracked from the SetWordWrap/SetMaxLines setters themselves and re-applied after face changes.
+
 # Polestar Farsi 0.1.36
 
 - Fix (screenshot pair, Collect Bathran's Hair): Persian rows no longer truncate to one ellipsised line where English wraps to the next line. A client-reset wrap state (wordWrap on with maxLines 1, or wordWrap off under maxLines 2) is healed back to the row's remembered wrapping state, face changes preserve wrap/maxLines, and an ellipsised visual on a wrapping row rewraps full. The step tip's expand arrow now shows the whole note wrapped instead of nothing.

@@ -88,13 +88,23 @@ function FontString:SetTextColor(r, g, b) self.color = { r, g, b } end
 function FontString:GetWidth() return self.width or 0 end
 function FontString:SetWidth(w) self.width = w end
 function FontString:SetFont(path, size, flags) self.fontPath, self.fontSize = path, size end
-function FontString:GetWordWrap() return self.wordWrap or false end
+-- Forever client: no GetWordWrap/GetMaxLines/GetNonSpaceWrap getters
+-- (upstream Polestar never calls them; only the setters exist). The
+-- fields below are the client's own state, readable by the mock's
+-- line/height model only -- addon code must track the setters itself.
 function FontString:SetWordWrap(v) self.wordWrap = v end
 function FontString:SetNonSpaceWrap(v) self.nonSpaceWrap = v end
 function FontString:GetFont() return self.fontPath or "Fonts\\FRIZQT__.TTF", self.fontSize or 12, "" end
 function FontString:SetFontObject(obj) self.fontPath = (obj and obj.path) or "Fonts\\FRIZQT__.TTF" end
-function FontString:GetMaxLines() return self.maxLines or 0 end
 function FontString:SetMaxLines(v) self.maxLines = v end
+function FontString:SetPoint(point, ...) self.points = self.points or {}; self.points[#self.points + 1] = point end
+function FontString:ClearAllPoints() self.points = {} end
+function FontString:SetAllPoints() self.points = { "TOPLEFT", "BOTTOMRIGHT" } end
+function FontString:GetNumPoints() return #(self.points or {}) end
+function FontString:GetPoint(i) return (self.points or {})[i] end
+function FontString:SetSize(w, h) self.width, self.height = w, h end
+function FontString:SetParent(p) self.parent = p end
+function FontString:SetScale() end
 function FontString:HookScript(name, fn) self.scripts = self.scripts or {}; self.scripts[name] = fn end
 function FontString:GetEffectiveScale() return 1 end
 function FontString:GetUnboundedStringWidth()
@@ -103,19 +113,53 @@ function FontString:GetUnboundedStringWidth()
 	local _, chars = t:gsub("[^\128-\191]", "")
 	return chars * 6
 end
-function FontString:GetHeight() return self.height or 0 end
 function FontString:SetHeight(h) self.height = h end
-function FontString:GetNonSpaceWrap() return self.nonSpaceWrap or false end
 function FontString:GetSpacing() return self.spacing or 0 end
 function FontString:SetSpacing(v) self.spacing = v end
 function FontString:GetJustifyV() return self.justifyV or "MIDDLE" end
 function FontString:SetJustifyV(v) self.justifyV = v end
-function FontString:IsTruncated() return self.truncated or false end
 function FontString:GetShadowOffset() return self.shadowX or 0, self.shadowY or 0 end
 function FontString:SetShadowOffset(x, y) self.shadowX, self.shadowY = x, y end
-function FontString:GetNumLines()
-	local _, breaks = (self.text or ""):gsub("\n", "")
-	return breaks + 1
+-- Client line model: explicit breaks, plus client wrapping of a line
+-- wider than the box when wordWrap is on; maxLines caps what draws.
+local function clientLines(fs)
+	local lines = {}
+	for line in ((fs.text or "") .. "\n"):gmatch("([^\n]*)\n") do
+		local t = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+		local _, chars = t:gsub("[^\128-\191]", "")
+		local w = chars * 6
+		if fs.wordWrap and fs.width and fs.width > 0 and w > fs.width then
+			lines[#lines + 1] = math.ceil(w / fs.width)
+		else
+			lines[#lines + 1] = 1
+		end
+	end
+	local total = 0
+	for _, n in ipairs(lines) do total = total + n end
+	return total
+end
+function FontString:GetNumLines() return clientLines(self) end
+function FontString:GetLineHeight() return (self.fontSize or 12) * 1.25 end
+function FontString:GetStringHeight()
+	local n = clientLines(self)
+	if not self.wordWrap then n = 1 end
+	if self.maxLines and self.maxLines > 0 then n = math.min(n, self.maxLines) end
+	return n * self:GetLineHeight() + (n - 1) * (self.spacing or 0)
+end
+function FontString:GetHeight() return self.height or self:GetStringHeight() end
+function FontString:IsTruncated()
+	if self.truncated then return true end
+	local n = clientLines(self)
+	if not self.wordWrap then
+		for line in ((self.text or "") .. "\n"):gmatch("([^\n]*)\n") do
+			local t = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+			local _, chars = t:gsub("[^\128-\191]", "")
+			if self.width and self.width > 0 and chars * 6 > self.width then return true end
+		end
+		return n > 1
+	end
+	if self.maxLines and self.maxLines > 0 and n > self.maxLines then return true end
+	return false
 end
 
 local frames = {}
@@ -306,12 +350,43 @@ Polestar = {
 	L = L,
 	UIParent = polestarLayer,
 	UI = {
-		-- Upstream FitCounts shape: early-return unless GetText
-		-- equals psFitted, then store the logical text there.
+		-- Upstream UI.SetCounted/FitCounts verbatim (UI.lua): the
+		-- count probe SetTexts prefixes of the logical text, then
+		-- the full text again, all through the hook.
+		SetCounted = function(fs, text)
+			fs.psCounted, fs.psFitted = text, text
+			fs:SetText(text)
+		end,
 		FitCounts = function(fs)
-			if fs:GetText() ~= fs.psFitted then return end
-			fs:SetText(fs.psCounted)
-			fs.psFitted = fs.psCounted
+			local text = fs.psCounted
+			if type(text) ~= "string" or fs:GetText() ~= fs.psFitted then return end
+			if not text:find("%d/%d") then return end
+			fs:SetText(text)
+			local lh = fs:GetLineHeight()
+			local out = text
+			if lh and lh > 0 and fs:GetStringHeight() > lh * 1.5 then
+				local from = 1
+				while true do
+					local s, e = out:find("%d+/%d+", from)
+					if not s then break end
+					fs:SetText(out:sub(1, s))
+					local before = fs:GetStringHeight()
+					fs:SetText(out:sub(1, e))
+					if fs:GetStringHeight() > before + 0.5 then
+						local b = s
+						if b > 10 and out:sub(b - 10, b - 1):find("^|c%x%x%x%x%x%x%x%x$") then b = b - 10 end
+						local a = b
+						while a > 1 and out:sub(a - 1, a - 1) == " " do a = a - 1 end
+						if a > 1 and a < b and out:sub(a - 1, a - 1) ~= "\n" then
+							out = out:sub(1, a - 1) .. "\n" .. out:sub(b)
+							e = e - (b - a) + 1
+						end
+					end
+					from = e + 1
+				end
+				fs:SetText(out)
+			end
+			fs.psFitted = out
 		end,
 	},
 	Widgets = {
@@ -838,7 +913,7 @@ check("icon atom survives reorder", iconed:GetText()
 -- first logical word ends the first visual line.
 local wrapped = host:CreateFontString()
 wrapped.width = 90
-wrapped.wordWrap = true
+wrapped:SetWordWrap(true)
 wrapped:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
 local _, wrapBreaks = wrapped:GetText():gsub("\n", "")
 check("long Persian paragraph pre-wrapped", wrapBreaks >= 1)
@@ -870,13 +945,13 @@ eq("English text is not resurrected by SetWidth", wrapped:GetText(), "Hello worl
 -- the description instead (in game 2026-12-19).
 local coloredWrap = host:CreateFontString()
 coloredWrap.width = 150
-coloredWrap.wordWrap = true
+coloredWrap:SetWordWrap(true)
 coloredWrap:SetText("|cff00ff00Crisp Spider Meat|r را از فروشنده شهر بخر و توضیحات اضافه را هم بخوان")
 check("wrapped item colour stays on item", coloredWrap:GetText()
 	:find("|cff00ff00Crisp Spider Meat|r", 1, true) ~= nil)
 local coloredNpc = host:CreateFontString()
 coloredNpc.width = 90
-coloredNpc.wordWrap = true
+coloredNpc:SetWordWrap(true)
 coloredNpc:SetText("با |cffff0000نگهبان بندر|r صحبت کن و توضیحات اضافه ماموریت را بخوان")
 check("wrapped NPC colour stays on NPC", coloredNpc:GetText()
 	:find("|cffff0000" .. WoWFA_Shape.line("نگهبان بندر") .. "|r", 1, true) ~= nil)
@@ -931,7 +1006,7 @@ eq("caption template", PolestarFarsi.translateCaption("Take the portal to Wizard
 eq("journey header caption", PolestarFarsi.translateCaption("Journey"), "سفر")
 local single = host:CreateFontString()
 single.width = 90
-single.wordWrap = false
+single:SetWordWrap(false)
 single:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
 check("single-line Persian truncated logically", single:GetText():find("\226\128\166", 1, true) ~= nil
 	and PolestarFarsi.hasPresentation(single:GetText())
@@ -1068,7 +1143,7 @@ check("SetFontObject does not take Vazirmatn",
 -- unnamed guide-window copy, and the correct tooltip that must not break.
 local banner = host:CreateFontString()
 banner.width = 300
-banner.wordWrap = true
+banner:SetWordWrap(true)
 banner:SetText("داری جلوتر را نگاه می‌کنی. گاید در مرحلهٔ 2 است.")
 check("banner shaped, no logical left", PolestarFarsi.hasPresentation(banner:GetText())
 	and not PolestarFarsi.hasLogical(banner:GetText()))
@@ -1115,7 +1190,8 @@ check("tooltip hint shaped no ZWNJ", PolestarFarsi.hasPresentation(GameTooltipTe
 -- reading right-to-left gives برو به Algaz Station.
 local arrowFrame = CreateFrame("Frame", "PolestarNavArrow", host)
 local arrowLabel = arrowFrame:CreateFontString()
-arrowLabel.width, arrowLabel.maxLines = 260, 2
+arrowLabel.width = 260
+arrowLabel:SetMaxLines(2)
 arrowLabel:SetText("برو به Algaz Station")
 eq("arrow label RTL visual order", arrowLabel:GetText(),
 	WoWFA_Shape.line("برو به Algaz Station"))
@@ -1150,7 +1226,8 @@ check("rtlBase Persian frame English name first",
 check("rtlBase Persian frame two runs",
 	PolestarFarsi.rtlBase("Dire Condor را بکش"))
 local condor = host:CreateFontString()
-condor.width, condor.maxLines = 400, 2
+condor.width = 400
+condor:SetMaxLines(2)
 condor:SetText("Dire Condor را برای Tough Condor Meat بکش")
 eq("condor label RTL visual order", condor:GetText(),
 	WoWFA_Shape.line("Dire Condor را برای Tough Condor Meat بکش"))
@@ -1158,7 +1235,8 @@ check("condor label name rightmost (read first)",
 	condor:GetText():sub(-11) == "Dire Condor")
 -- Code tokens are atoms: braces never flip inside a Persian line.
 local tokFs = host:CreateFontString()
-tokFs.width, tokFs.maxLines = 400, 2
+tokFs.width = 400
+tokFs:SetMaxLines(2)
 tokFs:SetText("{quests}: لینک‌های کوئست و {progress} با {rt1} ستاره")
 check("code tokens intact in Persian line",
 	tokFs:GetText():find("{quests}", 1, true) ~= nil
@@ -1166,7 +1244,8 @@ check("code tokens intact in Persian line",
 	and tokFs:GetText():find("{rt1}", 1, true) ~= nil
 	and tokFs:GetText():find("}quests{", 1, true) == nil)
 local guideTok = host:CreateFontString()
-guideTok.width, guideTok.maxLines = 400, 2
+guideTok.width = 400
+guideTok:SetMaxLines(2)
 guideTok:SetText("برای {npc:3649} در {zone:1453} صحبت کن")
 check("guide tokens intact in Persian line",
 	guideTok:GetText():find("{npc:3649}", 1, true) ~= nil
@@ -1197,12 +1276,12 @@ symFs:SetText("انجام شد ✓ بستن ✕")
 check("missing-glyph symbols normalized", not symFs:GetText():find("\226\156", 1, true))
 local exact = host:CreateFontString()
 exact.width = 400
-exact.wordWrap = false
+exact:SetWordWrap(false)
 exact:SetText("سلام دنیا")
 check("single-line wrap state untouched", exact.wordWrap == false)
 local narrow = host:CreateFontString()
 narrow.width = 60
-narrow.wordWrap = false
+narrow:SetWordWrap(false)
 narrow:SetText("راهنمای لول‌گیری برای همه نژادها")
 check("narrow single-line truncated with ellipsis",
 	narrow:GetText():find("\226\128\166", 1, true) ~= nil and narrow.wordWrap == false)
@@ -1250,28 +1329,35 @@ local function lineWidthsFit(fs, box)
 	return true
 end
 local narrowWrap = host:CreateFontString()
-narrowWrap.width, narrowWrap.wordWrap = 30, true
+narrowWrap.width = 30
+narrowWrap:SetWordWrap(true)
 narrowWrap:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت")
 check("narrow wrapping box lines fit", lineWidthsFit(narrowWrap, 30)
 	and select(2, narrowWrap:GetText():gsub("\n", "")) >= 2)
 local narrowSingle = host:CreateFontString()
-narrowSingle.width, narrowSingle.wordWrap = 30, false
+narrowSingle.width = 30
+narrowSingle:SetWordWrap(false)
 narrowSingle:SetText("راهنمای لول‌گیری برای همه نژادها")
 check("narrow single-line fits with ellipsis", lineWidthsFit(narrowSingle, 30)
 	and narrowSingle:GetText():find("\226\128\166", 1, true) ~= nil)
 local factorFs = host:CreateFontString()
-factorFs.width, factorFs.wordWrap, factorFs.truncated = 200, false, true
+factorFs.width = 200
+factorFs:SetWordWrap(false)
+factorFs.truncated = true
 factorFs:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و سرزمین‌های دیگر")
 check("single-line shrink factor applied", lineWidthsFit(factorFs, 130))
 local settled = host:CreateFontString()
-settled.width, settled.wordWrap = 400, true
+settled.width = 400
+settled:SetWordWrap(true)
 settled:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
 settled.width = 90 -- anchors settle after SetText, no SetWidth call
 FlushTimers()
 check("settled width reflows on recheck", lineWidthsFit(settled, 90)
 	and select(2, settled:GetText():gsub("\n", "")) >= 1)
 local capped = host:CreateFontString()
-capped.width, capped.wordWrap, capped.maxLines = 90, true, 2
+capped.width = 90
+capped:SetWordWrap(true)
+capped:SetMaxLines(2)
 capped:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و سرزمین‌های دیگر")
 check("maxLines ellipsis line fits", lineWidthsFit(capped, 90)
 	and capped:GetNumLines() == 2
@@ -1282,7 +1368,9 @@ check("maxLines ellipsis line fits", lineWidthsFit(capped, 90)
 -- Persian gets upstream's exact limit: full within maxLines, ellipsis
 -- only past it, and the count never splits.
 local collectRow = host:CreateFontString()
-collectRow.width, collectRow.wordWrap, collectRow.maxLines = 300, true, 2
+collectRow.width = 300
+collectRow:SetWordWrap(true)
+collectRow:SetMaxLines(2)
 collectRow.height = 15 -- one line tall before layout grows the row
 collectRow.psCounted = "Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8"
 collectRow.psFitted = collectRow.psCounted
@@ -1304,7 +1392,9 @@ check("collect row still full after refit",
 -- nothing is too wide. That must not trigger the shrink loop, which
 -- ellipsised this exact row in game through 0.1.27.
 local collectTrunc = host:CreateFontString()
-collectTrunc.width, collectTrunc.wordWrap, collectTrunc.maxLines = 300, true, 2
+collectTrunc.width = 300
+collectTrunc:SetWordWrap(true)
+collectTrunc:SetMaxLines(2)
 collectTrunc.height, collectTrunc.truncated = 15, true
 collectTrunc:SetText("Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8")
 check("collect row full despite IsTruncated height clip",
@@ -1316,7 +1406,8 @@ check("collect row full despite IsTruncated height clip",
 -- layout flips it to wrap/maxLines=2 at the same width. The
 -- exact-fit guard must not keep the ellipsised visual.
 local collectPooled = host:CreateFontString()
-collectPooled.width, collectPooled.wordWrap = 300, false
+collectPooled.width = 300
+collectPooled:SetWordWrap(false)
 collectPooled:SetText("Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8")
 collectPooled:SetWordWrap(true)
 collectPooled:SetMaxLines(2)
@@ -1325,7 +1416,9 @@ check("pooled collect row reflows full after wrap set",
 	and collectPooled:GetText():find("\226\128\166", 1, true) == nil
 	and collectPooled:GetText():find("2/8", 1, true) ~= nil)
 local collectNarrow = host:CreateFontString()
-collectNarrow.width, collectNarrow.wordWrap, collectNarrow.maxLines = 180, true, 2
+collectNarrow.width = 180
+collectNarrow:SetWordWrap(true)
+collectNarrow:SetMaxLines(2)
 collectNarrow.height = 15
 collectNarrow:SetText("Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8")
 check("collect row ellipsis only past maxLines",
@@ -1337,7 +1430,8 @@ check("collect row ellipsis only past maxLines",
 -- the client in visual order, so the quest name's tail "(9" sat on
 -- the top line and its head on the line under, guillemets scrambled.
 local goalRow = host:CreateFontString()
-goalRow.width, goalRow.wordWrap = 240, true
+goalRow.width = 240
+goalRow:SetWordWrap(true)
 goalRow:SetText("|cffb0a0ffA Mysterious Message|r را برای پیک دیفیاس بکش")
 -- logical order as upstream builds it in Persian:
 goalRow:SetText("پیک دیفیاس را برای |cffb0a0ffA Mysterious Message|r بکش")
@@ -1349,7 +1443,9 @@ check("goal row wraps full, no ellipsis, item name whole",
 -- Same row when the client ellipsises a line we measured as fitting:
 -- retry narrower and pre-wrap logically, never leave the ellipsis.
 local goalTrunc = host:CreateFontString()
-goalTrunc.width, goalTrunc.wordWrap, goalTrunc.truncated = 400, true, true
+goalTrunc.width = 400
+goalTrunc:SetWordWrap(true)
+goalTrunc.truncated = true
 goalTrunc:SetText("پیک دیفیاس را برای |cffb0a0ffA Mysterious Message|r بکش")
 check("client-ellipsised goal row rewraps full",
 	goalTrunc:GetNumLines() >= 2
@@ -1359,7 +1455,9 @@ check("client-ellipsised goal row rewraps full",
 -- settled visual must survive upstream refreshes of the same logical
 -- text and small autosize width breathing, byte-identical.
 local flicker = host:CreateFontString()
-flicker.width, flicker.wordWrap, flicker.truncated = 400, true, true
+flicker.width = 400
+flicker:SetWordWrap(true)
+flicker.truncated = true
 local flickerText = "پیک دیفیاس را برای |cffb0a0ffA Mysterious Message|r بکش"
 flicker:SetText(flickerText)
 local settled = flicker:GetText()
@@ -1370,7 +1468,8 @@ eq("small width breath keeps settled visual", flicker:GetText(), settled)
 flicker:SetText(flickerText)
 eq("refresh after breath still settled", flicker:GetText(), settled)
 local hereRow = host:CreateFontString()
-hereRow.width, hereRow.wordWrap = 240, true
+hereRow.width = 240
+hereRow:SetWordWrap(true)
 hereRow:SetText("«خاک زهرآلود (بخش ۹)» \226\136\158 را به آلبا ماه‌زیبا تحویل بده")
 local hereFirst = hereRow:GetText():match("^([^\n]*)")
 check("while-here hand-in wraps in logical order, head first",
@@ -1387,7 +1486,8 @@ check("while-here hand-in wraps in logical order, head first",
 -- unit merged into the next segment). Every wrapping row must wrap
 -- to its next line like English, never truncate to one.
 local bathran = host:CreateFontString()
-bathran.width, bathran.wordWrap = 240, true
+bathran.width = 240
+bathran:SetWordWrap(true)
 bathran:SetText("|cffa335eeBathran's Hair|r را از Plant Bundle جمع کن  |cffffffff0/5|r")
 check("Bathran title wraps full, count kept, no ellipsis",
 	bathran:GetNumLines() >= 2
@@ -1395,21 +1495,26 @@ check("Bathran title wraps full, count kept, no ellipsis",
 	and bathran:GetText():find("0/5", 1, true) ~= nil
 	and bathran:GetText():find("Plant Bundle", 1, true) ~= nil)
 local bathranSub = host:CreateFontString()
-bathranSub.width, bathranSub.wordWrap = 240, true
+bathranSub.width = 240
+bathranSub:SetWordWrap(true)
 bathranSub:SetText("22 مکان شناخته‌شده: فلش به‌ترتیب به هرکدام می‌برد · Bathran's Hair، از بسته‌های گیاه")
 check("Bathran sub-line wraps full, no ellipsis",
 	bathranSub:GetNumLines() >= 2
 	and bathranSub:GetText():find("\226\128\166", 1, true) == nil
 	and bathranSub:GetText():find("Bathran's Hair", 1, true) ~= nil)
 local carriedRow = host:CreateFontString()
-carriedRow.width, carriedRow.wordWrap, carriedRow.maxLines = 260, true, 2
+carriedRow.width = 260
+carriedRow:SetWordWrap(true)
+carriedRow:SetMaxLines(2)
 carriedRow:SetText("1 کوئست تمام‌شده برای تحویل در جای دیگر (340 XP)")
 check("finished-quest row wraps within maxLines, (340 XP) whole",
 	carriedRow:GetNumLines() == 2
 	and carriedRow:GetText():find("\226\128\166", 1, true) == nil
 	and carriedRow:GetText():find("(340 XP)", 1, true) ~= nil)
 local xpRow = host:CreateFontString()
-xpRow.width, xpRow.wordWrap, xpRow.maxLines = 300, true, 2
+xpRow.width = 300
+xpRow:SetWordWrap(true)
+xpRow:SetMaxLines(2)
 xpRow:SetText("580 XP/h  \194\183  50h 17m تا لول  \194\183  در مسیر رسیدن به لول 26.0 تا مرحلهٔ 53")
 local xpVisual = xpRow:GetText()
 check("XP line wraps to second line, no ellipsis",
@@ -1427,7 +1532,8 @@ check("XP rate stays with its unit, segments not merged",
 -- show the whole note wrapped (SetText again, then SetWordWrap(true)).
 local tipNote = "شمال Maestra's Post، بسته‌های گیاه دور ویرانه‌های باستانی پراکنده‌اند و فرقه‌ی ساحل تاریک جنوب آن‌ها را نگه می‌دارد"
 local tipRow = host:CreateFontString()
-tipRow.width, tipRow.wordWrap = 300, true
+tipRow.width = 300
+tipRow:SetWordWrap(true)
 tipRow:SetText(tipNote)
 tipRow:SetWordWrap(false) -- folded
 check("tip folded is one ellipsised line",
@@ -1452,19 +1558,121 @@ check("tip re-expand shows whole note again", tipRow:GetNumLines() >= 2
 -- one whose wordWrap was reset off under maxLines=2, must wrap to
 -- the next line like English, never truncate to one.
 local resetCap = host:CreateFontString()
-resetCap.width, resetCap.wordWrap, resetCap.maxLines = 240, true, 1
+resetCap.width = 240
+resetCap:SetWordWrap(true)
+resetCap:SetMaxLines(1)
 resetCap:SetText("|cffa335eeBathran's Hair|r را از Plant Bundle جمع کن  |cffffffff0/5|r")
 check("reset maxLines=1 row wraps full, no ellipsis",
 	resetCap:GetNumLines() >= 2
 	and resetCap:GetText():find("\226\128\166", 1, true) == nil
 	and resetCap:GetText():find("0/5", 1, true) ~= nil)
 local resetWrap = host:CreateFontString()
-resetWrap.width, resetWrap.wordWrap, resetWrap.maxLines = 260, false, 2
+resetWrap.width = 260
+resetWrap:SetWordWrap(false)
+resetWrap:SetMaxLines(2)
 resetWrap:SetText("1 کوئست تمام‌شده برای تحویل در جای دیگر (340 XP)")
 check("reset wordWrap row wraps within maxLines, no ellipsis",
 	resetWrap:GetNumLines() == 2
 	and resetWrap:GetText():find("\226\128\166", 1, true) == nil
 	and resetWrap:GetText():find("(340 XP)", 1, true) ~= nil)
+-- Upstream guide sequence verbatim (GuideFrame buildRow/paintRow/
+-- measureRow, GuideFrameLayout layoutCard): W.Text creates wrap-off,
+-- the row flips wrap on, text is SetCounted BEFORE any width, layout
+-- SetWidths, FitCounts probes prefixes, height is GetStringHeight.
+-- The client has no wrap getters (mock above), so this only wraps
+-- if the addon tracks the setters itself. 0.1.36 ellipsised every
+-- one of these rows to one line in game (Bathran screenshot pair).
+local upGoal = host:CreateFontString()
+upGoal:SetWordWrap(false) -- W.Text
+upGoal:SetWordWrap(true) -- buildRow, no maxLines
+upGoal:SetJustifyV("TOP")
+upGoal:SetPoint("TOPLEFT", host, "TOPLEFT", 39, -4)
+Polestar.UI.SetCounted(upGoal,
+	"|cffa335eeBathran's Hair|r را از Plant Bundle جمع کن  |cffffffff0/5|r")
+upGoal:SetWidth(240) -- measureRow
+Polestar.UI.FitCounts(upGoal)
+check("upstream goal row wraps full, count kept, height two lines",
+	upGoal:GetNumLines() >= 2
+	and upGoal:GetStringHeight() > upGoal:GetLineHeight() * 1.5
+	and upGoal:GetText():find("\226\128\166", 1, true) == nil
+	and upGoal:GetText():find("0/5", 1, true) ~= nil
+	and upGoal:GetText():find("Plant Bundle", 1, true) ~= nil)
+local upSub = host:CreateFontString()
+upSub:SetWordWrap(false)
+upSub:SetWordWrap(true)
+Polestar.UI.SetCounted(upSub,
+	"22 مکان شناخته‌شده: فلش به‌ترتیب به هرکدام می‌برد · Bathran's Hair، از بسته‌های گیاه")
+upSub:SetWidth(240)
+Polestar.UI.FitCounts(upSub) -- no count: upstream no-op
+upSub:ClearAllPoints()
+upSub:SetPoint("TOPLEFT", upGoal, "BOTTOMLEFT", 0, -3)
+check("upstream sub-line wraps full, no ellipsis",
+	upSub:GetNumLines() >= 2
+	and upSub:GetText():find("\226\128\166", 1, true) == nil
+	and upSub:GetText():find("Bathran's Hair", 1, true) ~= nil)
+-- Tip: fillCard SetTexts the full note, layout SetWidth, SetText,
+-- THEN SetWordWrap(open); the click only flips and re-layouts.
+local upTip = host:CreateFontString()
+upTip:SetWordWrap(false) -- W.Text, never flipped at creation
+upTip:SetJustifyV("TOP")
+upTip:SetSpacing(3)
+upTip:SetPoint("TOPLEFT", host, "TOPLEFT", 39, -6)
+upTip:SetText(tipNote) -- fillCard, full note
+upTip:SetWidth(282) -- layoutCard folded
+upTip:SetText(tipNote)
+upTip:SetWordWrap(false)
+check("upstream tip folded one ellipsised line",
+	upTip:GetNumLines() == 1
+	and upTip:GetStringHeight() <= upTip:GetLineHeight() * 1.5
+	and upTip:GetText():find("\226\128\166", 1, true) ~= nil)
+upTip:SetWidth(282) -- click: layoutCard open
+upTip:SetText(tipNote)
+upTip:SetWordWrap(true)
+check("upstream tip expand shows whole note, height grows",
+	upTip:GetNumLines() >= 2
+	and upTip:GetStringHeight() > upTip:GetLineHeight() * 1.5
+	and upTip:GetText():find("\226\128\166", 1, true) == nil
+	and upTip:GetText():find("Maestra's Post", 1, true) ~= nil)
+upTip:SetWidth(282) -- fold again
+upTip:SetText(tipNote)
+upTip:SetWordWrap(false)
+check("upstream tip refold ellipsises again",
+	upTip:GetNumLines() == 1
+	and upTip:GetText():find("\226\128\166", 1, true) ~= nil)
+upTip:SetWidth(282) -- expand again
+upTip:SetText(tipNote)
+upTip:SetWordWrap(true)
+check("upstream tip re-expand shows whole note again",
+	upTip:GetNumLines() >= 2
+	and upTip:GetText():find("\226\128\166", 1, true) == nil)
+-- cardLine / still-to-do / XP: wrap + maxLines 2 at creation, text
+-- before width, SetWidth in layout, twoLines height.
+local upCard = host:CreateFontString()
+upCard:SetWordWrap(false)
+upCard:SetWordWrap(true)
+upCard:SetMaxLines(2)
+upCard:SetText("1 کوئست تمام‌شده برای تحویل در جای دیگر (340 XP)")
+upCard:SetWidth(260)
+check("upstream cardLine wraps within maxLines, (340 XP) whole",
+	upCard:GetNumLines() == 2
+	and upCard:GetText():find("\226\128\166", 1, true) == nil
+	and upCard:GetText():find("(340 XP)", 1, true) ~= nil)
+local upXp = host:CreateFontString()
+upXp:SetWordWrap(false)
+upXp:SetWordWrap(true)
+upXp:SetMaxLines(2)
+upXp:SetText("580 XP/h  \194\183  50h 17m تا لول  \194\183  در مسیر رسیدن به لول 26.0 تا مرحلهٔ 53")
+upXp:SetWidth(300)
+check("upstream XP line wraps, no ellipsis, segments whole",
+	upXp:GetNumLines() == 2
+	and upXp:GetText():find("\226\128\166", 1, true) == nil
+	and upXp:GetText():find("580 XP/h", 1, true) ~= nil
+	and upXp:GetText():find("50h 17m", 1, true) ~= nil)
+FlushTimers()
+check("upstream rows still full after recheck timers",
+	upGoal:GetText():find("\226\128\166", 1, true) == nil
+	and upTip:GetText():find("\226\128\166", 1, true) == nil
+	and upCard:GetText():find("\226\128\166", 1, true) == nil)
 GameTooltip.width = 180
 GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت", "12")
 local tipLeft = GameTooltipTextLeft1
@@ -1540,20 +1748,23 @@ local function renderedFit(fs, box)
 	return true
 end
 local linkWrap = host:CreateFontString()
-linkWrap.width, linkWrap.wordWrap = 130, true
+linkWrap.width = 130
+linkWrap:SetWordWrap(true)
 linkWrap:SetText("نگه دار |cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r برای مرحله بعدی گاید نیاز است")
 check("wrapped link intact", linkWrap:GetText()
 	:find("|cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r", 1, true) ~= nil)
 check("wrapped link lines fit", renderedFit(linkWrap, 130))
 local linkTrunc = host:CreateFontString()
-linkTrunc.width, linkTrunc.wordWrap = 70, false
+linkTrunc.width = 70
+linkTrunc:SetWordWrap(false)
 linkTrunc:SetText("راهنمای لول‌گیری برای همه نژادها |Hitem:7097::::::::|h[Crisp Spider Meat]|h")
 check("truncated link whole or absent",
 	not linkTrunc:GetText():find("|Hitem", 1, true)
 	or linkTrunc:GetText():find("|Hitem:7097::::::::|h[Crisp Spider Meat]|h", 1, true) ~= nil)
 check("truncated link line fits", renderedFit(linkTrunc, 70))
 local linkFirst = host:CreateFontString()
-linkFirst.width, linkFirst.wordWrap = 60, false
+linkFirst.width = 60
+linkFirst:SetWordWrap(false)
 linkFirst:SetText("|Hitem:7097::::::::|h[Crisp Spider Meat]|h برای مرحله بعدی")
 check("first-word link not cut",
 	not linkFirst:GetText():find("|Hitem", 1, true)
@@ -1663,11 +1874,14 @@ eq("/pole language faIR selects faIR", PolestarLanguage, "faIR")
 
 -- Overflow holes: tiny box, maxLines single long word, narrow double line.
 local tiny = host:CreateFontString()
-tiny.width, tiny.wordWrap = 10, false
+tiny.width = 10
+tiny:SetWordWrap(false)
 tiny:SetText("راهنمای لول‌گیری برای همه نژادها")
 check("tiny single-line fits", renderedFit(tiny, 16))
 local capWord = host:CreateFontString()
-capWord.width, capWord.wordWrap, capWord.maxLines = 60, true, 2
+capWord.width = 60
+capWord:SetWordWrap(true)
+capWord:SetMaxLines(2)
 capWord:SetText("راهنمایلول‌گیریبرایهمهنژادهاازسطحیک")
 check("maxLines long word fits", renderedFit(capWord, 60)
 	and capWord:GetNumLines() <= 2)
@@ -1683,7 +1897,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.36", PolestarFarsi.version, "0.1.36")
+eq("version 0.1.37", PolestarFarsi.version, "0.1.37")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
@@ -1888,7 +2102,8 @@ check("measure string found", measureFs ~= nil)
 if measureFs then
 	measureFs.SetText = function() error("boom") end
 	local measureHost = host:CreateFontString()
-	measureHost.width, measureHost.wordWrap = 60, true
+	measureHost.width = 60
+	measureHost:SetWordWrap(true)
 	measureHost:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
 	measureFs.SetText = nil
 	measureFs:SetText("سلام")

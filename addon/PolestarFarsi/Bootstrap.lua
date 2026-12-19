@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.36"
+local VERSION = "0.1.37"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -968,29 +968,110 @@ end
 -- used to split the link across lines / cut it in truncation), and
 -- measuring expands placeholders to their rendered stand-in.
 --
--- Wrap-state healing (screenshot pair 2026-12-19 evening): every
--- wrapping row of the guide window ellipsised to ONE line in Persian
--- (goal title, sub-line, finished-quest row, XP line) while English
--- wrapped full, and the tip's expand arrow showed nothing. Upstream
--- never pairs wordWrap=true with maxLines=1, nor wordWrap=false with
--- maxLines>=2 (single-line is wordWrap=false, W.Text; wrapping rows
--- are wordWrap=true with maxLines 0 or 2) -- that contradictory
--- state is the client resetting one half when the face changes
--- (our Vazirmatn SetFont, a Theme repaint), and trusting it
--- truncated Persian to one line forever. Remember each string's
--- last consistent state and restore it; with no memory, the
--- wrapping half wins (maxLines back to 0 / wordWrap back on), so
--- the row wraps to its next line like English instead of cutting.
+-- Wrap state is TRACKED from the setters, never read back
+-- (screenshot pair 2026-12-19 evening, still broken in 0.1.36):
+-- every wrapping row of the guide window ellipsised to ONE line in
+-- Persian (goal title, sub-line, finished-quest row, XP line) while
+-- English wrapped full, and the tip's expand arrow showed nothing.
+-- The Forever client has no GetWordWrap/GetMaxLines/GetNonSpaceWrap
+-- getters -- upstream Polestar never calls them, only the setters --
+-- so reading them gave wordWrap=nil for every string, buildVisual
+-- took its single-line branch and truncated logically, and no
+-- reflow guard could ever see a wrap change to undo it (the tip's
+-- SetWordWrap(true) after SetText changed nothing we could read).
+-- 0.1.36's heal only fired on contradictory getter states that
+-- never occur. Instead: hook SetWordWrap/SetMaxLines/SetNonSpaceWrap
+-- (method table and per-instance, installHook/installInstanceHook)
+-- and remember upstream's intent per string; that tracked state is
+-- the truth buildVisual/clientRewrapped/reflow/layoutOf read. A
+-- getter that does answer (boolean or 1/0) only fills a state no
+-- setter was seen for. Face changes can reset the client's own
+-- wrap (WoWFA's lane-b16: with wrap off the client draws only the
+-- first line of a pre-wrapped block and ellipsises it), so the
+-- tracked state is re-applied after every SetFont we or Theme make.
+local wrapState = setmetatable({}, { __mode = "k" })
+local restoringWrap = setmetatable({}, { __mode = "k" })
+local reflow -- assigned below; setter hooks reflow at the new state
+local function recordWrapState(fs, field, value)
+	if type(fs) ~= "table" and type(fs) ~= "userdata" then return end
+	local st = wrapState[fs]
+	if not st then st = {}; wrapState[fs] = st end
+	if field == "maxLines" then
+		st.maxLines = type(value) == "number" and value or nil
+	else
+		st[field] = value == true or value == 1
+	end
+end
+local function readWrapState(fs)
+	local st = wrapState[fs]
+	local wordWrap = st and st.wordWrap
+	local maxLines = st and st.maxLines
+	local nonSpaceWrap = st and st.nonSpaceWrap
+	if wordWrap == nil and fs.GetWordWrap then
+		local ok, ww = pcall(fs.GetWordWrap, fs)
+		if ok and not isSecret(ww) and (type(ww) == "boolean" or type(ww) == "number") then
+			wordWrap = ww == true or ww == 1
+		end
+	end
+	if maxLines == nil and fs.GetMaxLines then
+		local ok, ml = pcall(fs.GetMaxLines, fs)
+		if ok and type(ml) == "number" and not isSecret(ml) then maxLines = ml end
+	end
+	if nonSpaceWrap == nil and fs.GetNonSpaceWrap then
+		local ok, nw = pcall(fs.GetNonSpaceWrap, fs)
+		if ok and not isSecret(nw) and (type(nw) == "boolean" or type(nw) == "number") then
+			nonSpaceWrap = nw == true or nw == 1
+		end
+	end
+	if maxLines ~= nil and maxLines <= 0 then maxLines = nil end
+	return wordWrap, maxLines, nonSpaceWrap
+end
+-- Re-apply the tracked state to the client (after a face change
+-- reset it). Guarded so the setter hooks record but do not reflow.
+local function applyWrapState(fs)
+	local st = wrapState[fs]
+	if not st then return end
+	restoringWrap[fs] = true
+	if st.wordWrap ~= nil and fs.SetWordWrap then
+		pcall(fs.SetWordWrap, fs, st.wordWrap)
+	end
+	if st.maxLines ~= nil and fs.SetMaxLines then
+		pcall(fs.SetMaxLines, fs, st.maxLines)
+	end
+	if st.nonSpaceWrap ~= nil and fs.SetNonSpaceWrap then
+		pcall(fs.SetNonSpaceWrap, fs, st.nonSpaceWrap)
+	end
+	restoringWrap[fs] = nil
+end
+-- Setter post-hook: record upstream's intent, then reflow the
+-- shaped text at the new state (tip expand: SetText while folded,
+-- SetWordWrap(true) after -- the reflow is what shows the rest).
+local function onWrapSetter(field)
+	return function(fs, value)
+		recordWrapState(fs, field, value)
+		if restoringWrap[fs] then return end
+		if reflow then reflow(fs) end
+	end
+end
+-- Contradictory tracked states upstream never pairs (wordWrap=true
+-- with maxLines=1, wordWrap=false with maxLines>=2) are a reset
+-- half; the wrapping half wins so the row wraps like English.
 local wrapMemory = setmetatable({}, { __mode = "k" })
 local function healWrapState(fs, wordWrap, maxLines)
 	if wordWrap and maxLines == 1 then
 		local mem = wrapMemory[fs]
 		local cap = mem and mem.maxLines or 0
+		restoringWrap[fs] = true
 		if fs.SetMaxLines then pcall(fs.SetMaxLines, fs, cap) end
+		restoringWrap[fs] = nil
+		recordWrapState(fs, "maxLines", cap)
 		return true, cap > 0 and cap or nil
 	end
-	if not wordWrap and maxLines and maxLines >= 2 then
+	if wordWrap == false and maxLines and maxLines >= 2 then
+		restoringWrap[fs] = true
 		if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, true) end
+		restoringWrap[fs] = nil
+		recordWrapState(fs, "wordWrap", true)
 		return true, maxLines
 	end
 	if wordWrap ~= nil then
@@ -999,28 +1080,10 @@ local function healWrapState(fs, wordWrap, maxLines)
 	return wordWrap, maxLines
 end
 -- Preserve wrap/maxLines around a SetFont: the face change itself
--- must not reset the row's wrapping (see healWrapState).
+-- must not reset the row's wrapping (see above).
 local function setFontPreservingWrap(fs, path, size, flags)
-	local wordWrap, maxLines
-	if fs.GetWordWrap then
-		local ok, ww = pcall(fs.GetWordWrap, fs)
-		if ok and not isSecret(ww) then wordWrap = ww == true end
-	end
-	if fs.GetMaxLines then
-		local ok, ml = pcall(fs.GetMaxLines, fs)
-		if ok and type(ml) == "number" and not isSecret(ml) then maxLines = ml end
-	end
 	pcall(fs.SetFont, fs, path, size, flags)
-	if wordWrap ~= nil and fs.SetWordWrap and fs.GetWordWrap then
-		local ok, ww = pcall(fs.GetWordWrap, fs)
-		if ok and (ww == true) ~= wordWrap then
-			pcall(fs.SetWordWrap, fs, wordWrap)
-		end
-	end
-	if maxLines ~= nil and fs.SetMaxLines and fs.GetMaxLines then
-		local ok, ml = pcall(fs.GetMaxLines, fs)
-		if ok and ml ~= maxLines then pcall(fs.SetMaxLines, fs, maxLines) end
-	end
+	applyWrapState(fs)
 end
 local function buildVisual(fs, text, factor)
 	if mode ~= "manual" or not fs then
@@ -1028,23 +1091,12 @@ local function buildVisual(fs, text, factor)
 		local _, breaks = visual:gsub("\n", "")
 		return visual, breaks + 1, false
 	end
-	local width, wordWrap, maxLines, nonSpaceWrap
+	local width
 	if fs.GetWidth then
 		local ok, w = pcall(fs.GetWidth, fs)
 		if ok and type(w) == "number" and not isSecret(w) then width = w end
 	end
-	if fs.GetWordWrap then
-		local ok, ww = pcall(fs.GetWordWrap, fs)
-		if ok and not isSecret(ww) then wordWrap = ww == true end
-	end
-	if fs.GetNonSpaceWrap then
-		local ok, nw = pcall(fs.GetNonSpaceWrap, fs)
-		if ok and not isSecret(nw) then nonSpaceWrap = nw == true end
-	end
-	if fs.GetMaxLines then
-		local ok, ml = pcall(fs.GetMaxLines, fs)
-		if ok and type(ml) == "number" and not isSecret(ml) and ml > 0 then maxLines = ml end
-	end
+	local wordWrap, maxLines, nonSpaceWrap = readWrapState(fs)
 	wordWrap, maxLines = healWrapState(fs, wordWrap, maxLines)
 	if not width or width <= 0 then
 		-- Width unresolved (not yet anchored/laid out, or autosize):
@@ -1222,15 +1274,8 @@ local function clientRewrapped(fs, produced, visual)
 		local ok, nl = pcall(fs.GetNumLines, fs)
 		if ok and type(nl) == "number" and not isSecret(nl) and nl > produced then return true end
 	end
-	local wordWrap, maxLines, width
-	if fs.GetWordWrap then
-		local ok, ww = pcall(fs.GetWordWrap, fs)
-		if ok and not isSecret(ww) then wordWrap = ww == true end
-	end
-	if fs.GetMaxLines then
-		local ok, ml = pcall(fs.GetMaxLines, fs)
-		if ok and type(ml) == "number" and not isSecret(ml) and ml > 0 then maxLines = ml end
-	end
+	local width
+	local wordWrap, maxLines = readWrapState(fs)
 	wordWrap, maxLines = healWrapState(fs, wordWrap, maxLines)
 	if not wordWrap or maxLines == 1 then
 		if fs.IsTruncated then
@@ -1493,7 +1538,6 @@ local function applyVisual(fs, text, startFactor)
 	return true, factor
 end
 
-local reflow
 -- Everything that decides how a shaped string fits its box. Recorded at
 -- shape time and compared on reflow/recheck: a settled width/height/
 -- justify different from shape time must re-wrap, or the client wraps
@@ -1511,8 +1555,9 @@ local function layoutOf(fs)
 		if ok and not isSecret(v) then return tostring(v) end
 		return ""
 	end
+	local wordWrap, maxLines, nonSpaceWrap = readWrapState(fs)
 	return table.concat({ num("GetWidth"), num("GetHeight"), fontKeyOf(fs),
-		str("GetWordWrap"), str("GetNonSpaceWrap"), str("GetMaxLines"),
+		tostring(wordWrap), tostring(nonSpaceWrap), tostring(maxLines),
 		str("GetSpacing"), str("GetJustifyH"), str("GetJustifyV") }, "|")
 end
 -- Layout minus width/height: hysteresis may only absorb width
@@ -2106,15 +2151,7 @@ reflow = function(fs)
 	-- guards below: an ellipsised visual under a healed wrapping
 	-- state must rewrap to its next line, never stay cut to one
 	-- (tip expand arrow showed nothing, 2026-12-19).
-	local curWrap, curMax
-	if fs.GetWordWrap then
-		local ok, ww = pcall(fs.GetWordWrap, fs)
-		if ok and not isSecret(ww) then curWrap = ww == true end
-	end
-	if fs.GetMaxLines then
-		local ok, ml = pcall(fs.GetMaxLines, fs)
-		if ok and type(ml) == "number" and not isSecret(ml) and ml > 0 then curMax = ml end
-	end
+	local curWrap, curMax = readWrapState(fs)
 	local healedWrap, healedMax = healWrapState(fs, curWrap, curMax)
 	local ellipsisedVisual = entry.visual
 		and entry.visual:find("\226\128\166", 1, true)
@@ -2256,12 +2293,19 @@ local function installHook()
 		-- A font object set after the text resets the face wholesale.
 		pcall(hooksecurefunc, index, "SetFontObject", reflow)
 	end
-	-- Layout set after text (pooled rows flip wrap/maxLines/anchors):
+	-- Wrap setters: record upstream's intent (no getters on this
+	-- client, see readWrapState), then reflow at the new state.
+	for method, field in pairs({ SetWordWrap = "wordWrap",
+		SetMaxLines = "maxLines", SetNonSpaceWrap = "nonSpaceWrap" }) do
+		if type(index[method]) == "function" then
+			pcall(hooksecurefunc, index, method, onWrapSetter(field))
+		end
+	end
+	-- Layout set after text (pooled rows flip anchors/spacing):
 	-- reflow at the settled state instead of client-wrapping visual lines.
-	for _, method in ipairs({ "SetSize", "SetWordWrap", "SetMaxLines",
-		"SetNonSpaceWrap", "SetSpacing", "SetPoint", "ClearAllPoints",
-		"SetAllPoints", "SetParent", "SetHeight", "SetScale",
-		"SetJustifyH", "SetJustifyV" }) do
+	for _, method in ipairs({ "SetSize", "SetSpacing", "SetPoint",
+		"ClearAllPoints", "SetAllPoints", "SetParent", "SetHeight",
+		"SetScale", "SetJustifyH", "SetJustifyV" }) do
 		if type(index[method]) == "function" then
 			pcall(hooksecurefunc, index, method, reflow)
 		end
@@ -2282,6 +2326,21 @@ local function installInstanceHook(fs)
 	instanceHooked[fs] = true
 	pcall(hooksecurefunc, fs, "SetText", onSetText)
 	pcall(hooksecurefunc, fs, "SetFormattedText", onSetText)
+	-- Wrap setters and layout on the instance too: the method-table
+	-- hook alone misses strings whose instance fields shadow it,
+	-- and a missed SetWordWrap is the tip that never expands.
+	-- Double delivery (instance + method table) is harmless: the
+	-- second reflow sees the settled layout and returns.
+	for method, field in pairs({ SetWordWrap = "wordWrap",
+		SetMaxLines = "maxLines", SetNonSpaceWrap = "nonSpaceWrap" }) do
+		pcall(hooksecurefunc, fs, method, onWrapSetter(field))
+	end
+	for _, method in ipairs({ "SetWidth", "SetFont", "SetFontObject",
+		"SetSize", "SetSpacing", "SetPoint", "ClearAllPoints",
+		"SetAllPoints", "SetParent", "SetHeight", "SetScale",
+		"SetJustifyH", "SetJustifyV" }) do
+		pcall(hooksecurefunc, fs, method, reflow)
+	end
 end
 
 ---------------------------------------------------------------------------
@@ -2403,10 +2462,7 @@ local function fixTooltipLine(tip, fs, rightFs)
 				local wok, w = pcall(fs.GetWidth, fs)
 				if wok and type(w) == "number" and not isSecret(w) then ow = w end
 			end
-			if fs.GetWordWrap then
-				local wok, ww = pcall(fs.GetWordWrap, fs)
-				if wok and not isSecret(ww) then owr = ww == true end
-			end
+			owr = readWrapState(fs)
 			tipOrigLayout[fs] = { ow, owr }
 		end
 		if fs.SetWidth then pcall(fs.SetWidth, fs, wrapW) end
@@ -3179,26 +3235,8 @@ local function patchTheme()
 	-- one-line ellipsis screenshot, 2026-12-19): capture the
 	-- consistent state before Theme repaints the font, restore it.
 	local function preservingWrap(fs, fn, ...)
-		local wordWrap, maxLines
-		if fs and fs.GetWordWrap then
-			local ok, ww = pcall(fs.GetWordWrap, fs)
-			if ok and not isSecret(ww) then wordWrap = ww == true end
-		end
-		if fs and fs.GetMaxLines then
-			local ok, ml = pcall(fs.GetMaxLines, fs)
-			if ok and type(ml) == "number" and not isSecret(ml) then maxLines = ml end
-		end
 		local r = fn(...)
-		if fs and wordWrap ~= nil and fs.SetWordWrap and fs.GetWordWrap then
-			local ok, ww = pcall(fs.GetWordWrap, fs)
-			if ok and (ww == true) ~= wordWrap then
-				pcall(fs.SetWordWrap, fs, wordWrap)
-			end
-		end
-		if fs and maxLines ~= nil and fs.SetMaxLines and fs.GetMaxLines then
-			local ok, ml = pcall(fs.GetMaxLines, fs)
-			if ok and ml ~= maxLines then pcall(fs.SetMaxLines, fs, maxLines) end
-		end
+		if fs then applyWrapState(fs) end
 		return r
 	end
 	if type(Theme.SetFace) == "function" then
@@ -3248,6 +3286,12 @@ local function patchTheme()
 			function Widgets.Text(...)
 				local fs = origText(...)
 				installInstanceHook(fs)
+				-- W.Text ends SetWordWrap(false); if that call ran
+				-- before any hook saw the string, seed the default
+				-- so a single-line label never reads as unknown.
+				if fs and readWrapState(fs) == nil then
+					recordWrapState(fs, "wordWrap", false)
+				end
 				return fs
 			end
 		end
