@@ -1379,6 +1379,92 @@ check("while-here hand-in wraps in logical order, head first",
 	and hereRow:GetText():find("\226\128\166", 1, true) == nil
 	and hereRow:GetText():find("\194\187", 1, true) ~= nil -- » opening, mirrored
 	and hereRow:GetText():find("\194\171", 1, true) ~= nil) -- « closing, mirrored
+-- Screenshot pair (2026-12-19 evening): "Collect Bathran's Hair from
+-- Plant Bundle 0/5" ellipsised to ONE line in Persian (count and
+-- «جمع کن» cut) while English wrapped full over two; the sub-line,
+-- the finished-quest row and the XP line ellipsised the same way,
+-- and the XP segments read scrambled (580 detached from XP/h, the
+-- unit merged into the next segment). Every wrapping row must wrap
+-- to its next line like English, never truncate to one.
+local bathran = host:CreateFontString()
+bathran.width, bathran.wordWrap = 240, true
+bathran:SetText("|cffa335eeBathran's Hair|r را از Plant Bundle جمع کن  |cffffffff0/5|r")
+check("Bathran title wraps full, count kept, no ellipsis",
+	bathran:GetNumLines() >= 2
+	and bathran:GetText():find("\226\128\166", 1, true) == nil
+	and bathran:GetText():find("0/5", 1, true) ~= nil
+	and bathran:GetText():find("Plant Bundle", 1, true) ~= nil)
+local bathranSub = host:CreateFontString()
+bathranSub.width, bathranSub.wordWrap = 240, true
+bathranSub:SetText("22 مکان شناخته‌شده: فلش به‌ترتیب به هرکدام می‌برد · Bathran's Hair، از بسته‌های گیاه")
+check("Bathran sub-line wraps full, no ellipsis",
+	bathranSub:GetNumLines() >= 2
+	and bathranSub:GetText():find("\226\128\166", 1, true) == nil
+	and bathranSub:GetText():find("Bathran's Hair", 1, true) ~= nil)
+local carriedRow = host:CreateFontString()
+carriedRow.width, carriedRow.wordWrap, carriedRow.maxLines = 260, true, 2
+carriedRow:SetText("1 کوئست تمام‌شده برای تحویل در جای دیگر (340 XP)")
+check("finished-quest row wraps within maxLines, (340 XP) whole",
+	carriedRow:GetNumLines() == 2
+	and carriedRow:GetText():find("\226\128\166", 1, true) == nil
+	and carriedRow:GetText():find("(340 XP)", 1, true) ~= nil)
+local xpRow = host:CreateFontString()
+xpRow.width, xpRow.wordWrap, xpRow.maxLines = 300, true, 2
+xpRow:SetText("580 XP/h  \194\183  50h 17m تا لول  \194\183  در مسیر رسیدن به لول 26.0 تا مرحلهٔ 53")
+local xpVisual = xpRow:GetText()
+check("XP line wraps to second line, no ellipsis",
+	xpRow:GetNumLines() == 2
+	and xpVisual:find("\226\128\166", 1, true) == nil
+	and xpVisual:find("53", 1, true) ~= nil)
+-- Reading order: 580 stays glued to its unit XP/h, and the unit does
+-- not merge across the · separator into the 50h segment.
+check("XP rate stays with its unit, segments not merged",
+	xpVisual:find("580 XP/h", 1, true) ~= nil
+	and xpVisual:find("XP/h  \194\183  50h", 1, true) == nil
+	and xpVisual:find("50h 17m", 1, true) ~= nil)
+-- The step tip's expand arrow: folded is one ellipsised line
+-- (SetWordWrap(false) after SetText, GuideFrameLayout), opened must
+-- show the whole note wrapped (SetText again, then SetWordWrap(true)).
+local tipNote = "شمال Maestra's Post، بسته‌های گیاه دور ویرانه‌های باستانی پراکنده‌اند و فرقه‌ی ساحل تاریک جنوب آن‌ها را نگه می‌دارد"
+local tipRow = host:CreateFontString()
+tipRow.width, tipRow.wordWrap = 300, true
+tipRow:SetText(tipNote)
+tipRow:SetWordWrap(false) -- folded
+check("tip folded is one ellipsised line",
+	tipRow:GetNumLines() == 1
+	and tipRow:GetText():find("\226\128\166", 1, true) ~= nil)
+tipRow:SetText(tipNote) -- layout re-sets the same note on open
+tipRow:SetWordWrap(true) -- expand arrow
+check("tip expand shows whole note wrapped, no ellipsis",
+	tipRow:GetNumLines() >= 2
+	and tipRow:GetText():find("\226\128\166", 1, true) == nil
+	and tipRow:GetText():find("Maestra's Post", 1, true) ~= nil)
+tipRow:SetText(tipNote)
+tipRow:SetWordWrap(false) -- fold again
+check("tip refold ellipsises again", tipRow:GetNumLines() == 1
+	and tipRow:GetText():find("\226\128\166", 1, true) ~= nil)
+tipRow:SetText(tipNote)
+tipRow:SetWordWrap(true) -- expand again
+check("tip re-expand shows whole note again", tipRow:GetNumLines() >= 2
+	and tipRow:GetText():find("\226\128\166", 1, true) == nil)
+-- Client-reset wrap state (the one-line ellipsis screenshot): a
+-- wrapping row whose maxLines was reset to 1 by a face change, and
+-- one whose wordWrap was reset off under maxLines=2, must wrap to
+-- the next line like English, never truncate to one.
+local resetCap = host:CreateFontString()
+resetCap.width, resetCap.wordWrap, resetCap.maxLines = 240, true, 1
+resetCap:SetText("|cffa335eeBathran's Hair|r را از Plant Bundle جمع کن  |cffffffff0/5|r")
+check("reset maxLines=1 row wraps full, no ellipsis",
+	resetCap:GetNumLines() >= 2
+	and resetCap:GetText():find("\226\128\166", 1, true) == nil
+	and resetCap:GetText():find("0/5", 1, true) ~= nil)
+local resetWrap = host:CreateFontString()
+resetWrap.width, resetWrap.wordWrap, resetWrap.maxLines = 260, false, 2
+resetWrap:SetText("1 کوئست تمام‌شده برای تحویل در جای دیگر (340 XP)")
+check("reset wordWrap row wraps within maxLines, no ellipsis",
+	resetWrap:GetNumLines() == 2
+	and resetWrap:GetText():find("\226\128\166", 1, true) == nil
+	and resetWrap:GetText():find("(340 XP)", 1, true) ~= nil)
 GameTooltip.width = 180
 GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت", "12")
 local tipLeft = GameTooltipTextLeft1
@@ -1597,7 +1683,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.35", PolestarFarsi.version, "0.1.35")
+eq("version 0.1.36", PolestarFarsi.version, "0.1.36")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

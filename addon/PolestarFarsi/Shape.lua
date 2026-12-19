@@ -394,6 +394,19 @@ function M.bidi(cps, cols)
             end
             return false
         end
+        -- A number glued to its unit stays one Latin run with it:
+        -- money ("3 Silver") and the XP line's rate ("580 XP/h",
+        -- screenshot 2026-12-19: 580 detached as a European number
+        -- and XP/h merged across the · into the next segment, so
+        -- the line read 580, then 17m 50h · XP/h). A plain Latin
+        -- word after a number still detaches ("13 damage").
+        local UNITS = {
+            gold = true, silver = true, copper = true,
+            xp = true, hp = true, mp = true, yd = true, yds = true,
+            lvl = true, lv = true, dps = true, hps = true,
+            min = true, mins = true, sec = true, secs = true,
+            hr = true, hrs = true, kg = true, km = true,
+        }
         local function money_next(ri)
             local j = ri + 1
             while runs[j] and runs[j].kind == "N" do
@@ -411,15 +424,25 @@ function M.bidi(cps, cols)
                     break
                 end
             end
-            local word = string.lower(table.concat(w))
-            return word == "gold" or word == "silver" or word == "copper"
+            return UNITS[string.lower(table.concat(w))] == true
+        end
+        -- A bracket classified L (Latin/number pair, "(340 XP)") is
+        -- part of that Latin unit, never a European number: detached,
+        -- it landed on the far side of its number ("340 XP)(").
+        local function has_bracket(run)
+            for _, cp in ipairs(run.cps) do
+                if cp == 0x28 or cp == 0x29 or cp == 0x5B or cp == 0x5D then
+                    return true
+                end
+            end
+            return false
         end
         local prev = "R"
         for ri, run in ipairs(runs) do
             if run.kind == "R" then
                 prev = "R"
             elseif run.kind == "L" then
-                if has_letter(run) then
+                if has_letter(run) or has_bracket(run) then
                     prev = "L"
                 elseif prev == "R" and not money_next(ri) then
                     run.kind = "E"
@@ -449,6 +472,22 @@ function M.bidi(cps, cols)
                 right = "R"
             end
             local k = (left == right) and left or "R"
+            -- A · / • separator is a segment boundary, not glue:
+            -- "580 XP/h · 50h 17m تا لول" merged XP/h with 50h into
+            -- one Latin run and read scrambled (screenshot
+            -- 2026-12-19). Resolve it RTL so each segment keeps
+            -- its own place in the reading order.
+            if k == "L" then
+                for x = i, j - 1 do
+                    for _, cp in ipairs(runs[x].cps) do
+                        if cp == 0xB7 or cp == 0x2022 then
+                            k = "R"
+                            break
+                        end
+                    end
+                    if k == "R" then break end
+                end
+            end
             for x = i, j - 1 do
                 runs[x].kind = k
             end

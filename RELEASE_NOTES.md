@@ -1,3 +1,8 @@
+# Polestar Farsi 0.1.36
+
+- Fix (screenshot pair, Collect Bathran's Hair): Persian rows no longer truncate to one ellipsised line where English wraps to the next line. A client-reset wrap state (wordWrap on with maxLines 1, or wordWrap off under maxLines 2) is healed back to the row's remembered wrapping state, face changes preserve wrap/maxLines, and an ellipsised visual on a wrapping row rewraps full. The step tip's expand arrow now shows the whole note wrapped instead of nothing.
+- Fix XP line order: the rate stays glued to its unit (580 XP/h), the middle-dot separator no longer merges segments (50h 17m stays its own segment), and a bracketed unit stays whole ((340 XP)).
+
 # Polestar Farsi 0.1.35
 
 - Audit fixes: comma/Persian number separators no longer reverse; Persian-digit ranges stay in order; nested colours restore the outer colour; single-line truncation shows ellipsis; build gate covers RequiredDeps alias; release workflow no stale default version.
