@@ -1,0 +1,77 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release/upload (without v), e.g. 0.1.33"
+        required: true
+        default: "0.1.33"
+permissions:
+  contents: write
+concurrency:
+  group: release-${{ github.event.inputs.version || github.ref }}
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && format('v{0}', github.event.inputs.version) || github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tag must match TOC version
+        id: version
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            VERSION="${{ github.event.inputs.version }}"
+          else
+            VERSION="${GITHUB_REF_NAME#v}"
+          fi
+          TOC_VERSION="$(sed -n 's/^## Version:[[:space:]]*//p' addon/PolestarFarsi/PolestarFarsi.toc | tr -d '\r' | head -n 1)"
+          echo "Tag version: $VERSION"
+          echo "TOC version: $TOC_VERSION"
+          if [ "$VERSION" != "$TOC_VERSION" ]; then
+            echo "::error::Tag v$VERSION does not match TOC version $TOC_VERSION" >&2
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+      - name: Fetch fonts (pinned, hash-checked)
+        run: |
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "attempt $i failed, retrying" >&2; sleep $((i * 5)); done; return 1; }
+          retry sh tools/fetch-font.sh
+      - name: Install lupa (Lua syntax check + headless tests)
+        run: |
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "attempt $i failed, retrying" >&2; sleep $((i * 5)); done; return 1; }
+          retry python3 -m pip install lupa
+      - name: Build
+        run: python3 tools/build.py
+      - name: Headless tests
+        run: python3 tools/run_tests.py
+      - name: Build release zip
+        run: python3 tools/build.py --zip
+      - name: Publish GitHub release (idempotent)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -c 'import os, pathlib; from tools.curseforge_upload import slice_release_notes; pathlib.Path("release-notes.md").write_text(slice_release_notes(pathlib.Path("RELEASE_NOTES.md").read_text(encoding="utf-8"), os.environ["VERSION"]), encoding="utf-8")'
+          if gh release view "v${VERSION}" >/dev/null 2>&1; then
+            echo "Release v${VERSION} already exists; uploading zip asset (clobber) and continuing to CurseForge."
+            gh release upload "v${VERSION}" "dist/PolestarFarsi-${VERSION}.zip" --clobber
+          else
+            gh release create "v${VERSION}" "dist/PolestarFarsi-${VERSION}.zip" --title "Polestar Farsi ${VERSION}" --notes-file release-notes.md --verify-tag
+          fi
+      - name: Upload to CurseForge
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID || vars.PROJECT_ID }}
+          CURSEFORGE_GAME_VERSION_IDS: ${{ vars.CURSEFORGE_GAME_VERSION_IDS || vars.GAME_VERSION_IDS }}
+          CURSEFORGE_DEPENDENCY_SLUGS: ${{ vars.CURSEFORGE_DEPENDENCY_SLUGS || vars.DEPENDENCY_SLUGS || 'polestar' }}
+          CURSEFORGE_OPTIONAL_SLUGS: ${{ vars.CURSEFORGE_OPTIONAL_SLUGS || vars.OPTIONAL_SLUGS || 'wowfarsi' }}
+          CURSEFORGE_RELEASE_TYPE: ${{ vars.CURSEFORGE_RELEASE_TYPE || vars.RELEASE_TYPE || 'beta' }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: python3 tools/curseforge_upload.py
