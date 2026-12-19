@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch fonts (pinned, hash-checked)
+        run: |
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "attempt $i failed, retrying" >&2; sleep $((i * 5)); done; return 1; }
+          retry sh tools/fetch-font.sh
+      - name: Install lupa (Lua syntax check + headless tests)
+        run: |
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "attempt $i failed, retrying" >&2; sleep $((i * 5)); done; return 1; }
+          retry python3 -m pip install lupa
+      - name: Build (warnings and gate failures fail)
+        run: python3 tools/build.py --zip
+      - name: Headless tests
+        run: python3 tools/run_tests.py
+      - name: Upload test zip (artifact only, not a release)
+        uses: actions/upload-artifact@v4
+        with:
+          name: PolestarFarsi-test-zip
+          path: dist/*.zip
+          if-no-files-found: error
