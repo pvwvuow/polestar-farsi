@@ -241,7 +241,12 @@ function M.shape_only(text)
 end
 
 -- ------------------------------------------------------------------- bidi
-local MIRROR = { ["("] = ")", [")"] = "(", ["["] = "]", ["]"] = "[", ["{"] = "}", ["}"] = "{", ["<"] = ">", [">"] = "<" }
+-- Bidi-mirrored glyphs (Unicode Bidi_Mirrored): in an RTL run the
+-- glyph itself flips, like parentheses. Guillemets were missing, so
+-- «برادری دیفیاس» drew with the chevrons pointing the wrong way
+-- (screenshot 2026-12-19); mirrored, the opening « shows as » on the
+-- right and the closing » as « on the left: »برادری دیفیاس«.
+local MIRROR = { ["("] = ")", [")"] = "(", ["["] = "]", ["]"] = "[", ["{"] = "}", ["}"] = "{", ["<"] = ">", [">"] = "<", ["«"] = "»", ["»"] = "«", ["‹"] = "›", ["›"] = "‹" }
 
 -- 1.2.5 (the owner 2 Dec: "Fish Bowl: All Stats 8٪ افزایش" showed the ٪ in front of Fish): the Persian percent
 -- sign is an Arabic-script character, so it was cut off its number when that number sits in a Latin run
@@ -282,8 +287,8 @@ local function classify(cps, idx)
     -- ("»۴) بخش)") because the digit made it Latin (2026-12-19).
     -- Decide by the pair's content, not the adjacent character:
     -- Persian letter inside -> neutral (RTL, mirrored); only
-    -- Latin/digits inside -> L. { } < > need no rule: as neutrals
-    -- they already mirror correctly around Persian and Latin alike.
+    -- Latin/digits inside -> L. { } < > « » need no rule here: as
+    -- neutrals they resolve RTL and their glyphs mirror in M.bidi.
     if cp == 0x28 or cp == 0x5B or cp == 0x29 or cp == 0x5D then
         local open_cp = (cp == 0x28 or cp == 0x29) and 0x28 or 0x5B
         local close_cp = open_cp + 1
@@ -492,7 +497,7 @@ function M.bidi(cps, cols)
                 local cl = clusters[k]
                 for x, cp in ipairs(cl.cps) do
                     local ch = encode(cp)
-                    out[#out + 1] = (#ch == 1 and MIRROR[ch]) or ch
+                    out[#out + 1] = MIRROR[ch] or ch
                     outc[#outc + 1] = cl.cols[x]
                 end
             end
