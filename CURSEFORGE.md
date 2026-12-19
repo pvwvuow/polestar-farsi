@@ -20,7 +20,7 @@
     `Polestar_Options`) هنگام ورود در چت هشدار داده می‌شوند.
 - **WoWFA اختیاری است** (`OptionalDeps: WoWFA` در TOC بوت‌استرپ).
   روی CurseForge رابطهٔ **Optional Dependency → WoWFA** ثبت کن
-  (اگر پروژه‌اش آنجاست)؛ آپلود خودکار اسلاگ `wowfa` را می‌فرستد،
+  (اگر پروژه‌اش آنجاست)؛ آپلود خودکار اسلاگ `wowfarsi` را می‌فرستد،
   مگر اینکه variable ‏`CURSEFORGE_OPTIONAL_SLUGS` در ریپو اسلاگ
   دیگری بگوید. بدون WoWFA فارسی مستقل کار می‌کند و یک بار هنگام
   ورود گفته می‌شود؛ با WoWFA تنظیم اسم‌ها دوطرفه یکی است.
@@ -93,7 +93,7 @@ stay English, matching the game.
   variable `CURSEFORGE_GAME_VERSION_IDS` (آیدی‌های نسخه بازی Forever
   از API). اختیاری: variable `CURSEFORGE_RELEASE_TYPE`
   (`release`/`beta`/`alpha`؛ پیش‌فرض `beta`) و
-  `CURSEFORGE_OPTIONAL_SLUGS` (پیش‌فرض `wowfa`). تا وقتی ست
+  `CURSEFORGE_OPTIONAL_SLUGS` (پیش‌فرض `wowfarsi`). تا وقتی ست
   نشده‌اند آن مرحله با پیام واضح skip می‌شود؛ مقدار خراب
   (آیدی غیرعددی، releaseType ناشناخته) آپلود را با خطای واضح
   متوقف می‌کند. متن ریلیز گیت‌هاب و changelog کرس‌فورج فقط بخش

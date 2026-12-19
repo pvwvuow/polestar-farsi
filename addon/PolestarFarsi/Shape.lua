@@ -104,7 +104,7 @@ local function is_alnum(cp) -- Latin letters and digits (ASCII + Persian/Arabic-
 end
 
 -- glue characters that belong to a number / token ONLY when they sit inside it
-local GLUE_MID = { [0x2E] = true, [0x2F] = true, [0x2D] = true, [0x5F] = true, [0x3A] = true, [0x27] = true, [0x26] = true }
+local GLUE_MID = { [0x2E] = true, [0x2C] = true, [0x66C] = true, [0x66B] = true, [0x2F] = true, [0x2D] = true, [0x5F] = true, [0x3A] = true, [0x27] = true, [0x26] = true }
 
 local function decode(s)
     local cps = {}
@@ -517,6 +517,7 @@ end
 -- rc10: take the colour codes out of a codepoint list: the plain codepoints, one
 -- colour id per codepoint (0 = none) and the list of the hex strings the ids mean
 local function parse_colors(cps)
+    local stack = {}
     local out, cols, hexes, idx_of = {}, {}, {}, {}
     local cur = 0
     local i, n = 1, #cps
@@ -545,10 +546,11 @@ local function parse_colors(cps)
                 id = #hexes
                 idx_of[hex] = id
             end
+            stack[#stack + 1] = cur
             cur = id
             i = i + 10
         elseif cp == 0x7C and cps[i + 1] == 0x72 then
-            cur = 0
+            cur = table.remove(stack) or 0
             i = i + 2
         else
             out[#out + 1] = cp

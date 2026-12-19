@@ -532,8 +532,13 @@ def _toc_files(path):
 
 
 def _toc_dependencies(path):
-    raw = _toc_field(path, "Dependencies") or ""
-    return [d.strip() for d in raw.split(",") if d.strip()]
+    # RequiredDeps is WoW's alias for Dependencies; gate both so the
+    # 0.1.22 cycle cannot return through the alias.
+    deps = []
+    for field in ("Dependencies", "RequiredDeps"):
+        raw = _toc_field(path, field) or ""
+        deps += [d.strip() for d in raw.split(",") if d.strip()]
+    return deps
 
 
 def bootstrap_version():

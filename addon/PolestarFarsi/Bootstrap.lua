@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.34"
+local VERSION = "0.1.35"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -594,6 +594,7 @@ manualLine = function(line, atomsForBase)
 	-- knows the hyphen, and 12-17 must stay 12-17 inside the RTL line.
 	line = line:gsub("(%d)\226\128[\147\148](%d)", "%1-%2")
 		:gsub("(%d)\226\136\146(%d)", "%1-%2")
+		:gsub("(\219[\176-\185])\226\128[\147\148](\219[\176-\185])", "%1-%2")
 	-- Mixed line (a name WoWFA already shaped inside Polestar's logical
 	-- text): park each presentation-form run as one atom, shape the rest
 	-- around it, put it back byte-identical. Never re-shape shaped text.
@@ -1019,7 +1020,7 @@ local function buildVisual(fs, text, factor)
 			end
 		end
 		if maxLines == 1 and #out > 1 then
-			out = { out[1] }
+			out = { out[1] .. "…" }
 			truncated = true
 		end
 		return (table.concat(out, "\n"):gsub(pipe, "||")), #out, truncated

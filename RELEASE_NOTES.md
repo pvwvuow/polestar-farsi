@@ -1,3 +1,7 @@
+# Polestar Farsi 0.1.35
+
+- Audit fixes: comma/Persian number separators no longer reverse; Persian-digit ranges stay in order; nested colours restore the outer colour; single-line truncation shows ellipsis; build gate covers RequiredDeps alias; release workflow no stale default version.
+
 # Polestar Farsi 0.1.34
 
 - Fix text/ellipsis flicker: settled visual is kept across upstream refreshes and small autosize width changes; narrowing never restarts.

@@ -1597,7 +1597,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.34", PolestarFarsi.version, "0.1.34")
+eq("version 0.1.35", PolestarFarsi.version, "0.1.35")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

@@ -2,7 +2,7 @@
 ## Title: Polestar Farsi
 ## Notes: Persian (faIR) for Polestar: language registration, Vazirmatn font and Arabic-script shaping. Needs Polestar and Polestar_faIR.
 ## Author: Polestar Farsi contributors
-## Version: 0.1.34
+## Version: 0.1.35
 ## Category: Polestar
 ## Group: Polestar
 ## Dependencies: Polestar
