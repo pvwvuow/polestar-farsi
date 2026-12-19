@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Alterac Valley Reputation",
+    "fa": "شهرت Alterac Valley"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Back in {area:2959} ({zone:1459} battleground)",
+    "fa": "برگرد در {area:2959} (بتل‌گراند {zone:1459})"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Back in {area:2961} ({zone:1459} battleground)",
+    "fa": "برگرد در {area:2961} (بتل‌گراند {zone:1459})"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Iceblood Tower banner",
+    "fa": "بنر Iceblood Tower"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground",
+    "fa": "داخل بتل‌گراند {zone:1459}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground: {quest:7281}, 100",
+    "fa": "داخل بتل‌گراند {zone:1459}: {quest:7281}، 100"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground: {quest:7282}, 100",
+    "fa": "داخل بتل‌گراند {zone:1459}: {quest:7282}، 100"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground: {quest:7301}, 100",
+    "fa": "داخل بتل‌گراند {zone:1459}: {quest:7301}، 100"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground: {quest:7302}, 100",
+    "fa": "داخل بتل‌گراند {zone:1459}: {quest:7302}، 100"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground: {quest:7367}, 100",
+    "fa": "داخل بتل‌گراند {zone:1459}: {quest:7367}، 100"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "Inside the {zone:1459} battleground: {quest:7368}, 100",
+    "fa": "داخل بتل‌گراند {zone:1459}: {quest:7368}، 100"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{area:2959} ({zone:1459} battleground)",
+    "fa": "{area:2959} (بتل‌گراند {zone:1459})"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{area:2961} ({zone:1459} battleground)",
+    "fa": "{area:2961} (بتل‌گراند {zone:1459})"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{area:3058} ({zone:1459} battleground)",
+    "fa": "{area:3058} (بتل‌گراند {zone:1459})"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{area:3305} banner",
+    "fa": "بنر {area:3305}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{area:3337} ({zone:1459} battleground)",
+    "fa": "{area:3337} (بتل‌گراند {zone:1459})"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{faction:729} to Friendly",
+    "fa": "{faction:729} تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{faction:730} to Friendly",
+    "fa": "{faction:730} تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{item:19031}, 1g",
+    "fa": "{item:19031}، 1g"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{item:19032}, 1g",
+    "fa": "{item:19032}، 1g"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13179}'s spot",
+    "fa": "جای {npc:13179}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13180}'s spot",
+    "fa": "جای {npc:13180}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13181}'s spot",
+    "fa": "جای {npc:13181}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13217}: Exalted rewards",
+    "fa": "{npc:13217}: جایزه‌های Exalted"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13217}: Revered rewards",
+    "fa": "{npc:13217}: جایزه‌های Revered"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13219}: Exalted rewards",
+    "fa": "{npc:13219}: جایزه‌های Exalted"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13219}: Revered rewards",
+    "fa": "{npc:13219}: جایزه‌های Revered"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13437}'s spot",
+    "fa": "جای {npc:13437}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13438}'s spot",
+    "fa": "جای {npc:13438}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:13439}'s spot",
+    "fa": "جای {npc:13439}"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:15350}: 100 for 3 marks",
+    "fa": "{npc:15350}: 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:15350}: {quest:8369} again, 100 for 3 marks",
+    "fa": "{npc:15350}: دوباره {quest:8369}، 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:15351}: 100 for 3 marks",
+    "fa": "{npc:15351}: 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/alterac-valley",
+    "en": "{npc:15351}: {quest:8375} again, 100 for 3 marks",
+    "fa": "{npc:15351}: دوباره {quest:8375}، 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Arathi Basin Reputation",
+    "fa": "شهرت Arathi Basin"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Assault the Blacksmith banner",
+    "fa": "به بنر Blacksmith حمله کن"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Assault the Farm banner",
+    "fa": "به بنر Farm حمله کن"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Assault the Mine banner",
+    "fa": "به بنر Mine حمله کن"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Assault the Stables banner",
+    "fa": "به بنر Stables حمله کن"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Assault the {area:3422} banner",
+    "fa": "به بنر {area:3422} حمله کن"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Back to {area:320}",
+    "fa": "برگرد به {area:320}"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "Back to {area:321}",
+    "fa": "برگرد به {area:321}"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "League of Arathor to Exalted",
+    "fa": "League of Arathor تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "League of Arathor to Friendly",
+    "fa": "League of Arathor تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "League of Arathor to Honored",
+    "fa": "League of Arathor تا Honored"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "League of Arathor to Revered",
+    "fa": "League of Arathor تا Revered"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{faction:510} to Exalted",
+    "fa": "{faction:510} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{faction:510} to Friendly",
+    "fa": "{faction:510} تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{faction:510} to Honored",
+    "fa": "{faction:510} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{faction:510} to Revered",
+    "fa": "{faction:510} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15126}: Exalted rewards",
+    "fa": "{npc:15126}: جایزه‌های Exalted"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15126}: Friendly rewards",
+    "fa": "{npc:15126}: جایزه‌های Friendly"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15126}: Honored rewards",
+    "fa": "{npc:15126}: جایزه‌های Honored"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15126}: Revered rewards",
+    "fa": "{npc:15126}: جایزه‌های Revered"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15127}: Exalted rewards",
+    "fa": "{npc:15127}: جایزه‌های Exalted"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15127}: Friendly rewards",
+    "fa": "{npc:15127}: جایزه‌های Friendly"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15127}: Honored rewards",
+    "fa": "{npc:15127}: جایزه‌های Honored"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15127}: Revered rewards",
+    "fa": "{npc:15127}: جایزه‌های Revered"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15350}: {quest:8370} again, 50 reputation for 3 marks",
+    "fa": "{npc:15350}: دوباره {quest:8370}، 50 شهرت برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/arathi-basin",
+    "en": "{npc:15351}: {quest:8374} again, 50 reputation for 3 marks",
+    "fa": "{npc:15351}: دوباره {quest:8374}، 50 شهرت برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "Argent Dawn Reputation",
+    "fa": "شهرت Argent Dawn"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "Revered to Exalted",
+    "fa": "Revered تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "Scourgestones drop only while you wear it",
+    "fa": "Scourgestoneها فقط وقتی آن را پوشیده‌ای دراپ می‌شوند"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:13482} ({skill:171}), 1 gold 50 silver",
+    "fa": "{item:13482} ({skill:171})، 1 طلا 50 نقره"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19203} ({skill:164}), 2 gold 20 silver",
+    "fa": "{item:19203} ({skill:164})، 2 طلا 20 نقره"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19205} ({skill:164}), 4 gold",
+    "fa": "{item:19205} ({skill:164})، 4 طلا"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19216} ({skill:197}), 2 gold 20 silver",
+    "fa": "{item:19216} ({skill:197})، 2 طلا 20 نقره"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19217} ({skill:197}), 4 gold",
+    "fa": "{item:19217} ({skill:197})، 4 طلا"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19328} ({skill:165}), 2 gold 20 silver",
+    "fa": "{item:19328} ({skill:165})، 2 طلا 20 نقره"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19329} ({skill:165}), 4 gold",
+    "fa": "{item:19329} ({skill:165})، 4 طلا"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19442} ({skill:129}), 10 gold",
+    "fa": "{item:19442} ({skill:129})، 10 طلا"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19446}, 3 gold",
+    "fa": "{item:19446}، 3 طلا"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{item:19447}, 6 gold",
+    "fa": "{item:19447}، 6 طلا"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{quest:5401} (Alliance)",
+    "fa": "{quest:5401} (Alliance)"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{quest:5405} (Horde)",
+    "fa": "{quest:5405} (Horde)"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{quest:5508}: 1 for 25 reputation",
+    "fa": "{quest:5508}: 1 برای 25 شهرت"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{quest:5509}: 10 for 25 reputation",
+    "fa": "{quest:5509}: 10 برای 25 شهرت"
+  },
+  {
+    "guide": "forever/reputation/argent-dawn",
+    "en": "{quest:5510}: 20 for 25 reputation",
+    "fa": "{quest:5510}: 20 برای 25 شهرت"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "\"Pretty Boy\" Duncan, a Bloodsail pirate, stands on the beach north of {area:35}. {area:35} players kill him for a quest: if he is not there, wait for him. He has a quest for you from level 55, while {area:35} is below Neutral; it is done once you are Friendly with the Bloodsail and Hated with {area:35}.",
+    "fa": "«Pretty Boy» Duncan، یک دزد دریایی Bloodsail، روی ساحل شمال {area:35} ایستاده است. بازیکن‌های {area:35} او را برای یک کوئست می‌کشند: اگر آنجا نیست، منتظرش بمان. از لول 55 برایت یک کوئست دارد، وقتی {area:35} زیر Neutral باشد؛ وقتی با Bloodsail ‏Friendly و با {area:35} ‏Hated شوی انجام شده است."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "At Neutral the Bloodsail crew stop attacking you. {npc:2546} is aboard the {area:1757}, the pirate ship anchored south of {area:35}, on its middle deck. Swim out and hand it in on the spot for the {item:22746}: the {item:22742}, Sash, Pants and Boots.",
+    "fa": "در Neutral خدمهٔ Bloodsail دیگر به تو حمله نمی‌کنند. {npc:2546} روی عرشهٔ میانی {area:1757} است، کشتی دزدان دریایی لنگرانداخته در جنوب {area:35}. شنا کن و همان‌جا تحویلش بده برای {item:22746}: ‏{item:22742}، Sash، Pants و Boots."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Back to Firallon for the {item:12185} (in Classic its use calls a parrot to your shoulder): 200 more Bloodsail and 1,000 less {area:35}. Bruisers pay 25 only up to the end of Honored and Jazzrik, a lone goblin in the {zone:1418}, 5 up to the end of Revered; no quest is left, so Exalted cannot be reached.",
+    "fa": "برگرد پیش Firallon برای {item:12185} (در Classic استفاده‌اش یک طوطی روی شانه‌ات صدا می‌زند): 200 Bloodsail بیشتر و 1,000 {area:35} کمتر. Bruisers فقط تا پایان Honored ‏25 می‌دهند و Jazzrik، یک گابلین تنها در {zone:1418}، تا پایان Revered ‏5؛ کوئستی نمانده، پس به Exalted نمی‌شود رسید."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Before you start",
+    "fa": "قبل از اینکه شروع کنی"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Bloodsail Buccaneers Reputation",
+    "fa": "شهرت Bloodsail Buccaneers"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Bloodsail standing goes up only by killing the people of {area:35}, and every kill costs you {area:35} 125 and the other goblin towns ({area:976}, {area:392}, {area:2255}, and in Forever likely Powderfuse) about 62 each. After the Bruisers this guide asks for, every goblin town is Hated: their guards attack you, and you lose their flight masters, inns, vendors and {area:976}'s and {area:2255}'s auction houses. Getting back takes longer than getting here (last step). Fly in, bind elsewhere, and do your goblin-town business first. The outfit and the hat need only Friendly; past that Bloodsail has nothing to give. {area:35}'s guards are not your enemies yet: tick At War for {area:35} in your reputation panel, then attack.",
+    "fa": "جایگاه Bloodsail فقط با کشتن مردم {area:35} بالا می‌رود و هر کشتن برایت 125 از {area:35} و از شهرهای گابلینی دیگر ({area:976}، {area:392}، {area:2255} و در Forever احتمالاً Powderfuse) حدود 62 از هرکدام کم می‌کند. بعد از Bruisersهایی که این راهنما می‌خواهد، هر شهر گابلینی Hated است: نگهبان‌هایشان به تو حمله می‌کنند و فلایت‌مسترها، مسافرخانه‌ها، فروشنده‌ها و Auction Houseهای {area:976} و {area:2255} را از دست می‌دهی. برگشتن بیشتر از رسیدن به اینجا طول می‌کشد (مرحلهٔ آخر). پرواز کن داخل، جای دیگری بایند کن و کارهای شهر گابلینی‌ات را اول انجام بده. لباس و کلاه فقط Friendly لازم دارند؛ بعد از آن Bloodsail چیزی برای دادن ندارد. نگهبان‌های {area:35} هنوز دشمنت نیستند: در پنل شهرتت At War برای {area:35} را تیک بزن، بعد حمله کن."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Booty Bay Bruisers to Neutral",
+    "fa": "Bruisersهای Booty Bay تا Neutral"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Bruisers to Friendly",
+    "fa": "Bruisers تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Every goblin town is now Hated. Forever's quest data takes the town reputation off the four goblin amends quests outside {area:392}, {area:35}, {area:976} and {area:2255}, so the climb back is the Cartel's own: {npc:14637} in {zone:1444} serves everyone, and his Zapped Giants quests pay 25 to every town at once; Bloodsail pirates give {area:35} 5 each up to the end of Neutral (and cost Bloodsail 25); Southsea pirates and the Venture Co. in Stranglethorn give the towns 5 each. The Steamwheedle Cartel guide has the details. Expect it to take longer than the war did.",
+    "fa": "حالا هر شهر گابلینی Hated است. دادهٔ کوئست Forever شهرت شهر را از چهار کوئست جبران گابلینی بیرون {area:392}، {area:35}، {area:976} و {area:2255} برمی‌دارد، پس بالا رفتن برگشت کار خود Cartel است: {npc:14637} در {zone:1444} به همه خدمت می‌دهد و کوئست‌های Zapped Giants او به هر شهر هم‌زمان 25 می‌دهند؛ دزدان دریایی Bloodsail به {area:35} هرکدام 5 می‌دهند تا پایان Neutral (و 25 از Bloodsail کم می‌کنند)؛ دزدان دریایی Southsea و Venture Co. در Stranglethorn به شهرها هرکدام 5 می‌دهند. راهنمای Steamwheedle Cartel جزئیات را دارد. انتظار داشته باش بیشتر از جنگ طول بکشد."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Look at your Bloodsail bar first. A new character starts Hated, 500 short of Hostile: 260 Bruisers to Neutral, at 25 each. But every {area:35} quest you did while leveling took five times its {area:35} reward off Bloodsail (An OOX of Your Own, Stranglethorn Fever and Facing Negolash 1,000 each), and every Bloodsail pirate you killed 25 more: after {area:35}'s quests you sit near the bottom of Hated, up to 1,680 Bruisers from Neutral. Divide what the bar still lacks to Hostile, plus 6,000, by 25. Bruisers (level 57) hit hard, net you and knock you back, and new ones come when a goblin calls for help. Fight on the path that turns left from the tunnel up to the blacksmith's house: two Bruisers patrol it and rarely meet. Once they are down, step into the house (or hit one of the goblins inside) and a fresh Bruiser comes running. Players manage 30 to 40 an hour. {area:35} is Hated after about 53 Bruisers from a fresh Neutral 500. At the New Year celebration the town's goblins are drunk and do not fight back. The Blackwater crew at {area:327} in the {zone:1417} (level 37-40) are easier but pay only 5 each. Do not kill Bloodsail pirates: each costs 25.",
+    "fa": "اول نوار Bloodsail خودت را نگاه کن. یک کاراکتر تازه Hated شروع می‌کند، 500 تا Hostile کم دارد: 260 Bruisers تا Neutral، هرکدام 25. ولی هر کوئست {area:35} که هنگام لول‌آپ انجام دادی پنج برابر جایزهٔ {area:35} آن از Bloodsail کم کرد (An OOX of Your Own، Stranglethorn Fever و Facing Negolash هرکدام 1,000) و هر دزد دریایی Bloodsail که کشتی 25 تای دیگر: بعد از کوئست‌های {area:35} نزدیک ته Hated نشسته‌ای، تا 1,680 Bruisers از Neutral. آنچه نوار هنوز تا Hostile کم دارد را به‌علاوهٔ 6,000 بر 25 تقسیم کن. Bruisers (لول 57) سخت می‌زنند، تورت می‌اندازند و به عقب پرتت می‌کنند و وقتی یک گابلین کمک صدا بزند تازه‌هایشان می‌آیند. روی مسیری بجنگ که از تونل به چپ می‌پیچد تا خانهٔ آهنگر: دو Bruisers در آن گشت می‌زنند و به‌ندرت به هم می‌رسند. وقتی افتادند، داخل خانه قدم بگذار (یا یکی از گابلین‌های داخل را بزن) و یک Bruiser تازه دوان می‌آید. بازیکن‌ها 30 تا 40 تا در ساعت می‌زنند. {area:35} بعد از حدود 53 Bruisers از یک Neutral تازهٔ 500، ‏Hated می‌شود. در جشن سال نو گابلین‌های شهر مست‌اند و جواب نمی‌دهند. خدمهٔ Blackwater در {area:327} در {zone:1417} (لول 37-40) آسان‌ترند ولی هرکدام فقط 5 می‌دهند. دزدان دریایی Bloodsail را نکش: هرکدام 25 کم می‌کند."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "Neutral to Friendly is 3,000 more: 120 Bruisers. Friendly is the last standing that unlocks anything.",
+    "fa": "Neutral تا Friendly ‏3,000 تای دیگر است: 120 Bruisers. ‏Friendly آخرین جایگاهی است که چیزی باز می‌کند."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "The pirate outfit and the {item:10030}, bought with a war against {area:35} and every goblin town.",
+    "fa": "لباس دزد دریایی و {item:10030}، خریده‌شده با جنگی علیه {area:35} و هر شهر گابلینی."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "The way back",
+    "fa": "راه برگشت"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "The {item:10030}",
+    "fa": "{item:10030}"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "the path to the smithy",
+    "fa": "مسیر به آهنگری"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "{npc:14637}: Zapped Giants, open to the Hated",
+    "fa": "{npc:14637}: ‏Zapped Giants، باز برای Hatedها"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "{npc:2496} and {npc:2487} stand on the top floor of the {area:35} inn, out on the balcony. Both are level 60 and Bruisers come to their aid: clear the stairs first and pull them one at a time. They come back, so a friend can kill them too.",
+    "fa": "{npc:2496} و {npc:2487} در طبقهٔ بالای مسافرخانهٔ {area:35} ایستاده‌اند، بیرون روی بالکن. هر دو لول 60‌اند و Bruisers به کمکشان می‌آیند: اول پله‌ها را پاک کن و یکی‌یکی پولشان کن. برمی‌گردند، پس یک دوست هم می‌تواند بکشدشان."
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "{npc:2546}, on the {area:1757}: 25",
+    "fa": "{npc:2546}، روی {area:1757}: ‏25"
+  },
+  {
+    "guide": "forever/reputation/bloodsail-buccaneers",
+    "en": "{npc:2546}: the {item:22746}",
+    "fa": "{npc:2546}: ‏{item:22746}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "10 (and 100 Cenarion Circle)",
+    "fa": "10 (و 100 Cenarion Circle)"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "100 (and 100 Cenarion Circle)",
+    "fa": "100 (و 100 Cenarion Circle)"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "200 (and 200 Cenarion Circle)",
+    "fa": "200 (و 200 Cenarion Circle)"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "Back to Baristolth",
+    "fa": "برگرد به Baristolth"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "Back to {npc:11811}",
+    "fa": "برگرد پیش {npc:11811}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "Brood of Nozdormu Reputation",
+    "fa": "شهرت Brood of Nozdormu"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "Hated to Neutral",
+    "fa": "Hated تا Neutral"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "Honored to Revered",
+    "fa": "Honored تا Revered"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "Revered to Exalted",
+    "fa": "Revered تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "The {area:1121}",
+    "fa": "{area:1121}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "The {npc:15624}",
+    "fa": "{npc:15624}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "The {object:180633}",
+    "fa": "{object:180633}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "The {zone:1431} portal",
+    "fa": "پورتال {zone:1431}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "The {zone:1440} portal",
+    "fa": "پورتال {zone:1440}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "The {zone:1444} portal",
+    "fa": "پورتال {zone:1444}"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "{npc:15378}: Regalia and 3 {item:18562}, 200",
+    "fa": "{npc:15378}: Regalia و 3 {item:18562}، 200"
+  },
+  {
+    "guide": "forever/reputation/brood-of-nozdormu",
+    "en": "{npc:15380}: Armaments and 3 {item:18562}, 200",
+    "fa": "{npc:15380}: Armaments و 3 {item:18562}، 200"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "3 {quest:8363}: 100, Honored",
+    "fa": "3 {quest:8363}: 100، Honored"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "3 {quest:8364}: 150, Revered",
+    "fa": "3 {quest:8364}: 150، Revered"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "Around {area:3425}",
+    "fa": "اطراف {area:3425}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "Back to Ortell",
+    "fa": "برگرد به Ortell"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "Back to {area:3425}",
+    "fa": "برگرد به {area:3425}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "Cenarion Circle Reputation",
+    "fa": "شهرت Cenarion Circle"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "Templars and the Abyssal Council",
+    "fa": "Templars و Abyssal Council"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "The {area:3100}",
+    "fa": "{area:3100}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{item:20452}, from the {object:180503}",
+    "fa": "{item:20452}، از {object:180503}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{item:20452}, from {item:20424} and {item:3713}",
+    "fa": "{item:20452}، از {item:20424} و {item:3713}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:11939} in {area:2361}",
+    "fa": "{npc:11939} در {area:2361}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:15171} and {npc:15170}",
+    "fa": "{npc:15171} و {npc:15170}"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:15189} and {npc:15190} stand upstairs in their building: go up inside, the arrow cannot tell the floors apart.",
+    "fa": "{npc:15189} و {npc:15190} طبقهٔ بالای ساختمانشان ایستاده‌اند: داخل ساختمان بالا برو، فلش طبقه‌ها را از هم تشخیص نمی‌دهد."
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+    "fa": "{npc:15189} طبقهٔ بالای ساختمانش ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد."
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:15190} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+    "fa": "{npc:15190} طبقهٔ بالای ساختمانش ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد."
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:15270}, Friendly",
+    "fa": "{npc:15270}، Friendly"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{npc:15270}, Revered",
+    "fa": "{npc:15270}، Revered"
+  },
+  {
+    "guide": "forever/reputation/cenarion-circle",
+    "en": "{quest:8319} to Revered",
+    "fa": "{quest:8319} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis and Magram Centaur Reputation",
+    "fa": "شهرت Gelkis و Magram Centaur"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: the {area:16675} and the {area:16676}",
+    "fa": "Gelkis: {area:16675} و the {area:16676}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {area:604}",
+    "fa": "Gelkis: {area:604}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {npc:253177}",
+    "fa": "Gelkis: {npc:253177}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {npc:5397} and {npc:253713}",
+    "fa": "Gelkis: {npc:5397} و {npc:253713}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {npc:5601}",
+    "fa": "Gelkis: {npc:5601}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {quest:1373}",
+    "fa": "Gelkis: {quest:1373}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {quest:93041}",
+    "fa": "Gelkis: {quest:93041}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {quest:93045}",
+    "fa": "Gelkis: {quest:93045}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Gelkis: {quest:93122}",
+    "fa": "Gelkis: {quest:93122}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: the {area:16676}",
+    "fa": "Magram: {area:16676}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {npc:253136}",
+    "fa": "Magram: {npc:253136}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {quest:1369}",
+    "fa": "Magram: {quest:1369}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {quest:1371}",
+    "fa": "Magram: {quest:1371}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {quest:92847}",
+    "fa": "Magram: {quest:92847}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {quest:92873}",
+    "fa": "Magram: {quest:92873}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {quest:93066}",
+    "fa": "Magram: {quest:93066}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "Magram: {quest:93196}",
+    "fa": "Magram: {quest:93196}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "{area:604}: {npc:5398} and {npc:253139}",
+    "fa": "{area:604}: {npc:5398} و {npc:253139}"
+  },
+  {
+    "guide": "forever/reputation/centaur-clans",
+    "en": "{area:606}: {npc:5397} and {npc:253140}",
+    "fa": "{area:606}: {npc:5397} و {npc:253140}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "30-39 bracket",
+    "fa": "براکت 30-39"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "40-49 bracket",
+    "fa": "براکت 40-49"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "50-59 bracket",
+    "fa": "براکت 50-59"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "50-60 bracket",
+    "fa": "براکت 50-60"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "Darkspear Islands Reputation",
+    "fa": "شهرت Darkspear Islands"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "repeatable (30-39): 100 for 3 marks",
+    "fa": "تکرارپذیر (30-39): 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "repeatable (40-49): 100 for 3 marks",
+    "fa": "تکرارپذیر (40-49): 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "repeatable (50-59): 100 for 3 marks",
+    "fa": "تکرارپذیر (50-59): 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{area:385}: first win (30-39)",
+    "fa": "{area:385}: اولین برد (30-39)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{area:385}: first win (40-49)",
+    "fa": "{area:385}: اولین برد (40-49)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{area:385}: first win (50-60)",
+    "fa": "{area:385}: اولین برد (50-60)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{area:391}: first win (30-39)",
+    "fa": "{area:391}: اولین برد (30-39)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{area:391}: first win (40-49)",
+    "fa": "{area:391}: اولین برد (40-49)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{area:391}: first win (50-60)",
+    "fa": "{area:391}: اولین برد (50-60)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2798} to Exalted",
+    "fa": "{faction:2798} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2798} to Friendly",
+    "fa": "{faction:2798} تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2798} to Honored",
+    "fa": "{faction:2798} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2798} to Revered",
+    "fa": "{faction:2798} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2799} to Exalted",
+    "fa": "{faction:2799} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2799} to Friendly",
+    "fa": "{faction:2799} تا Friendly"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2799} to Honored",
+    "fa": "{faction:2799} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{faction:2799} to Revered",
+    "fa": "{faction:2799} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:15350}: 100 for 3 marks",
+    "fa": "{npc:15350}: 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:15350}: {quest:98888} again, 100 for 3 marks",
+    "fa": "{npc:15350}: دوباره {quest:98888}، 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:15351}: 100 for 3 marks",
+    "fa": "{npc:15351}: 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:15351}: {quest:98896} again, 100 for 3 marks",
+    "fa": "{npc:15351}: دوباره {quest:98896}، 100 برای 3 مارک"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263569}: Exalted rewards",
+    "fa": "{npc:263569}: جایزه‌های Exalted"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263569}: Friendly rewards",
+    "fa": "{npc:263569}: جایزه‌های Friendly"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263569}: Honored rewards",
+    "fa": "{npc:263569}: جایزه‌های Honored"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263569}: Revered rewards",
+    "fa": "{npc:263569}: جایزه‌های Revered"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263570}: Exalted rewards",
+    "fa": "{npc:263570}: جایزه‌های Exalted"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263570}: Friendly rewards",
+    "fa": "{npc:263570}: جایزه‌های Friendly"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263570}: Honored rewards",
+    "fa": "{npc:263570}: جایزه‌های Honored"
+  },
+  {
+    "guide": "forever/reputation/darkspear-islands",
+    "en": "{npc:263570}: Revered rewards",
+    "fa": "{npc:263570}: جایزه‌های Revered"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "Darkspear Trolls Reputation",
+    "fa": "شهرت Darkspear Trolls"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "From here it is cloth. Wool, Silk and Mageweave must all be handed in before {npc:14727} offers the {item:14047} donation, and {quest:7837} needs the {item:14047} donation. Buy cloth at the Auction House, or farm it: humanoids drop it, Wool from level 15 to 25, Silk 25 to 40, Mageweave 40 to 50, {item:14047} 50 and up. At 60 farm mobs of level 52 or more: lower ones are grey.",
+    "fa": "از اینجا به بعد پارچه است. Wool، Silk و Mageweave همه باید تحویل داده شوند قبل از اینکه {npc:14727} اهدای {item:14047} را بدهد و {quest:7837} به اهدای {item:14047} نیاز دارد. پارچه را از Auction House بخر یا فارمش کن: هیومنویدها دراپش می‌کنند، Wool از لول 15 تا 25، Silk از 25 تا 40، Mageweave از 40 تا 50، {item:14047} از 50 به بالا. در 60 ماب‌های لول 52 یا بیشتر را فارم کن: پایین‌ترها خاکستری‌اند."
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "The {area:368}",
+    "fa": "{area:368}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:362} (optional hub)",
+    "fa": "{area:362} (هاب اختیاری)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:362}: hand in",
+    "fa": "{area:362}: تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:363} (optional hub)",
+    "fa": "{area:363} (هاب اختیاری)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:364}: hand in",
+    "fa": "{area:364}: تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:364}: hand in again",
+    "fa": "{area:364}: دوباره تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:367} (optional hub)",
+    "fa": "{area:367} (هاب اختیاری)"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:367}: hand in",
+    "fa": "{area:367}: تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:369} and {area:410}",
+    "fa": "{area:369} و {area:410}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{area:816} and the {area:368}",
+    "fa": "{area:816} و {area:368}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{item:4306}: the Syndicate",
+    "fa": "{item:4306}: Syndicate"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{npc:14727}: how it works",
+    "fa": "{npc:14727}: چطور کار می‌کند"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{npc:3117}, in {area:370}",
+    "fa": "{npc:3117}، در {area:370}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{npc:3144}, in {zone:1454}: {quest:787}, +50",
+    "fa": "{npc:3144}، در {zone:1454}: {quest:787}، +50"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{npc:3145}, in the Den",
+    "fa": "{npc:3145}، در Den"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{quest:7837} to Exalted",
+    "fa": "{quest:7837} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{quest:7837} to Honored",
+    "fa": "{quest:7837} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{quest:7837} to Revered",
+    "fa": "{quest:7837} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{quest:794}, from {npc:3183}",
+    "fa": "{quest:794}، از {npc:3183}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{quest:830}, +100: to {npc:3230} in {zone:1454}",
+    "fa": "{quest:830}، ‎+100: به {npc:3230} در {zone:1454}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{quest:842}, +100: to {npc:3338}",
+    "fa": "{quest:842}، ‎+100: به {npc:3338}"
+  },
+  {
+    "guide": "forever/reputation/darkspear-trolls",
+    "en": "{zone:1454}: {npc:3216} and {npc:3230}",
+    "fa": "{zone:1454}: {npc:3216} و {npc:3230}"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "Darnassus Reputation",
+    "fa": "شهرت Darnassus"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{area:186}: first hand-in",
+    "fa": "{area:186}: اولین تحویل"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{area:188}: first hand-in",
+    "fa": "{area:188}: اولین تحویل"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{area:188}: last hand-in",
+    "fa": "{area:188}: آخرین تحویل"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{area:442}: first hand-in",
+    "fa": "{area:442}: اولین تحویل"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{item:8050}, from {quest:2459}",
+    "fa": "{item:8050}، از {quest:2459}"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{npc:14725}, the cloth quartermaster",
+    "fa": "{npc:14725}، مسئول تدارکات پارچه"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{npc:2151} patrols the road west of the village: if she isn't at the arrow, follow the road until you meet her.",
+    "fa": "{npc:2151} در جادهٔ غرب روستا گشت می‌زند: اگر در فلش نیست، جاده را دنبال کن تا به او برسی."
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{quest:7801} to Exalted",
+    "fa": "{quest:7801} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{quest:7801} to Honored",
+    "fa": "{quest:7801} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/darnassus",
+    "en": "{quest:7801} to Revered",
+    "fa": "{quest:7801} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "Coldridge: {area:77} and {npc:714}",
+    "fa": "Coldridge: {area:77} و {npc:714}"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "Gnomeregan Exiles Reputation",
+    "fa": "شهرت Gnomeregan Exiles"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "walk to the back of the cave",
+    "fa": "تا انتهای غار برو"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{area:131}: Brewnall and {quest:287}",
+    "fa": "{area:131}: Brewnall و {quest:287}"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{area:131}: last hand-in",
+    "fa": "{area:131}: آخرین تحویل"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{area:2418}: hand in",
+    "fa": "{area:2418}: تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{npc:1252}, in {area:131}",
+    "fa": "{npc:1252}، در {area:131}"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{npc:14724}, the cloth quartermaster",
+    "fa": "{npc:14724}، مسئول تدارکات پارچه"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{object:171524}: hand in",
+    "fa": "{object:171524}: تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{quest:7812} to Exalted",
+    "fa": "{quest:7812} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{quest:7812} to Honored",
+    "fa": "{quest:7812} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{quest:7812} to Revered",
+    "fa": "{quest:7812} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/gnomeregan-exiles",
+    "en": "{zone:1448}: Cursed and Tainted Oozes",
+    "fa": "{zone:1448}: Cursed و Tainted Oozes"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "Eastern Watchtower and the Turncoat",
+    "fa": "Eastern Watchtower و Turncoat"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "High Order Reputation",
+    "fa": "شهرت High Order"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "Listen to {npc:257554}",
+    "fa": "به {npc:257554} گوش بده"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "Portal to {area:16630}",
+    "fa": "پورتال به {area:16630}"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "Search the dead cultist",
+    "fa": "فرقه‌گرای مرده را بگرد"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "Search the wardrobe",
+    "fa": "کمد لباس را بگرد"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{npc:252383}, upstairs",
+    "fa": "{npc:252383}، طبقهٔ بالا"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{npc:252475}, back in {area:16638}",
+    "fa": "{npc:252475}، برگشته در {area:16638}"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{npc:252476}, upstairs",
+    "fa": "{npc:252476}، طبقهٔ بالا"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{npc:253002}, back in {area:16638}",
+    "fa": "{npc:253002}، برگشته در {area:16638}"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{npc:276170}, the cloth quartermaster",
+    "fa": "{npc:276170}، مسئول تدارکات پارچه"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{quest:92529} and the Western Watch",
+    "fa": "{quest:92529} و Western Watch"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{quest:92640} and the {area:16629}",
+    "fa": "{quest:92640} و {area:16629}"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{quest:99195} to Exalted",
+    "fa": "{quest:99195} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{quest:99195} to Honored",
+    "fa": "{quest:99195} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/high-order",
+    "en": "{quest:99195} to Revered",
+    "fa": "{quest:99195} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "Elementals to Honored",
+    "fa": "المنتال‌ها تا Honored"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "Everyone starts Neutral with the Waterlords, and their reputation comes from killing the servants of fire, air and earth. {npc:13278}'s quests aren't offered on Forever yet: they come back when the {area:2717} opens. The numbers in this guide leave out the Legacy perk Diplomat, which adds up to 10%.\nNeutral to Honored is 9,000 reputation. It comes from the elementals: 5 per {npc:11744} or {npc:11746}, which drift around the {area:2740} in the north-west of {zone:1451}, or {npc:7032} (the {zone:1428}), about 1,800 kills from Neutral. They stop at 5,999 of 6,000 Friendly, one point short, so the last point needs a kill that still counts there: {npc:14478}, a rare air elemental in the {area:2740} (25), or {npc:9017} at the {object:174825} in {area:1584} (15, a five-player dungeon). Those two keep paying through Honored as well.",
+    "fa": "همه با Waterlords از Neutral شروع می‌کنند و شهرتشان از کشتن خدمتگزاران آتش، هوا و زمین می‌آید. کوئست‌های {npc:13278} هنوز در Forever داده نمی‌شوند: وقتی {area:2717} باز شود برمی‌گردند. عددهای این راهنما پرک Legacy به نام Diplomat را حساب نمی‌کنند که تا 10% اضافه می‌کند.\nNeutral تا Honored ‏9,000 شهرت است. از المنتال‌ها می‌آید: هر {npc:11744} یا {npc:11746} ‏5 تا، که دور {area:2740} در شمال‌غرب {zone:1451} پرسه می‌زنند، یا {npc:7032} (در {zone:1428})، حدود 1,800 کشتن از Neutral. آن‌ها در 5,999 از 6,000 Friendly متوقف می‌شوند، یک پوینت کم، پس پوینت آخر به کشتنی نیاز دارد که آنجا هنوز حساب شود: {npc:14478}، یک المنتال هوای ریر در {area:2740} ‏(25)، یا {npc:9017} کنار {object:174825} در {area:1584} ‏(15، یک دانجن پنج‌نفره). آن دو در Honored هم همچنان می‌دهند."
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "Hydraxian Waterlords Reputation",
+    "fa": "شهرت Hydraxian Waterlords"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "Revered to Exalted is 21,000 reputation. The trash has stopped, but all nine bosses still pay while you are Revered: 100 each from the seven, 150 from {npc:11988} and 200 from {npc:11502}, 1,050 a clear: about 20 clears. The seven stop at 20,999 of 21,000 Revered, so the last point comes from {npc:11988} or {npc:11502}, and from Exalted on only those two pay.",
+    "fa": "Revered تا Exalted ‏21,000 شهرت است. ترش‌ها متوقف شده‌اند، ولی هر نه باس وقتی Revered هستی هنوز می‌دهند: از هرکدام از آن هفت تا 100، از {npc:11988} ‏150 و از {npc:11502} ‏200، هر کلیر 1,050: حدود 20 کلیر. آن هفت تا در 20,999 از 21,000 Revered متوقف می‌شوند، پس پوینت آخر از {npc:11988} یا {npc:11502} می‌آید و از Exalted به بعد فقط آن دو می‌دهند."
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "The reputation kills to Honored, and the reusable {item:22754} at Revered once the {area:2717} opens.",
+    "fa": "کشتن‌های شهرت تا Honored، و {item:22754} قابل‌استفادهٔ دوباره در Revered وقتی {area:2717} باز شود."
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "The {item:22754}",
+    "fa": "{item:22754}"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{area:2717} to Exalted",
+    "fa": "{area:2717} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{area:2717} to Revered",
+    "fa": "{area:2717} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{item:22754}, ask the Duke",
+    "fa": "{item:22754}، از Duke بپرس"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:12118} and the other bosses, 100: they carry you past 11,999",
+    "fa": "{npc:12118} و باس‌های دیگر، 100: تو را از 11,999 رد می‌کنند"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:13278} stands on a small island off the east coast of {zone:1447}; swim out to him. At Revered he gives you the {item:22754}: pour it on a rune in the {area:2717} to douse it. It is not used up, so you never come back for another. With every rune doused, {npc:12018} comes out, and after him {npc:11502}.",
+    "fa": "{npc:13278} روی جزیرهٔ کوچکی بیرون ساحل شرقی {zone:1447} ایستاده است؛ شنا کن پیشش. در Revered ‏{item:22754} را به تو می‌دهد: آن را روی یک رون در {area:2717} بریز تا خاموشش کنی. تمام نمی‌شود، پس هیچ‌وقت برای یکی دیگر برنمی‌گردی. وقتی همهٔ رون‌ها خاموش شوند، {npc:12018} بیرون می‌آید و بعد از او {npc:11502}."
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:14478}, rare, 25",
+    "fa": "{npc:14478}، ریر، 25"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:227939} is a raid of 40 and not open on Forever yet. Once it is: every elemental there pays, Firewalkers, Flameguards, Lava Elementals, Lava Reavers and Molten Destroyers 40, Firelords, Lava Surgers, Molten Giants and Ancient Core Hounds 20, up to 11,999 of 12,000 Honored; about 3,360 for a full clear of the trash.\nHonored to Revered is 12,000 reputation. The trash still counts, so a full clear pays about 3,360 plus 700 from the seven bosses, 150 from {npc:11988} and 200 from {npc:11502}: about three clears. {npc:9017} (15) and {npc:9816} (50) count too while you are Honored. The trash stops at 11,999 of 12,000 Honored; the bosses carry you over.",
+    "fa": "{npc:227939} یک رید 40 نفره است و هنوز در Forever باز نیست. وقتی باز شود: هر المنتال آنجا می‌دهد، Firewalkers و Flameguards و Lava Elementals و Lava Reavers و Molten Destroyers ‏40، Firelords و Lava Surgers و Molten Giants و Ancient Core Hounds ‏20، تا 11,999 از 12,000 Honored؛ حدود 3,360 برای یک کلیر کامل ترش‌ها.\nHonored تا Revered ‏12,000 شهرت است. ترش‌ها هنوز حساب می‌شوند، پس یک کلیر کامل حدود 3,360 به‌علاوهٔ 700 از آن هفت باس، 150 از {npc:11988} و 200 از {npc:11502} می‌دهد: حدود سه کلیر. {npc:9017} ‏(15) و {npc:9816} ‏(50) هم وقتی Honored هستی حساب می‌شوند. ترش‌ها در 11,999 از 12,000 Honored متوقف می‌شوند؛ باس‌ها تو را رد می‌کنند."
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:9017}, {area:1584}: 15, group up",
+    "fa": "{npc:9017}، در {area:1584}: ‏15، گروه شو"
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:9816} is a boss in Upper Blackrock Spire, inside {area:254}: a group of up to ten. He pays 50 reputation per kill up to 11,999 of 12,000 Honored.",
+    "fa": "{npc:9816} یک باس در Upper Blackrock Spire است، داخل {area:254}: گروهی تا ده نفر. هر کشتن 50 شهرت می‌دهد تا 11,999 از 12,000 Honored."
+  },
+  {
+    "guide": "forever/reputation/hydraxian-waterlords",
+    "en": "{npc:9816}: raid of ten",
+    "fa": "{npc:9816}: رید ده‌نفره"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "Coldridge: {area:77} and {npc:714}",
+    "fa": "Coldridge: {area:77} و {npc:714}"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "Ironforge Reputation",
+    "fa": "شهرت Ironforge"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "walk to the back of the cave",
+    "fa": "تا انتهای غار برو"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{area:131}: Brewnall and {quest:287}",
+    "fa": "{area:131}: Brewnall و {quest:287}"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{area:131}: last hand-in",
+    "fa": "{area:131}: آخرین تحویل"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{area:2418}: hand in",
+    "fa": "{area:2418}: تحویل بده"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{npc:1252}, in {area:131}",
+    "fa": "{npc:1252}، در {area:131}"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{npc:14723}, the cloth quartermaster",
+    "fa": "{npc:14723}، مسئول تدارکات پارچه"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{quest:7806} to Exalted",
+    "fa": "{quest:7806} تا Exalted"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{quest:7806} to Honored",
+    "fa": "{quest:7806} تا Honored"
+  },
+  {
+    "guide": "forever/reputation/ironforge",
+    "en": "{quest:7806} to Revered",
+    "fa": "{quest:7806} تا Revered"
+  },
+  {
+    "guide": "forever/reputation/kirin-tor",
+    "en": "Back to {npc:264265}",
+    "fa": "برگرد پیش {npc:264265}"
+  },
+  {
+    "guide": "forever/reputation/kirin-tor",
+    "en": "Kirin Tor Reputation",
+    "fa": "شهرت Kirin Tor"
+  },
+  {
+    "guide": "forever/reputation/kirin-tor",
+    "en": "The {item:285327}",
+    "fa": "{item:285327}"
+  },
+  {
+    "guide": "forever/reputation/kirin-tor",
+    "en": "{item:251961}, from the {npc:246020}",
+    "fa": "{item:251961}، از {npc:246020}"
+  },
+  {
+    "guide": "forever/reputation/kirin-tor",
+    "en": "{item:273169}, from {npc:6487}",
+    "fa": "{item:273169}، از {npc:6487}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to \"Plucky\" Johnson · {area:2240}, {zone:1441}",
+    "fa": "writ خودت را ببر پیش \"Plucky\" Johnson · {area:2240}، {zone:1441}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to \"Sea Wolf\" MacKinley · {area:35} inn, top floor",
+    "fa": "writ خودت را ببر پیش \"Sea Wolf\" MacKinley · {area:35} inn, top floor"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to the {object:642320} · {zone:1431}",
+    "fa": "writ خودت را ببر پیش {object:642320} · {zone:1431}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to the {object:642497} · {zone:1422}",
+    "fa": "writ خودت را ببر پیش {object:642497} · {zone:1422}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:10921} · {zone:1448}",
+    "fa": "writ خودت را ببر پیش {npc:10921} · {zone:1448}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:10922} · {zone:1448}",
+    "fa": "writ خودت را ببر پیش {npc:10922} · {zone:1448}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:10924} · {zone:1448}",
+    "fa": "writ خودت را ببر پیش {npc:10924} · {zone:1448}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11019} · {zone:1448}",
+    "fa": "writ خودت را ببر پیش {npc:11019} · {zone:1448}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11183} · {zone:1452}",
+    "fa": "writ خودت را ببر پیش {npc:11183} · {zone:1452}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11185} · {zone:1452}",
+    "fa": "writ خودت را ببر پیش {npc:11185} · {zone:1452}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11438} · {zone:1443}",
+    "fa": "writ خودت را ببر پیش {npc:11438} · {zone:1443}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11536} · {zone:1423}",
+    "fa": "writ خودت را ببر پیش {npc:11536} · {zone:1423}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11705} · {zone:1447}",
+    "fa": "writ خودت را ببر پیش {npc:11705} · {zone:1447}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11706} · {zone:1423}",
+    "fa": "writ خودت را ببر پیش {npc:11706} · {zone:1423}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11795} · {zone:1450}",
+    "fa": "writ خودت را ببر پیش {npc:11795} · {zone:1450}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11802} · {zone:1450}",
+    "fa": "writ خودت را ببر پیش {npc:11802} · {zone:1450}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11805} · {zone:1451}",
+    "fa": "writ خودت را ببر پیش {npc:11805} · {zone:1451}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:11863} · {zone:1443}",
+    "fa": "writ خودت را ببر پیش {npc:11863} · {zone:1443}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:12024} · {zone:1450}",
+    "fa": "writ خودت را ببر پیش {npc:12024} · {zone:1450}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:12029} · {zone:1450}",
+    "fa": "writ خودت را ببر پیش {npc:12029} · {zone:1450}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:12959} · {zone:1449}",
+    "fa": "writ خودت را ببر پیش {npc:12959} · {zone:1449}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:13656} · {zone:1443}",
+    "fa": "writ خودت را ببر پیش {npc:13656} · {zone:1443}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:13717} · {zone:1443}",
+    "fa": "writ خودت را ببر پیش {npc:13717} · {zone:1443}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14348} · {zone:1452}",
+    "fa": "writ خودت را ببر پیش {npc:14348} · {zone:1452}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14437} · {zone:1428}",
+    "fa": "writ خودت را ببر پیش {npc:14437} · {zone:1428}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14470} · {zone:1448}",
+    "fa": "writ خودت را ببر پیش {npc:14470} · {zone:1448}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14508} · {area:1741}, {zone:1434}",
+    "fa": "writ خودت را ببر پیش {npc:14508} · {area:1741}، {zone:1434}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14624} · {zone:1427}",
+    "fa": "writ خودت را ببر پیش {npc:14624} · {zone:1427}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14628} · {zone:1427}",
+    "fa": "writ خودت را ببر پیش {npc:14628} · {zone:1427}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14634} · {zone:1427}",
+    "fa": "writ خودت را ببر پیش {npc:14634} · {zone:1427}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:14743} · {zone:1446}",
+    "fa": "writ خودت را ببر پیش {npc:14743} · {zone:1446}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:15175} · {zone:1451}",
+    "fa": "writ خودت را ببر پیش {npc:15175} · {zone:1451}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:15194} · {zone:1451}",
+    "fa": "writ خودت را ببر پیش {npc:15194} · {zone:1451}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257281} · south-west {zone:1416}",
+    "fa": "writ خودت را ببر پیش {npc:257281} · south-west {zone:1416}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257282} · south-west {zone:1416}",
+    "fa": "writ خودت را ببر پیش {npc:257282} · south-west {zone:1416}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257296} · south of {area:320}, {zone:1417}",
+    "fa": "writ خودت را ببر پیش {npc:257296} · جنوب {area:320}، در {zone:1417}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257304} · north-west of {area:320}, {zone:1417}",
+    "fa": "writ خودت را ببر پیش {npc:257304} · north-west of {area:320}, {zone:1417}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257315} · south-west of {area:431}, {zone:1440}",
+    "fa": "writ خودت را ببر پیش {npc:257315} · south-west of {area:431}, {zone:1440}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257316} · south-east of {area:431}, {zone:1440}",
+    "fa": "writ خودت را ببر پیش {npc:257316} · south-east of {area:431}, {zone:1440}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257317} · north-east of {area:431}, {zone:1440}",
+    "fa": "writ خودت را ببر پیش {npc:257317} · north-east of {area:431}, {zone:1440}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257322} · south of {area:431}, {zone:1440}",
+    "fa": "writ خودت را ببر پیش {npc:257322} · جنوب {area:431}، در {zone:1440}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257429} · {zone:1418}",
+    "fa": "writ خودت را ببر پیش {npc:257429} · {zone:1418}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257437} · {zone:1418}",
+    "fa": "writ خودت را ببر پیش {npc:257437} · {zone:1418}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257673} · {zone:1428}",
+    "fa": "writ خودت را ببر پیش {npc:257673} · {zone:1428}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257743} · {zone:1430}",
+    "fa": "writ خودت را ببر پیش {npc:257743} · {zone:1430}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:257750} · {zone:1430}",
+    "fa": "writ خودت را ببر پیش {npc:257750} · {zone:1430}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:261928} · a spider cocoon south-east of {area:271}",
+    "fa": "writ خودت را ببر پیش {npc:261928} · a spider cocoon south-east of {area:271}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:261932} · eastern {zone:1424}",
+    "fa": "writ خودت را ببر پیش {npc:261932} · eastern {zone:1424}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:261961} · northern {zone:1434}",
+    "fa": "writ خودت را ببر پیش {npc:261961} · northern {zone:1434}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262016} · {zone:1422}",
+    "fa": "writ خودت را ببر پیش {npc:262016} · {zone:1422}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262024} · {zone:1422}",
+    "fa": "writ خودت را ببر پیش {npc:262024} · {zone:1422}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262033} · {zone:1422}",
+    "fa": "writ خودت را ببر پیش {npc:262033} · {zone:1422}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262041} · {zone:1452}",
+    "fa": "writ خودت را ببر پیش {npc:262041} · {zone:1452}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262044} · {zone:1452}",
+    "fa": "writ خودت را ببر پیش {npc:262044} · {zone:1452}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262072} · {zone:1445}",
+    "fa": "writ خودت را ببر پیش {npc:262072} · {zone:1445}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262143} · {zone:1444}",
+    "fa": "writ خودت را ببر پیش {npc:262143} · {zone:1444}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262284} · {zone:2548}",
+    "fa": "writ خودت را ببر پیش {npc:262284} · {zone:2548}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262294} · {zone:1427}",
+    "fa": "writ خودت را ببر پیش {npc:262294} · {zone:1427}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262306} · {zone:1435}",
+    "fa": "writ خودت را ببر پیش {npc:262306} · {zone:1435}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262379} · {zone:1435}",
+    "fa": "writ خودت را ببر پیش {npc:262379} · {zone:1435}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:262388} · {zone:1425}",
+    "fa": "writ خودت را ببر پیش {npc:262388} · {zone:1425}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:2663} · {area:35}",
+    "fa": "writ خودت را ببر پیش {npc:2663} · {area:35}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:270919} · {zone:1445}",
+    "fa": "writ خودت را ببر پیش {npc:270919} · {zone:1445}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:2817} · {zone:1418}",
+    "fa": "writ خودت را ببر پیش {npc:2817} · {zone:1418}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:2888} · {zone:1418}",
+    "fa": "writ خودت را ببر پیش {npc:2888} · {zone:1418}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:2921} · {zone:1418}",
+    "fa": "writ خودت را ببر پیش {npc:2921} · {zone:1418}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:3000} · {zone:1449}",
+    "fa": "writ خودت را ببر پیش {npc:3000} · {zone:1449}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:3134} · north of {area:42}, {zone:1431}",
+    "fa": "writ خودت را ببر پیش {npc:3134} · شمال {area:42}، در {zone:1431}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:3536} · eastern {zone:1424}",
+    "fa": "writ خودت را ببر پیش {npc:3536} · eastern {zone:1424}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:4201} · east of {area:460}, {zone:1442}",
+    "fa": "writ خودت را ببر پیش {npc:4201} · شرق {area:460}، در {zone:1442}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:4496} · {area:2240}, {zone:1441}",
+    "fa": "writ خودت را ببر پیش {npc:4496} · {area:2240}، {zone:1441}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:4503} · {zone:1445}",
+    "fa": "writ خودت را ببر پیش {npc:4503} · {zone:1445}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:4706} · {area:2240}, {zone:1441}",
+    "fa": "writ خودت را ببر پیش {npc:4706} · {area:2240}، {zone:1441}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:4720} · {area:2240}, {zone:1441}",
+    "fa": "writ خودت را ببر پیش {npc:4720} · {area:2240}، {zone:1441}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:5594} · {zone:1446}",
+    "fa": "writ خودت را ببر پیش {npc:5594} · {zone:1446}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:5598} · {zone:1425}",
+    "fa": "writ خودت را ببر پیش {npc:5598} · {zone:1425}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:5634} · {zone:1425}",
+    "fa": "writ خودت را ببر پیش {npc:5634} · {zone:1425}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:6176} · above {area:272}, {zone:1416}",
+    "fa": "writ خودت را ببر پیش {npc:6176} · بالای {area:272}، در {zone:1416}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:6546} · {zone:1445}",
+    "fa": "writ خودت را ببر پیش {npc:6546} · {zone:1445}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:6548} · {area:2240}, {zone:1441}",
+    "fa": "writ خودت را ببر پیش {npc:6548} · {area:2240}، {zone:1441}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:6568} · {zone:1446}",
+    "fa": "writ خودت را ببر پیش {npc:6568} · {zone:1446}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:7363} · {zone:1419}",
+    "fa": "writ خودت را ببر پیش {npc:7363} · {zone:1419}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:7408} · {zone:1446}",
+    "fa": "writ خودت را ببر پیش {npc:7408} · {zone:1446}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:7801} · {zone:1425}",
+    "fa": "writ خودت را ببر پیش {npc:7801} · {zone:1425}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:7853} · {area:35}'s goblin transporter",
+    "fa": "writ خودت را ببر پیش {npc:7853} · {area:35}'s goblin transporter"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:8305} · south of {area:205}, {zone:1437}",
+    "fa": "writ خودت را ببر پیش {npc:8305} · جنوب {area:205}، در {zone:1437}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:8379} · {zone:1447}",
+    "fa": "writ خودت را ببر پیش {npc:8379} · {zone:1447}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:8579} · {zone:1446}",
+    "fa": "writ خودت را ببر پیش {npc:8579} · {zone:1446}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:9116} · {zone:1448}",
+    "fa": "writ خودت را ببر پیش {npc:9116} · {zone:1448}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:9272} · {zone:1449}",
+    "fa": "writ خودت را ببر پیش {npc:9272} · {zone:1449}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:9273} · {zone:1449}",
+    "fa": "writ خودت را ببر پیش {npc:9273} · {zone:1449}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Bring your writ to {npc:9619} · {zone:1449}",
+    "fa": "writ خودت را ببر پیش {npc:9619} · {zone:1449}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Buy a {item:248684}",
+    "fa": "یک {item:248684} بخر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Buy a {item:262902} · {npc:256672}, outside the Crossroads, {zone:1413}",
+    "fa": "یک {item:262902} بخر · {npc:256672}، بیرون Crossroads، در {zone:1413}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Buy a {item:262902} · {npc:256742}, {area:1002}, Redridge",
+    "fa": "یک {item:262902} بخر · {npc:256742}، {area:1002}، Redridge"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Buy the {item:284664} · {npc:256384}, outside the Crossroads, {zone:1413}",
+    "fa": "{item:284664} را بخر · {npc:256384}، بیرون Crossroads، در {zone:1413}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Buy the {item:284664} · {npc:256389}, {area:1002}, Redridge",
+    "fa": "{item:284664} را بخر · {npc:256389}، {area:1002}، Redridge"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get 40 {item:2589}",
+    "fa": "40 تا {item:2589} بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get a {item:262888}",
+    "fa": "یک {item:262888} بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get a {item:262889}",
+    "fa": "یک {item:262889} بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get a {item:262890}",
+    "fa": "یک {item:262890} بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:10514} for your writ",
+    "fa": "{item:10514} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:10560} for your writ",
+    "fa": "{item:10560} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:10592} for your writ",
+    "fa": "{item:10592} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:13457} for your writ",
+    "fa": "{item:13457} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:18631} for your writ",
+    "fa": "{item:18631} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:18662} for your writ",
+    "fa": "{item:18662} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:3385} for your writ",
+    "fa": "{item:3385} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:3827} for your writ",
+    "fa": "{item:3827} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:4384} for your writ",
+    "fa": "{item:4384} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:4623} for your writ",
+    "fa": "{item:4623} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:6712} for your writ",
+    "fa": "{item:6712} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:7371} for your writ",
+    "fa": "{item:7371} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:8951} for your writ",
+    "fa": "{item:8951} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:9060} for your writ",
+    "fa": "{item:9060} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:9061} for your writ",
+    "fa": "{item:9061} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:9144} for your writ",
+    "fa": "{item:9144} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Get the {item:9224} for your writ",
+    "fa": "{item:9224} را برای writ خودت بگیر"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Hand in the {item:248765} · {npc:256386}, outside the Crossroads, {zone:1413}",
+    "fa": "{item:248765} را تحویل بده · {npc:256386}، بیرون Crossroads، در {zone:1413}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Hand in the {item:248765} · {npc:256390}, {area:1002}, Redridge",
+    "fa": "{item:248765} را تحویل بده · {npc:256390}، {area:1002}، Redridge"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Hand in the {item:262917} · {npc:256386}, outside the Crossroads, {zone:1413}",
+    "fa": "{item:262917} را تحویل بده · {npc:256386}، بیرون Crossroads، در {zone:1413}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Hand in the {item:262917} · {npc:256390}, {area:1002}, Redridge",
+    "fa": "{item:262917} را تحویل بده · {npc:256390}، {area:1002}، Redridge"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Hand in the {quest:98247} · {npc:256390}, {area:1002}, Redridge",
+    "fa": "{quest:98247} را تحویل بده · {npc:256390}، {area:1002}، Redridge"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Hand in the {quest:98248} · {npc:256386}, outside the Crossroads, {zone:1413}",
+    "fa": "{quest:98248} را تحویل بده · {npc:256386}، بیرون Crossroads، در {zone:1413}"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Open the {item:262888}",
+    "fa": "{item:262888} را باز کن"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Open the {item:262889}",
+    "fa": "{item:262889} را باز کن"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Open the {item:262890}",
+    "fa": "{item:262890} را باز کن"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Reach level 10",
+    "fa": "به لول 10 برس"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "Supply Factions Reputation",
+    "fa": "شهرت Supply Factions"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10004}, 125 reputation",
+    "fa": "{item:10004}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10008}, 125 reputation",
+    "fa": "{item:10008}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10009}, 125 reputation",
+    "fa": "{item:10009}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10023}, 125 reputation",
+    "fa": "{item:10023}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10025}, 200 reputation",
+    "fa": "{item:10025}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10036}, 200 reputation",
+    "fa": "{item:10036}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10042}, 125 reputation",
+    "fa": "{item:10042}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10048}, 75 reputation",
+    "fa": "{item:10048}، 75 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10050}, 125 reputation",
+    "fa": "{item:10050}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10052}, 125 reputation",
+    "fa": "{item:10052}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10498}, 125 reputation",
+    "fa": "{item:10498}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10500}, 125 reputation",
+    "fa": "{item:10500}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10501}, 125 reputation",
+    "fa": "{item:10501}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10504}, 200 reputation",
+    "fa": "{item:10504}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10514}, 125 reputation",
+    "fa": "{item:10514}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10548}, 200 reputation",
+    "fa": "{item:10548}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10560}, 125 reputation",
+    "fa": "{item:10560}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:10592}, 125 reputation",
+    "fa": "{item:10592}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:11128}, 75 reputation",
+    "fa": "{item:11128}، 75 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:11144}, 125 reputation",
+    "fa": "{item:11144}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:11590}, 125 reputation",
+    "fa": "{item:11590}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:12190}, 200 reputation",
+    "fa": "{item:12190}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:12416}, 200 reputation",
+    "fa": "{item:12416}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:13457}, 200 reputation",
+    "fa": "{item:13457}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:13864}, 200 reputation",
+    "fa": "{item:13864}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:14046}, 200 reputation",
+    "fa": "{item:14046}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:14141}, 200 reputation",
+    "fa": "{item:14141}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15071}, 200 reputation",
+    "fa": "{item:15071}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15075}, 200 reputation",
+    "fa": "{item:15075}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15084}, 200 reputation",
+    "fa": "{item:15084}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15092}, 200 reputation",
+    "fa": "{item:15092}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15094}, 200 reputation",
+    "fa": "{item:15094}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15869}, 75 reputation",
+    "fa": "{item:15869}، 75 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:15996}, 200 reputation",
+    "fa": "{item:15996}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:16005}, 125 reputation",
+    "fa": "{item:16005}، 125 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:16023}, 200 reputation",
+    "fa": "{item:16023}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:18253}, 200 reputation",
+    "fa": "{item:18253}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:18631}, 200 reputation",
+    "fa": "{item:18631}، 200 شهرت"
+  },
+  {
+    "guide": "forever/reputation/merchants-favor",
+    "en": "{item:18645}, 200 reputation",
+    "fa": "{item:18645}، 200 شهرت"
+  }
+]

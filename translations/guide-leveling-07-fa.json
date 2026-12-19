@@ -1,0 +1,2702 @@
+[
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:277976}, in the camp",
+  "comment": "{item:277976} Gozwin's Mechanic's Log",
+  "fa": "{item:277976}، در کمپ"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{area:77} is on the way north from {npc:786}'s camp to the tunnel: {npc:837}, the priest trainer inside, sends priests of level 5 to {npc:1226} in {area:131}.",
+  "comment": "Step 16: Branstock Khalder | {area:77} Anvilmar · {npc:786} Grelin Whitebeard · {npc:837} Branstock Khalder · {npc:1226} Maxan Anvol · {area:131} Kharanos",
+  "fa": "{area:77} در مسیر شمال از کمپ {npc:786} به تونل است: {npc:837}، مربی Priest داخل آن، Priestهای لول 5 را پیش {npc:1226} در {area:131} می‌فرستد."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:837}, inside {area:77}",
+  "comment": "{npc:837} Branstock Khalder · {area:77} Anvilmar",
+  "fa": "{npc:837}، داخل {area:77}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back to {npc:257446} in {area:77}. He gives you the {item:6635}: take the rubble-marked path that climbs west from the south of the valley to the Spirit Stone on the ridge, drink the Sapta beside it and speak to the {npc:5891}, then bring its {item:6656} back to Teo.",
+  "comment": "Step 17: Call of Earth | {npc:257446} Teo Hammerstorm · {area:77} Anvilmar · {item:6635} Earth Sapta · {npc:5891} Minor Manifestation of Earth · {item:6656} Rough Quartz",
+  "fa": "برگرد پیش {npc:257446} در {area:77}. او {item:6635} را به تو می‌دهد: مسیر علامت‌خورده با سنگ‌ریزه را بگیر که از جنوب دره به سمت غرب تا Spirit Stone روی خط‌الرأس بالا می‌رود، Sapta را کنار آن بنوش و با {npc:5891} صحبت کن، بعد {item:6656} آن را پیش Teo برگردان."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:6635}, beside the Spirit Stone",
+  "comment": "{item:6635} Earth Sapta",
+  "fa": "{item:6635}، کنار Spirit Stone"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:257446}: {npc:5873} and your {item:5175}",
+  "comment": "{npc:257446} Teo Hammerstorm · {npc:5873} Stoneskin Totem · {item:5175} Earth Totem",
+  "fa": "{npc:257446}: {npc:5873} و {item:5175} تو"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The tunnel",
+  "comment": "Step 18: The tunnel",
+  "fa": "تونل"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1965} guards the tunnel out of the valley, east of {area:77}; {npc:6782} stands beside him at its mouth.",
+  "comment": "{npc:1965} Mountaineer Thalos · {area:77} Anvilmar · {npc:6782} Hands Springsprocket",
+  "fa": "{npc:1965} از تونل خروجی دره نگهبانی می‌دهد، شرق {area:77}؛ {npc:6782} کنار او در دهانه‌اش ایستاده."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Follow the road through the tunnel and north-east to {area:131}. Start outside: {npc:1252} and Eric's campfire are in front of the {area:2102}.",
+  "comment": "Step 19: Kharanos | {area:131} Kharanos · {npc:1252} Senir Whitebeard · {area:2102} Thunderbrew Distillery",
+  "fa": "جاده را از میان تونل و به سمت شمال‌شرق تا {area:131} دنبال کن. بیرون شروع کن: {npc:1252} و آتش کمپ Eric جلوی {area:2102} هستند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Sit by Eric's campfire (type /sit) and wait for the buff. With a profession learned, Eric also offers its Camping 101, which its trainer takes: blacksmithing with {npc:1241} and {skill:129} with {npc:2326} in {area:131}, mining and engineering at {area:189}, fishing with {npc:1700} by {area:137}, herbalism, skinning, leatherworking and tailoring in {zone:1455}. In {zone:1455} the alchemy and enchanting trainers give their own.",
+  "comment": "Step 20: The Great Outdoors | {npc:1241} Tognus Flintfire · {skill:129} First Aid · {npc:2326} Thamner Pol · {area:131} Kharanos · {area:189} Steelgrill's Depot · {npc:1700} Paxton Ganter · {area:137} Brewnall Village · {zone:1455} Ironforge",
+  "fa": "کنار آتش کمپ Eric بنشین (/sit تایپ کن) و منتظر باف بمان. اگر حرفه‌ای یاد گرفته باشی، Eric کوئست Camping 101 آن را هم می‌دهد که مربی‌اش تحویل می‌گیرد: Blacksmithing با {npc:1241} و {skill:129} با {npc:2326} در {area:131}، Mining و Engineering در {area:189}، Fishing با {npc:1700} کنار {area:137}، Herbalism، Skinning، Leatherworking و Tailoring در {zone:1455}. در {zone:1455} مربی‌های Alchemy و Enchanting کوئست خودشان را می‌دهند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:2326} takes it once your {skill:129} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 21: Camping 101: First Aid | {npc:2326} Thamner Pol · {skill:129} First Aid",
+  "fa": "{npc:2326} وقتی اسکیل {skill:129} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:2326} in the {area:2102}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:2326} Thamner Pol · {area:2102} Thunderbrew Distillery",
+  "fa": "{npc:265813}: برای {npc:2326} در {area:2102}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:5392} takes it once your {skill:186} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 22: Camping 101: Mining | {npc:5392} Yarr Hammerstone · {skill:186} Mining",
+  "fa": "{npc:5392} وقتی اسکیل {skill:186} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:5392} at {area:189}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:5392} Yarr Hammerstone · {area:189} Steelgrill's Depot",
+  "fa": "{npc:265813}: برای {npc:5392} در {area:189}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1702} takes it once your {skill:202} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 23: Camping 101: Engineering | {npc:1702} Bronk Guzzlegear · {skill:202} Engineering",
+  "fa": "{npc:1702} وقتی اسکیل {skill:202} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:1702} at {area:189}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:1702} Bronk Guzzlegear · {area:189} Steelgrill's Depot",
+  "fa": "{npc:265813}: برای {npc:1702} در {area:189}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:5137} takes it once your {skill:182} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 24: Camping 101: Herbalism | {npc:5137} Reyna Stonebranch · {skill:182} Herbalism",
+  "fa": "{npc:5137} وقتی اسکیل {skill:182} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:5137} in {zone:1455}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:5137} Reyna Stonebranch · {zone:1455} Ironforge",
+  "fa": "{npc:265813}: برای {npc:5137} در {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:6291} takes it once your {skill:393} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 25: Camping 101: Skinning | {npc:6291} Balthus Stoneflayer · {skill:393} Skinning",
+  "fa": "{npc:6291} وقتی اسکیل {skill:393} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:6291} in {zone:1455}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:6291} Balthus Stoneflayer · {zone:1455} Ironforge",
+  "fa": "{npc:265813}: برای {npc:6291} در {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1466} takes it once your {skill:165} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 26: Camping 101: Leatherworking | {npc:1466} Gretta Finespindle · {skill:165} Leatherworking",
+  "fa": "{npc:1466} وقتی اسکیل {skill:165} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:1466} in {zone:1455}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:1466} Gretta Finespindle · {zone:1455} Ironforge",
+  "fa": "{npc:265813}: برای {npc:1466} در {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1703} takes it once your {skill:197} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 27: Camping 101: Tailoring | {npc:1703} Uthrar Threx · {skill:197} Tailoring",
+  "fa": "{npc:1703} وقتی اسکیل {skill:197} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:1703} in {zone:1455}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:1703} Uthrar Threx · {zone:1455} Ironforge",
+  "fa": "{npc:265813}: برای {npc:1703} در {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1700} takes it once your {skill:356} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 28: Camping 101: Fishing | {npc:1700} Paxton Ganter · {skill:356} Fishing",
+  "fa": "{npc:1700} وقتی اسکیل {skill:356} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:1700} by {area:137}",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:1700} Paxton Ganter · {area:137} Brewnall Village",
+  "fa": "{npc:265813}: برای {npc:1700} کنار {area:137}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1872} works the forge west of the distillery.\nThen go in: {npc:6806}, the innkeeper, {npc:1226} and {npc:1267}. {npc:1699}'s {skill:185} lesson waits for the return with the ribs, when the copper is there for it.",
+  "comment": "Step 29: Kharanos | {npc:1872} Tharek Blackstone · {npc:6806} Tannok Frosthammer · {npc:1226} Maxan Anvol · {npc:1267} Ragnar Thunderbrew · {npc:1699} Gremlock Pilsnor · {skill:185} Cooking",
+  "fa": "{npc:1872} در آهنگری غرب کارخانهٔ تقطیر کار می‌کند.\nبعد برو داخل: {npc:6806}، مسافرخانه‌دار، {npc:1226} و {npc:1267}. درس {skill:185} از {npc:1699} منتظر برگشت با دنده‌ها می‌ماند، وقتی مس لازم برایش هست."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1241}, below ground",
+  "comment": "{npc:1241} Tognus Flintfire",
+  "fa": "{npc:1241}، زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:6806}, inside",
+  "comment": "{npc:6806} Tannok Frosthammer",
+  "fa": "{npc:6806}، داخل"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1247}, upstairs",
+  "comment": "{npc:1247} Innkeeper Belm",
+  "fa": "{npc:1247}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1226}, upstairs",
+  "comment": "{npc:1226} Maxan Anvol",
+  "fa": "{npc:1226}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1226}: heal {npc:12427} south of {area:131}",
+  "comment": "{npc:1226} Maxan Anvol · {npc:12427} Mountaineer Dolf · {area:131} Kharanos",
+  "fa": "{npc:1226}: {npc:12427} را جنوب {area:131} هیل کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Last: some classes' trainers stand outside",
+  "comment": "",
+  "fa": "در آخر: مربی‌های بعضی کلاس‌ها بیرون ایستاده‌اند"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1241} takes it once your {skill:164} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 30: Camping 101: Blacksmithing | {npc:1241} Tognus Flintfire · {skill:164} Blacksmithing",
+  "fa": "{npc:1241} وقتی اسکیل {skill:164} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:265813}: for {npc:1241}, in the cellar west of the distillery",
+  "comment": "{npc:265813} Eric Brighthammer · {npc:1241} Tognus Flintfire",
+  "fa": "{npc:265813}: برای {npc:1241}، در زیرزمین غرب کارخانهٔ تقطیر"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:2326}, inside the distillery",
+  "comment": "Step 32: Thamner Pol | {npc:2326} Thamner Pol",
+  "fa": "{npc:2326}، داخل کارخانهٔ تقطیر"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Follow the road north-east from {area:131} to the depot below the {zone:1455} road.",
+  "comment": "Step 33: Steelgrill's Depot | {area:131} Kharanos · {zone:1455} Ironforge",
+  "fa": "جاده را به سمت شمال‌شرق از {area:131} تا انبار زیر جادهٔ {zone:1455} دنبال کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1694}, beside him",
+  "comment": "{npc:1694} Loslor Rudge",
+  "fa": "{npc:1694}، کنار او"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:5392}, at the depot",
+  "comment": "Step 34: Yarr Hammerstone | {npc:5392} Yarr Hammerstone",
+  "fa": "{npc:5392}، در انبار"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1702}, beside {npc:5392}",
+  "comment": "Step 35: Bronk Guzzlegear | {npc:1702} Bronk Guzzlegear · {npc:5392} Yarr Hammerstone",
+  "fa": "{npc:1702}، کنار {npc:5392}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Gretchen camps just outside the {area:136}, the wendigo cave south-west of {area:131}. The den comes after {area:137}, once its level 8 Elder Wendigos and Shamans are no longer above you.",
+  "comment": "{area:136} Grizzled Den · {area:131} Kharanos · {area:137} Brewnall Village | plural, as words: Elder Wendigos = {npc:271530} Elder Wendigo",
+  "fa": "Gretchen درست بیرون {area:136} کمپ زده، غار Wendigo جنوب‌غربی {area:131}. لانه بعد از {area:137} می‌آید، وقتی Elder Wendigoها و Shamanهای لول 8 آن دیگر بالاتر از تو نیستند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {object:176785} sits next to {npc:271546}, south of the {area:136}.",
+  "comment": "Step 37: Rumbleshot's Ammo | {object:176785} Ammo Crate · {npc:271546} Mountaineer Gretchen · {area:136} Grizzled Den",
+  "fa": "{object:176785} کنار {npc:271546} است، جنوب {area:136}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:13850}: the {object:176785}",
+  "comment": "{item:13850} Rumbleshot's Ammo · {object:176785} Ammo Crate",
+  "fa": "{item:13850}: {object:176785}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1243} camps south-west of it, by the road to Coldridge.",
+  "comment": "Step 38: Rumbleshot's Ammo | {npc:1243} Hegnar Rumbleshot",
+  "fa": "{npc:1243} جنوب‌غربی آن کمپ زده، کنار جادهٔ Coldridge."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{area:1}: kill these as you meet them",
+  "comment": "Step 39: Dun Morogh: kill these as you meet them | {area:1} Dun Morogh",
+  "fa": "{area:1}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Crag Boars and Young Black Bears roam the fields from Rumbleshot's camp north-east to {area:131} and the depot: kill them on the walk back.",
+  "comment": "{area:131} Kharanos | plural, as words: Crag Boars = {npc:1125} Crag Boar · Young Black Bears = {npc:1128} Young Black Bear",
+  "fa": "Crag Boarها و Young Black Bearها در دشت‌ها از کمپ Rumbleshot به سمت شمال‌شرق تا {area:131} و انبار پرسه می‌زنند: در راه برگشت بکششان."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:2886}: Crag Boars and Large Crag Boars north-west of {area:131}",
+  "comment": "{item:2886} Crag Boar Rib · {area:131} Kharanos | plural, as words: Crag Boars = {npc:1125} Crag Boar · Large Crag Boars = {npc:1126} Large Crag Boar",
+  "fa": "{item:2886}: Crag Boarها و Large Crag Boarها شمال‌غربی {area:131}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:12427} kneels wounded on the ridge between two low walls just south of {area:131}, across the road from the hunter pet trainer, on the walk back from Rumbleshot's camp. Cast {spell:613} (Rank 2) on him, then {spell:1243}: Rank 1 of {spell:613} does not count.",
+  "comment": "Step 40: Mountaineer Dolf | {npc:12427} Mountaineer Dolf · {area:131} Kharanos · {spell:613} Lesser Heal · {spell:1243} Power Word: Fortitude",
+  "fa": "{npc:12427} زخمی روی خط‌الرأس بین دو دیوار کوتاه درست جنوب {area:131} زانو زده، آن‌طرف جاده از مربی پت Hunter، در راه برگشت از کمپ Rumbleshot. {spell:613} (Rank 2) را رویش کست کن، بعد {spell:1243}: Rank 1 از {spell:613} حساب نمی‌شود."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Heal and fortify {npc:12427}",
+  "comment": "{npc:12427} Mountaineer Dolf",
+  "fa": "{npc:12427} را هیل و تقویت کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Kill the Crag Boars on the way: their ribs drop before you have {npc:1267}'s quest and count toward it. Back in the distillery: {npc:1699} teaches {skill:185}, then the ribs go to {npc:1267}.",
+  "comment": "{npc:1267} Ragnar Thunderbrew · {npc:1699} Gremlock Pilsnor · {skill:185} Cooking | plural, as words: Crag Boars = {npc:1125} Crag Boar",
+  "fa": "Crag Boarها را در راه بکش: دنده‌هایشان پیش از آن‌که کوئست {npc:1267} را بگیری دراپ می‌شود و برایش حساب می‌شود. برگرد به کارخانهٔ تقطیر: {npc:1699} {skill:185} یاد می‌دهد، بعد دنده‌ها پیش {npc:1267} می‌روند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:2894}, from {npc:1247}; upstairs",
+  "comment": "{item:2894} Rhapsody Malt · {npc:1247} Innkeeper Belm",
+  "fa": "{item:2894}، از {npc:1247}؛ طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1699}: Camping 101 asks you to learn it; below ground",
+  "comment": "{npc:1699} Gremlock Pilsnor",
+  "fa": "{npc:1699}: Camping 101 از تو می‌خواهد یادش بگیری؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1226}, upstairs: {item:16605}",
+  "comment": "{npc:1226} Maxan Anvol · {item:16605} Friar's Robes of the Light",
+  "fa": "{npc:1226}، طبقهٔ بالا: {item:16605}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{area:131} and the depot",
+  "comment": "Step 42: Kharanos and the depot | {area:131} Kharanos",
+  "fa": "{area:131} و انبار"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The pilots stand at the depot; {npc:1269} is on the road back west, north of {area:131}.",
+  "comment": "{npc:1269} Razzle Sprysprocket · {area:131} Kharanos",
+  "fa": "خلبان‌ها در انبار ایستاده‌اند؛ {npc:1269} در جادهٔ برگشت به سمت غرب است، شمال {area:131}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1269}, on the way back; below ground",
+  "comment": "{npc:1269} Razzle Sprysprocket",
+  "fa": "{npc:1269}، در راه برگشت؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{area:137} sits on the lake west of {area:131}. {npc:8508}'s dock is the first stop; {npc:1374} and {npc:1375} are in the village beyond it.",
+  "comment": "Step 43: Brewnall Village | {area:137} Brewnall Village · {area:131} Kharanos · {npc:8508} Gretta Ganter · {npc:1374} Rejold Barleybrew · {npc:1375} Marleth Barleybrew",
+  "fa": "{area:137} کنار دریاچه غرب {area:131} است. اسکلهٔ {npc:8508} اولین توقف است؛ {npc:1374} و {npc:1375} در روستای آن‌طرف آن هستند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:8508}, on the dock",
+  "comment": "{npc:8508} Gretta Ganter",
+  "fa": "{npc:8508}، روی اسکله"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Brewnall: kill these as you meet them",
+  "comment": "Step 44: Brewnall: kill these as you meet them",
+  "fa": "Brewnall: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Ice Claw Bears, Elder Crag Boars and Snow Leopards roam the hills around the lake and {area:137}.",
+  "comment": "{area:137} Brewnall Village | plural, as words: Ice Claw Bears = {npc:1196} Ice Claw Bear · Elder Crag Boars = {npc:1127} Elder Crag Boar · Snow Leopards = {npc:1201} Snow Leopard",
+  "fa": "Ice Claw Bearها، Elder Crag Boarها و Snow Leopardها در تپه‌های دور دریاچه و {area:137} پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back to the {area:136}, the wendigo cave south-west of {area:131} where {npc:271546} camps. Flintfire's shipments lie on the cave floor, {npc:278166} is missing deep inside, and {quest:98326} (level 9) keeps the {item:280426} at the back.\nCareful: Wendigos, Elder Wendigos and Wendigo Shamans (up to level 8) stand close together inside the cave, so fights easily pull several at once; drawing them out one at a time with ranged attacks avoids this.",
+  "comment": "{area:136} Grizzled Den · {area:131} Kharanos · {npc:271546} Mountaineer Gretchen · {npc:278166} Mountaineer Cornelius · {quest:98326} Frosthowl · {item:280426} Sack of Fish | plural, as words: Elder Wendigos = {npc:271530} Elder Wendigo · Wendigo Shamans = {npc:271486} Wendigo Shaman",
+  "fa": "برگرد به {area:136}، غار Wendigo جنوب‌غربی {area:131} که {npc:271546} آنجا کمپ زده. محموله‌های Flintfire روی کف غار افتاده‌اند، {npc:278166} عمیق داخل آن گم شده و {quest:98326} (لول 9) {item:280426} را در انتها نگه می‌دارد.\nمراقب باش: Wendigoها، Elder Wendigoها و Wendigo Shamanها (تا لول 8) داخل غار نزدیک هم ایستاده‌اند، پس درگیری‌ها راحت چندتا را با هم پول می‌کنند؛ بیرون کشیدنشان یکی‌یکی با حمله‌های از راه دور جلوی این را می‌گیرد."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:280426}: {quest:98326}, at the back",
+  "comment": "{item:280426} Sack of Fish · {quest:98326} Frosthowl",
+  "fa": "{item:280426}: {quest:98326}، در انتها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1252} stands by Eric's campfire in front of the {area:2102}; {npc:1241} is in the cellar west of it. {npc:1373} guards the {item:2686} barrels in the distillery basement. Buy a {item:2686} from {npc:1247}, click the guarded barrel, then hand the ale to {npc:1373} from his quest window (there is no quest to accept); after that, the unguarded barrel takes the {spell:8553}.",
+  "comment": "Step 48: Kharanos | {npc:1252} Senir Whitebeard · {area:2102} Thunderbrew Distillery · {npc:1241} Tognus Flintfire · {npc:1373} Jarven Thunderbrew · {item:2686} Thunder Ale · {npc:1247} Innkeeper Belm · {spell:8553} Barleybrew Scalder",
+  "fa": "{npc:1252} کنار آتش کمپ Eric جلوی {area:2102} ایستاده؛ {npc:1241} در زیرزمین غرب آن است. {npc:1373} از بشکه‌های {item:2686} در زیرزمین کارخانهٔ تقطیر نگهبانی می‌دهد. یک {item:2686} از {npc:1247} بخر، روی بشکهٔ نگهبانی‌شده کلیک کن، بعد آبجو را از پنجرهٔ کوئستش به {npc:1373} تحویل بده (کوئستی برای قبول کردن نیست)؛ بعد از آن، بشکهٔ بدون نگهبان {spell:8553} را می‌گیرد."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:2686}, from {npc:1247} in the distillery; upstairs",
+  "comment": "{item:2686} Thunder Ale · {npc:1247} Innkeeper Belm",
+  "fa": "{item:2686}، از {npc:1247} در کارخانهٔ تقطیر؛ طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {object:269} in the basement",
+  "comment": "{object:269} Guarded Thunder Ale Barrel",
+  "fa": "{object:269} در زیرزمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1373}, beside the barrel; below ground",
+  "comment": "{npc:1373} Jarven Thunderbrew",
+  "fa": "{npc:1373}، کنار بشکه؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {object:270} in the distillery; below ground",
+  "comment": "{object:270} Unguarded Thunder Ale Barrel",
+  "fa": "{object:270} در کارخانهٔ تقطیر؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {item:2676} grows in baskets up on {area:802}, the snowy slope north of the road between {area:131} and Brewnall: climb from the road west of {area:131}. The Frostmane Seers camped on the ridge drop it too.",
+  "comment": "{item:2676} Shimmerweed · {area:802} Shimmer Ridge · {area:131} Kharanos | plural, as words: Frostmane Seers = {npc:1397} Frostmane Seer",
+  "fa": "{item:2676} در سبدها بالای {area:802} رشد می‌کند، شیب برفی شمال جاده بین {area:131} و Brewnall: از جاده غرب {area:131} بالا برو. Frostmane Seerهای کمپ‌زده روی خط‌الرأس هم آن را دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {area:133} road",
+  "comment": "Step 52: The Gnomeregan road | {area:133} Gnomeregan",
+  "fa": "جادهٔ {area:133}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Leper Gnomes wander the {area:133} road north of {area:137} and carry the cogs and gears. {area:135} comes next, in the hills south-west of the village.\nCareful: the Leper Gnomes (8-10) walk the road in twos and threes, and many players died here: pull them one at a time.",
+  "comment": "{area:133} Gnomeregan · {area:137} Brewnall Village · {area:135} Frostmane Hold | plural, as words: Leper Gnomes = {npc:1211} Leper Gnome",
+  "fa": "Leper Gnomeها در جادهٔ {area:133} شمال {area:137} پرسه می‌زنند و چرخ‌دنده‌ها را دارند. {area:135} بعد می‌آید، در تپه‌های جنوب‌غربی روستا.\nمراقب باش: Leper Gnomeها (8-10) دوتایی و سه‌تایی در جاده راه می‌روند و خیلی از بازیکن‌ها اینجا مرده‌اند: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:3083}: Leper Gnomes",
+  "comment": "{item:3083} Restabilization Cog | plural, as words: Leper Gnomes = {npc:1211} Leper Gnome",
+  "fa": "{item:3083}: Leper Gnomeها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:3084}: Leper Gnomes",
+  "comment": "{item:3084} Gyromechanic Gear | plural, as words: Leper Gnomes = {npc:1211} Leper Gnome",
+  "fa": "{item:3084}: Leper Gnomeها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{area:135} is the troll cave in the hills south-west of {area:137}. Kill Headhunters at its mouth, then walk through the cave to its far end: Fully explore {area:135} ticks only in there, not on the hill above it.\nCareful: the Frostmane Hideskinners inside the Hold are level 9-10 and stand in pairs: pull them one at a time back to the mouth.",
+  "comment": "{area:135} Frostmane Hold · {area:137} Brewnall Village | plural, as words: Frostmane Hideskinners = {npc:1122} Frostmane Hideskinner",
+  "fa": "{area:135} غار ترول‌ها در تپه‌های جنوب‌غربی {area:137} است. Headhunterها را در دهانه‌اش بکش، بعد از میان غار تا انتهای دورش برو: Fully explore {area:135} فقط آن داخل تیک می‌خورد، نه روی تپهٔ بالای آن.\nمراقب باش: Frostmane Hideskinnerهای داخل Hold لول 9-10 هستند و دوتایی ایستاده‌اند: یکی‌یکی تا دهانه پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1123}, below ground",
+  "comment": "{npc:1123} Frostmane Headhunter",
+  "fa": "{npc:1123}، زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "walk to the back of the cave",
+  "comment": "",
+  "fa": "تا انتهای غار برو"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1266} camps in {area:801}, south of the road back east from Brewnall to {area:131}. His meats are in the locker in {npc:1271}'s cave, east of his camp. {npc:1271} is an elite yeti: wait out of sight until he wanders off on his patrol, then take the meats and leave before he comes back. You don't need to fight him.",
+  "comment": "Step 54: Tundra MacGrann | {npc:1266} Tundra MacGrann · {area:801} Chill Breeze Valley · {area:131} Kharanos · {npc:1271} Old Icebeard",
+  "fa": "{npc:1266} در {area:801} کمپ زده، جنوب جادهٔ برگشت به سمت شرق از Brewnall به {area:131}. گوشت‌هایش در انبار گوشت در غار {npc:1271} هستند، شرق کمپش. {npc:1271} یک yeti الیت است: دور از دید منتظر بمان تا در گشتش دور شود، بعد گوشت‌ها را بردار و پیش از برگشتنش برو. لازم نیست با او بجنگی."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:2667}: the meat locker; below ground",
+  "comment": "{item:2667} MacGrann's Dried Meats",
+  "fa": "{item:2667}: انبار گوشت؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back east through {area:131}: {npc:1252} by Eric's campfire takes the {quest:287} report, and {npc:1269} the cogs and gears. The Shaman quest here waits for level 10: a Shaman still short of it finishes on the Ice Claw Bears (7-8), Snow Leopards and Large Crag Boars in the fields just south of {area:131}.",
+  "comment": "{area:131} Kharanos · {npc:1252} Senir Whitebeard · {quest:287} Frostmane Hold · {npc:1269} Razzle Sprysprocket | plural, as words: Ice Claw Bears = {npc:1196} Ice Claw Bear · Snow Leopards = {npc:1201} Snow Leopard · Large Crag Boars = {npc:1126} Large Crag Boar",
+  "fa": "برگرد به سمت شرق از میان {area:131}: {npc:1252} کنار آتش کمپ Eric گزارش {quest:287} را تحویل می‌گیرد و {npc:1269} چرخ‌دنده‌ها را. کوئست Shaman اینجا منتظر لول 10 می‌ماند: Shamanی که هنوز به آن نرسیده روی Ice Claw Bearها (7-8)، Snow Leopardها و Large Crag Boarها در دشت‌های درست جنوب {area:131} تمامش می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1252}: {npc:1274} in {zone:1455} takes it",
+  "comment": "{npc:1252} Senir Whitebeard · {npc:1274} Senator Barin Redstone · {zone:1455} Ironforge",
+  "fa": "{npc:1252}: {npc:1274} در {zone:1455} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1269}, below ground",
+  "comment": "{npc:1269} Razzle Sprysprocket",
+  "fa": "{npc:1269}، زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:258113}: {npc:257597} by the South Gate takes it",
+  "comment": "{npc:258113} Ingrid Dunwald · {npc:257597} Bruegs Kindleborn",
+  "fa": "{npc:258113}: {npc:257597} کنار South Gate تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Follow the road north-east from {area:131} to the depot: the whole east of {area:1} is one sweep from here.",
+  "comment": "Step 56: Steelgrill's Depot | {area:131} Kharanos · {area:1} Dun Morogh",
+  "fa": "جاده را به سمت شمال‌شرق از {area:131} تا انبار دنبال کن: همهٔ شرق {area:1} از اینجا یک جاروی کامل است."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1377}, beside him",
+  "comment": "{npc:1377} Pilot Stonegear",
+  "fa": "{npc:1377}، کنار او"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Follow the road east past the depot to {area:138}.",
+  "comment": "Step 57: Misty Pine Refuge | {area:138} Misty Pine Refuge",
+  "fa": "جاده را به سمت شرق، از کنار انبار تا {area:138} دنبال کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Firewood",
+  "comment": "Step 58: Firewood",
+  "fa": "هیزم"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The firewood lies in the snow around the frozen lake by the refuge.",
+  "comment": "",
+  "fa": "هیزم در برف دور دریاچهٔ یخ‌زده کنار پناهگاه افتاده."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:276003} on the way",
+  "comment": "Step 60: Minor Ice Elemental on the way | {npc:276003} Minor Ice Elemental",
+  "fa": "{npc:276003} در راه"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:276003} along the way to {npc:1253}",
+  "comment": "{npc:276003} Minor Ice Elemental · {npc:1253} Father Gavin",
+  "fa": "{npc:276003} در مسیر {npc:1253}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{area:138}: kill these as you meet them",
+  "comment": "Step 61: Misty Pine Refuge: kill these as you meet them | {area:138} Misty Pine Refuge",
+  "fa": "{area:138}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The three rifles lie in the snow around the frozen lake by the refuge. Minor Ice Elementals drift around the lake and along the way: kill them as you go for {quest:99160}.\nFinish off the Minor Ice Elementals around the small lake just west of the refuge if you are still short.",
+  "comment": "{quest:99160} Rime's Wrath | plural, as words: Minor Ice Elementals = {npc:276003} Minor Ice Elemental",
+  "fa": "سه تفنگ در برف دور دریاچهٔ یخ‌زده کنار پناهگاه افتاده‌اند. Minor Ice Elementalها دور دریاچه و در مسیر شناورند: در راه برای {quest:99160} بکششان.\nاگر هنوز کم داری، Minor Ice Elementalهای دور دریاچهٔ کوچک درست غرب پناهگاه را تمام کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:276003}, around the small lake",
+  "comment": "{npc:276003} Minor Ice Elemental",
+  "fa": "{npc:276003}، دور دریاچهٔ کوچک"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:286325} is by the frozen lake, among the ice elementals.",
+  "comment": "Step 63: Avala's Core | {item:286325} Avala's Core",
+  "fa": "{item:286325} کنار دریاچهٔ یخ‌زده است، میان المنتال‌های یخ."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Each of Grif Wildheart's quests comes with a {item:15908} for the beast he names, and the rod goes back to him at the {area:131} smithy. Large Crag Boars, Snow Leopards and Ice Claw Bears all roam the fields just south and east of {area:131}.",
+  "comment": "{item:15908} Taming Rod · {area:131} Kharanos | plural, as words: Large Crag Boars = {npc:1126} Large Crag Boar · Snow Leopards = {npc:1201} Snow Leopard · Ice Claw Bears = {npc:1196} Ice Claw Bear",
+  "fa": "هر کدام از کوئست‌های Grif Wildheart با یک {item:15908} برای جانوری که نام می‌برد می‌آید و چوب پیش او در آهنگری {area:131} برمی‌گردد. Large Crag Boarها، Snow Leopardها و Ice Claw Bearها همه در دشت‌های درست جنوب و شرق {area:131} پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1231}, at the smithy",
+  "comment": "{npc:1231} Grif Wildheart",
+  "fa": "{npc:1231}، در آهنگری"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1126}: tame it with the {item:15908}",
+  "comment": "{npc:1126} Large Crag Boar · {item:15908} Taming Rod",
+  "fa": "{npc:1126}: با {item:15908} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1201}: tame it with the {item:15908}",
+  "comment": "{npc:1201} Snow Leopard · {item:15908} Taming Rod",
+  "fa": "{npc:1201}: با {item:15908} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1196}: tame it with the {item:15908}",
+  "comment": "{npc:1196} Ice Claw Bear · {item:15908} Taming Rod",
+  "fa": "{npc:1196}: با {item:15908} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:10090} in {zone:1455} takes it",
+  "comment": "{npc:10090} Belia Thundergranite · {zone:1455} Ironforge",
+  "fa": "{npc:10090} در {zone:1455} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Farsen camps on the ridge overlooking the {area:134} from the west. Talk to him for his farsight.",
+  "comment": "Step 69: Earthseer Farsen | {area:134} Gol'Bolar Quarry",
+  "fa": "Farsen روی خط‌الرأس مشرف به {area:134} از سمت غرب کمپ زده. برای farsight او با او صحبت کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The quarry lies just east of Farsen's ridge.",
+  "comment": "Step 72: Gol'Bolar Quarry",
+  "fa": "معدن سنگ درست شرق خط‌الرأس Farsen است."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1977}, in the quarry",
+  "comment": "{npc:1977} Senator Mehr Stonehallow",
+  "fa": "{npc:1977}، در معدن سنگ"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1698}: blacksmiths only",
+  "comment": "{npc:1698} Frast Dokner",
+  "fa": "{npc:1698}: فقط Blacksmithها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The quarry troggs",
+  "comment": "Step 73: The quarry troggs",
+  "fa": "تروگ‌های معدن سنگ"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Rockjaw Skullthumpers, Bonesnappers and Ambushers share the quarry and the slopes north of it; the Ambushers drop the {item:268548}.",
+  "comment": "{item:268548} Empty Powder Keg | plural, as words: Rockjaw Skullthumpers = {npc:1115} Rockjaw Skullthumper",
+  "fa": "Rockjaw Skullthumperها، Bonesnapperها و Ambusherها معدن سنگ و دامنه‌های شمال آن را شریک‌اند؛ Ambusherها {item:268548} را دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Rockjaw Ambushers by {area:212}, north of the quarry, and Rockjaw Backbreakers further east drop the {quest:95214}. Dark Iron Spies sneak around the lake shore east of the quarry; one of them drops the {item:274268}.",
+  "comment": "{area:212} Helm's Bed Lake · {quest:95214} Stolen Blasting Powder · {item:274268} Dark Iron Map | plural, as words: Rockjaw Ambushers = {npc:1116} Rockjaw Ambusher · Rockjaw Backbreakers = {npc:1118} Rockjaw Backbreaker",
+  "fa": "Rockjaw Ambusherها کنار {area:212}، شمال معدن سنگ، و Rockjaw Backbreakerها دورتر به سمت شرق {quest:95214} را دراپ می‌کنند. Dark Iron Spyها دور ساحل دریاچه شرق معدن سنگ می‌خزند؛ یکی از آن‌ها {item:274268} را دراپ می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Snow Leopards and boars roam the snow between the ranch and the quarry. Blacksmiths: Copper Bars come from smelting {item:2770} or the trade vendors.",
+  "comment": "{item:2770} Copper Ore | plural, as words: Snow Leopards = {npc:1201} Snow Leopard · Copper Bars = {item:2840} Copper Bar",
+  "fa": "Snow Leopardها و گرازها در برف بین مزرعه و معدن سنگ پرسه می‌زنند. Blacksmithها: Copper Barها از ذوب کردن {item:2770} یا فروشنده‌های حرفه می‌آیند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:1388} is a level 12 elite: take him on with a group. Alone, skip it: the {area:38} quests ahead make up the experience.",
+  "comment": "Step 81: Protecting the Herd | {npc:1388} Vagash · {area:38} Loch Modan",
+  "fa": "این‌ها ماب‌های الیت‌اند: گروه شدن تشویق می‌شود، دنبال آدم‌هایی بگرد که با آن‌ها انجامش دهی. {npc:1388} الیتی لول 12 است: با یک گروه سراغش برو. تنها هستی از آن رد شو: کوئست‌های {area:38} جلوتر تجربه‌اش را جبران می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "On the road back west to {zone:1455}.",
+  "comment": "Step 82: Amberstill Ranch | {zone:1455} Ironforge",
+  "fa": "در جادهٔ برگشت به سمت غرب به {zone:1455}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Follow the road east and take its northern fork to the {area:808}: {npc:1960} waits there, and the dwarven corpse lies up the pass to the west of him. The South Gate and its tunnel into {area:38} come next, down the road to the south.",
+  "comment": "Step 84: North Gate Outpost | {area:808} North Gate Outpost · {npc:1960} Pilot Hammerfoot · {area:38} Loch Modan",
+  "fa": "جاده را به سمت شرق دنبال کن و انشعاب شمالی‌اش را تا {area:808} بگیر: {npc:1960} آنجا منتظر است و جسد دورف بالای گردنه غرب او افتاده. South Gate و تونلش به {area:38} بعد می‌آیند، پایین جاده به سمت جنوب."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back south down the road to the {area:806} at the {area:38} tunnel.",
+  "comment": "Step 85: South Gate Outpost | {area:806} South Gate Outpost · {area:38} Loch Modan",
+  "fa": "برگرد به سمت جنوب در جاده تا {area:806} در تونل {area:38}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:257597} waits in a cave above the farm north-west of the {area:806}; the path up starts behind the farm.",
+  "comment": "Step 86: Bruegs Kindleborn | {npc:257597} Bruegs Kindleborn · {area:806} South Gate Outpost",
+  "fa": "{npc:257597} در غاری بالای مزرعه شمال‌غربی {area:806} منتظر است؛ مسیر بالا از پشت مزرعه شروع می‌شود."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Go through the tunnel into {area:38}. Just past it, a path marked by stones climbs the hills on the right of the road north to {npc:257808}'s camp.",
+  "comment": "Step 88: Braldir Ashmantle | {area:38} Loch Modan · {npc:257808} Braldir Ashmantle",
+  "fa": "از میان تونل وارد {area:38} شو. درست بعد از آن، مسیری علامت‌خورده با سنگ‌ها از تپه‌های سمت راست جادهٔ شمال تا کمپ {npc:257808} بالا می‌رود."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "East through the South Gate tunnel into {area:38}. {npc:1089} and {npc:1092} stand at the dwarven post just past it.",
+  "comment": "{area:38} Loch Modan · {npc:1089} Mountaineer Cobbleflint · {npc:1092} Captain Rugelfuss",
+  "fa": "به سمت شرق از میان تونل South Gate وارد {area:38} شو. {npc:1089} و {npc:1092} در پاسگاه دورف‌ها درست بعد از آن ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Stonesplinter troggs",
+  "comment": "Step 90: Stonesplinter troggs",
+  "fa": "تروگ‌های Stonesplinter"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "North of the post, west of the road: the Stonesplinter troggs and scouts camp in the hills. Both drop the Trogg Stone Teeth.\nCareful: pull the Stonesplinter Scouts and Troggs one at a time. Stay at the north edge of the valley; Headsplitter patrols the deeper camps.",
+  "comment": "plural, as words: Stonesplinter Scouts = {npc:1162} Stonesplinter Scout",
+  "fa": "شمال پاسگاه، غرب جاده: تروگ‌ها و دیده‌بان‌های Stonesplinter در تپه‌ها کمپ زده‌اند. هر دو Trogg Stone Teeth را دراپ می‌کنند.\nمراقب باش: Stonesplinter Scoutها و Troggها را یکی‌یکی پول کن. در لبهٔ شمالی دره بمان؛ Headsplitter در کمپ‌های عمیق‌تر گشت می‌زند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Linen for {npc:6175}",
+  "comment": "Step 91: Linen for John Turner | {npc:6175} John Turner",
+  "fa": "Linen برای {npc:6175}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Keep ten {item:2589} for {npc:6175} in {zone:1455}. Finish your stack here on the same Stonesplinter Troggs and Scouts; stay in the north camps.",
+  "comment": "{item:2589} Linen Cloth · {npc:6175} John Turner · {zone:1455} Ironforge | plural, as words: Stonesplinter Troggs = {npc:1161} Stonesplinter Trogg",
+  "fa": "ده {item:2589} برای {npc:6175} در {zone:1455} نگه دار. دسته‌ات را اینجا روی همان Stonesplinter Troggها و Scoutها کامل کن؛ در کمپ‌های شمالی بمان."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back to the tunnel post",
+  "comment": "Step 92: Back to the tunnel post",
+  "fa": "برگرد به پاسگاه تونل"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "North up the road to {area:144}. {npc:1340} walks the road through town, {npc:1963} stands outside the {area:2101}, {npc:1681} on the east side of town; {npc:1572} keeps the gryphons.",
+  "comment": "Step 93: Thelsamar | {area:144} Thelsamar · {npc:1340} Mountaineer Kadrell · {npc:1963} Vidra Hearthstove · {area:2101} Stoutlager Inn · {npc:1681} Brock Stoneseeker · {npc:1572} Thorgrum Borrelson",
+  "fa": "به سمت شمال در جاده تا {area:144} برو. {npc:1340} در جادهٔ میان شهر راه می‌رود، {npc:1963} بیرون {area:2101} ایستاده، {npc:1681} در سمت شرقی شهر؛ {npc:1572} گریفون‌ها را نگه می‌دارد."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1572}, the gryphon master",
+  "comment": "{npc:1572} Thorgrum Borrelson",
+  "fa": "{npc:1572}، مسئول گریفون"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1572}: for {npc:4256} in {zone:1455}",
+  "comment": "{npc:1572} Thorgrum Borrelson · {npc:4256} Golnir Bouldertoe · {zone:1455} Ironforge",
+  "fa": "{npc:1572}: برای {npc:4256} در {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The west hills and the {area:925}",
+  "comment": "Step 94: The west hills and the Algaz Station | {area:925} Algaz Station",
+  "fa": "تپه‌های غربی و {area:925}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "North through the hills west of the road to {npc:1343} at the {area:925}. The Tunnel Rat kobolds dig in the hills on the way; Elder Black Bears, Mountain Boars and Forest Lurkers roam the same ground.",
+  "comment": "{npc:1343} Mountaineer Stormpike · {area:925} Algaz Station | plural, as words: Elder Black Bears = {npc:1186} Elder Black Bear · Mountain Boars = {npc:1190} Mountain Boar · Forest Lurkers = {npc:1195} Forest Lurker",
+  "fa": "به سمت شمال از میان تپه‌های غرب جاده تا {npc:1343} در {area:925} برو. کوبولدهای Tunnel Rat در تپه‌های مسیر حفاری می‌کنند؛ Elder Black Bearها، Mountain Boarها و Forest Lurkerها در همان زمین پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:3110}: Tunnel Rat kobolds",
+  "comment": "{item:3110} Tunnel Rat Ear",
+  "fa": "{item:3110}: کوبولدهای Tunnel Rat"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:3172}: Mountain Boars",
+  "comment": "{item:3172} Boar Intestines | plural, as words: Mountain Boars = {npc:1190} Mountain Boar",
+  "fa": "{item:3172}: Mountain Boarها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:3173}: Elder Black Bears",
+  "comment": "{item:3173} Bear Meat | plural, as words: Elder Black Bears = {npc:1186} Elder Black Bear",
+  "fa": "{item:3173}: Elder Black Bearها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:3174}: Forest Lurkers west of {area:144}",
+  "comment": "{item:3174} Spider Ichor · {area:144} Thelsamar | plural, as words: Forest Lurkers = {npc:1195} Forest Lurker",
+  "fa": "{item:3174}: Forest Lurkerها غرب {area:144}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:5413} in {zone:1453} takes it",
+  "comment": "{npc:5413} Furen Longbeard · {zone:1453} Stormwind",
+  "fa": "{npc:5413} در {zone:1453} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "East along the hills to the mine at the north end of the loch: the Miners' League crates sit in its tunnels, among more Tunnel Rats. Shamans: the Tunnel Rat Geomancers (level 12-13) here carry the {item:5026}.\nCareful: the Tunnel Rat Geomancers (12-13) cast from range in the narrow tunnels: pull them one at a time.",
+  "comment": "{item:5026} Fire Tar | plural, as words: Tunnel Rat Geomancers = {npc:1174} Tunnel Rat Geomancer",
+  "fa": "به سمت شرق در امتداد تپه‌ها تا معدن در انتهای شمالی دریاچه: جعبه‌های Miners' League در تونل‌هایش هستند، میان Tunnel Ratهای بیشتر. Shamanها: Tunnel Rat Geomancerها (لول 12-13) اینجا {item:5026} را دارند.\nمراقب باش: Tunnel Rat Geomancerها (12-13) در تونل‌های باریک از راه دور کست می‌کنند: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:2640}, from the crates",
+  "comment": "{item:2640} Miners' Gear",
+  "fa": "{item:2640}، از جعبه‌ها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:5026}: Tunnel Rat Geomancers",
+  "comment": "{item:5026} Fire Tar | plural, as words: Tunnel Rat Geomancers = {npc:1174} Tunnel Rat Geomancer",
+  "fa": "{item:5026}: Tunnel Rat Geomancerها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "South down the road to {area:144}, finishing the ears, meat and ichor on the way. {npc:1340} walks the road through town.",
+  "comment": "Step 97: Thelsamar | {area:144} Thelsamar · {npc:1340} Mountaineer Kadrell",
+  "fa": "به سمت جنوب در جاده تا {area:144} برو و گوش‌ها، گوشت و ichor را در راه تمام کن. {npc:1340} در جادهٔ میان شهر راه می‌رود."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {item:6652}",
+  "comment": "Step 98: The Reagent Pouch | {item:6652} Reagent Pouch",
+  "fa": "{item:6652}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "South down the road past the tunnel post into {area:923}: the Stonesplinter Seers (level 13-14) stand among the troggs in its middle. Stay out of the far south end, where Shamans and Bonesnappers (level 15-16) camp, and keep clear of Headsplitter (15) on his walk. The Seers come with other troggs and cast from range: pull one at a time.",
+  "comment": "{area:923} Stonesplinter Valley | plural, as words: Stonesplinter Seers = {npc:1166} Stonesplinter Seer",
+  "fa": "به سمت جنوب در جاده، از کنار پاسگاه تونل وارد {area:923} شو: Stonesplinter Seerها (لول 13-14) میان تروگ‌ها در وسط آن ایستاده‌اند. از انتهای دور جنوبی، جایی که Shamanها و Bonesnapperها (لول 15-16) کمپ زده‌اند، دور بمان و از Headsplitter (15) در راهش فاصله بگیر. Seerها با تروگ‌های دیگر می‌آیند و از راه دور کست می‌کنند: یکی‌یکی پول کن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:6652}: Stonesplinter Seers",
+  "comment": "{item:6652} Reagent Pouch | plural, as words: Stonesplinter Seers = {npc:1166} Stonesplinter Seer",
+  "fa": "{item:6652}: Stonesplinter Seerها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The Fire Spirit Stone",
+  "comment": "Step 99: The Fire Spirit Stone",
+  "fa": "Fire Spirit Stone"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back north to {npc:257808}'s camp above the tunnel. {npc:257808} gives you the {item:6636}. Climb to the peak above his camp, drink the Sapta beside the Spirit Stone and defeat the {npc:5893}, then place its {item:6655} in the {object:61934}, atop the Shrine of Eternal Flame.",
+  "comment": "{npc:257808} Braldir Ashmantle · {item:6636} Fire Sapta · {npc:5893} Minor Manifestation of Fire · {item:6655} Glowing Ember · {object:61934} Brazier of the Dormant Flame",
+  "fa": "برگرد به سمت شمال تا کمپ {npc:257808} بالای تونل. {npc:257808} {item:6636} را به تو می‌دهد. تا قلهٔ بالای کمپش بالا برو، Sapta را کنار Spirit Stone بنوش و {npc:5893} را شکست بده، بعد {item:6655} آن را در {object:61934} بگذار، بالای Shrine of Eternal Flame."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:6636}, beside the Spirit Stone",
+  "comment": "{item:6636} Fire Sapta",
+  "fa": "{item:6636}، کنار Spirit Stone"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back to {npc:257597}",
+  "comment": "Step 100: Back to Bruegs Kindleborn | {npc:257597} Bruegs Kindleborn",
+  "fa": "برگرد پیش {npc:257597}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Back through the tunnel to {npc:257597}' cave above the farm, then west along the road to {zone:1455}.",
+  "comment": "{npc:257597} Bruegs Kindleborn · {zone:1455} Ironforge",
+  "fa": "برگرد از میان تونل تا غار {npc:257597} بالای مزرعه، بعد به سمت غرب در امتداد جاده تا {zone:1455}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:257597}: {npc:2523}, your {item:5176} and the {item:263412}",
+  "comment": "{npc:257597} Bruegs Kindleborn · {npc:2523} Searing Totem · {item:5176} Fire Totem · {item:263412} Totem of Charged Flames",
+  "fa": "{npc:257597}: {npc:2523}، {item:5176} تو و {item:263412}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:4256} works at the {object:32372}'s north end, and {npc:1573} keeps the gryphons in the {object:32372}, where the flight from {area:144} lands.",
+  "comment": "Step 101: Golnir Bouldertoe | {npc:4256} Golnir Bouldertoe · {object:32372} Great Forge · {npc:1573} Gryth Thurden · {area:144} Thelsamar",
+  "fa": "{npc:4256} در انتهای شمالی {object:32372} کار می‌کند و {npc:1573} گریفون‌ها را در {object:32372} نگه می‌دارد، جایی که پرواز از {area:144} فرود می‌آید."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:4256}, in the {object:32372}",
+  "comment": "{npc:4256} Golnir Bouldertoe · {object:32372} Great Forge",
+  "fa": "{npc:4256}، در {object:32372}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1573}, the gryphon master in the {object:32372}",
+  "comment": "{npc:1573} Gryth Thurden · {object:32372} Great Forge",
+  "fa": "{npc:1573}، مسئول گریفون در {object:32372}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1466}, beside {npc:6291}: {quest:96031}",
+  "comment": "Step 104: Gretta Finespindle | {npc:1466} Gretta Finespindle · {npc:6291} Balthus Stoneflayer · {quest:96031} Camping 101: Leatherworking",
+  "fa": "{npc:1466}، کنار {npc:6291}: {quest:96031}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1246} gives it and takes it back once your {skill:171} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 106: Camping 101: Alchemy | {npc:1246} Vosur Brakthel · {skill:171} Alchemy",
+  "fa": "{npc:1246} آن را می‌دهد و وقتی اسکیل {skill:171} تو به 20 برسد پسش می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1246}, who gave it",
+  "comment": "Step 107: Vosur Brakthel | {npc:1246} Vosur Brakthel",
+  "fa": "{npc:1246}، که آن را داد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:11065} gives it and takes it back once your {skill:333} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 108: Camping 101: Enchanting | {npc:11065} Thonys Pillarstone · {skill:333} Enchanting",
+  "fa": "{npc:11065} آن را می‌دهد و وقتی اسکیل {skill:333} تو به 20 برسد پسش می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:11065}, who gave it",
+  "comment": "Step 109: Thonys Pillarstone | {npc:11065} Thonys Pillarstone",
+  "fa": "{npc:11065}، که آن را داد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "East from the {object:32372} into {object:171524}: the {object:660964} lie by its mailbox. From here the guide goes once round the city: north to the {object:32383}, west to the {object:32362}, south through the Commons to the {object:171709}, east through the {object:32359} and back to {object:171524} for the tram.",
+  "comment": "Step 110: Tinker Town | {object:32372} Great Forge · {object:171524} Tinker Town · {object:660964} Misplaced Packages · {object:32383} Forlorn Cavern · {object:32362} Mystic Ward · {object:171709} High Seat · {object:32359} Military Ward",
+  "fa": "از {object:32372} به سمت شرق وارد {object:171524} شو: {object:660964} کنار صندوق پستی‌اش افتاده‌اند. از اینجا راهنمایی یک دور دور شهر می‌رود: به سمت شمال تا {object:32383}، به سمت غرب تا {object:32362}، به سمت جنوب از میان Commons تا {object:171709}، به سمت شرق از میان {object:32359} و برگشت به {object:171524} برای ترام."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{object:660964}, by the mailbox in {object:171524}",
+  "comment": "{object:660964} Misplaced Packages · {object:171524} Tinker Town",
+  "fa": "{object:660964}، کنار صندوق پستی در {object:171524}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "North of the {object:32372}: {npc:258098}, the shaman trainer, stands at the south end of the {object:32383}, the rogue and warlock trainers and {npc:6120} just north of him.",
+  "comment": "Step 111: Forlorn Cavern | {object:32372} Great Forge · {npc:258098} Eldrun Stormbreaker · {object:32383} Forlorn Cavern · {npc:6120} Lago Blackwrench",
+  "fa": "شمال {object:32372}: {npc:258098}، مربی Shaman، در انتهای جنوبی {object:32383} ایستاده، مربی‌های Rogue و Warlock و {npc:6120} درست شمال او."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:6120}: {npc:6122} in {zone:1453} takes it",
+  "comment": "{npc:6120} Lago Blackwrench · {npc:6122} Gakin the Darkbinder · {zone:1453} Stormwind",
+  "fa": "{npc:6120}: {npc:6122} در {zone:1453} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "West from the {object:32383} into the {object:32362}: {npc:5149}, {npc:6179} and {npc:6178} are in the {object:32386}, {npc:6179} and {npc:6178} on its upper floor: the stairs up start just north-east of {npc:5149}. {npc:6175}, a beggar, wanders the city. John needs ten {item:2589}. Bring what you have; if you’re short, Rockjaw Skullthumpers at Gol’Bolar Quarry drop it.",
+  "comment": "{object:32383} Forlorn Cavern · {object:32362} Mystic Ward · {npc:5149} Brandur Ironhammer · {npc:6179} Tiza Battleforge · {npc:6178} Muiredon Battleforge · {object:32386} Hall of Mysteries · {npc:6175} John Turner · {item:2589} Linen Cloth | plural, as words: Rockjaw Skullthumpers = {npc:1115} Rockjaw Skullthumper",
+  "fa": "از {object:32383} به سمت غرب وارد {object:32362} شو: {npc:5149}، {npc:6179} و {npc:6178} در {object:32386} هستند، {npc:6179} و {npc:6178} در طبقهٔ بالای آن: پله‌های بالا درست شمال‌شرقی {npc:5149} شروع می‌شوند. {npc:6175}، یک گدا، در شهر پرسه می‌زند. John ده {item:2589} لازم دارد. هر چه داری بیاور؛ اگر کم داری، Rockjaw Skullthumperها در Gol’Bolar Quarry آن را دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "From the {quest:2997} she gives you",
+  "comment": "{quest:2997} Tome of Divinity",
+  "fa": "از {quest:2997} که به تو می‌دهد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Linen for {quest:1648}",
+  "comment": "Step 113: Linen for The Tome of Divinity | {quest:1648} The Tome of Divinity",
+  "fa": "Linen برای {quest:1648}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "If you're short on cloth, leave {zone:1455} through the Commons and follow the road down the mountain, then east to {area:134}. Kill Rockjaw Skullthumpers on the quarry's western edge. If the missing cloth is affordable at the Auction House, you can buy it instead.",
+  "comment": "{zone:1455} Ironforge · {area:134} Gol'Bolar Quarry | plural, as words: Rockjaw Skullthumpers = {npc:1115} Rockjaw Skullthumper",
+  "fa": "اگر پارچه کم داری، از میان Commons از {zone:1455} بیرون برو و جاده را پایین کوه دنبال کن، بعد به سمت شرق تا {area:134}. Rockjaw Skullthumperها را در لبهٔ غربی معدن سنگ بکش. اگر پارچهٔ کم در Auction House مقرون‌به‌صرفه است، می‌توانی به‌جایش بخریش."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Follow the road back to {area:1537} if you left the city. {npc:6175} walks through the Commons.",
+  "comment": "Step 114: John Turner | {area:1537} Ironforge · {npc:6175} John Turner",
+  "fa": "اگر از شهر بیرون رفتی جاده را برگرد تا {area:1537}. {npc:6175} از میان Commons راه می‌رود."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:6179} and {npc:6178}",
+  "comment": "Step 115: Tiza Battleforge and Muiredon Battleforge | {npc:6179} Tiza Battleforge · {npc:6178} Muiredon Battleforge",
+  "fa": "{npc:6179} و {npc:6178}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Head back out of {zone:1455} and east along the road to {area:212}. {npc:6177} lies dead by its shore: use the {item:6866} on him. The Dark Iron Spies sneaking around the lake carry the script.",
+  "comment": "Step 116: Narm Faulk | {zone:1455} Ironforge · {area:212} Helm's Bed Lake · {npc:6177} Narm Faulk · {item:6866} Symbol of Life",
+  "fa": "برگرد بیرون از {zone:1455} و به سمت شرق در امتداد جاده تا {area:212}. {npc:6177} مرده کنار ساحلش افتاده: {item:6866} را رویش استفاده کن. Dark Iron Spyهایی که دور دریاچه می‌خزند نوشته را دارند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Use the {item:6866} on {npc:6177}",
+  "comment": "{item:6866} Symbol of Life · {npc:6177} Narm Faulk",
+  "fa": "{item:6866} را روی {npc:6177} استفاده کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{item:6847}: Dark Iron Spies",
+  "comment": "{item:6847} Dark Iron Script",
+  "fa": "{item:6847}: Dark Iron Spyها"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:6179}: Redemption",
+  "comment": "Step 118: Muiredon Battleforge | {npc:6179} Tiza Battleforge",
+  "fa": "{npc:6179}: Redemption"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The paladin, priest and mage trainers are in the {object:32386}, in the {object:32362}.",
+  "comment": "Step 119: Mystic Ward | {object:32386} Hall of Mysteries · {object:32362} Mystic Ward",
+  "fa": "مربی‌های Paladin، Priest و Mage در {object:32386} هستند، در {object:32362}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:11406}: {quest:5639}, his own copy of the letter",
+  "comment": "{npc:11406} High Priest Rohan · {quest:5639} Desperate Prayer",
+  "fa": "{npc:11406}: {quest:5639}، نسخهٔ خودش از نامه"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "South through the Commons: {npc:1274} stands in the {object:171709} with King Magni.",
+  "comment": "Step 120: High Seat | {npc:1274} Senator Barin Redstone · {object:171709} High Seat",
+  "fa": "به سمت جنوب از میان Commons: {npc:1274} در {object:171709} با King Magni ایستاده."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:1274}, in the {object:171709} with King Magni",
+  "comment": "{npc:1274} Senator Barin Redstone · {object:171709} High Seat",
+  "fa": "{npc:1274}، در {object:171709} با King Magni"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "East to the {object:32359}: the warrior trainers and {npc:11865} in the {object:32390}, the hunter trainers beside it.",
+  "comment": "Step 122: Military Ward | {object:32359} Military Ward · {npc:11865} Buliwyf Stonehand · {object:32390} Hall of Arms",
+  "fa": "به سمت شرق تا {object:32359}: مربی‌های Warrior و {npc:11865} در {object:32390}، مربی‌های Hunter کنار آن."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Druid trainer",
+  "comment": "Step 125: Druid trainer",
+  "fa": "مربی Druid"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:5505} in {zone:1453}; {area:1} has no druid trainer",
+  "comment": "{npc:5505} Theridran · {zone:1453} Stormwind · {area:1} Dun Morogh",
+  "fa": "{npc:5505} در {zone:1453}؛ {area:1} مربی Druid ندارد"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "The {area:2257}",
+  "comment": "Step 126: The Deeprun Tram | {area:2257} Deeprun Tram",
+  "fa": "{area:2257}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "East back into {object:171524}: the {area:2257} leaves from its east end. Ride it to {zone:1453}.",
+  "comment": "{object:171524} Tinker Town · {area:2257} Deeprun Tram · {zone:1453} Stormwind",
+  "fa": "به سمت شرق برگرد داخل {object:171524}: {area:2257} از انتهای شرقی‌اش حرکت می‌کند. سوارش شو تا {zone:1453}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:12997} is on the {zone:1455} platform of the {area:2257}, and his brother {npc:13018} is at the {zone:1453} end. The tram has no map inside, so the city markers show the entrances, not the brothers.",
+  "comment": "{npc:12997} Monty · {zone:1455} Ironforge · {area:2257} Deeprun Tram · {npc:13018} Nipsy · {zone:1453} Stormwind",
+  "fa": "{npc:12997} روی سکوی {zone:1455} از {area:2257} است و برادرش {npc:13018} در انتهای {zone:1453} است. ترام داخلش نقشه ندارد، پس نشان‌های شهر ورودی‌ها را نشان می‌دهند، نه برادرها را."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:12997}, on the {zone:1455} platform",
+  "comment": "{npc:12997} Monty · {zone:1455} Ironforge",
+  "fa": "{npc:12997}، روی سکوی {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:13016}: use the {item:17117}",
+  "comment": "{npc:13016} Deeprun Rat · {item:17117} Rat Catcher's Flute",
+  "fa": "{npc:13016}: از {item:17117} استفاده کن"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Catch {npc:13016}",
+  "comment": "{npc:13016} Deeprun Rat",
+  "fa": "{npc:13016} را بگیر"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Ride the tram to {zone:1453}: {npc:13018} waits on the {zone:1453} platform. {npc:5413} stands in the {object:28027}, just outside the tram.",
+  "comment": "Step 128: Nipsy | {zone:1453} Stormwind · {npc:13018} Nipsy · {npc:5413} Furen Longbeard · {object:28027} Dwarven District",
+  "fa": "سوار ترام شو تا {zone:1453}: {npc:13018} روی سکوی {zone:1453} منتظر است. {npc:5413} در {object:28027} ایستاده، درست بیرون ترام."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:13018}, on the {zone:1453} platform",
+  "comment": "{npc:13018} Nipsy · {zone:1453} Stormwind",
+  "fa": "{npc:13018}، روی سکوی {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "From the tram to {area:1519}",
+  "comment": "Step 129: From the tram to Stormwind | {area:1519} Stormwind",
+  "fa": "از ترام تا {area:1519}"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "From the {object:28027} south-west to {object:2098}: {npc:1646}'s compass is in his old house in {zone:1436}, on the way. The flight master and the {object:2096} are south of the square.",
+  "comment": "Step 130: Baros Alexston | {object:28027} Dwarven District · {object:2098} Cathedral Square · {npc:1646} Baros Alexston · {zone:1436} Westfall · {object:2096} Trade District",
+  "fa": "از {object:28027} به سمت جنوب‌غرب تا {object:2098}: قطب‌نمای {npc:1646} در خانهٔ قدیمی‌اش در {zone:1436} است، در مسیر. مسئول مسیر پرواز و {object:2096} جنوب میدان‌اند."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:5480} trains warriors in {object:2100}, near Osric's shop; the tram from {zone:1455} arrives in the {object:28027}, north of it. {npc:6089} and {npc:6090} stand together by the {object:2152} there. {npc:6090} fights you for his mug. If {npc:5480} doesn't offer {quest:1638}, go straight to {npc:6089}: he gives {quest:1639} without it.",
+  "comment": "Step 135: Defensive Stance | {npc:5480} Ilsa Corbin · {object:2100} Old Town · {zone:1455} Ironforge · {object:28027} Dwarven District · {npc:6089} Harry Burlguard · {npc:6090} Bartleby · {object:2152} Pig and Whistle Tavern · {quest:1638} A Warrior's Training · {quest:1639} Bartleby the Drunk",
+  "fa": "{npc:5480} به Warriorها در {object:2100} آموزش می‌دهد، نزدیک مغازهٔ Osric؛ ترام از {zone:1455} در {object:28027} می‌رسد، شمال آن. {npc:6089} و {npc:6090} با هم کنار {object:2152} آنجا ایستاده‌اند. {npc:6090} برای لیوانش با تو می‌جنگد. اگر {npc:5480} {quest:1638} را نمی‌دهد، مستقیم برو پیش {npc:6089}: او {quest:1639} را بدون آن می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{npc:6122} waits in the cellar of the {object:2164}, in the {object:2101}.",
+  "comment": "Step 138: Gakin the Darkbinder | {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {object:2101} Mage Quarter",
+  "fa": "{npc:6122} در زیرزمین {object:2164} منتظر است، در {object:2101}."
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "{quest:1688}: her choker and The Binding are on {zone:1436}'s east-Elwynn loop",
+  "comment": "{quest:1688} Surena Caledon · {zone:1436} Westfall",
+  "fa": "{quest:1688}: چوکر او و The Binding در حلقهٔ شرق Elwynn از {zone:1436} هستند"
+ },
+ {
+  "guide": "forever/alliance/dwarf/01-dun-morogh",
+  "en": "Leave {zone:1453} by the main gate and follow the road south to {area:87}: east Elwynn comes before {zone:1436}.",
+  "comment": "Step 140: Goldshire | {zone:1453} Stormwind · {area:87} Goldshire · {zone:1436} Westfall",
+  "fa": "از دروازهٔ اصلی از {zone:1453} بیرون برو و جاده را به سمت جنوب تا {area:87} دنبال کن: شرق Elwynn پیش از {zone:1436} می‌آید."
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:912}, the warrior trainer",
+  "comment": "{npc:912} Thran Khorman",
+  "fa": "{npc:912}، مربی Warrior"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:944}, the mage trainer, inside {area:77}",
+  "comment": "{npc:944} Marryk Nurribit · {area:77} Anvilmar",
+  "fa": "{npc:944}، مربی Mage، داخل {area:77}"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "Follow the road through the tunnel and north-east to {area:131}. Start outside: {npc:1252} and Eric's campfire are in front of the {area:2102}.\n{npc:1872} works the forge west of the distillery.\nThen go in: {npc:6806}, the innkeeper, {npc:1226} and {npc:1267}. {npc:1699}'s {skill:185} lesson waits for the return with the ribs, when the copper is there for it.",
+  "comment": "Step 27: Kharanos | {area:131} Kharanos · {npc:1252} Senir Whitebeard · {area:2102} Thunderbrew Distillery · {npc:1872} Tharek Blackstone · {npc:6806} Tannok Frosthammer · {npc:1226} Maxan Anvol · {npc:1267} Ragnar Thunderbrew · {npc:1699} Gremlock Pilsnor · {skill:185} Cooking",
+  "fa": "جاده را از میان تونل و به سمت شمال‌شرق تا {area:131} دنبال کن. بیرون شروع کن: {npc:1252} و آتش کمپ Eric جلوی {area:2102} هستند.\n{npc:1872} در آهنگری غرب کارخانهٔ تقطیر کار می‌کند.\nبعد برو داخل: {npc:6806}، مسافرخانه‌دار، {npc:1226} و {npc:1267}. درس {skill:185} از {npc:1699} منتظر برگشت با دنده‌ها می‌ماند، وقتی مس لازم برایش هست."
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:1241}, in the cellar west of the distillery",
+  "comment": "Step 30: Tognus Flintfire | {npc:1241} Tognus Flintfire",
+  "fa": "{npc:1241}، در زیرزمین غرب کارخانهٔ تقطیر"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{zone:1426}: kill these as you meet them",
+  "comment": "Step 37: Dun Morogh: kill these as you meet them | {zone:1426} Dun Morogh",
+  "fa": "{zone:1426}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "Follow the road north-east from {area:131} to the depot: the whole east of {zone:1426} is one sweep from here.",
+  "comment": "Step 54: Steelgrill's Depot | {area:131} Kharanos · {zone:1426} Dun Morogh",
+  "fa": "جاده را به سمت شمال‌شرق از {area:131} تا انبار دنبال کن: همهٔ شرق {zone:1426} از اینجا یک جاروی کامل است."
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "The {item:6775}",
+  "comment": "Step 108: The Tome of Divinity | {item:6775} Tome of Divinity",
+  "fa": "{item:6775}"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "West from the {object:32383} into the {object:32362}: {npc:5149}, {npc:6179} and {npc:6178} are in the {object:32386}, Tiza and Muiredon on its upper floor: the stairs up start just north-east of {npc:5149}. {npc:6175}, a beggar, wanders the city. He asks for ten {item:2589}: the troggs and trolls of {zone:1426} drop it, and the Auction House sells it.",
+  "comment": "{object:32383} Forlorn Cavern · {object:32362} Mystic Ward · {npc:5149} Brandur Ironhammer · {npc:6179} Tiza Battleforge · {npc:6178} Muiredon Battleforge · {object:32386} Hall of Mysteries · {npc:6175} John Turner · {item:2589} Linen Cloth · {zone:1426} Dun Morogh",
+  "fa": "از {object:32383} به سمت غرب وارد {object:32362} شو: {npc:5149}، {npc:6179} و {npc:6178} در {object:32386} هستند، Tiza و Muiredon در طبقهٔ بالای آن: پله‌های بالا درست شمال‌شرقی {npc:5149} شروع می‌شوند. {npc:6175}، یک گدا، در شهر پرسه می‌زند. او ده {item:2589} می‌خواهد: تروگ‌ها و ترول‌های {zone:1426} آن را دراپ می‌کنند و Auction House آن را می‌فروشد."
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:6177} lies dead by the shore of {area:212}, east along the road out of {zone:1455}, and the {item:6866} raises him. The Dark Iron Spies sneaking around the lake carry the script.",
+  "comment": "Step 109: Narm Faulk | {npc:6177} Narm Faulk · {area:212} Helm's Bed Lake · {zone:1455} Ironforge · {item:6866} Symbol of Life",
+  "fa": "{npc:6177} مرده کنار ساحل {area:212} افتاده، به سمت شرق در امتداد جادهٔ بیرون از {zone:1455} و {item:6866} او را زنده می‌کند. Dark Iron Spyهایی که دور دریاچه می‌خزند نوشته را دارند."
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:258785}: {quest:94817}, her own copy of the letter",
+  "comment": "{npc:258785} High Priestess Mims · {quest:94817} Confounding Flash",
+  "fa": "{npc:258785}: {quest:94817}، نسخهٔ خودش از نامه"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:5505} in {zone:1453}; {zone:1426} has no druid trainer",
+  "comment": "{npc:5505} Theridran · {zone:1453} Stormwind · {zone:1426} Dun Morogh",
+  "fa": "{npc:5505} در {zone:1453}؛ {zone:1426} مربی Druid ندارد"
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "{npc:5497} stands in the Wizard's Sanctum, the tower of the {object:2101}; she gives you a flask for the {quest:1861} waterfall.",
+  "comment": "Step 131: Jennea Cannon | {npc:5497} Jennea Cannon · {object:2101} Mage Quarter · {quest:1861} Mirror Lake",
+  "fa": "{npc:5497} در Wizard's Sanctum ایستاده، برج {object:2101}؛ او برای آبشار {quest:1861} یک فلاسک به تو می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/gnome/01-dun-morogh",
+  "en": "The {quest:1861} waterfall is south-west of {zone:1453}'s main gate, on the way west to {zone:1436}.",
+  "comment": "Step 132: Mirror Lake | {quest:1861} Mirror Lake · {zone:1453} Stormwind · {zone:1436} Westfall",
+  "fa": "آبشار {quest:1861} جنوب‌غربی دروازهٔ اصلی {zone:1453} است، در مسیر غرب به {zone:1436}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "You start in front of the Abbey. {npc:823} stands at the foot of the steps, {npc:197} inside the hall, {npc:951} and {npc:247229} in the library to the right, {npc:196} outside the north-west corner.",
+  "comment": "Step 1: Northshire Abbey | {npc:823} Deputy Willem · {npc:197} Marshal McBride · {npc:951} Brother Paxton · {npc:247229} Daniel · {npc:196} Eagan Peltskinner",
+  "fa": "جلوی Abbey شروع می‌کنی. {npc:823} پای پله‌ها ایستاده، {npc:197} داخل تالار، {npc:951} و {npc:247229} در کتابخانه سمت راست، {npc:196} بیرون گوشهٔ شمال‌غربی."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:197}, inside",
+  "comment": "{npc:197} Marshal McBride",
+  "fa": "{npc:197}، داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:459}, outside the Abbey",
+  "comment": "{npc:459} Drusilla La Salle",
+  "fa": "{npc:459}، بیرون Abbey"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Wolves",
+  "comment": "Step 2: Wolves",
+  "fa": "گرگ‌ها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Young Wolves and Timber Wolves roam the fields right around the Abbey.",
+  "comment": "",
+  "fa": "Young Wolfها و Timber Wolfها در دشت‌های درست دور Abbey پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Mages: {npc:198}, the mage trainer, stands upstairs in the Abbey: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 3: Deputy Willem | {npc:198} Khelden Bremen",
+  "fa": "Mageها: {npc:198}، مربی Mage، طبقهٔ بالای Abbey ایستاده: پله‌های داخل را بگیر، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:823}, back at the Abbey steps",
+  "comment": "{npc:823} Deputy Willem",
+  "fa": "{npc:823}، برگشته به پله‌های Abbey"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The kobold camp",
+  "comment": "Step 4: The kobold camp",
+  "fa": "کمپ کوبولدها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6} dig in the vineyards north-east of the Abbey. Now and then one drops a {quest:91741}: right-click it.",
+  "comment": "{npc:6} Kobold Vermin · {quest:91741} Nibbled-On Book",
+  "fa": "{npc:6} در تاکستان‌های شمال‌شرقی Abbey حفاری می‌کنند. گهگاه یکی {quest:91741} دراپ می‌کند: رویش راست‌کلیک کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:247229}, in the library; inside",
+  "comment": "{npc:247229} Daniel",
+  "fa": "{npc:247229}، در کتابخانه؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{area:34}: kill these as you meet them",
+  "comment": "Step 6: Echo Ridge Mine: kill these as you meet them | {area:34} Echo Ridge Mine",
+  "fa": "{area:34}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the path north to the mine. Kobold Workers swarm outside it; every kobold in the valley can drop the {object:83763}.\nNow and then a kobold here drops a {quest:91741}: right-click it and hand it to {npc:951} on your next Abbey stop.",
+  "comment": "{object:83763} Stolen Books · {quest:91741} Nibbled-On Book · {npc:951} Brother Paxton | plural, as words: Kobold Workers = {npc:257} Kobold Worker",
+  "fa": "مسیر را به سمت شمال تا معدن دنبال کن. Kobold Workerها بیرون آن ازدحام کرده‌اند؛ هر کوبولدی در دره می‌تواند {object:83763} را دراپ کند.\nگهگاه کوبولدی اینجا {quest:91741} دراپ می‌کند: رویش راست‌کلیک کن و در توقف بعدی‌ات در Abbey به {npc:951} تحویلش بده."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:248415} stands behind the Abbey, by the stables. {npc:198}, the mage trainer, stands upstairs in the Abbey: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 7: Northshire Abbey | {npc:248415} Tordrin Sternblade · {npc:198} Khelden Bremen",
+  "fa": "{npc:248415} پشت Abbey ایستاده، کنار اصطبل‌ها. {npc:198}، مربی Mage، طبقهٔ بالای Abbey ایستاده: پله‌های داخل را بگیر، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:911}, the warrior trainer; inside",
+  "comment": "{npc:911} Llane Beshere",
+  "fa": "{npc:911}، مربی Warrior؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:925}, the paladin trainer",
+  "comment": "{npc:925} Brother Sammuel",
+  "fa": "{npc:925}، مربی Paladin"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:248415}, by the Abbey",
+  "comment": "{npc:248415} Tordrin Sternblade",
+  "fa": "{npc:248415}، کنار Abbey"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:915}, the rogue trainer",
+  "comment": "{npc:915} Jorik Kerridan",
+  "fa": "{npc:915}، مربی Rogue"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:375}, the priest trainer",
+  "comment": "{npc:375} Priestess Anetta",
+  "fa": "{npc:375}، مربی Priest"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:198}, the mage trainer, inside the Abbey",
+  "comment": "{npc:198} Khelden Bremen",
+  "fa": "{npc:198}، مربی Mage، داخل Abbey"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The Defias camp",
+  "comment": "Step 8: The Defias camp",
+  "fa": "کمپ Defias"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Defias Thugs camp in the clearing east of the Abbey and along the valley's east side.",
+  "comment": "plural, as words: Defias Thugs = {npc:38} Defias Thug",
+  "fa": "Defias Thugها در محوطهٔ باز شرق Abbey و در امتداد سمت شرقی دره کمپ زده‌اند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Red Burlap Bandanas",
+  "comment": "plural, as words: Red Burlap Bandanas = {item:752} Red Burlap Bandana",
+  "fa": "Red Burlap Bandanaها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{item:6785}: the {object:83763} in the Defias camp",
+  "comment": "{item:6785} Powers of the Void · {object:83763} Stolen Books",
+  "fa": "{item:6785}: {object:83763} در کمپ Defias"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "She stands by her cart at the vineyard east of the Abbey.",
+  "comment": "Step 9: Deputy Willem",
+  "fa": "او کنار گاری‌اش در تاکستان شرق Abbey ایستاده."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The vineyards and {npc:103}",
+  "comment": "Step 10: The vineyards and Garrick Padfoot | {npc:103} Garrick Padfoot",
+  "fa": "تاکستان‌ها و {npc:103}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The crates of grapes lie in the vineyards behind the Defias. {npc:103} waits by the cabin at the east end of the valley.",
+  "comment": "{npc:103} Garrick Padfoot",
+  "fa": "جعبه‌های انگور در تاکستان‌های پشت Defiasها افتاده‌اند. {npc:103} کنار کلبه در انتهای شرقی دره منتظر است."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "She stands outside the mine entrance. Her next errand, {quest:91752}, sends you after {npc:248362} inside, a level 3 elite: the guide gives it from level 5, when he is two levels under you.",
+  "comment": "Step 12: Kelsey Fargo | {quest:91752} The Big Picture · {npc:248362} Shinyfinder Narf",
+  "fa": "او بیرون ورودی معدن ایستاده. کار بعدی‌اش، {quest:91752}، تو را دنبال {npc:248362} داخل می‌فرستد، الیتی لول 3: راهنمایی آن را از لول 5 می‌دهد، وقتی او دو لول زیر توست."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "From level 5: Kelsey's {quest:91752}. {npc:248362} (3, elite) is two levels under you then.",
+  "comment": "Step 13: The Big Picture | {quest:91752} The Big Picture · {npc:248362} Shinyfinder Narf",
+  "fa": "از لول 5: {quest:91752} از Kelsey. {npc:248362} (3، الیت) آن موقع دو لول زیر توست."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:247226}, outside the mine",
+  "comment": "{npc:247226} Kelsey Fargo",
+  "fa": "{npc:247226}، بیرون معدن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Inside {area:34}",
+  "comment": "Step 14: Inside Echo Ridge Mine | {area:34} Echo Ridge Mine",
+  "fa": "داخل {area:34}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Kobold Laborers work the tunnels inside the mine. {npc:248362} waits down the second turn on the right.\nNow and then a Laborer drops a {quest:91741}: right-click it and hand it to {npc:951} at the Abbey after the mine.\nCareful: {npc:248362} (3) is elite: below level 5, leave him be.",
+  "comment": "{npc:248362} Shinyfinder Narf · {quest:91741} Nibbled-On Book · {npc:951} Brother Paxton | plural, as words: Kobold Laborers = {npc:80} Kobold Laborer",
+  "fa": "Kobold Laborerها در تونل‌های داخل معدن کار می‌کنند. {npc:248362} پایین دومین پیچ سمت راست منتظر است.\nگهگاه یک Laborer {quest:91741} دراپ می‌کند: رویش راست‌کلیک کن و بعد از معدن در Abbey به {npc:951} تحویلش بده.\nمراقب باش: {npc:248362} (3) الیت است: زیر لول 5، رهایش کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:80} walks around {area:34}: look inside the circle on the map",
+  "comment": "{npc:80} Kobold Laborer · {area:34} Echo Ridge Mine",
+  "fa": "{npc:80} دور {area:34} راه می‌رود: داخل دایره روی نقشه نگاه کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "From level 5 {npc:248362}, a level 3 elite, is two levels under you: he waits down the second turn on the right inside the mine.\nCareful: clear the Laborers around him first and fight him at full health.",
+  "comment": "Step 15: Shinyfinder Narf | {npc:248362} Shinyfinder Narf",
+  "fa": "از لول 5 {npc:248362}، الیتی لول 3، دو لول زیر توست: پایین دومین پیچ سمت راست داخل معدن منتظر است.\nمراقب باش: اول Laborerهای دورش را پاک کن و با جون کامل با او بجنگ."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:823}, at the Abbey steps",
+  "comment": "Step 16: Northshire Abbey | {npc:823} Deputy Willem",
+  "fa": "{npc:823}، در پله‌های Abbey"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:375}, the priest trainer: {npc:377} in {area:87} takes it",
+  "comment": "{npc:375} Priestess Anetta · {npc:377} Priestess Josetta · {area:87} Goldshire",
+  "fa": "{npc:375}، مربی Priest: {npc:377} در {area:87} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:952}, upstairs",
+  "comment": "{npc:952} Brother Neals",
+  "fa": "{npc:952}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "his kobold tracker shows the kobolds to click on the road to {area:87}",
+  "comment": "Step 17: Northshire Abbey | {area:87} Goldshire",
+  "fa": "ردیاب کوبولد او کوبولدهایی را نشان می‌دهد که در جادهٔ {area:87} باید رویشان کلیک کنی"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6774}, by the stables south of the Abbey",
+  "comment": "{npc:6774} Falkhaan Isenstrider",
+  "fa": "{npc:6774}، کنار اصطبل‌های جنوب Abbey"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road south out of the valley to {area:87}. {npc:240} stands outside the smithy on the west side of the road, {npc:241} by the road south of it, and {npc:295} and {npc:253} in the Lion's Pride Inn across the road.\nPriests: {quest:5624} counts only {spell:613} (Rank 2). {npc:377} trains priests too: learn it from her now if you have not yet.",
+  "comment": "Step 19: Goldshire | {area:87} Goldshire · {npc:240} Marshal Dughan · {npc:241} Remy \"Two Times\" · {npc:295} Innkeeper Farley · {npc:253} William Pestle · {quest:5624} Garments of the Light · {spell:613} Lesser Heal · {npc:377} Priestess Josetta",
+  "fa": "جاده را به سمت جنوب بیرون از دره تا {area:87} دنبال کن. {npc:240} بیرون آهنگری در سمت غربی جاده ایستاده، {npc:241} کنار جاده جنوب آن و {npc:295} و {npc:253} در Lion's Pride Inn آن‌طرف جاده.\nPriestها: {quest:5624} فقط {spell:613} (Rank 2) را حساب می‌کند. {npc:377} هم به Priestها آموزش می‌دهد: اگر هنوز یادش نگرفته‌ای، همین حالا از او یادش بگیر."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:295}, inside",
+  "comment": "{npc:295} Innkeeper Farley",
+  "fa": "{npc:295}، داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:253}, inside",
+  "comment": "{npc:253} William Pestle",
+  "fa": "{npc:253}، داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:377}, upstairs",
+  "comment": "{npc:377} Priestess Josetta",
+  "fa": "{npc:377}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:377}: heal {npc:12423} at {area:18}",
+  "comment": "{npc:377} Priestess Josetta · {npc:12423} Guard Roberts · {area:18} Crystal Lake",
+  "fa": "{npc:377}: {npc:12423} را در {area:18} هیل کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399} camps north-east of the inn. With a profession learned, he also offers its Camping 101, which its trainer takes: skinning, leatherworking and fishing on the lake shore, {skill:129} and blacksmithing in {area:87}, herbalism and alchemy back in {area:24}, tailoring at the {area:88}, mining, engineering and enchanting in {zone:1453}.",
+  "comment": "Step 22: Sam Sarsaparilla | {npc:263399} Sam Sarsaparilla · {skill:129} First Aid · {area:87} Goldshire · {area:24} Northshire Abbey · {area:88} Eastvale Logging Camp · {zone:1453} Stormwind",
+  "fa": "{npc:263399} شمال‌شرقی مسافرخانه کمپ زده. اگر حرفه‌ای یاد گرفته باشی، او کوئست Camping 101 آن را هم می‌دهد که مربی‌اش تحویل می‌گیرد: Skinning، Leatherworking و Fishing در ساحل دریاچه، {skill:129} و Blacksmithing در {area:87}، Herbalism و Alchemy برگشته در {area:24}، Tailoring در {area:88}، Mining، Engineering و Enchanting در {zone:1453}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Sit (/sit) by his campfire until you have {spell:1229451}",
+  "comment": "{spell:1229451} Boosted Rest",
+  "fa": "کنار آتش کمپش بنشین (/sit) تا {spell:1229451} را بگیری"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6306} takes it once your {skill:393} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 23: Camping 101: Skinning | {npc:6306} Helene Peltskinner · {skill:393} Skinning",
+  "fa": "{npc:6306} وقتی اسکیل {skill:393} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:6306} on the lake shore",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:6306} Helene Peltskinner",
+  "fa": "{npc:263399}: برای {npc:6306} در ساحل دریاچه"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1632} takes it once your {skill:165} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 24: Camping 101: Leatherworking | {npc:1632} Adele Fielder · {skill:165} Leatherworking",
+  "fa": "{npc:1632} وقتی اسکیل {skill:165} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:1632} on the lake shore",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:1632} Adele Fielder",
+  "fa": "{npc:263399}: برای {npc:1632} در ساحل دریاچه"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1651} takes it once your {skill:356} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 25: Camping 101: Fishing | {npc:1651} Lee Brown · {skill:356} Fishing",
+  "fa": "{npc:1651} وقتی اسکیل {skill:356} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:1651} on the lake shore",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:1651} Lee Brown",
+  "fa": "{npc:263399}: برای {npc:1651} در ساحل دریاچه"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:2329} takes it once your {skill:129} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 26: Camping 101: First Aid | {npc:2329} Michelle Belle · {skill:129} First Aid",
+  "fa": "{npc:2329} وقتی اسکیل {skill:129} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:2329} in the Lion's Pride Inn",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:2329} Michelle Belle",
+  "fa": "{npc:263399}: برای {npc:2329} در Lion's Pride Inn"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:514} takes it once your {skill:164} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 27: Camping 101: Blacksmithing | {npc:514} Smith Argus · {skill:164} Blacksmithing",
+  "fa": "{npc:514} وقتی اسکیل {skill:164} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:514} at the {area:87} smithy",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:514} Smith Argus · {area:87} Goldshire",
+  "fa": "{npc:263399}: برای {npc:514} در آهنگری {area:87}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1218} takes it once your {skill:182} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 28: Camping 101: Herbalism | {npc:1218} Herbalist Pomeroy · {skill:182} Herbalism",
+  "fa": "{npc:1218} وقتی اسکیل {skill:182} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:1218} in {area:24}",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:1218} Herbalist Pomeroy · {area:24} Northshire Abbey",
+  "fa": "{npc:263399}: برای {npc:1218} در {area:24}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1215} takes it once your {skill:171} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 29: Camping 101: Alchemy | {npc:1215} Alchemist Mallory · {skill:171} Alchemy",
+  "fa": "{npc:1215} وقتی اسکیل {skill:171} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:1215} in {area:24}",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:1215} Alchemist Mallory · {area:24} Northshire Abbey",
+  "fa": "{npc:263399}: برای {npc:1215} در {area:24}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1103} takes it once your {skill:197} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 30: Camping 101: Tailoring | {npc:1103} Eldrin · {skill:197} Tailoring",
+  "fa": "{npc:1103} وقتی اسکیل {skill:197} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:1103} at the {area:88}",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:1103} Eldrin · {area:88} Eastvale Logging Camp",
+  "fa": "{npc:263399}: برای {npc:1103} در {area:88}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:5513} takes it once your {skill:186} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 31: Camping 101: Mining | {npc:5513} Gelman Stonehand · {skill:186} Mining",
+  "fa": "{npc:5513} وقتی اسکیل {skill:186} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:5513} in {zone:1453}'s {object:28027}",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:5513} Gelman Stonehand · {zone:1453} Stormwind · {object:28027} Dwarven District",
+  "fa": "{npc:263399}: برای {npc:5513} در {object:28027} از {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:11026} takes it once your {skill:202} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 32: Camping 101: Engineering | {npc:11026} Sprite Jumpsprocket · {skill:202} Engineering",
+  "fa": "{npc:11026} وقتی اسکیل {skill:202} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:11026} in {zone:1453}'s {object:28027}",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:11026} Sprite Jumpsprocket · {zone:1453} Stormwind · {object:28027} Dwarven District",
+  "fa": "{npc:263399}: برای {npc:11026} در {object:28027} از {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:11068} takes it once your {skill:333} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 33: Camping 101: Enchanting | {npc:11068} Betty Quin · {skill:333} Enchanting",
+  "fa": "{npc:11068} وقتی اسکیل {skill:333} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:263399}: for {npc:11068} in {zone:1453}",
+  "comment": "{npc:263399} Sam Sarsaparilla · {npc:11068} Betty Quin · {zone:1453} Stormwind",
+  "fa": "{npc:263399}: برای {npc:11068} در {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6306}, on the lake shore east of town; inside",
+  "comment": "{npc:6306} Helene Peltskinner",
+  "fa": "{npc:6306}، در ساحل دریاچه شرق شهر؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1632}, beside {npc:6306}",
+  "comment": "Step 35: Adele Fielder | {npc:1632} Adele Fielder · {npc:6306} Helene Peltskinner",
+  "fa": "{npc:1632}، کنار {npc:6306}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The lake shore",
+  "comment": "Step 36: The lake shore",
+  "fa": "ساحل دریاچه"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6306}, {npc:383} and {npc:1651} stand on the shore of {area:18} east of town.",
+  "comment": "{npc:6306} Helene Peltskinner · {npc:383} Jason Mathers · {npc:1651} Lee Brown · {area:18} Crystal Lake",
+  "fa": "{npc:6306}، {npc:383} و {npc:1651} در ساحل {area:18} شرق شهر ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6306}: skinners only, the pelts are skinned; inside",
+  "comment": "{npc:6306} Helene Peltskinner",
+  "fa": "{npc:6306}: فقط Skinnerها، پوست‌ها اسکین شده‌اند؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The Fishing Traps sit along the west shore of the lake.",
+  "comment": "Step 38: Crystal Lake | plural, as words: Fishing Traps = {object:694772} Fishing Trap",
+  "fa": "Fishing Trapها در امتداد ساحل غربی دریاچه نشسته‌اند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:12423} kneels wounded by a tree on the west shore of {area:18}, among the Fishing Traps. Cast {spell:613} (Rank 2) on him, then {spell:1243}: Rank 1 of {spell:613} does not count. He walks off once both land and is back in about 3 minutes.",
+  "comment": "{npc:12423} Guard Roberts · {area:18} Crystal Lake · {spell:613} Lesser Heal · {spell:1243} Power Word: Fortitude | plural, as words: Fishing Traps = {object:694772} Fishing Trap",
+  "fa": "{npc:12423} زخمی کنار درختی در ساحل غربی {area:18} زانو زده، میان Fishing Trapها. {spell:613} (Rank 2) را رویش کست کن، بعد {spell:1243}: Rank 1 از {spell:613} حساب نمی‌شود. وقتی هر دو بخورند راه می‌افتد و حدود 3 دقیقه بعد برمی‌گردد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Heal and fortify {npc:12423}",
+  "comment": "{npc:12423} Guard Roberts",
+  "fa": "{npc:12423} را هیل و تقویت کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{area:18}: kill these as you meet them",
+  "comment": "Step 41: Crystal Lake: kill these as you meet them | {area:18} Crystal Lake",
+  "fa": "{area:18}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Murlocs and Murloc Streamrunners hold the east shore; the Junk Piles lie in their camp. Careful: the murlocs stand close together, so a fight easily pulls two or three at once: pull them one at a time from the edge of the camp, and don't chase one into the next group.",
+  "comment": "plural, as words: Murloc Streamrunners = {npc:735} Murloc Streamrunner · Junk Piles = {object:694785} Junk Pile",
+  "fa": "Murlocها و Murloc Streamrunnerها ساحل شرقی را گرفته‌اند؛ Junk Pileها در کمپشان افتاده‌اند. مراقب باش: مورلوک‌ها نزدیک هم ایستاده‌اند، پس درگیری راحت دو یا سه‌تا را با هم پول می‌کند: یکی‌یکی از لبهٔ کمپ پولشان کن و یکی را دنبال گروه بعدی نکش."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1430} cooks in the inn's kitchen. {npc:377} (priests), {npc:328} (mages) and {npc:917} (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 43: Goldshire | {npc:1430} Tomas · {npc:377} Priestess Josetta · {npc:328} Zaldimar Wefhellt · {npc:917} Keryn Sylvius",
+  "fa": "{npc:1430} در آشپزخانهٔ مسافرخانه آشپزی می‌کند. {npc:377} (Priestها)، {npc:328} (Mageها) و {npc:917} (Rogueها) طبقهٔ بالای مسافرخانه ایستاده‌اند: پله‌های داخل را بگیر، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1430}: Camping 101 asks you to learn it; below ground",
+  "comment": "{npc:1430} Tomas",
+  "fa": "{npc:1430}: Camping 101 از تو می‌خواهد یادش بگیری؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:377}, upstairs: {item:16605}",
+  "comment": "{npc:377} Priestess Josetta · {item:16605} Friar's Robes of the Light",
+  "fa": "{npc:377}، طبقهٔ بالا: {item:16605}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:2329}, in the Lion's Pride Inn",
+  "comment": "Step 44: Michelle Belle | {npc:2329} Michelle Belle",
+  "fa": "{npc:2329}، در Lion's Pride Inn"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:514}, at the smithy across the road",
+  "comment": "Step 45: Smith Argus | {npc:514} Smith Argus",
+  "fa": "{npc:514}، در آهنگری آن‌طرف جاده"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1218}, north of {area:87}",
+  "comment": "Step 46: Herbalist Pomeroy | {npc:1218} Herbalist Pomeroy · {area:87} Goldshire",
+  "fa": "{npc:1218}، شمال {area:87}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1215}, beside {npc:1218}",
+  "comment": "Step 47: Alchemist Mallory | {npc:1215} Alchemist Mallory · {npc:1218} Herbalist Pomeroy",
+  "fa": "{npc:1215}، کنار {npc:1218}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road south out of {area:87} to the {area:64}. {npc:251} waits by the house.",
+  "comment": "Step 48: Maybell Maclure | {area:87} Goldshire · {area:64} Maclure Vineyards · {npc:251} Maybell Maclure",
+  "fa": "جاده را به سمت جنوب بیرون از {area:87} تا {area:64} دنبال کن. {npc:251} کنار خانه منتظر است."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "He stands by the river west of the farm.",
+  "comment": "Step 49: Tommy Joe Stonefield",
+  "fa": "او کنار رودخانه غرب مزرعه ایستاده."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The Stonefield farm is west of the mine. Ma and \"Auntie\" Bernice stand by the house.\nShe sits inside the farmhouse.",
+  "comment": "Step 50: The Stonefield Farm",
+  "fa": "مزرعهٔ Stonefield غرب معدن است. Ma و «Auntie» Bernice کنار خانه ایستاده‌اند.\nاو داخل خانهٔ مزرعه نشسته."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Billy plays in the {area:64}, east of the mine.",
+  "comment": "Step 51: Billy Maclure | {area:64} Maclure Vineyards",
+  "fa": "Billy در {area:64} بازی می‌کند، شرق معدن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{zone:1429}: kill these as you meet them",
+  "comment": "Step 52: Elwynn Forest: kill these as you meet them | {zone:1429} Elwynn Forest",
+  "fa": "{zone:1429}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{object:694855} grows in the fields around the vineyards and the Stonefield farm; Stonetusk Boars around them give the blood.\nStonetusk Boars graze between the vineyards and the farm.",
+  "comment": "{object:694855} Overgrown Duskweed | plural, as words: Stonetusk Boars = {npc:113} Stonetusk Boar",
+  "fa": "{object:694855} در دشت‌های دور تاکستان‌ها و مزرعهٔ Stonefield رشد می‌کند؛ Stonetusk Boarهای دورشان خون را می‌دهند.\nStonetusk Boarها بین تاکستان‌ها و مزرعه می‌چرند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{item:286215}: Stonetusk Boars",
+  "comment": "{item:286215} Vial of Animal Blood | plural, as words: Stonetusk Boars = {npc:113} Stonetusk Boar",
+  "fa": "{item:286215}: Stonetusk Boarها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Chunks of Boar Meat",
+  "comment": "",
+  "fa": "Chunkهای Boar Meat"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "\"Auntie\" Bernice Stonefield",
+  "comment": "Step 53: \"Auntie\" Bernice Stonefield",
+  "fa": "«Auntie» Bernice Stonefield"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{area:64}: kill these as you meet them",
+  "comment": "Step 55: Maclure Vineyards: kill these as you meet them | {area:64} Maclure Vineyards",
+  "fa": "{area:64}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The mine is west of the vineyards. Kobold Miners and Tunnelers fill both levels; {npc:248464}, a named kobold, holds the picture book in the lower tunnels. {npc:248464} is elite: grouping up is advised.",
+  "comment": "{npc:248464} Nimsy | plural, as words: Kobold Miners = {npc:40} Kobold Miner",
+  "fa": "معدن غرب تاکستان‌هاست. Kobold Minerها و Tunnelerها هر دو طبقه را پر کرده‌اند؛ {npc:248464}، کوبولدی نام‌دار، کتاب تصویری را در تونل‌های پایین نگه می‌دارد. {npc:248464} الیت است: گروه شدن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Walk through the mine",
+  "comment": "",
+  "fa": "از میان معدن برو"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Large Candles",
+  "comment": "plural, as words: Large Candles = {item:772} Large Candle",
+  "fa": "Large Candleها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:248464} (level 6 elite) needs a group of 2. Skip it if you are alone: the route has you grind the XP back.",
+  "comment": "Step 56: Maclure Vineyards: kill these as you meet them | {npc:248464} Nimsy",
+  "fa": "این‌ها ماب‌های الیت‌اند: گروه شدن تشویق می‌شود، دنبال آدم‌هایی بگرد که با آن‌ها انجامش دهی. {npc:248464} (الیت لول 6) به گروه 2 نفره نیاز دارد. اگر تنها هستی از آن رد شو: مسیر XP را با گرایند برمی‌گرداند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Lost Books: Kobold Miners and Tunnelers",
+  "comment": "plural, as words: Lost Books = {item:248001} Lost Book · Kobold Miners = {npc:40} Kobold Miner",
+  "fa": "Lost Bookها: Kobold Minerها و Tunnelerها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Fun with Elementals: {npc:248464}",
+  "comment": "{npc:248464} Nimsy",
+  "fa": "Fun with Elementals: {npc:248464}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{quest:87} is inside the {area:57}, not on the hill above it: go in at the mouth and keep left to the back of the mine floor; don't take the stairs up. Defias Bandits around the vineyards drop a {item:1972} now and then: right-click it.\nCareful: {npc:248464} (6), a kobold deep in the mine, is elite, and {npc:79} (10, rare) walks the tunnels: pull the kobolds one at a time.",
+  "comment": "{quest:87} Goldtooth · {area:57} Fargodeep Mine · {item:1972} Westfall Deed · {npc:248464} Nimsy · {npc:79} Narg the Taskmaster | plural, as words: Defias Bandits = {npc:116} Defias Bandit",
+  "fa": "{quest:87} داخل {area:57} است، نه روی تپهٔ بالای آن: از دهانه وارد شو و سمت چپ را تا انتهای کف معدن نگه دار؛ پله‌ها را بالا نرو. Defias Banditهای دور تاکستان‌ها گهگاه {item:1972} دراپ می‌کنند: رویش راست‌کلیک کن.\nمراقب باش: {npc:248464} (6)، کوبولدی عمیق در معدن، الیت است و {npc:79} (10، ریر) در تونل‌ها راه می‌رود: کوبولدها را یکی‌یکی پول کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{item:981}; below ground",
+  "comment": "{item:981} Bernice's Necklace",
+  "fa": "{item:981}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:377} (priests), {npc:328} (mages) and {npc:917} (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 58: Goldshire | {npc:377} Priestess Josetta · {npc:328} Zaldimar Wefhellt · {npc:917} Keryn Sylvius",
+  "fa": "{npc:377} (Priestها)، {npc:328} (Mageها) و {npc:917} (Rogueها) طبقهٔ بالای مسافرخانه ایستاده‌اند: پله‌های داخل را بگیر، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:279} in {zone:1453} takes it (the {zone:1436} guide)",
+  "comment": "{npc:279} Morgan Pestle · {zone:1453} Stormwind · {zone:1436} Westfall",
+  "fa": "{npc:279} در {zone:1453} تحویلش می‌گیرد (راهنمایی {zone:1436})"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Level 8.39",
+  "comment": "Step 60: Level 8.39",
+  "fa": "لول 8.39"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "If you skipped {quest:91775}, grind here to level 8.39 to stay on the route's plan.",
+  "comment": "{quest:91775} Book Return",
+  "fa": "اگر از {quest:91775} رد شدی، اینجا تا لول 8.39 گرایند کن تا روی برنامهٔ مسیر بمانی."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "grind on {npc:40}",
+  "comment": "{npc:40} Kobold Miner",
+  "fa": "روی {npc:40} گرایند کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:257446} in {zone:1426}; {area:87} has no shaman trainer",
+  "comment": "{npc:257446} Teo Hammerstorm · {zone:1426} Dun Morogh · {area:87} Goldshire",
+  "fa": "{npc:257446} در {zone:1426}؛ {area:87} مربی Shaman ندارد"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:5504} in {zone:1453}; {area:87} has no druid trainer",
+  "comment": "{npc:5504} Sheldras Moontree · {zone:1453} Stormwind · {area:87} Goldshire",
+  "fa": "{npc:5504} در {zone:1453}؛ {area:87} مربی Druid ندارد"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Head east out of {area:87} along the lake shore. {npc:383} stands on the shore north-east of town.",
+  "comment": "Step 64: Jason Mathers | {area:87} Goldshire · {npc:383} Jason Mathers",
+  "fa": "به سمت شرق بیرون از {area:87} در امتداد ساحل دریاچه برو. {npc:383} در ساحل شمال‌شرقی شهر ایستاده."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The murlocs on the east shore drop the kelp. Skinners: Gray Forest Wolves roam the woods between the lake and the {area:91}; Prowlers further east give pelts too.\nCareful: {npc:276180}, a level 11 rare murloc, walks the river by {npc:261}' bridge, east of the Prowlers' woods: leave him be.",
+  "comment": "{area:91} Tower of Azora · {npc:276180} Elder Finseer · {npc:261} Guard Thomas | plural, as words: Prowlers = {npc:118} Prowler",
+  "fa": "مورلوک‌های ساحل شرقی کلپ را دراپ می‌کنند. Skinnerها: Gray Forest Wolfها در جنگل بین دریاچه و {area:91} پرسه می‌زنند؛ Prowlerهای دورتر به سمت شرق هم پوست می‌دهند.\nمراقب باش: {npc:276180}، مورلوکی ریر لول 11، در رودخانه کنار پل {npc:261} راه می‌رود، شرق جنگل Prowlerها: رهایش کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Crystal Kelp Fronds",
+  "comment": "plural, as words: Crystal Kelp Fronds = {item:1256} Crystal Kelp Frond",
+  "fa": "Crystal Kelp Frondها"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:248242} and {npc:248248} stand at the foot of the tower.",
+  "comment": "{npc:248242} Hamish Bergwort · {npc:248248} Blixie Fitzwink",
+  "fa": "{npc:248242} و {npc:248248} پای برج ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:261} guards the bridge on the road east; {npc:248265} stands just across it.",
+  "comment": "{npc:261} Guard Thomas · {npc:248265} Ormin Pelford",
+  "fa": "{npc:261} از پل در جادهٔ شرق نگهبانی می‌دهد؛ {npc:248265} درست آن‌طرف آن ایستاده."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{quest:91733} and {npc:330}",
+  "comment": "Step 68: Downstream and Princess | {quest:91733} Downstream · {npc:330} Princess",
+  "fa": "{quest:91733} و {npc:330}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The {item:247813}, Axe and Toolbox lie in the river south of the bridge. {npc:330}, a big boar, roots in the {area:62} west of the river with her {npc:390}: pull the piglets away first. Kill Young Forest Bears on the way; the Prowlers (level 9-10) wait for the walk back to {npc:261}, after the logging camp and the mine. Careful: {npc:248278} is a level 11 elite on the murloc shore. Only go for his head with a group; otherwise leave him: it's optional.",
+  "comment": "{item:247813} Waterlogged Saw · {npc:330} Princess · {area:62} Brackwell Pumpkin Patch · {npc:390} Porcine Entourage · {npc:261} Guard Thomas · {npc:248278} Croaky | plural, as words: Young Forest Bears = {npc:822} Young Forest Bear · Prowlers = {npc:118} Prowler",
+  "fa": "{item:247813}، Axe و Toolbox در رودخانه جنوب پل افتاده‌اند. {npc:330}، گرازی بزرگ، در {area:62} غرب رودخانه با {npc:390} خودش زمین را می‌کند: اول بچه‌خوک‌ها را دور پول کن. Young Forest Bearها را در راه بکش؛ Prowlerها (لول 9-10) منتظر راه برگشت پیش {npc:261} می‌مانند، بعد از کمپ چوب‌بری و معدن. مراقب باش: {npc:248278} الیتی لول 11 در ساحل مورلوک‌هاست. فقط با گروه سراغ سرش برو؛ وگرنه رهایش کن: اختیاری است."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:248278} is a level 11 elite on the murloc shore south of the bridge: grouping up is encouraged, look for people to do it with. {quest:91740} needs a group of 2. Skip it if you are alone: the route has you grind the XP back. Right-click the head for its quest.",
+  "comment": "Step 69: Croaky | {npc:248278} Croaky · {quest:91740} Croaky's Head",
+  "fa": "{npc:248278} الیتی لول 11 در ساحل مورلوک‌ها جنوب پل است: گروه شدن تشویق می‌شود، دنبال آدم‌هایی بگرد که با آن‌ها انجامش دهی. {quest:91740} به گروه 2 نفره نیاز دارد. اگر تنها هستی از آن رد شو: مسیر XP را با گرایند برمی‌گرداند. برای کوئستش روی سر راست‌کلیک کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Level 8.85",
+  "comment": "Step 71: Level 8.85",
+  "fa": "لول 8.85"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "If you skipped {quest:91740}, grind here to level 8.85 to stay on the route's plan.",
+  "comment": "{quest:91740} Croaky's Head",
+  "fa": "اگر از {quest:91740} رد شدی، اینجا تا لول 8.85 گرایند کن تا روی برنامهٔ مسیر بمانی."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "grind on {npc:1922}",
+  "comment": "{npc:1922} Gray Forest Wolf",
+  "fa": "روی {npc:1922} گرایند کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The camp is north-east of the bridge. Bundles of Wood lie around the camp and in the woods north of it.\nCareful: Elmpaw, a level 12 elite gnoll, walks the woods and hills from the logging camp north to {area:86} and the gnoll camps: keep clear of him when you see him coming.",
+  "comment": "{area:86} Stone Cairn Lake",
+  "fa": "کمپ شمال‌شرقی پل است. Bundleهای Wood دور کمپ و در جنگل شمال آن افتاده‌اند.\nمراقب باش: Elmpaw، گنولی الیت لول 12، در جنگل و تپه‌ها از کمپ چوب‌بری به سمت شمال تا {area:86} و کمپ‌های گنول راه می‌رود: وقتی دیدی می‌آید از او فاصله بگیر."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Defias Rogue Wizards camp on the shores of {area:86}; they drop the Red Linen Bandanas too. {object:56} lies in the murloc village on the north-east shore.\nCareful: the Rogue Wizards cast from range and a {npc:6866} (10) walks the shore with them: pull them one at a time.",
+  "comment": "{area:86} Stone Cairn Lake · {object:56} Rolf's corpse · {npc:6866} Defias Bodyguard | plural, as words: Defias Rogue Wizards = {npc:474} Defias Rogue Wizard · Red Linen Bandanas = {item:1019} Red Linen Bandana",
+  "fa": "Defias Rogue Wizardها در ساحل‌های {area:86} کمپ زده‌اند؛ آن‌ها Red Linen Bandanaها را هم دراپ می‌کنند. {object:56} در روستای مورلوک‌ها در ساحل شمال‌شرقی افتاده.\nمراقب باش: Rogue Wizardها از راه دور کست می‌کنند و یک {npc:6866} (10) با آن‌ها در ساحل راه می‌رود: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{quest:76}'s entrance",
+  "comment": "Step 77: The Jasperlode Mine's entrance | {quest:76} The Jasperlode Mine",
+  "fa": "ورودی {quest:76}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{area:54}: kill these as you meet them",
+  "comment": "Step 78: Jasperlode Mine: kill these as you meet them | {area:54} Jasperlode Mine",
+  "fa": "{area:54}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The mine is south-west of the gnoll camps. {item:247816} lie near the entrance; Kobold Geomancers hold the tunnels.\nCareful: {npc:471} (7-10), the Mine Spiders (7-9) and {npc:248474} (7) are elites deep in the mine: pull the kobolds one at a time near the entrance and back out if an elite comes; they're easier with a friend.",
+  "comment": "{item:247816} Mining Tools · {npc:471} Mother Fang · {npc:248474} Geosculptor Yip | plural, as words: Kobold Geomancers = {npc:476} Kobold Geomancer · Mine Spiders = {npc:43} Mine Spider",
+  "fa": "معدن جنوب‌غربی کمپ‌های گنول است. {item:247816} نزدیک ورودی افتاده‌اند؛ Kobold Geomancerها تونل‌ها را گرفته‌اند.\nمراقب باش: {npc:471} (7-10)، Mine Spiderها (7-9) و {npc:248474} (7) الیت‌هایی عمیق در معدن‌اند: کوبولدها را نزدیک ورودی یکی‌یکی پول کن و اگر الیتی آمد برگرد بیرون؛ با یک دوست آسان‌ترند."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Walk into the mine",
+  "comment": "",
+  "fa": "وارد معدن شو"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:476} walks around {area:54}: look inside the circle on the map",
+  "comment": "{npc:476} Kobold Geomancer · {area:54} Jasperlode Mine",
+  "fa": "{npc:476} دور {area:54} راه می‌رود: داخل دایره روی نقشه نگاه کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road east past the {area:91} to the bridge. Finish the Prowlers and Young Forest Bears around the river south of it.",
+  "comment": "{area:91} Tower of Azora | plural, as words: Prowlers = {npc:118} Prowler · Young Forest Bears = {npc:822} Young Forest Bear",
+  "fa": "جاده را به سمت شرق، از کنار {area:91} تا پل دنبال کن. Prowlerها و Young Forest Bearهای دور رودخانه جنوب آن را تمام کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1103}, at the logging camp",
+  "comment": "Step 82: Eldrin | {npc:1103} Eldrin",
+  "fa": "{npc:1103}، در کمپ چوب‌بری"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "North-east of the logging camp. Defias Rogue Wizards camp on the shores of the lake.\nCareful: the Rogue Wizards cast from range and a {npc:6866} (10) walks the shore with them: pull them one at a time.",
+  "comment": "{npc:6866} Defias Bodyguard | plural, as words: Defias Rogue Wizards = {npc:474} Defias Rogue Wizard",
+  "fa": "شمال‌شرقی کمپ چوب‌بری. Defias Rogue Wizardها در ساحل‌های دریاچه کمپ زده‌اند.\nمراقب باش: Rogue Wizardها از راه دور کست می‌کنند و یک {npc:6866} (10) با آن‌ها در ساحل راه می‌رود: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the hills south to the tower, on the road west.",
+  "comment": "Step 84: The Tower of Azora",
+  "fa": "تپه‌ها را به سمت جنوب تا برج دنبال کن، در جادهٔ غرب."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road west back to {area:87}; {npc:6306} stands on the lake shore before town. {npc:377} (priests), {npc:328} (mages) and {npc:917} (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 85: Goldshire | {area:87} Goldshire · {npc:6306} Helene Peltskinner · {npc:377} Priestess Josetta · {npc:328} Zaldimar Wefhellt · {npc:917} Keryn Sylvius",
+  "fa": "جاده را به سمت غرب برگرد تا {area:87}؛ {npc:6306} در ساحل دریاچه پیش از شهر ایستاده. {npc:377} (Priestها)، {npc:328} (Mageها) و {npc:917} (Rogueها) طبقهٔ بالای مسافرخانه ایستاده‌اند: پله‌های داخل را بگیر، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6306}, inside",
+  "comment": "{npc:6306} Helene Peltskinner",
+  "fa": "{npc:6306}، داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:240}, while William brews",
+  "comment": "{npc:240} Marshal Dughan",
+  "fa": "{npc:240}، در حالی که William دم می‌کند"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:514}, at the smithy beside Dughan: {npc:1416} in {zone:1453} takes it (the {zone:1436} guide)",
+  "comment": "{npc:514} Smith Argus · {npc:1416} Grimand Elmore · {zone:1453} Stormwind · {zone:1436} Westfall",
+  "fa": "{npc:514}، در آهنگری کنار Dughan: {npc:1416} در {zone:1453} تحویلش می‌گیرد (راهنمایی {zone:1436})"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:253}, back in the inn",
+  "comment": "{npc:253} William Pestle",
+  "fa": "{npc:253}، برگشته در مسافرخانه"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:377}: {npc:376} in {zone:1453} takes it",
+  "comment": "{npc:377} Priestess Josetta · {npc:376} High Priestess Laurena · {zone:1453} Stormwind",
+  "fa": "{npc:377}: {npc:376} در {zone:1453} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:328}: {npc:5497} in {zone:1453} takes it",
+  "comment": "{npc:328} Zaldimar Wefhellt · {npc:5497} Jennea Cannon · {zone:1453} Stormwind",
+  "fa": "{npc:328}: {npc:5497} در {zone:1453} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6121}: {npc:6122} in {zone:1453} takes it",
+  "comment": "{npc:6121} Remen Marcot · {npc:6122} Gakin the Darkbinder · {zone:1453} Stormwind",
+  "fa": "{npc:6121}: {npc:6122} در {zone:1453} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road north from {area:87} into {zone:1453}. {npc:5497} stands in the Wizard's Sanctum, the tower of the {object:2101}; she gives you a flask for the {quest:1861} waterfall.",
+  "comment": "Step 87: Jennea Cannon | {area:87} Goldshire · {zone:1453} Stormwind · {npc:5497} Jennea Cannon · {object:2101} Mage Quarter · {quest:1861} Mirror Lake",
+  "fa": "جاده را به سمت شمال از {area:87} وارد {zone:1453} دنبال کن. {npc:5497} در Wizard's Sanctum ایستاده، برج {object:2101}؛ او برای آبشار {quest:1861} یک فلاسک به تو می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road north from {area:87} into {zone:1453}. {npc:6122} waits in the cellar of the {object:2164}, in the {object:2101}.",
+  "comment": "Step 89: Gakin the Darkbinder | {area:87} Goldshire · {zone:1453} Stormwind · {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {object:2101} Mage Quarter",
+  "fa": "جاده را به سمت شمال از {area:87} وارد {zone:1453} دنبال کن. {npc:6122} در زیرزمین {object:2164} منتظر است، در {object:2101}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Head back out through {area:87} and east along the road to the {area:62}. {npc:881} (level 9) stands by its farmhouse.",
+  "comment": "Step 92: Surena Caledon | {area:87} Goldshire · {area:62} Brackwell Pumpkin Patch · {npc:881} Surena Caledon",
+  "fa": "برگرد بیرون از میان {area:87} و به سمت شرق در امتداد جاده تا {area:62}. {npc:881} (لول 9) کنار خانهٔ مزرعه‌اش ایستاده."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:6122} and the summoning circle are in the cellar of the {object:2164}, in {area:1519}'s {object:2101}.",
+  "comment": "Step 93: The Binding | {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {area:1519} Stormwind · {object:2101} Mage Quarter",
+  "fa": "{npc:6122} و دایرهٔ سامن در زیرزمین {object:2164} هستند، در {object:2101} از {area:1519}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Subdue the voidwalker",
+  "comment": "",
+  "fa": "Voidwalker را مطیع کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Back to {zone:1429}",
+  "comment": "Step 94: Back to Elwynn Forest | {zone:1429} Elwynn Forest",
+  "fa": "برگرد به {zone:1429}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:251507} stands with the {area:87} trainers. Each of her quests comes with a {item:266158} for the beast she names, and the rod goes back to her. Rockhide Boars and Young Forest Bears roam the hills south of the {area:64}, Gray Forest Wolves the woods east of {area:18}.",
+  "comment": "{npc:251507} Josephine Carson · {area:87} Goldshire · {item:266158} Taming Rod · {area:64} Maclure Vineyards · {area:18} Crystal Lake | plural, as words: Rockhide Boars = {npc:524} Rockhide Boar · Young Forest Bears = {npc:822} Young Forest Bear",
+  "fa": "{npc:251507} با مربی‌های {area:87} ایستاده. هر کدام از کوئست‌هایش با یک {item:266158} برای جانوری که نام می‌برد می‌آید و چوب پیش او برمی‌گردد. Rockhide Boarها و Young Forest Bearها در تپه‌های جنوب {area:64} پرسه می‌زنند، Gray Forest Wolfها در جنگل شرق {area:18}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:524}: tame it with the {item:266158}",
+  "comment": "{npc:524} Rockhide Boar · {item:266158} Taming Rod",
+  "fa": "{npc:524}: با {item:266158} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Tame {npc:524}",
+  "comment": "{npc:524} Rockhide Boar",
+  "fa": "{npc:524} را رام کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:1922}: tame it with the {item:266158}",
+  "comment": "{npc:1922} Gray Forest Wolf · {item:266158} Taming Rod",
+  "fa": "{npc:1922}: با {item:266158} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Tame {npc:1922}",
+  "comment": "{npc:1922} Gray Forest Wolf",
+  "fa": "{npc:1922} را رام کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:822}: tame it with the {item:266158}",
+  "comment": "{npc:822} Young Forest Bear · {item:266158} Taming Rod",
+  "fa": "{npc:822}: با {item:266158} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Tame {npc:822}",
+  "comment": "{npc:822} Young Forest Bear",
+  "fa": "{npc:822} را رام کن"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:258930}, beside her: {spell:5149}",
+  "comment": "{npc:258930} Isaac Chan · {spell:5149} Beast Training",
+  "fa": "{npc:258930}، کنار او: {spell:5149}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "South down the road to the {area:64}.",
+  "comment": "Step 96: Maybell Maclure | {area:64} Maclure Vineyards",
+  "fa": "به سمت جنوب در جاده تا {area:64}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:894} sells the Shiny Red Apples for the {quest:91736}. Apples looted from kobolds and crates count too: the purchase ticks itself once you have four.",
+  "comment": "{npc:894} Homer Stonefield · {quest:91736} Applejack Still | plural, as words: Shiny Red Apples = {item:4536} Shiny Red Apple",
+  "fa": "{npc:894} Shiny Red Appleها را برای {quest:91736} می‌فروشد. سیب‌های لوت‌شده از کوبولدها و جعبه‌ها هم حساب می‌شوند: خرید وقتی چهارتا داشته باشی خودش تیک می‌خورد."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Shiny Red Apples, from {npc:894}, for the {quest:91736}",
+  "comment": "{npc:894} Homer Stonefield · {quest:91736} Applejack Still | plural, as words: Shiny Red Apples = {item:4536} Shiny Red Apple",
+  "fa": "Shiny Red Appleها، از {npc:894}، برای {quest:91736}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The {quest:91736}",
+  "comment": "Step 98: The Applejack Still | {quest:91736} Applejack Still",
+  "fa": "{quest:91736}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "The {quest:91736} stands north of the {area:120}. Click it with four Shiny Red Apples in your bags: it takes them and gives you a {item:247824} on the spot (the quest never shows in your quest log). Keep the Applejack for {npc:955}: don't drink it.",
+  "comment": "{quest:91736} Applejack Still · {area:120} Westbrook Garrison · {item:247824} Thunder Applejack · {npc:955} Sergeant De Vries | plural, as words: Shiny Red Apples = {item:4536} Shiny Red Apple",
+  "fa": "{quest:91736} شمال {area:120} ایستاده. با چهار Shiny Red Apple در کیسه‌هایت رویش کلیک کن: آن‌ها را می‌گیرد و همان‌جا یک {item:247824} به تو می‌دهد (کوئست هیچ‌وقت در کوئست‌لاگت نشان داده نمی‌شود). Applejack را برای {npc:955} نگه دار: ننوشش."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{item:247824}, from the still",
+  "comment": "{item:247824} Thunder Applejack",
+  "fa": "{item:247824}، از دستگاه تقطیر"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Follow the road south to the {area:120}, on the way into {zone:1436}. {npc:963} stands outside the barracks; {npc:955} stands inside. He has {quest:91738} only while you carry the {item:247824}: talk to him and it goes straight to the hand-in.",
+  "comment": "Step 99: Westbrook Garrison | {area:120} Westbrook Garrison · {zone:1436} Westfall · {npc:963} Deputy Rainer · {npc:955} Sergeant De Vries · {quest:91738} An Apple Treat · {item:247824} Thunder Applejack",
+  "fa": "جاده را به سمت جنوب تا {area:120} دنبال کن، در مسیر ورود به {zone:1436}. {npc:963} بیرون پادگان ایستاده؛ {npc:955} داخل ایستاده. او {quest:91738} را فقط وقتی دارد که {item:247824} را حمل می‌کنی: با او صحبت کن و مستقیم به تحویل می‌رود."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:963}: for {npc:234} at {area:108}",
+  "comment": "{npc:963} Deputy Rainer · {npc:234} Gryan Stoutmantle · {area:108} Sentinel Hill",
+  "fa": "{npc:963}: برای {npc:234} در {area:108}"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "{npc:955}: he wants your {item:247824}; inside",
+  "comment": "Step 100: Sergeant De Vries | {npc:955} Sergeant De Vries · {item:247824} Thunder Applejack",
+  "fa": "{npc:955}: او {item:247824} تو را می‌خواهد؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Riverpaw Runts and Outrunners hold the hills south of the garrison, along the {zone:1436} border.",
+  "comment": "{zone:1436} Westfall | plural, as words: Riverpaw Runts = {npc:97} Riverpaw Runt",
+  "fa": "Riverpaw Runtها و Outrunnerها تپه‌های جنوب پادگان را گرفته‌اند، در امتداد مرز {zone:1436}."
+ },
+ {
+  "guide": "forever/alliance/human/01-elwynn-forest",
+  "en": "Painted Gnoll Armbands",
+  "comment": "plural, as words: Painted Gnoll Armbands = {item:782} Painted Gnoll Armband",
+  "fa": "Painted Gnoll Armbandها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "You start at the foot of {area:256}, the great tree of {area:188}.",
+  "comment": "Step 1: Aldrassil | {area:256} Aldrassil · {area:188} Shadowglen",
+  "fa": "پای {area:256} شروع می‌کنی، درخت بزرگ {area:188}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2077}, by the path",
+  "comment": "{npc:2077} Melithar Staghelm",
+  "fa": "{npc:2077}، کنار مسیر"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:1992}, south of the tree",
+  "comment": "{npc:1992} Tarindrella",
+  "fa": "{npc:1992}، جنوب درخت"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{area:188}: kill these as you meet them",
+  "comment": "Step 2: Shadowglen: kill these as you meet them | {area:188} Shadowglen",
+  "fa": "{area:188}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Young Nightsabers and Young Thistle Boars (level 1-2) roam around {area:256}: kill them first before heading west into the Grells.",
+  "comment": "{area:256} Aldrassil | plural, as words: Young Nightsabers = {npc:2031} Young Nightsaber · Young Thistle Boars = {npc:1984} Young Thistle Boar · Grells = {npc:1988} Grell",
+  "fa": "Young Nightsaberها و Young Thistle Boarها (لول 1-2) دور {area:256} پرسه می‌زنند: پیش از رفتن به سمت غرب میان Grellها اول بکششان."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The grells west of the tree",
+  "comment": "Step 3: The grells west of the tree",
+  "fa": "Grellهای غرب درخت"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Grells (level 2-3) carry {item:3297} in the woods west of the tree, by the Gnarlpine Totems. The {npc:1989} further north are level 3-4: the Grells by the totems are enough.",
+  "comment": "plural, as words: Grells = {npc:1988} Grell · Gnarlpine Totems = {item:279082} Gnarlpine Totem | was: [\"Grells (level 2-3) carry {item:3297} in the woods west of the tree, by the totems. The {npc:1989} further north are level 3-4: the Grells by the totems are enough.\"] = \"Grells (2-3. seviye), ağacın batısındaki ormanda, totemlerin yanında {item:3297} taşır. Daha kuzeydeki {npc:1989} 3-4. seviyededir: totemlerin yanındaki Grells yeterlidir.\"",
+  "fa": "Grellها (لول 2-3) {item:3297} را در جنگل غرب درخت دارند، کنار Gnarlpine Totemها. {npc:1989} دورتر به سمت شمال لول 3-4 هستند: Grellهای کنار توتم‌ها کافی‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back at {area:256}",
+  "comment": "Step 4: Back at Aldrassil | {area:256} Aldrassil",
+  "fa": "برگشته در {area:256}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3595}'s quest, {quest:97979}, asks for the two night elf racial spells, {spell:1259799} and {spell:20580}, once each; both are in the spellbook (P).",
+  "comment": "{npc:3595} Shanda · {quest:97979} The Goddess Provides · {spell:1259799} Elune's Light · {spell:20580} Shadowmeld",
+  "fa": "کوئست {npc:3595}، {quest:97979}، دو اسپل نژادی Night Elf، {spell:1259799} و {spell:20580}، را هر کدام یک بار می‌خواهد؛ هر دو در اسپل‌بوک‌اند (P)."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2079}: a sigil for {npc:3596}",
+  "comment": "{npc:2079} Conservator Ilthalaine · {npc:3596} Ayanna Everstride",
+  "fa": "{npc:2079}: یک سیگیل برای {npc:3596}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2082}, on the tree's ramp",
+  "comment": "{npc:2082} Gilshalan Windwalker",
+  "fa": "{npc:2082}، روی رمپ درخت"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3595}: in at the tree's front entrance and up the ramp; upstairs",
+  "comment": "{npc:3595} Shanda",
+  "fa": "{npc:3595}: از ورودی جلوی درخت وارد شو و از رمپ بالا برو؛ طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:97979}: cast {spell:1259799} and {spell:20580}, then hand it back to {npc:3595}",
+  "comment": "{quest:97979} The Goddess Provides · {spell:1259799} Elune's Light · {spell:20580} Shadowmeld · {npc:3595} Shanda",
+  "fa": "{quest:97979}: {spell:1259799} و {spell:20580} را کست کن، بعد به {npc:3595} تحویلش بده"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:8583}, east of the tree",
+  "comment": "{npc:8583} Dirania Silvershine",
+  "fa": "{npc:8583}، شرق درخت"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "North to {area:257}",
+  "comment": "Step 5: North to Shadowthread Cave | {area:257} Shadowthread Cave",
+  "fa": "به سمت شمال تا {area:257}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Mangy Nightsabers and Thistle Boars roam north of {area:256}, on the way to the cave. {npc:1994} sits deep inside. {npc:8584} waits in the trees west of the cave mouth.",
+  "comment": "{area:256} Aldrassil · {npc:1994} Githyiss the Vile · {npc:8584} Iverron | plural, as words: Mangy Nightsabers = {npc:2032} Mangy Nightsaber · Thistle Boars = {npc:1985} Thistle Boar",
+  "fa": "Mangy Nightsaberها و Thistle Boarها شمال {area:256} پرسه می‌زنند، در مسیر غار. {npc:1994} عمیق داخل نشسته. {npc:8584} در درخت‌های غرب دهانهٔ غار منتظر است."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Webwood Spiders; below ground",
+  "comment": "plural, as words: Webwood Spiders = {npc:1986} Webwood Spider",
+  "fa": "Webwood Spiderها؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The trainers stand upstairs inside {area:256}, along the ramp that winds up the tree: {npc:3593} and {npc:3594} on the first level, {npc:3595} above them, {npc:3596} and {npc:3597} at the top. The arrow cannot tell the levels apart.",
+  "comment": "Step 6: Aldrassil | {area:256} Aldrassil · {npc:3593} Alyissia · {npc:3594} Frahun Shadewhisper · {npc:3595} Shanda · {npc:3596} Ayanna Everstride · {npc:3597} Mardant Strongoak",
+  "fa": "مربی‌ها طبقهٔ بالا داخل {area:256} ایستاده‌اند، در امتداد رمپی که دور درخت بالا می‌پیچد: {npc:3593} و {npc:3594} در طبقهٔ اول، {npc:3595} بالای آن‌ها، {npc:3596} و {npc:3597} در بالا. فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3593}, the warrior trainer; inside",
+  "comment": "{npc:3593} Alyissia",
+  "fa": "{npc:3593}، مربی Warrior؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3596}, the hunter trainer",
+  "comment": "{npc:3596} Ayanna Everstride",
+  "fa": "{npc:3596}، مربی Hunter"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3594}, the rogue trainer",
+  "comment": "{npc:3594} Frahun Shadewhisper",
+  "fa": "{npc:3594}، مربی Rogue"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3595}, the priest trainer: in at the tree's front entrance and up the ramp",
+  "comment": "{npc:3595} Shanda",
+  "fa": "{npc:3595}، مربی Priest: از ورودی جلوی درخت وارد شو و از رمپ بالا برو"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3597}, the druid trainer at {area:256}",
+  "comment": "{npc:3597} Mardant Strongoak · {area:256} Aldrassil",
+  "fa": "{npc:3597}، مربی Druid در {area:256}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:917} and the antidote",
+  "comment": "Step 7: Webwood Egg and the antidote | {quest:917} Webwood Egg",
+  "fa": "{quest:917} و پادزهر"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The {object:4406} lie at the back of {area:257}: take the central path, then left where it splits, up to the high ledge. Hyacinth Mushrooms drop from Grells, Moonpetal Lilies grow by the ponds north of {area:256}.",
+  "comment": "{object:4406} Webwood Eggs · {area:257} Shadowthread Cave · {area:256} Aldrassil | plural, as words: Hyacinth Mushrooms = {item:10639} Hyacinth Mushroom · Grells = {npc:1988} Grell",
+  "fa": "{object:4406} در انتهای {area:257} افتاده‌اند: مسیر مرکزی را بگیر، بعد جایی که دو شاخه می‌شود به چپ، تا لبهٔ بلند بالا برو. Hyacinth Mushroomها از Grellها دراپ می‌شوند، Moonpetal Lilyها کنار برکه‌های شمال {area:256} رشد می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Grells",
+  "comment": "plural, as words: Grells = {npc:1988} Grell",
+  "fa": "Grellها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:97236}; below ground",
+  "comment": "{quest:97236} Fang of Githyiss",
+  "fa": "{quest:97236}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3514}, at the top of the tree",
+  "comment": "Step 10: Aldrassil | {npc:3514} Tenaron Stormgrip",
+  "fa": "{npc:3514}، در بالای درخت"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The moonwell",
+  "comment": "Step 11: The moonwell",
+  "fa": "ماه‌چاه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The moonwell sits north of {area:256}.",
+  "comment": "{area:256} Aldrassil",
+  "fa": "ماه‌چاه شمال {area:256} نشسته."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Use the {item:5185} at the moonwell",
+  "comment": "{item:5185} Crystal Phial",
+  "fa": "از {item:5185} در ماه‌چاه استفاده کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back to the top of {area:256}. The {object:654846} lies beside him.",
+  "comment": "Step 12: Tenaron Stormgrip | {area:256} Aldrassil · {object:654846} Lost Journal",
+  "fa": "برگرد به بالای {area:256}. {object:654846} کنار او افتاده."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{object:654846}, upstairs",
+  "comment": "{object:654846} Lost Journal",
+  "fa": "{object:654846}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3595}, the priest trainer, on the second level of {area:256} on the way down: {npc:3600} in {area:186} takes it",
+  "comment": "{npc:3595} Shanda · {area:256} Aldrassil · {npc:3600} Laurna Morninglight · {area:186} Dolanaar",
+  "fa": "{npc:3595}، مربی Priest، در طبقهٔ دوم {area:256} در راه پایین: {npc:3600} در {area:186} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Take the antidote from {npc:8583} at the foot of {area:256} only now, on the way down: it lasts five minutes. {npc:8584} waits north-west, by the cave: go straight on to him.",
+  "comment": "Step 13: Iverron's Antidote | {npc:8583} Dirania Silvershine · {area:256} Aldrassil · {npc:8584} Iverron",
+  "fa": "پادزهر را از {npc:8583} پای {area:256} فقط همین حالا بگیر، در راه پایین: پنج دقیقه دوام می‌آورد. {npc:8584} شمال‌غرب منتظر است، کنار غار: مستقیم برو پیش او."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Leave {area:188} by the path south-east of {area:256}: {npc:6780} stands beside it, where it goes down towards the road to {area:186}.",
+  "comment": "Step 14: Porthannius | {area:188} Shadowglen · {area:256} Aldrassil · {npc:6780} Porthannius · {area:186} Dolanaar",
+  "fa": "از مسیر جنوب‌شرقی {area:256} از {area:188} بیرون برو: {npc:6780} کنار آن ایستاده، جایی که به سمت جادهٔ {area:186} پایین می‌رود."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Follow the road south-west out of {area:188}. {npc:2150} sits beside it just east of {area:186}.",
+  "comment": "Step 15: Zenn Foulhoof | {area:188} Shadowglen · {npc:2150} Zenn Foulhoof · {area:186} Dolanaar",
+  "fa": "جاده را به سمت جنوب‌غرب بیرون از {area:188} دنبال کن. {npc:2150} کنار آن درست شرق {area:186} نشسته."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}, by the campfire",
+  "comment": "Step 16: Dolanaar | {npc:265811} Lyreena Duskblade",
+  "fa": "{npc:265811}، کنار آتش کمپ"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "With a profession learned, {npc:265811} also offers its Camping 101, which its trainer takes: alchemy and herbalism beside {npc:6286}, {skill:129} with {npc:6094} in the inn, skinning and leatherworking at the Maneweavers' camp on the road west, fishing and tailoring in {zone:1457}, enchanting north of the city, blacksmithing, mining and engineering in {area:442}.",
+  "comment": "Step 17: The Great Outdoors | {npc:265811} Lyreena Duskblade · {npc:6286} Zarrin · {skill:129} First Aid · {npc:6094} Byancie · {zone:1457} Darnassus · {area:442} Auberdine",
+  "fa": "اگر حرفه‌ای یاد گرفته باشی، {npc:265811} کوئست Camping 101 آن را هم می‌دهد که مربی‌اش تحویل می‌گیرد: Alchemy و Herbalism کنار {npc:6286}، {skill:129} با {npc:6094} در مسافرخانه، Skinning و Leatherworking در کمپ Maneweaverها در جادهٔ غرب، Fishing و Tailoring در {zone:1457}، Enchanting شمال شهر، Blacksmithing، Mining و Engineering در {area:442}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "/sit by {npc:265811}'s campfire until you get {spell:1229451}",
+  "comment": "{npc:265811} Lyreena Duskblade · {spell:1229451} Boosted Rest",
+  "fa": "کنار آتش کمپ {npc:265811} /sit بزن تا {spell:1229451} را بگیری"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3603} takes it once your {skill:171} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 18: Camping 101: Alchemy | {npc:3603} Cyndra Kindwhisper · {skill:171} Alchemy",
+  "fa": "{npc:3603} وقتی اسکیل {skill:171} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:3603}, beside {npc:6286}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:3603} Cyndra Kindwhisper · {npc:6286} Zarrin",
+  "fa": "{npc:265811}: برای {npc:3603}، کنار {npc:6286}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3604} takes it once your {skill:182} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 19: Camping 101: Herbalism | {npc:3604} Malorne Bladeleaf · {skill:182} Herbalism",
+  "fa": "{npc:3604} وقتی اسکیل {skill:182} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:3604}, beside {npc:6286}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:3604} Malorne Bladeleaf · {npc:6286} Zarrin",
+  "fa": "{npc:265811}: برای {npc:3604}، کنار {npc:6286}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6094} takes it once your {skill:129} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 20: Camping 101: First Aid | {npc:6094} Byancie · {skill:129} First Aid",
+  "fa": "{npc:6094} وقتی اسکیل {skill:129} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:6094} in the inn",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:6094} Byancie",
+  "fa": "{npc:265811}: برای {npc:6094} در مسافرخانه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6287} takes it once your {skill:393} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 21: Camping 101: Skinning | {npc:6287} Radnaal Maneweaver · {skill:393} Skinning",
+  "fa": "{npc:6287} وقتی اسکیل {skill:393} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:6287}, by the road west",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:6287} Radnaal Maneweaver",
+  "fa": "{npc:265811}: برای {npc:6287}، کنار جادهٔ غرب"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3605} takes it once your {skill:165} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 22: Camping 101: Leatherworking | {npc:3605} Nadyia Maneweaver · {skill:165} Leatherworking",
+  "fa": "{npc:3605} وقتی اسکیل {skill:165} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:3605}, by the road west",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:3605} Nadyia Maneweaver",
+  "fa": "{npc:265811}: برای {npc:3605}، کنار جادهٔ غرب"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4156} takes it once your {skill:356} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 23: Camping 101: Fishing | {npc:4156} Astaia · {skill:356} Fishing",
+  "fa": "{npc:4156} وقتی اسکیل {skill:356} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:4156} in {zone:1457}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:4156} Astaia · {zone:1457} Darnassus",
+  "fa": "{npc:265811}: برای {npc:4156} در {zone:1457}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:11050} takes it once your {skill:197} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 24: Camping 101: Tailoring | {npc:11050} Trianna · {skill:197} Tailoring",
+  "fa": "{npc:11050} وقتی اسکیل {skill:197} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:11050} in {zone:1457}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:11050} Trianna · {zone:1457} Darnassus",
+  "fa": "{npc:265811}: برای {npc:11050} در {zone:1457}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3606} takes it once your {skill:333} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 25: Camping 101: Enchanting | {npc:3606} Alanna Raveneye · {skill:333} Enchanting",
+  "fa": "{npc:3606} وقتی اسکیل {skill:333} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:3606} north of {zone:1457}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:3606} Alanna Raveneye · {zone:1457} Darnassus",
+  "fa": "{npc:265811}: برای {npc:3606} شمال {zone:1457}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6300} takes it once your {skill:164} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 26: Camping 101: Blacksmithing | {npc:6300} Elisa Steelhand · {skill:164} Blacksmithing",
+  "fa": "{npc:6300} وقتی اسکیل {skill:164} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:6300} in {area:442}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:6300} Elisa Steelhand · {area:442} Auberdine",
+  "fa": "{npc:265811}: برای {npc:6300} در {area:442}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6297} takes it once your {skill:186} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 27: Camping 101: Mining | {npc:6297} Kurdram Stonehammer · {skill:186} Mining",
+  "fa": "{npc:6297} وقتی اسکیل {skill:186} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:6297} in {area:442}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:6297} Kurdram Stonehammer · {area:442} Auberdine",
+  "fa": "{npc:265811}: برای {npc:6297} در {area:442}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:11037} takes it once your {skill:202} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 28: Camping 101: Engineering | {npc:11037} Jenna Lemkenilli · {skill:202} Engineering",
+  "fa": "{npc:11037} وقتی اسکیل {skill:202} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:265811}: for {npc:11037} in {area:442}",
+  "comment": "{npc:265811} Lyreena Duskblade · {npc:11037} Jenna Lemkenilli · {area:442} Auberdine",
+  "fa": "{npc:265811}: برای {npc:11037} در {area:442}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6286}, south of the inn: Camping 101 asks you to learn it",
+  "comment": "Step 29: Zarrin | {npc:6286} Zarrin",
+  "fa": "{npc:6286}، جنوب مسافرخانه: Camping 101 از تو می‌خواهد یادش بگیری"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3603}, beside {npc:6286}",
+  "comment": "{npc:3603} Cyndra Kindwhisper · {npc:6286} Zarrin",
+  "fa": "{npc:3603}، کنار {npc:6286}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3604}, beside {npc:6286}",
+  "comment": "Step 31: Malorne Bladeleaf | {npc:3604} Malorne Bladeleaf · {npc:6286} Zarrin",
+  "fa": "{npc:3604}، کنار {npc:6286}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6094}, in the inn",
+  "comment": "Step 32: Byancie | {npc:6094} Byancie",
+  "fa": "{npc:6094}، در مسافرخانه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Priests: {quest:5621} counts only {spell:613} (Rank 2). {npc:3600} trains priests too: learn it from her now if you have not yet.",
+  "comment": "Step 33: Dolanaar | {quest:5621} Garments of the Moon · {spell:613} Lesser Heal · {npc:3600} Laurna Morninglight",
+  "fa": "Priestها: {quest:5621} فقط {spell:613} (Rank 2) را حساب می‌کند. {npc:3600} هم به Priestها آموزش می‌دهد: اگر هنوز یادش نگرفته‌ای، همین حالا از او یادش بگیر."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3515}, south of the inn",
+  "comment": "{npc:3515} Corithras Moonrage",
+  "fa": "{npc:3515}، جنوب مسافرخانه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3608}, upstairs",
+  "comment": "{npc:3608} Aldia",
+  "fa": "{npc:3608}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3567}, upstairs",
+  "comment": "{npc:3567} Tallonkai Swiftroot",
+  "fa": "{npc:3567}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3600}, inside",
+  "comment": "{npc:3600} Laurna Morninglight",
+  "fa": "{npc:3600}، داخل"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3600}: heal {npc:12429} by {area:259}",
+  "comment": "{npc:3600} Laurna Morninglight · {npc:12429} Sentinel Shaya · {area:259} Lake Al'Ameth",
+  "fa": "{npc:3600}: {npc:12429} را کنار {area:259} هیل کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2151} patrols the road west of the village: if she isn't at the arrow, follow the road until you meet her.",
+  "comment": "Step 34: Dolanaar | {npc:2151} Moon Priestess Amara",
+  "fa": "{npc:2151} در جادهٔ غرب روستا گشت می‌زند: اگر در فلش نیست، جاده را دنبال کن تا به او برسی."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2151}, on the road west of the village",
+  "comment": "{npc:2151} Moon Priestess Amara",
+  "fa": "{npc:2151}، در جادهٔ غرب روستا"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:940}: kill these as you meet them",
+  "comment": "Step 35: Teldrassil: kill these as you meet them | {quest:940} Teldrassil",
+  "fa": "{quest:940}: هر وقت به این‌ها رسیدی بکششان"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Nightsabers, Strigid Owls and Webwood Lurkers roam all around {area:186} and along the road east; the lurkers also drop the recipe's spider legs. The moonwell is at the west edge of {area:260}.\nCareful: the Befouled Webwoods (10-11) in the woods north-west of {area:186}, around 47-52,34-56, are over you now: take the silk from the Webwood Lurkers and leave the webwoods for {npc:3567}'s quest later. Duskstalker (9, a rare nightsaber) and Oakenscowl (9, elite) roam the woods south of {area:186}, around 54-62,73-77: leave them be.",
+  "comment": "{area:186} Dolanaar · {area:260} Starbreeze Village · {npc:3567} Tallonkai Swiftroot | plural, as words: Strigid Owls = {npc:1995} Strigid Owl · Webwood Lurkers = {npc:1998} Webwood Lurker · Befouled Webwoods = {npc:272096} Befouled Webwood",
+  "fa": "Nightsaberها، Strigid Owlها و Webwood Lurkerها دور {area:186} و در امتداد جادهٔ شرق پرسه می‌زنند؛ lurkerها پاهای عنکبوت دستور غذا را هم دراپ می‌کنند. ماه‌چاه در لبهٔ غربی {area:260} است.\nمراقب باش: Befouled Webwoodها (10-11) در جنگل شمال‌غربی {area:186}، دور 47-52,34-56، الان بالاتر از تو هستند: ابریشم را از Webwood Lurkerها بگیر و webwoodها را برای کوئست {npc:3567} بعداً بگذار. Duskstalker (9، nightsaberی ریر) و Oakenscowl (9، الیت) در جنگل جنوب {area:186} پرسه می‌زنند، دور 54-62,73-77: رهایشان کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Nightsabers",
+  "comment": "",
+  "fa": "Nightsaberها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Webwood Lurkers",
+  "comment": "plural, as words: Webwood Lurkers = {npc:1998} Webwood Lurker",
+  "fa": "Webwood Lurkerها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2150} sits by the road just east of {area:186}, between {area:186} and {area:260}.",
+  "comment": "Step 36: Zenn Foulhoof | {npc:2150} Zenn Foulhoof · {area:186} Dolanaar · {area:260} Starbreeze Village",
+  "fa": "{npc:2150} کنار جاده درست شرق {area:186} نشسته، بین {area:186} و {area:260}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2107} stands upstairs in a house in the village, east of the moonwell: go up inside, the arrow cannot tell the floors apart. {object:126158} is in the house on the hill at the east end of the village.",
+  "comment": "Step 37: Starbreeze Village | {npc:2107} Gaerolas Talvethren · {object:126158} Tallonkai's Dresser",
+  "fa": "{npc:2107} طبقهٔ بالای خانه‌ای در روستا ایستاده، شرق ماه‌چاه: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد. {object:126158} در خانهٔ روی تپه در انتهای شرقی روستاست."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Use the {item:5619} at the moonwell",
+  "comment": "{item:5619} Jade Phial",
+  "fa": "از {item:5619} در ماه‌چاه استفاده کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{object:126158}; inside",
+  "comment": "{object:126158} Tallonkai's Dresser",
+  "fa": "{object:126158}؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South-west of Starbreeze, south of {npc:2150}. {npc:2080} tends his saplings on the shore; Lasher Sproutlings and Timberlings wander around him, and the {quest:919} grow among them.",
+  "comment": "{npc:2150} Zenn Foulhoof · {npc:2080} Denalan · {quest:919} Timberling Sprouts | plural, as words: Lasher Sproutlings = {npc:275703} Lasher Sproutling",
+  "fa": "جنوب‌غربی Starbreeze، جنوب {npc:2150}. {npc:2080} از نهال‌هایش در ساحل مراقبت می‌کند؛ Lasher Sproutlingها و Timberlingها دورش پرسه می‌زنند و {quest:919} میانشان رشد می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2080}: {quest:922} in {zone:1457} takes it",
+  "comment": "{npc:2080} Denalan · {quest:922} Rellian Greenspyre · {zone:1457} Darnassus",
+  "fa": "{npc:2080}: {quest:922} در {zone:1457} تحویلش می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:12429} kneels wounded on the rocks at the north edge of {area:259}, on the walk back to {area:186}, with no quest mark over her. Cast {spell:613} (Rank 2) on her, then {spell:1243}: Rank 1 of {spell:613} does not count. She runs off once both land and is back in about 5 minutes.",
+  "comment": "Step 39: Sentinel Shaya | {npc:12429} Sentinel Shaya · {area:259} Lake Al'Ameth · {area:186} Dolanaar · {spell:613} Lesser Heal · {spell:1243} Power Word: Fortitude",
+  "fa": "{npc:12429} زخمی روی سنگ‌های لبهٔ شمالی {area:259} زانو زده، در راه برگشت به {area:186}، بدون نشان کوئست بالای سرش. {spell:613} (Rank 2) را رویش کست کن، بعد {spell:1243}: Rank 1 از {spell:613} حساب نمی‌شود. وقتی هر دو بخورند می‌دود و حدود 5 دقیقه بعد برمی‌گردد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Heal and fortify {npc:12429}",
+  "comment": "{npc:12429} Sentinel Shaya",
+  "fa": "{npc:12429} را هیل و تقویت کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Fel Cones lie under the trees all around {area:186} and {npc:2150}: pick them up on the road east and hand them to {npc:2150} on the way to {npc:7234}.",
+  "comment": "{area:186} Dolanaar · {npc:2150} Zenn Foulhoof · {npc:7234} Ferocitas the Dream Eater | plural, as words: Fel Cones = {object:1673} Fel Cone",
+  "fa": "Fel Coneها زیر درخت‌ها دور {area:186} و {npc:2150} افتاده‌اند: در جادهٔ شرق برشان دار و در راه {npc:7234} به {npc:2150} تحویلشان بده."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Gnarlpine Mystics and {npc:7234} camp north-east of {area:260}. {npc:7234} drops the {item:8049}: open it for the jewel.\nCareful: {npc:7234} waits near the camp fire with mystics around him, so pulling him without adds is hard.",
+  "comment": "{npc:7234} Ferocitas the Dream Eater · {area:260} Starbreeze Village · {item:8049} Gnarlpine Necklace | plural, as words: Gnarlpine Mystics = {npc:7235} Gnarlpine Mystic",
+  "fa": "Gnarlpine Mysticها و {npc:7234} شمال‌شرقی {area:260} کمپ زده‌اند. {npc:7234} {item:8049} را دراپ می‌کند: برای جواهر بازش کن.\nمراقب باش: {npc:7234} نزدیک آتش کمپ با mysticهای دورش منتظر است، پس پول کردنش بدون اد سخت است."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:8049}, from {npc:7234}",
+  "comment": "{item:8049} Gnarlpine Necklace · {npc:7234} Ferocitas the Dream Eater",
+  "fa": "{item:8049}، از {npc:7234}"
+ }
+]

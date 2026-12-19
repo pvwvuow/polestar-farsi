@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:7984}",
+    "fa": "از {item:7984} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:7985}",
+    "fa": "از {item:7985} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:7989}",
+    "fa": "از {item:7989} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Weapon recipes, then a master",
+    "fa": "دستورهای سلاح، بعد یک استاد"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "{item:2842} dear? 15 Bronze Warhammers reach 140 too.",
+    "fa": "{item:2842} گران است؟ 15 Bronze Warhammers هم به 140 می‌رساند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "{quest:7652} asks for level 50.",
+    "fa": "{quest:7652} لول 50 می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:129} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:129} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:164} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:164} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:165} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:165} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:171} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:171} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:182} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:182} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:186} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:186} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:197} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:197} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:202} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:202} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:333} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:333} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:356} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:356} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A camp item: needs {skill:393} skill 20.",
+    "fa": "یک آیتم کمپ: اسکیل {skill:393} 20 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A campfire, your profession's camp item and an hour of {spell:1229741}.",
+    "fa": "یک آتش کمپ، آیتم کمپ پروفشنت و یک ساعت {spell:1229741}."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A minute sitting there: an hour's buff from its items.",
+    "fa": "یک دقیقه آنجا بنشین: یک ساعت باف از آیتم‌هایش می‌گیری."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "A tool in your bags for Basic Campfire Kits.",
+    "fa": "یک ابزار در کیف‌هایت برای Basic Campfire Kits."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy 1 {item:159}",
+    "fa": "1 تا {item:159} بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy 1 {item:2320}",
+    "fa": "1 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy 1 {item:3371}",
+    "fa": "1 تا {item:3371} بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy 1 {item:4470}",
+    "fa": "1 تا {item:4470} بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy 2 Simple Woods",
+    "fa": "2 تا Simple Woods بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy 5 {item:4470}",
+    "fa": "5 تا {item:4470} بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Buy {item:4471}",
+    "fa": "{item:4471} را بخر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Camping",
+    "fa": "کمپینگ"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279944}",
+    "fa": "1 تا {item:279944} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279950}",
+    "fa": "1 تا {item:279950} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279956}",
+    "fa": "1 تا {item:279956} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279960}",
+    "fa": "1 تا {item:279960} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279962}",
+    "fa": "1 تا {item:279962} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279967}",
+    "fa": "1 تا {item:279967} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279968}",
+    "fa": "1 تا {item:279968} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279972}",
+    "fa": "1 تا {item:279972} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279973}",
+    "fa": "1 تا {item:279973} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279976}",
+    "fa": "1 تا {item:279976} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279978}",
+    "fa": "1 تا {item:279978} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 1 {item:279979}",
+    "fa": "1 تا {item:279979} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Craft 5 Basic Campfire Kits",
+    "fa": "5 تا Basic Campfire Kits کرفت کن"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:10940}",
+    "fa": "1 تا {item:10940} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:2447}",
+    "fa": "1 تا {item:2447} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:2835}",
+    "fa": "1 تا {item:2835} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:2840}",
+    "fa": "1 تا {item:2840} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:2996}",
+    "fa": "1 تا {item:2996} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:4359}",
+    "fa": "1 تا {item:4359} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:4361}",
+    "fa": "1 تا {item:4361} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:6291}",
+    "fa": "1 تا {item:6291} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 1 {item:765}",
+    "fa": "1 تا {item:765} بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 3 Light Leathers",
+    "fa": "3 تا Light Leathers بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 3 Linen Bandages",
+    "fa": "3 تا Linen Bandages بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Get 5 Light Leathers",
+    "fa": "5 تا Light Leathers بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "It holds three camp items, one for each player at it.",
+    "fa": "سه آیتم کمپ نگه می‌دارد، یکی برای هر بازیکن کنارش."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Kits stack in one slot; friends can use the spares.",
+    "fa": "کیت‌ها در یک اسلات روی هم می‌نشینند؛ دوستانت می‌توانند از اضافه‌ها استفاده کنند."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {skill:185}",
+    "fa": "{skill:185} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1229432}",
+    "fa": "{spell:1229432} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1229504}",
+    "fa": "{spell:1229504} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1229517}",
+    "fa": "{spell:1229517} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1229705}",
+    "fa": "{spell:1229705} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1229745}",
+    "fa": "{spell:1229745} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1230117}",
+    "fa": "{spell:1230117} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1230161}",
+    "fa": "{spell:1230161} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1230171}",
+    "fa": "{spell:1230171} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1230564}",
+    "fa": "{spell:1230564} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1230643}",
+    "fa": "{spell:1230643} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1230656}",
+    "fa": "{spell:1230656} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Learn {spell:1263425}",
+    "fa": "{spell:1263425} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Limited stock: vendor, disenchanting or Auction House.",
+    "fa": "موجودی محدود: فروشنده، Disenchant یا Auction House."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Limited stock: vendors, {skill:202} 50, Auction House.",
+    "fa": "موجودی محدود: فروشنده‌ها، {skill:202} ‏50، Auction House."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "One camp item a player, then an hour before the next.",
+    "fa": "برای هر بازیکن یک آیتم کمپ، بعد یک ساعت تا بعدی."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "One {item:4470} makes one {item:279981}.",
+    "fa": "یک {item:4470} یک {item:279981} می‌سازد."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place a {spell:1229737}",
+    "fa": "یک {spell:1229737} بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279944} by the campfire",
+    "fa": "{item:279944} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279950} by the campfire",
+    "fa": "{item:279950} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279956} by the campfire",
+    "fa": "{item:279956} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279960} by the campfire",
+    "fa": "{item:279960} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279962} by the campfire",
+    "fa": "{item:279962} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279967} by the campfire",
+    "fa": "{item:279967} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279968} by the campfire",
+    "fa": "{item:279968} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279972} by the campfire",
+    "fa": "{item:279972} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279973} by the campfire",
+    "fa": "{item:279973} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279976} by the campfire",
+    "fa": "{item:279976} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279978} by the campfire",
+    "fa": "{item:279978} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Place your {item:279979} by the campfire",
+    "fa": "{item:279979} خودت را کنار آتش کمپ بگذار"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Players gather or make it; the Auction House sells it.",
+    "fa": "بازیکن‌ها جمعش می‌کنند یا می‌سازندش؛ Auction House هم می‌فروشدش."
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "Sit by the campfire until {spell:1229741} starts",
+    "fa": "کنار آتش کمپ بنشین تا {spell:1229741} شروع شود"
+  },
+  {
+    "guide": "forever/professions/camping",
+    "en": "{skill:185} 1 teaches the {item:279981}, at any level.",
+    "fa": "{skill:185} ‏1، {item:279981} را در هر لولی یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "A {item:279981} placed from your bags counts too.",
+    "fa": "{item:279981}ای که از کیفت بگذاری هم حساب می‌شود."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Accept {quest:6610}",
+    "fa": "{quest:6610} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Boars near your starting town drop the meat.",
+    "fa": "گرازهای نزدیک شهر شروع‌کننده‌ات گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 172 {item:3713}",
+    "fa": "172 تا {item:3713} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 18 {item:159}",
+    "fa": "18 تا {item:159} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 20 {item:2692}",
+    "fa": "20 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 227 {item:3713}",
+    "fa": "227 تا {item:3713} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 28 {item:2692}",
+    "fa": "28 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 37 {item:2678}",
+    "fa": "37 تا {item:2678} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 55 Shiny Red Apples",
+    "fa": "55 تا Shiny Red Apples بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 55 {item:2678}",
+    "fa": "55 تا {item:2678} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 55 {item:2692}",
+    "fa": "55 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy 83 {item:2692}",
+    "fa": "83 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:12228} · {npc:2810}, {npc:4897} or {npc:734}",
+    "fa": "{item:12228} را بخر · {npc:2810}، {npc:4897} یا {npc:734}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:12228} · {npc:2821}, {npc:4879} or {npc:1148}",
+    "fa": "{item:12228} را بخر · {npc:2821}، {npc:4879} یا {npc:1148}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:13939} · {npc:8137}",
+    "fa": "{item:13939} را بخر · {npc:8137}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:13945} · {npc:8137}",
+    "fa": "{item:13945} را بخر · {npc:8137}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:16072} · {npc:12033}",
+    "fa": "{item:16072} را بخر · {npc:12033}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:16072} · {npc:3955}",
+    "fa": "{item:16072} را بخر · {npc:3955}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:16110} · {npc:2803} or {npc:11187}",
+    "fa": "{item:16110} را بخر · {npc:2803} یا {npc:11187}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:16110} · {npc:2806} or {npc:11187}",
+    "fa": "{item:16110} را بخر · {npc:2806} یا {npc:11187}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:18046} · {npc:4782}, {npc:7733}, {npc:8125} or {npc:255894}",
+    "fa": "{item:18046} را بخر · {npc:4782}، {npc:7733}، {npc:8125} یا {npc:255894}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:18046} · {npc:7733}, {npc:8125} or {npc:255894}",
+    "fa": "{item:18046} را بخر · {npc:7733}، {npc:8125} یا {npc:255894}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:3682} · {npc:340}",
+    "fa": "{item:3682} را بخر · {npc:340}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:3734} · {npc:3960}",
+    "fa": "{item:3734} را بخر · {npc:3960}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:3735} · {npc:3489}",
+    "fa": "{item:3735} را بخر · {npc:3489}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:5486} · {npc:3482}",
+    "fa": "{item:5486} را بخر · {npc:3482}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:5488} · {npc:3482}",
+    "fa": "{item:5488} را بخر · {npc:3482}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:6325} · {npc:3029}, {npc:4574}, {npc:5940} or {npc:3550}",
+    "fa": "{item:6325} را بخر · {npc:3029}، {npc:4574}، {npc:5940} یا {npc:3550}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:6325} · {npc:66}, {npc:5494}, {npc:4265}, {npc:8508} or {npc:1684}",
+    "fa": "{item:6325} را بخر · {npc:66}، {npc:5494}، {npc:4265}، {npc:8508} یا {npc:1684}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:6328} · {npc:3027}, {npc:4574}, {npc:5940}, {npc:5748} or {npc:257006}",
+    "fa": "{item:6328} را بخر · {npc:3027}، {npc:4574}، {npc:5940}، {npc:5748} یا {npc:257006}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:6328} · {npc:66}, {npc:5162}, {npc:1684}, {npc:4265} or {npc:257006}",
+    "fa": "{item:6328} را بخر · {npc:66}، {npc:5162}، {npc:1684}، {npc:4265} یا {npc:257006}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:6330} · {npc:3027}, {npc:4553}, {npc:2397}, {npc:3029}, {npc:3497} or {npc:260487}",
+    "fa": "{item:6330} را بخر · {npc:3027}، {npc:4553}، {npc:2397}، {npc:3029}، {npc:3497} یا {npc:260487}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Buy {item:6330} · {npc:5494}, {npc:2383}, {npc:3497} or {npc:260487}",
+    "fa": "{item:6330} را بخر · {npc:5494}، {npc:2383}، {npc:3497} یا {npc:260487}"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Choose how you get your ingredients",
+    "fa": "انتخاب کن موادت را چطور می‌گیری"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 18 Nightfin Soups until 300",
+    "fa": "18 تا Nightfin Soups بپز تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 20 Big Bear Steaks until 150",
+    "fa": "20 تا Big Bear Steaks بپز تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 28 Curiously Tasty Omelets until 175",
+    "fa": "28 تا Curiously Tasty Omelets بپز تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 28 {item:5527} until 175",
+    "fa": "28 تا {item:5527} بپز تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 28 {spell:3398} until 175",
+    "fa": "28 تا {spell:3398} بپز تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 37 Crab Cakes until 130",
+    "fa": "37 تا Crab Cakes بپز تا به 130 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 53 {item:4593} until 150",
+    "fa": "53 تا {item:4593} بپز تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Charred Wolf Meats until 50",
+    "fa": "55 تا Charred Wolf Meats بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Coyote Steaks until 100",
+    "fa": "55 تا Coyote Steaks بپز تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Crispy Lizard Tails until 150",
+    "fa": "55 تا Crispy Lizard Tails بپز تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Herb Baked Eggs until 50",
+    "fa": "55 تا Herb Baked Eggs بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Roast Raptors until 225",
+    "fa": "55 تا Roast Raptors بپز تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Roasted Boar Meats until 50",
+    "fa": "55 تا Roasted Boar Meats بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Strider Stews until 100",
+    "fa": "55 تا Strider Stews بپز تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 Tender Wolf Steaks until 275",
+    "fa": "55 تا Tender Wolf Steaks بپز تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 {item:4592} until 100",
+    "fa": "55 تا {item:4592} بپز تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 55 {item:6290} until 50",
+    "fa": "55 تا {item:6290} بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 72 {item:6887} until 285",
+    "fa": "72 تا {item:6887} بپز تا به 285 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook 86 Monster Omelets until 300",
+    "fa": "86 تا Monster Omelets بپز تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Cook what you kill while leveling",
+    "fa": "هرچه را هنگام لول‌آپ می‌کشی بپز"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Crawlers of the {zone:1436} and {zone:1439} coasts.",
+    "fa": "خزنده‌های ساحل‌های {zone:1436} و {zone:1439}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Fish / Auction House",
+    "fa": "ماهی / Auction House"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Fish you catch or buy",
+    "fa": "ماهی‌ای که می‌گیری یا می‌خری"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 18 Nightfin Soups.",
+    "fa": "برای 18 تا Nightfin Soups."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 20 Big Bear Steaks.",
+    "fa": "برای 20 تا Big Bear Steaks."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 28 Curiously Tasty Omelets and 55 Roast Raptors.",
+    "fa": "برای 28 تا Curiously Tasty Omelets و 55 Roast Raptors."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 28 Curiously Tasty Omelets.",
+    "fa": "برای 28 تا Curiously Tasty Omelets."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 28 {item:5527} and 55 Roast Raptors.",
+    "fa": "برای 28 تا {item:5527} و 55 Roast Raptors."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 28 {item:5527}.",
+    "fa": "برای 28 تا {item:5527}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 28 {spell:3398} and 55 Roast Raptors.",
+    "fa": "برای 28 تا {spell:3398} و 55 Roast Raptors."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 28 {spell:3398}.",
+    "fa": "برای 28 تا {spell:3398}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 37 Crab Cakes.",
+    "fa": "برای 37 تا Crab Cakes."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 53 {item:4593}.",
+    "fa": "برای 53 تا {item:4593}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Charred Wolf Meats.",
+    "fa": "برای 55 تا Charred Wolf Meats."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Coyote Steaks.",
+    "fa": "برای 55 تا Coyote Steaks."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Crispy Lizard Tails.",
+    "fa": "برای 55 تا Crispy Lizard Tails."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Herb Baked Eggs.",
+    "fa": "برای 55 تا Herb Baked Eggs."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Roast Raptors.",
+    "fa": "برای 55 تا Roast Raptors."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Roasted Boar Meats.",
+    "fa": "برای 55 تا Roasted Boar Meats."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Strider Stews.",
+    "fa": "برای 55 تا Strider Stews."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Tender Wolf Steaks and 86 Monster Omelets.",
+    "fa": "برای 55 تا Tender Wolf Steaks و 86 Monster Omelets."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 Tender Wolf Steaks.",
+    "fa": "برای 55 تا Tender Wolf Steaks."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 {item:4592}.",
+    "fa": "برای 55 تا {item:4592}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 55 {item:6290}.",
+    "fa": "برای 55 تا {item:6290}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 72 {item:6887}.",
+    "fa": "برای 72 تا {item:6887}."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For 86 Monster Omelets.",
+    "fa": "برای 86 تا Monster Omelets."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "For {quest:6610}, which teaches Artisan {skill:185}.",
+    "fa": "برای {quest:6610} که Artisan {skill:185} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 10 {item:7974}",
+    "fa": "10 تا {item:7974} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 12 Giant Eggs",
+    "fa": "12 تا Giant Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 18 {item:13759}",
+    "fa": "18 تا {item:13759} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 20 {item:3730}",
+    "fa": "20 تا {item:3730} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 20 {item:8932}",
+    "fa": "20 تا {item:8932} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 28 Raptor Eggs",
+    "fa": "28 تا Raptor Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 28 {item:3731}",
+    "fa": "28 تا {item:3731} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 28 {item:5504}",
+    "fa": "28 تا {item:5504} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 37 {item:2674}",
+    "fa": "37 تا {item:2674} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 53 {item:6308}",
+    "fa": "53 تا {item:6308} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 Chunks of Boar Meat",
+    "fa": "55 تا Chunks of Boar Meat بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 Raptor Fleshes",
+    "fa": "55 تا Raptor Fleshes بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 Small Eggs",
+    "fa": "55 تا Small Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 Thunder Lizard Tails",
+    "fa": "55 تا Thunder Lizard Tails بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 {item:12208}",
+    "fa": "55 تا {item:12208} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 {item:2672}",
+    "fa": "55 تا {item:2672} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 {item:2673}",
+    "fa": "55 تا {item:2673} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 {item:5469}",
+    "fa": "55 تا {item:5469} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 {item:6289}",
+    "fa": "55 تا {item:6289} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 55 {item:6291}",
+    "fa": "55 تا {item:6291} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 72 {item:4603}",
+    "fa": "72 تا {item:4603} بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Get 86 Giant Eggs",
+    "fa": "86 تا Giant Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Go to a cooking fire",
+    "fa": "به یک آتش آشپزی برو"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Hand in {quest:6610}",
+    "fa": "{quest:6610} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches Artisan {skill:185}.",
+    "fa": "Artisan {skill:185} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches Expert {skill:185} from your bags.",
+    "fa": "Expert {skill:185} را از کیف‌هایت یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:12210}.",
+    "fa": "{item:12210} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:12218}.",
+    "fa": "{item:12218} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:13931}.",
+    "fa": "{item:13931} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:18045}.",
+    "fa": "{item:18045} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:4592}.",
+    "fa": "{item:4592} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:4593}.",
+    "fa": "{item:4593} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:5477}.",
+    "fa": "{item:5477} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:5479}.",
+    "fa": "{item:5479} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:6290}.",
+    "fa": "{item:6290} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {item:6887}.",
+    "fa": "{item:6887} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {spell:3376}.",
+    "fa": "{spell:3376} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {spell:3397}.",
+    "fa": "{spell:3397} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "It teaches {spell:3398}.",
+    "fa": "{spell:3398} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Learn {skill:185}",
+    "fa": "{skill:185} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Learn {spell:2541}",
+    "fa": "{spell:2541} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Learn {spell:2544}",
+    "fa": "{spell:2544} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Learn {spell:6500}",
+    "fa": "{spell:6500} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Meat from the beasts on your route",
+    "fa": "گوشت از جانورهای سر راهت"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Reach level 35",
+    "fa": "به لول 35 برس"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Read {item:16072}",
+    "fa": "{item:16072} را بخوان"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Stranglethorn and Arathi raptors drop the flesh.",
+    "fa": "رپتورهای Stranglethorn و Arathi گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "The {zone:1437} raptors drop the eggs.",
+    "fa": "رپتورهای {zone:1437} تخم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Tirisfal's darkhounds drop the meat.",
+    "fa": "دارک‌هاوندهای Tirisfal گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Train Journeyman {skill:185}",
+    "fa": "{skill:185} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:12228}",
+    "fa": "از {item:12228} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:13939}",
+    "fa": "از {item:13939} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:13945}",
+    "fa": "از {item:13945} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:16110}",
+    "fa": "از {item:16110} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:18046}",
+    "fa": "از {item:18046} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:3682}",
+    "fa": "از {item:3682} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:3734}",
+    "fa": "از {item:3734} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:3735}",
+    "fa": "از {item:3735} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:5486}",
+    "fa": "از {item:5486} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:5488}",
+    "fa": "از {item:5488} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:6325}",
+    "fa": "از {item:6325} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:6328}",
+    "fa": "از {item:6328} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "Use {item:6330}",
+    "fa": "از {item:6330} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "You can switch later, on this step.",
+    "fa": "بعداً، در همین مرحله، می‌توانی عوض کنی."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{area:287}'s mountain lions drop the meat.",
+    "fa": "شیرهای کوهی {area:287} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{quest:6610} asks for level 35.",
+    "fa": "{quest:6610} لول 35 می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1413}' plainstriders drop the meat.",
+    "fa": "پلین‌استرایدرهای {zone:1413} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1413}' thunder lizards drop the tails.",
+    "fa": "مارمولک‌های تندر {zone:1413} دم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1425} owlbeasts and rocs drop the eggs.",
+    "fa": "جغدجانورها و رخ‌های {zone:1425} تخم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1436}'s coyotes drop the meat.",
+    "fa": "کایوت‌های {zone:1436} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1438}'s owls drop the eggs.",
+    "fa": "جغدهای {zone:1438} تخم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1440}'s bears drop the meat.",
+    "fa": "خرس‌های {zone:1440} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/cooking",
+    "en": "{zone:1444} and {zone:1425} wolves drop the meat.",
+    "fa": "گرگ‌های {zone:1444} و {zone:1425} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "A tool: it stays in your bags; every enchant needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ هر افسون به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "A tool: many enchants at 300 need this rod.",
+    "fa": "یک ابزار: افسون‌های زیادی در 300 به این میله نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "A tool: the enchants from 130 need it in your bags.",
+    "fa": "یک ابزار: افسون‌های از 130 به آن در کیف‌هایت نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "A tool: the enchants from 160 need it in your bags.",
+    "fa": "یک ابزار: افسون‌های از 160 به آن در کیف‌هایت نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "A tool: the enchants from 205 need it in your bags.",
+    "fa": "یک ابزار: افسون‌های از 205 به آن در کیف‌هایت نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Any boots you wear or carry take them all.",
+    "fa": "هر چکمه‌ای که بپوشی یا همراهت باشد همه‌شان را می‌گیرد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Any chest piece you wear or carry takes them all.",
+    "fa": "هر قطعهٔ سینه‌ای که بپوشی یا همراهت باشد همه‌شان را می‌گیرد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Any cloak you wear or carry takes them all.",
+    "fa": "هر شنلی که بپوشی یا همراهت باشد همه‌شان را می‌گیرد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Any shield takes them all; they come back at 295.",
+    "fa": "هر سپری همه‌شان را می‌گیرد؛ در 295 برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Auction House · item level 5-15",
+    "fa": "Auction House · لول آیتم 5-15"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 1 {item:6217}",
+    "fa": "1 تا {item:6217} بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 16 Leaded Vials",
+    "fa": "16 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 18 Motes of Magic",
+    "fa": "18 تا Motes of Magic بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 19 Motes of Magic",
+    "fa": "19 تا Motes of Magic بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 25 Leaded Vials",
+    "fa": "25 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 26 Crystal Vials",
+    "fa": "26 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 32 Maple Seeds",
+    "fa": "32 تا Maple Seeds بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 41 Leaded Vials",
+    "fa": "41 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 50 Stranglethorn Seeds",
+    "fa": "50 تا Stranglethorn Seeds بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy 52 Crystal Vials",
+    "fa": "52 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy cheap greens",
+    "fa": "سبزهای ارزان بخر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:16217} · {npc:4229}",
+    "fa": "{item:16217} را بخر · {npc:4229}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:16217} · {npc:4561}",
+    "fa": "{item:16217} را بخر · {npc:4561}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:16243} · {npc:12022}",
+    "fa": "{item:16243} را بخر · {npc:12022}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:20752} · {npc:1318}, {npc:4228}, {npc:5158}, {npc:15419} or {npc:257020}",
+    "fa": "{item:20752} را بخر · {npc:1318}، {npc:4228}، {npc:5158}، {npc:15419} یا {npc:257020}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:20752} · {npc:3346}, {npc:3012}, {npc:4617}, {npc:5757}, {npc:5758}, {npc:15419} or {npc:257020}",
+    "fa": "{item:20752} را بخر · {npc:3346}، {npc:3012}، {npc:4617}، {npc:5757}، {npc:5758}، {npc:15419} یا {npc:257020}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:20753} · {npc:1318}, {npc:4228}, {npc:5158}, {npc:15419} or {npc:257020}",
+    "fa": "{item:20753} را بخر · {npc:1318}، {npc:4228}، {npc:5158}، {npc:15419} یا {npc:257020}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:20753} · {npc:3346}, {npc:3012}, {npc:4617}, {npc:5757}, {npc:5758}, {npc:15419} or {npc:257020}",
+    "fa": "{item:20753} را بخر · {npc:3346}، {npc:3012}، {npc:4617}، {npc:5757}، {npc:5758}، {npc:15419} یا {npc:257020}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:20754} · {npc:15419}",
+    "fa": "{item:20754} را بخر · {npc:15419}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Buy {item:20755} · {npc:15419}",
+    "fa": "{item:20755} را بخر · {npc:15419}"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 1 {item:11130}",
+    "fa": "1 تا {item:11130} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 1 {item:11145}",
+    "fa": "1 تا {item:11145} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 1 {item:16207} until 300",
+    "fa": "1 تا {item:16207} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 1 {item:6218}",
+    "fa": "1 تا {item:6218} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 1 {item:6339}",
+    "fa": "1 تا {item:6339} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 15 {spell:7457} until 100",
+    "fa": "15 تا {spell:7457} کرفت کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 16 Minor Mana Oils until 165",
+    "fa": "16 تا Minor Mana Oils کرفت کن تا به 165 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 18 {spell:7418} until 20",
+    "fa": "18 تا {spell:7418} کرفت کن تا به 20 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 20 {spell:7863} until 150",
+    "fa": "20 تا {spell:7863} کرفت کن تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 21 {spell:7420} until 85",
+    "fa": "21 تا {spell:7420} کرفت کن تا به 85 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 25 Lesser Wizard Oils until 220",
+    "fa": "25 تا Lesser Wizard Oils کرفت کن تا به 220 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 26 Lesser Mana Oils until 270",
+    "fa": "26 تا Lesser Mana Oils کرفت کن تا به 270 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 26 Wizard Oils until 295",
+    "fa": "26 تا Wizard Oils کرفت کن تا به 295 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 29 {spell:7771} until 130",
+    "fa": "29 تا {spell:7771} کرفت کن تا به 130 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 34 {spell:13815} until 250",
+    "fa": "34 تا {spell:13815} کرفت کن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 44 {spell:13637} until 200",
+    "fa": "44 تا {spell:13637} کرفت کن تا به 200 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 5 {spell:13746} until 225",
+    "fa": "5 تا {spell:13746} کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 5 {spell:20017} until 275",
+    "fa": "5 تا {spell:20017} کرفت کن تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 50 {spell:7420} until 70",
+    "fa": "50 تا {spell:7420} کرفت کن تا به 70 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 8 {spell:20017} until 299",
+    "fa": "8 تا {spell:20017} کرفت کن تا به 299 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Craft 9 {spell:7771} until 109",
+    "fa": "9 تا {spell:7771} کرفت کن تا به 109 برسی"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Disenchant green items until 20 · Disenchant: Professions tab (K by default)",
+    "fa": "آیتم‌های سبز را دیس‌انچنت کن تا به 20 برسی · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Disenchant greens you have",
+    "fa": "سبزهایی را که داری دیس‌انچنت کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 1 {item:11130}.",
+    "fa": "برای 1 تا {item:11130}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 1 {item:11145}.",
+    "fa": "برای 1 تا {item:11145}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 1 {item:16207}.",
+    "fa": "برای 1 تا {item:16207}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 1 {item:6218}.",
+    "fa": "برای 1 تا {item:6218}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 1 {item:6339}.",
+    "fa": "برای 1 تا {item:6339}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 100-109: taught now, saving a trip.",
+    "fa": "برای 100-109: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 16 Minor Mana Oils and 25 Lesser Wizard Oils.",
+    "fa": "برای 16 تا Minor Mana Oils و 25 Lesser Wizard Oils."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 16 Minor Mana Oils.",
+    "fa": "برای 16 تا Minor Mana Oils."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 18 {spell:7418}.",
+    "fa": "برای 18 تا {spell:7418}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 25 Lesser Wizard Oils.",
+    "fa": "برای 25 تا Lesser Wizard Oils."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 26 Lesser Mana Oils and 26 Wizard Oils.",
+    "fa": "برای 26 تا Lesser Mana Oils و 26 Wizard Oils."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 26 Lesser Mana Oils.",
+    "fa": "برای 26 تا Lesser Mana Oils."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 26 Wizard Oils.",
+    "fa": "برای 26 تا Wizard Oils."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 34 {spell:13815}.",
+    "fa": "برای 34 تا {spell:13815}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 5 {spell:20017}.",
+    "fa": "برای 5 تا {spell:20017}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 50 {spell:7420}.",
+    "fa": "برای 50 تا {spell:7420}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 8 {spell:20017}.",
+    "fa": "برای 8 تا {spell:20017}."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For 85-100: taught now, saving a trip.",
+    "fa": "برای 85-100: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For the crafts to 109.",
+    "fa": "برای کرفت‌های تا 109."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For the crafts to 150.",
+    "fa": "برای کرفت‌های تا 150."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For the crafts to 200.",
+    "fa": "برای کرفت‌های تا 200."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For the crafts to 225.",
+    "fa": "برای کرفت‌های تا 225."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "For the crafts to 70.",
+    "fa": "برای کرفت‌های تا 70."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:11082} · Disenchant: Professions tab (K by default)",
+    "fa": "1 تا {item:11082} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:11083} · Disenchant: Professions tab (K by default)",
+    "fa": "1 تا {item:11083} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:11128}",
+    "fa": "1 تا {item:11128} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:11135} · Disenchant: Professions tab (K by default)",
+    "fa": "1 تا {item:11135} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:11137} · Disenchant: Professions tab (K by default)",
+    "fa": "1 تا {item:11137} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:11144}",
+    "fa": "1 تا {item:11144} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:1210}",
+    "fa": "1 تا {item:1210} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:13926}",
+    "fa": "1 تا {item:13926} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:16206}",
+    "fa": "1 تا {item:16206} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:5500}",
+    "fa": "1 تا {item:5500} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:6338}",
+    "fa": "1 تا {item:6338} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 1 {item:7971}",
+    "fa": "1 تا {item:7971} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 10 {item:16204} · Disenchant: Professions tab (K by default)",
+    "fa": "10 تا {item:16204} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 138 {item:10940} · Disenchant: Professions tab (K by default)",
+    "fa": "138 تا {item:10940} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 2 Large Brilliant Shards · Disenchant: Professions tab (K by default)",
+    "fa": "2 تا Large Brilliant Shards بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 26 {item:11176} · Disenchant: Professions tab (K by default)",
+    "fa": "26 تا {item:11176} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 26 {item:8831}",
+    "fa": "26 تا {item:8831} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 3 {item:10940} · Disenchant: Professions tab (K by default)",
+    "fa": "3 تا {item:10940} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 30 {item:11137} · Disenchant: Professions tab (K by default)",
+    "fa": "30 تا {item:11137} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 30 {item:11176} · Disenchant: Professions tab (K by default)",
+    "fa": "30 تا {item:11176} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 34 {item:11137} · Disenchant: Professions tab (K by default)",
+    "fa": "34 تا {item:11137} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 4 Greater Eternal Essences · Disenchant: Professions tab (K by default)",
+    "fa": "4 تا Greater Eternal Essences بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 4 Lesser Magic Essences · Disenchant: Professions tab (K by default)",
+    "fa": "4 تا Lesser Magic Essences بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 4 Small Brilliant Shards · Disenchant: Professions tab (K by default)",
+    "fa": "4 تا Small Brilliant Shards بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 48 {item:11176} · Disenchant: Professions tab (K by default)",
+    "fa": "48 تا {item:11176} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 50 {item:10940} · Disenchant: Professions tab (K by default)",
+    "fa": "50 تا {item:10940} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 52 {object:2866}",
+    "fa": "52 تا {object:2866} بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 60 {item:11083} · Disenchant: Professions tab (K by default)",
+    "fa": "60 تا {item:11083} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 69 {item:10940} · Disenchant: Professions tab (K by default)",
+    "fa": "69 تا {item:10940} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Get 78 {item:16204} · Disenchant: Professions tab (K by default)",
+    "fa": "78 تا {item:16204} بگیر · Disenchant: تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Go to {area:1517}",
+    "fa": "به {area:1517} برو"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "It teaches {item:16207}.",
+    "fa": "{item:16207} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "It teaches {item:20745}.",
+    "fa": "{item:20745} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "It teaches {item:20746}.",
+    "fa": "{item:20746} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "It teaches {item:20747}.",
+    "fa": "{item:20747} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "It teaches {item:20750}.",
+    "fa": "{item:20750} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "It teaches {spell:20017}.",
+    "fa": "{spell:20017} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {skill:333}",
+    "fa": "{skill:333} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:13628}",
+    "fa": "{spell:13628} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:13637}",
+    "fa": "{spell:13637} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:13702}",
+    "fa": "{spell:13702} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:13746}",
+    "fa": "{spell:13746} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:13815}",
+    "fa": "{spell:13815} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:7420}",
+    "fa": "{spell:7420} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:7457}",
+    "fa": "{spell:7457} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:7771}",
+    "fa": "{spell:7771} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:7795}",
+    "fa": "{spell:7795} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Learn {spell:7863}",
+    "fa": "{spell:7863} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Nearly every item gives a point below 20.",
+    "fa": "تقریباً هر آیتم زیر 20 یک پوینت می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Needs level 35. Only {npc:11073} trains Artisan.",
+    "fa": "لول 35 لازم است. فقط {npc:11073} ‏Artisan را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "No use for the rod yet? One more shield does it.",
+    "fa": "هنوز برای میله کاربردی نداری؟ یک سپر دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Only if disenchanting didn't get you to 20.",
+    "fa": "فقط اگر Disenchant کردن تو را به 20 نرساند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "She appears once her room is cleared: a group helps.",
+    "fa": "وقتی اتاقش پاک شود ظاهر می‌شود: گروه کمک می‌کند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Short of 130? The boots next carry on from there.",
+    "fa": "به 130 نرسیدی؟ چکمه‌های بعدی از همان‌جا ادامه می‌دهند."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Skip to the bracer enchants",
+    "fa": "بپر به افسون‌های مچ‌بند"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Taught at 20, earlier in the guide.",
+    "fa": "در 20 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Taught at 270, earlier in the guide.",
+    "fa": "در 270 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Taught at 70, earlier in the guide.",
+    "fa": "در 70 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "They get you to 20",
+    "fa": "تو را به 20 می‌رسانند"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Train Artisan {skill:333} · {npc:11073}",
+    "fa": "{skill:333} · {npc:11073} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Train Expert {skill:333}",
+    "fa": "{skill:333} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Train Journeyman {skill:333}",
+    "fa": "{skill:333} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Use {item:16217}",
+    "fa": "از {item:16217} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Use {item:16243}",
+    "fa": "از {item:16243} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Use {item:20752}",
+    "fa": "از {item:20752} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Use {item:20753}",
+    "fa": "از {item:20753} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Use {item:20754}",
+    "fa": "از {item:20754} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Use {item:20755}",
+    "fa": "از {item:20755} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Yellow from 180: short of 200? A few more do it.",
+    "fa": "از 180 زرد می‌شود: به 200 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "Yellow from 230: short of 250? A few more do it.",
+    "fa": "از 230 زرد می‌شود: به 250 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/enchanting",
+    "en": "from quests and mobs",
+    "fa": "از کوئست‌ها و ماب‌ها"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "A tool: it stays in your bags; many recipes need it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ دستورهای زیادی به آن نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "A tool: it stays in your bags; most recipes need it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ بیشتر دستورها به آن نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "A tool: some {skill:202} recipes need it in your bags.",
+    "fa": "یک ابزار: بعضی دستورهای {skill:202} به آن در کیف‌هایت نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3632}",
+    "fa": "{quest:3632} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3633}",
+    "fa": "{quest:3633} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3637}",
+    "fa": "{quest:3637} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3638}",
+    "fa": "{quest:3638} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3639}",
+    "fa": "{quest:3639} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3640}",
+    "fa": "{quest:3640} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3641}",
+    "fa": "{quest:3641} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3642}",
+    "fa": "{quest:3642} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:3643}",
+    "fa": "{quest:3643} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Accept {quest:4181}",
+    "fa": "{quest:4181} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Anvil",
+    "fa": "سندان"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Bombs, {area:2255} teleporter",
+    "fa": "بمب‌ها، تلپورتر {area:2255}"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy 10 {item:2880}",
+    "fa": "10 تا {item:2880} بخر"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy 25 {item:2880}",
+    "fa": "25 تا {item:2880} بخر"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy 4 Coal",
+    "fa": "4 تا Coal بخر"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy a {item:5956}",
+    "fa": "یک {item:5956} بخر"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy {item:13310} · {npc:2685}",
+    "fa": "{item:13310} را بخر · {npc:2685}"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy {item:16042} · {npc:3413}",
+    "fa": "{item:16042} را بخر · {npc:3413}"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy {item:16042} · {npc:5175}",
+    "fa": "{item:16042} را بخر · {npc:5175}"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy {item:16047} · {npc:11185}",
+    "fa": "{item:16047} را بخر · {npc:11185}"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy {item:16047} · {npc:11185} or {npc:260565}",
+    "fa": "{item:16047} را بخر · {npc:11185} یا {npc:260565}"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Buy {item:16051} at the Auction House",
+    "fa": "{item:16051} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Choose your specialisation",
+    "fa": "تخصصت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 1 {item:10498} until 194",
+    "fa": "1 تا {item:10498} کرفت کن تا به 194 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 1 {item:10558}",
+    "fa": "1 تا {item:10558} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 1 {item:6219}",
+    "fa": "1 تا {item:6219} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 1 {spell:3938}",
+    "fa": "1 تا {spell:3938} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 1 {spell:3979}",
+    "fa": "1 تا {spell:3979} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 10 Big Iron Bombs",
+    "fa": "10 تا Big Iron Bombs کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 10 Bronze Tubes",
+    "fa": "10 تا Bronze Tubes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 10 Solid Dynamites",
+    "fa": "10 تا Solid Dynamites کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 10 Standard Scopes until 135",
+    "fa": "10 تا Standard Scopes کرفت کن تا به 135 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 10 {item:10505}",
+    "fa": "10 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 10 {spell:3945}",
+    "fa": "10 تا {spell:3945} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 14 {item:15992}",
+    "fa": "14 تا {item:15992} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 14 {item:15997} until 300",
+    "fa": "14 تا {item:15997} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 15 Bronze Frameworks",
+    "fa": "15 تا Bronze Frameworks کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 15 Bronze Frameworks · keep them for the sheep next",
+    "fa": "15 تا Bronze Frameworks کرفت کن · آن‌ها را برای گوسفندهای بعدی نگه دار"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 15 Explosive Sheeps until 175",
+    "fa": "15 تا Explosive Sheeps کرفت کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 15 Thorium Tubes until 300",
+    "fa": "15 تا Thorium Tubes کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 15 Whirring Bronze Gizmos",
+    "fa": "15 تا Whirring Bronze Gizmos کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 15 Whirring Bronze Gizmos · keep them for the sheep at 160",
+    "fa": "15 تا Whirring Bronze Gizmos کرفت کن · آن‌ها را برای گوسفندها در 160 نگه دار"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 17 Coarse Dynamites until 100",
+    "fa": "17 تا Coarse Dynamites کرفت کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 2 Advanced Target Dummies",
+    "fa": "2 تا Advanced Target Dummies کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 2 Bronze Frameworks",
+    "fa": "2 تا Bronze Frameworks کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 2 Gyrochronatoms",
+    "fa": "2 تا Gyrochronatoms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 2 Iron Struts",
+    "fa": "2 تا Iron Struts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 2 Silver Contacts",
+    "fa": "2 تا Silver Contacts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 20 Hi-Explosive Bombs until 250",
+    "fa": "20 تا Hi-Explosive Bombs کرفت کن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 20 Unstable Triggers",
+    "fa": "20 تا Unstable Triggers کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 20 {item:10505}",
+    "fa": "20 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 21 Unstable Triggers · keep 20 for the bombs at 238",
+    "fa": "21 تا Unstable Triggers کرفت کن · 20 تا را برای بمب‌ها در 238 نگه دار"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 21 {item:10505}",
+    "fa": "21 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 25 Bronze Tubes · keep 10 for the scopes at 125",
+    "fa": "25 تا Bronze Tubes کرفت کن · 10 تا را برای اسکوپ‌ها در 125 نگه دار"
+  },
+  {
+    "guide": "forever/professions/engineering",
+    "en": "Craft 28 Handfuls of Copper Bolts",
+    "fa": "28 تا Handfuls of Copper Bolts کرفت کن"
+  }
+]

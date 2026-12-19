@@ -1,0 +1,497 @@
+[
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "11 areas to discover here, levels 10-18.",
+    "fa": "11 منطقه برای کشف اینجا، لول‌های 10-18."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "11 areas to discover here, levels 15-24.",
+    "fa": "11 منطقه برای کشف اینجا، لول‌های 15-24."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "12 areas to discover here, levels 20-31.",
+    "fa": "12 منطقه برای کشف اینجا، لول‌های 20-31."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "12 areas to discover here, levels 5-10.",
+    "fa": "12 منطقه برای کشف اینجا، لول‌های 5-10."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "13 areas to discover here, levels 10-30.",
+    "fa": "13 منطقه برای کشف اینجا، لول‌های 10-30."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "14 areas to discover here, levels 9-18.",
+    "fa": "14 منطقه برای کشف اینجا، لول‌های 9-18."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "15 areas to discover here, levels 10-20.",
+    "fa": "15 منطقه برای کشف اینجا، لول‌های 10-20."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "15 areas to discover here, levels 20-30.",
+    "fa": "15 منطقه برای کشف اینجا، لول‌های 20-30."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "17 areas to discover here, levels 5-10.",
+    "fa": "17 منطقه برای کشف اینجا، لول‌های 5-10."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "18 areas to discover here, levels 4-12.",
+    "fa": "18 منطقه برای کشف اینجا، لول‌های 4-12."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:108} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:108} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:131} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:131} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:132} and move on; any one of these names counts",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:132} را لمس کن و ادامه بده؛ هرکدام از این نام‌ها حساب می‌شود"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:144} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:144} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:150} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:150} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:271} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:271} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:42} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:42} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:69} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:69} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:809} and move on; any one of these names counts",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:809} را لمس کن و ادامه بده؛ هرکدام از این نام‌ها حساب می‌شود"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:87} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:87} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {area:9} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:9} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Alliance guards: touch the edge of {zone:1453} and move on; any one of these names counts",
+    "fa": "نگهبان‌های Alliance: لبهٔ {zone:1453} را لمس کن و ادامه بده؛ هرکدام از این نام‌ها حساب می‌شود"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Exploration: {zone:1415} 1-30",
+    "fa": "اکتشاف: {zone:1415} 1-30"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Flight path here: {area:144} ({npc:1572}).",
+    "fa": "مسیر پرواز اینجا: {area:144} ({npc:1572})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Flight path here: {area:150} ({npc:1571}).",
+    "fa": "مسیر پرواز اینجا: {area:150} ({npc:1571})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Flight path here: {area:228} ({npc:2226}).",
+    "fa": "مسیر پرواز اینجا: {area:228} ({npc:2226})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Flight path here: {area:271} ({npc:2432}).",
+    "fa": "مسیر پرواز اینجا: {area:271} ({npc:2432})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Flight path here: {area:42} ({npc:2409}).",
+    "fa": "مسیر پرواز اینجا: {area:42} ({npc:2409})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Flight path here: {area:69} ({npc:931}).",
+    "fa": "مسیر پرواز اینجا: {area:69} ({npc:931})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Horde guards: touch the edge of {area:153} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:153} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Horde guards: touch the edge of {area:154} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:154} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Horde guards: touch the edge of {area:159} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:159} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Horde guards: touch the edge of {area:228} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:228} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-1-30",
+    "en": "Horde guards: touch the edge of {area:272} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:272} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "11 areas to discover here, levels 36-43.",
+    "fa": "11 منطقه برای کشف اینجا، لول‌های 36-43."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "14 areas to discover here, levels 36-45.",
+    "fa": "14 منطقه برای کشف اینجا، لول‌های 36-45."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "16 areas to discover here, levels 30-40.",
+    "fa": "16 منطقه برای کشف اینجا، لول‌های 30-40."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "Exploration: {zone:1415} 30-45",
+    "fa": "اکتشاف: {zone:1415} 30-45"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "Flight path here: {area:16724} ({npc:257087}).",
+    "fa": "مسیر پرواز اینجا: {area:16724} ({npc:257087})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "Flight path here: {area:320} ({npc:2835}).",
+    "fa": "مسیر پرواز اینجا: {area:320} ({npc:2835})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-30-45",
+    "en": "level 50 area, well above this guide's range",
+    "fa": "منطقهٔ لول 50، خیلی بالاتر از بازهٔ این راهنما"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "10 areas to discover here, levels 50-59.",
+    "fa": "10 منطقه برای کشف اینجا، لول‌های 50-59."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "13 areas to discover here, levels 46-57.",
+    "fa": "13 منطقه برای کشف اینجا، لول‌های 46-57."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "23 areas to discover here, levels 54-59.",
+    "fa": "23 منطقه برای کشف اینجا، لول‌های 54-59."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "3 areas to discover here, levels 50-60.",
+    "fa": "3 منطقه برای کشف اینجا، لول‌های 50-60."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "7 areas to discover here, levels 43-56.",
+    "fa": "7 منطقه برای کشف اینجا، لول‌های 43-56."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "9 areas to discover here, levels 46-63.",
+    "fa": "9 منطقه برای کشف اینجا، لول‌های 46-63."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Exploration: {zone:1415} 45-60",
+    "fa": "اکتشاف: {zone:1415} 45-60"
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Flight path here: {area:1438} ({npc:8609}).",
+    "fa": "مسیر پرواز اینجا: {area:1438} ({npc:8609})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Flight path here: {area:1446} ({npc:2941}).",
+    "fa": "مسیر پرواز اینجا: {area:1446} ({npc:2941})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Flight path here: {area:2268} ({npc:12617}).",
+    "fa": "مسیر پرواز اینجا: {area:2268} ({npc:12617})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Flight path here: {area:2418} ({npc:2299}).",
+    "fa": "مسیر پرواز اینجا: {area:2418} ({npc:2299})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Flight path here: {area:3197} ({npc:12596}).",
+    "fa": "مسیر پرواز اینجا: {area:3197} ({npc:12596})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "Flight path here: {area:348} ({npc:8018}).",
+    "fa": "مسیر پرواز اینجا: {area:348} ({npc:8018})."
+  },
+  {
+    "guide": "forever/exploration/eastern-kingdoms-45-60",
+    "en": "level 63 area, well above this guide's range",
+    "fa": "منطقهٔ لول 63، خیلی بالاتر از بازهٔ این راهنما"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "11 areas to discover here, levels 15-25.",
+    "fa": "11 منطقه برای کشف اینجا، لول‌های 15-25."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "11 areas to discover here, levels 5-10.",
+    "fa": "11 منطقه برای کشف اینجا، لول‌های 5-10."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "11 areas to discover here, levels 5-11.",
+    "fa": "11 منطقه برای کشف اینجا، لول‌های 5-11."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "16 areas to discover here, levels 5-10.",
+    "fa": "16 منطقه برای کشف اینجا، لول‌های 5-10."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "18 areas to discover here, levels 19-29.",
+    "fa": "18 منطقه برای کشف اینجا، لول‌های 19-29."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "25 areas to discover here, levels 10-33.",
+    "fa": "25 منطقه برای کشف اینجا، لول‌های 10-33."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "9 areas to discover here, levels 11-19.",
+    "fa": "9 منطقه برای کشف اینجا، لول‌های 11-19."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "9 areas to discover here, levels 24-35.",
+    "fa": "9 منطقه برای کشف اینجا، لول‌های 24-35."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {area:186} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:186} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {area:188} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:188} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {area:415} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:415} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {area:442} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:442} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {area:467} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:467} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {area:702} and move on",
+    "fa": "نگهبان‌های Alliance: لبهٔ {area:702} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Alliance guards: touch the edge of {zone:1457} and move on; any one of these names counts",
+    "fa": "نگهبان‌های Alliance: لبهٔ {zone:1457} را لمس کن و ادامه بده؛ هرکدام از این نام‌ها حساب می‌شود"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Exploration: {zone:1414} 1-30",
+    "fa": "اکتشاف: {zone:1414} 1-30"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Flight path here: {area:442} ({npc:3841}).",
+    "fa": "مسیر پرواز اینجا: {area:442} ({npc:3841})."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:222} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:222} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:2539} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:2539} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:362} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:362} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:363} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:363} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:367} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:367} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:378} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:378} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:380} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:380} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:460} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:460} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {area:484} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {area:484} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {zone:1454} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {zone:1454} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "Horde guards: touch the edge of {zone:1456} and move on",
+    "fa": "نگهبان‌های Horde: لبهٔ {zone:1456} را لمس کن و ادامه بده"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-1-30",
+    "en": "level 35 area, well above this guide's range",
+    "fa": "منطقهٔ لول 35، خیلی بالاتر از بازهٔ این راهنما"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-30-45",
+    "en": "16 areas to discover here, levels 41-60.",
+    "fa": "16 منطقه برای کشف اینجا، لول‌های 41-60."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-30-45",
+    "en": "7 areas to discover here, levels 36-61.",
+    "fa": "7 منطقه برای کشف اینجا، لول‌های 36-61."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-30-45",
+    "en": "Exploration: {zone:1414} 30-45",
+    "fa": "اکتشاف: {zone:1414} 30-45"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-30-45",
+    "en": "Flight path here: {area:608} ({npc:6706}).",
+    "fa": "مسیر پرواز اینجا: {area:608} ({npc:6706})."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-30-45",
+    "en": "level 60 area, well above this guide's range",
+    "fa": "منطقهٔ لول 60، خیلی بالاتر از بازهٔ این راهنما"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-30-45",
+    "en": "level 61 area, well above this guide's range",
+    "fa": "منطقهٔ لول 61، خیلی بالاتر از بازهٔ این راهنما"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "12 areas to discover here, levels 47-54.",
+    "fa": "12 منطقه برای کشف اینجا، لول‌های 47-54."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "13 areas to discover here, levels 55-60.",
+    "fa": "13 منطقه برای کشف اینجا، لول‌های 55-60."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "19 areas to discover here, levels 42-55.",
+    "fa": "19 منطقه برای کشف اینجا، لول‌های 42-55."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "7 areas to discover here, levels 48-55.",
+    "fa": "7 منطقه برای کشف اینجا، لول‌های 48-55."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "Exploration: {zone:1414} 45-60",
+    "fa": "اکتشاف: {zone:1414} 45-60"
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "Flight path here: {area:3425} ({npc:15177}).",
+    "fa": "مسیر پرواز اینجا: {area:3425} ({npc:15177})."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "Flight path here: {area:3425} ({npc:15178}).",
+    "fa": "مسیر پرواز اینجا: {area:3425} ({npc:15178})."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "Flight path here: {area:976} ({npc:7823}).",
+    "fa": "مسیر پرواز اینجا: {area:976} ({npc:7823})."
+  },
+  {
+    "guide": "forever/exploration/kalimdor-45-60",
+    "en": "Flight path here: {area:976} ({npc:7824}).",
+    "fa": "مسیر پرواز اینجا: {area:976} ({npc:7824})."
+  }
+]

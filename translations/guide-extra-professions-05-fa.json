@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at 100, earlier in the guide.",
+    "fa": "در 100 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at 175, earlier in the guide.",
+    "fa": "در 175 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at 245, earlier in the guide.",
+    "fa": "در 245 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at 75, earlier in the guide.",
+    "fa": "در 75 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at 95, earlier in the guide.",
+    "fa": "در 95 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at {skill:186} 125, earlier in the guide.",
+    "fa": "در {skill:186} 125 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at {skill:186} 165, earlier in the guide.",
+    "fa": "در {skill:186} 165 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at {skill:186} 175, earlier in the guide.",
+    "fa": "در {skill:186} 175 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at {skill:186} 250, earlier in the guide.",
+    "fa": "در {skill:186} 250 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Taught at {skill:186} 65, earlier in the guide.",
+    "fa": "در {skill:186} 65 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "The Alliance Armorsmithing quest asks for 6 of these.",
+    "fa": "کوئست Armorsmithing اتحاد 6 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "The Armorsmithing quest asks for 2 of these.",
+    "fa": "کوئست Armorsmithing ‏2 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "The Weaponsmithing quest asks for 2 of these.",
+    "fa": "کوئست Weaponsmithing ‏2 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "The bars next are smelted from what you mine.",
+    "fa": "شمش‌های بعدی از چیزی که معدن‌کاری می‌کنی ذوب می‌شوند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "The cheapest way to 300 when both plans are listed.",
+    "fa": "ارزان‌ترین راه تا 300 وقتی هر دو پلن لیست شده باشند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "The quests ask for level 40.",
+    "fa": "کوئست‌ها لول 40 می‌خواهند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "These carry on from wherever the stones left you.",
+    "fa": "این‌ها از هرجا سنگ‌ها رهایت کردند ادامه می‌دهند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "They take {skill:164} to about 115.",
+    "fa": "{skill:164} را تا حدود 115 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "They take {skill:164} to about 180.",
+    "fa": "{skill:164} را تا حدود 180 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "They take {skill:164} to about 84.",
+    "fa": "{skill:164} را تا حدود 84 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Train Artisan {skill:164}",
+    "fa": "{skill:164} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Train Artisan {skill:186}",
+    "fa": "{skill:186} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Train Expert {skill:164}",
+    "fa": "{skill:164} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Train Expert {skill:186}",
+    "fa": "{skill:186} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Train Journeyman {skill:164}",
+    "fa": "{skill:164} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Train Journeyman {skill:186}",
+    "fa": "{skill:186} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12163}",
+    "fa": "از {item:12163} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12164}",
+    "fa": "از {item:12164} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12688}",
+    "fa": "از {item:12688} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12690}",
+    "fa": "از {item:12690} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12697}",
+    "fa": "از {item:12697} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12700}",
+    "fa": "از {item:12700} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12704}",
+    "fa": "از {item:12704} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12713}",
+    "fa": "از {item:12713} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:12715}",
+    "fa": "از {item:12715} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:7983}",
+    "fa": "از {item:7983} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:7984}",
+    "fa": "از {item:7984} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:7985}",
+    "fa": "از {item:7985} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Use {item:7989}",
+    "fa": "از {item:7989} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Weapon recipes, then a master",
+    "fa": "دستورهای سلاح، بعد یک استاد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "{item:2842} dear? 15 Bronze Warhammers reach 140 too.",
+    "fa": "{item:2842} گران است؟ 15 Bronze Warhammers هم به 140 می‌رساند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "{quest:7652} asks for level 50.",
+    "fa": "{quest:7652} لول 50 می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "A tool: it stays in your bags, and mining needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند و معدن‌کاری به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "A tool: it stays in your bags; many recipes need it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ دستورهای زیادی به آن نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "A tool: it stays in your bags; most recipes need it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ بیشتر دستورها به آن نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "A tool: some {skill:202} recipes need it in your bags.",
+    "fa": "یک ابزار: بعضی دستورهای {skill:202} به آن در کیف‌هایت نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3632}",
+    "fa": "{quest:3632} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3633}",
+    "fa": "{quest:3633} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3637}",
+    "fa": "{quest:3637} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3638}",
+    "fa": "{quest:3638} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3639}",
+    "fa": "{quest:3639} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3640}",
+    "fa": "{quest:3640} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3641}",
+    "fa": "{quest:3641} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3642}",
+    "fa": "{quest:3642} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:3643}",
+    "fa": "{quest:3643} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Accept {quest:4181}",
+    "fa": "{quest:4181} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Anvil",
+    "fa": "سندان"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Bombs, {area:2255} teleporter",
+    "fa": "بمب‌ها، تلپورتر {area:2255}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy 10 {item:2880}",
+    "fa": "10 تا {item:2880} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy 25 {item:2880}",
+    "fa": "25 تا {item:2880} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy 4 Coal",
+    "fa": "4 تا Coal بخر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy a {item:2901}",
+    "fa": "یک {item:2901} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy a {item:5956}",
+    "fa": "یک {item:5956} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy {item:13310} · {npc:2685}",
+    "fa": "{item:13310} را بخر · {npc:2685}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy {item:16042} · {npc:3413}",
+    "fa": "{item:16042} را بخر · {npc:3413}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy {item:16042} · {npc:5175}",
+    "fa": "{item:16042} را بخر · {npc:5175}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy {item:16047} · {npc:11185}",
+    "fa": "{item:16047} را بخر · {npc:11185}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy {item:16047} · {npc:11185} or {npc:260565}",
+    "fa": "{item:16047} را بخر · {npc:11185} یا {npc:260565}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Buy {item:16051} at the Auction House",
+    "fa": "{item:16051} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Choose your specialisation",
+    "fa": "تخصصت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 1 {item:10498} until 194",
+    "fa": "1 تا {item:10498} کرفت کن تا به 194 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 1 {item:10558}",
+    "fa": "1 تا {item:10558} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 1 {item:6219}",
+    "fa": "1 تا {item:6219} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 1 {spell:3938}",
+    "fa": "1 تا {spell:3938} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 1 {spell:3979}",
+    "fa": "1 تا {spell:3979} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 10 Big Iron Bombs",
+    "fa": "10 تا Big Iron Bombs کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 10 Bronze Tubes",
+    "fa": "10 تا Bronze Tubes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 10 Solid Dynamites",
+    "fa": "10 تا Solid Dynamites کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 10 Standard Scopes until 135",
+    "fa": "10 تا Standard Scopes کرفت کن تا به 135 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 10 {item:10505}",
+    "fa": "10 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 10 {spell:3945}",
+    "fa": "10 تا {spell:3945} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 14 {item:15992}",
+    "fa": "14 تا {item:15992} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 14 {item:15997} until 300",
+    "fa": "14 تا {item:15997} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 15 Bronze Frameworks",
+    "fa": "15 تا Bronze Frameworks کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 15 Bronze Frameworks · keep them for the sheep next",
+    "fa": "15 تا Bronze Frameworks کرفت کن · آن‌ها را برای گوسفندهای بعدی نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 15 Explosive Sheeps until 175",
+    "fa": "15 تا Explosive Sheeps کرفت کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 15 Thorium Tubes until 300",
+    "fa": "15 تا Thorium Tubes کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 15 Whirring Bronze Gizmos",
+    "fa": "15 تا Whirring Bronze Gizmos کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 15 Whirring Bronze Gizmos · keep them for the sheep at 160",
+    "fa": "15 تا Whirring Bronze Gizmos کرفت کن · آن‌ها را برای گوسفندها در 160 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 17 Coarse Dynamites until 100",
+    "fa": "17 تا Coarse Dynamites کرفت کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 2 Advanced Target Dummies",
+    "fa": "2 تا Advanced Target Dummies کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 2 Bronze Frameworks",
+    "fa": "2 تا Bronze Frameworks کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 2 Gyrochronatoms",
+    "fa": "2 تا Gyrochronatoms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 2 Iron Struts",
+    "fa": "2 تا Iron Struts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 2 Silver Contacts",
+    "fa": "2 تا Silver Contacts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 20 Hi-Explosive Bombs until 250",
+    "fa": "20 تا Hi-Explosive Bombs کرفت کن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 20 Unstable Triggers",
+    "fa": "20 تا Unstable Triggers کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 20 {item:10505}",
+    "fa": "20 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 21 Unstable Triggers · keep 20 for the bombs at 238",
+    "fa": "21 تا Unstable Triggers کرفت کن · 20 تا را برای بمب‌ها در 238 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 21 {item:10505}",
+    "fa": "21 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 25 Bronze Tubes · keep 10 for the scopes at 125",
+    "fa": "25 تا Bronze Tubes کرفت کن · 10 تا را برای اسکوپ‌ها در 125 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 28 Handfuls of Copper Bolts",
+    "fa": "28 تا Handfuls of Copper Bolts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 28 Handfuls of Copper Bolts · keep them for the bombs at 56",
+    "fa": "28 تا Handfuls of Copper Bolts کرفت کن · آن‌ها را برای بمب‌ها در 56 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 28 Rough Copper Bombs until 75",
+    "fa": "28 تا Rough Copper Bombs کرفت کن تا به 75 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 28 Thorium Widgets until 286",
+    "fa": "28 تا Thorium Widgets کرفت کن تا به 286 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 3 Iron Grenades until 195",
+    "fa": "3 تا Iron Grenades کرفت کن تا به 195 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 3 {spell:3945}",
+    "fa": "3 تا {spell:3945} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 30 {spell:3945}",
+    "fa": "30 تا {spell:3945} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 40 Mithril Casings",
+    "fa": "40 تا Mithril Casings کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 40 Mithril Casings · keep them for the bombs at 238",
+    "fa": "40 تا Mithril Casings کرفت کن · آن‌ها را برای بمب‌ها در 238 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 40 {item:10505}",
+    "fa": "40 تا {item:10505} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 40 {spell:3945} · keep them for the sheep and grenades",
+    "fa": "40 تا {spell:3945} کرفت کن · آن‌ها را برای گوسفندها و نارنجک‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 44 {item:15992} until 260",
+    "fa": "44 تا {item:15992} کرفت کن تا به 260 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 5 Bronze Frameworks",
+    "fa": "5 تا Bronze Frameworks کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 5 Explosive Sheeps",
+    "fa": "5 تا Explosive Sheeps کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 5 Silver Contacts until 105",
+    "fa": "5 تا Silver Contacts کرفت کن تا به 105 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 5 Whirring Bronze Gizmos",
+    "fa": "5 تا Whirring Bronze Gizmos کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 51 {spell:3929}",
+    "fa": "51 تا {spell:3929} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 51 {spell:3929} · keep them for the dynamite at 90",
+    "fa": "51 تا {spell:3929} کرفت کن · آن‌ها را برای دینامیت در 90 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 56 {spell:3918}",
+    "fa": "56 تا {spell:3918} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 56 {spell:3918} · keep them for the bombs at 56",
+    "fa": "56 تا {spell:3918} کرفت کن · آن‌ها را برای بمب‌ها در 56 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 6 Mithril Tubes",
+    "fa": "6 تا Mithril Tubes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 6 Mithril Tubes until 200",
+    "fa": "6 تا Mithril Tubes کرفت کن تا به 200 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Craft 61 {item:10505} · keep them for the triggers and bombs",
+    "fa": "61 تا {item:10505} کرفت کن · آن‌ها را برای ماشه‌ها و بمب‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Final once you finish its quest. Unlearning {skill:202} resets it.",
+    "fa": "وقتی کوئستش را تمام کنی نهایی می‌شود. فراموش کردن {skill:202} آن را ریست می‌کند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 1 {item:10498}.",
+    "fa": "برای 1 تا {item:10498}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 1 {item:10558}.",
+    "fa": "برای 1 تا {item:10558}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 1 {spell:3938}.",
+    "fa": "برای 1 تا {spell:3938}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 1 {spell:3979}.",
+    "fa": "برای 1 تا {spell:3979}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 10 Big Iron Bombs.",
+    "fa": "برای 10 تا Big Iron Bombs."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 10 Bronze Tubes, if yours are gone.",
+    "fa": "برای 10 تا Bronze Tubes، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 10 Solid Dynamites.",
+    "fa": "برای 10 تا Solid Dynamites."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 10 Standard Scopes.",
+    "fa": "برای 10 تا Standard Scopes."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 10 {item:10505}.",
+    "fa": "برای 10 تا {item:10505}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 10 {spell:3945}.",
+    "fa": "برای 10 تا {spell:3945}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 135-150: taught now, saving a trip.",
+    "fa": "برای 135-150: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 14 {item:15992}, if yours are gone.",
+    "fa": "برای 14 تا {item:15992}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 14 {item:15997}.",
+    "fa": "برای 14 تا {item:15997}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 15 Bronze Frameworks, if yours are gone.",
+    "fa": "برای 15 تا Bronze Frameworks، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 15 Bronze Frameworks.",
+    "fa": "برای 15 تا Bronze Frameworks."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 15 Explosive Sheeps.",
+    "fa": "برای 15 تا Explosive Sheeps."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 15 Thorium Tubes.",
+    "fa": "برای 15 تا Thorium Tubes."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 15 Whirring Bronze Gizmos, if yours are gone.",
+    "fa": "برای 15 تا Whirring Bronze Gizmos، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 15 Whirring Bronze Gizmos.",
+    "fa": "برای 15 تا Whirring Bronze Gizmos."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 160-175: taught now, saving a trip.",
+    "fa": "برای 160-175: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 17 Coarse Dynamites.",
+    "fa": "برای 17 تا Coarse Dynamites."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 193-194: taught now, saving a trip.",
+    "fa": "برای 193-194: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 194-195: taught now, saving a trip.",
+    "fa": "برای 194-195: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 2 Advanced Target Dummies.",
+    "fa": "برای 2 تا Advanced Target Dummies."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 2 Bronze Frameworks.",
+    "fa": "برای 2 تا Bronze Frameworks."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 2 Iron Struts.",
+    "fa": "برای 2 تا Iron Struts."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 2 Silver Contacts.",
+    "fa": "برای 2 تا Silver Contacts."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 20 Unstable Triggers, if yours are gone.",
+    "fa": "برای 20 تا Unstable Triggers، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 20 {item:10505}, if yours are gone.",
+    "fa": "برای 20 تا {item:10505}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 21 Unstable Triggers.",
+    "fa": "برای 21 تا Unstable Triggers."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 21 {item:10505}, if yours are gone.",
+    "fa": "برای 21 تا {item:10505}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 25 Bronze Tubes.",
+    "fa": "برای 25 تا Bronze Tubes."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 28 Handfuls of Copper Bolts and 1 {item:6219}.",
+    "fa": "برای 28 تا Handfuls of Copper Bolts و 1 {item:6219}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 28 Handfuls of Copper Bolts, if yours are gone.",
+    "fa": "برای 28 تا Handfuls of Copper Bolts، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 28 Rough Copper Bombs.",
+    "fa": "برای 28 تا Rough Copper Bombs."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 28 Thorium Widgets.",
+    "fa": "برای 28 تا Thorium Widgets."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 3 Iron Grenades.",
+    "fa": "برای 3 تا Iron Grenades."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 3 {spell:3945}, if yours are gone.",
+    "fa": "برای 3 تا {spell:3945}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 30 {spell:3945}, if yours are gone.",
+    "fa": "برای 30 تا {spell:3945}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 30 {spell:3945}.",
+    "fa": "برای 30 تا {spell:3945}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 40 Mithril Casings, if yours are gone.",
+    "fa": "برای 40 تا Mithril Casings، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 40 Mithril Casings. {skill:186} 245 to 274 on the way.",
+    "fa": "برای 40 تا Mithril Casings. در راه {skill:186} از 245 به 274 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 40 {item:10505}, if yours are gone.",
+    "fa": "برای 40 تا {item:10505}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 40 {spell:3945}.",
+    "fa": "برای 40 تا {spell:3945}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 44 {item:15992}.",
+    "fa": "برای 44 تا {item:15992}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 5 Bronze Frameworks.",
+    "fa": "برای 5 تا Bronze Frameworks."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 5 Silver Contacts.",
+    "fa": "برای 5 تا Silver Contacts."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 51 {spell:3929}, if yours are gone.",
+    "fa": "برای 51 تا {spell:3929}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 51 {spell:3929}.",
+    "fa": "برای 51 تا {spell:3929}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 56 {spell:3918}, if yours are gone.",
+    "fa": "برای 56 تا {spell:3918}، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 56 {spell:3918}.",
+    "fa": "برای 56 تا {spell:3918}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 6 Mithril Tubes.",
+    "fa": "برای 6 تا Mithril Tubes."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 61 {item:10505}.",
+    "fa": "برای 61 تا {item:10505}."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For 90-100: taught now, saving a trip.",
+    "fa": "برای 90-100: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "For parts later: taught now, saving a trip.",
+    "fa": "برای قطعه‌های بعداً: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Forge",
+    "fa": "کوره"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Gadgets, {area:976} teleporter",
+    "fa": "گجت‌ها، تلپورتر {area:976}"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 1 {item:1529}",
+    "fa": "1 تا {item:1529} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 1 {item:2880}",
+    "fa": "1 تا {item:2880} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 1 {item:3577}",
+    "fa": "1 تا {item:3577} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 1 {item:3864}",
+    "fa": "1 تا {item:3864} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 10 {item:1206}",
+    "fa": "10 تا {item:1206} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 10 {item:2838}",
+    "fa": "10 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 10 {item:4306}",
+    "fa": "10 تا {item:4306} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 120 Mithril Bars",
+    "fa": "120 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 15 {item:2319}",
+    "fa": "15 تا {item:2319} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 15 {item:2592}",
+    "fa": "15 تا {item:2592} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 17 {item:2589}",
+    "fa": "17 تا {item:2589} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 18 Mithril Bars",
+    "fa": "18 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 2 Silver Bars",
+    "fa": "2 تا Silver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 2 {item:2319}",
+    "fa": "2 تا {item:2319} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 2 {item:2592}",
+    "fa": "2 تا {item:2592} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 20 Bronze Bars",
+    "fa": "20 تا Bronze Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 20 Mithril Bars",
+    "fa": "20 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 20 {item:2592}",
+    "fa": "20 تا {item:2592} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 20 {item:4338}",
+    "fa": "20 تا {item:4338} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 20 {item:7912}",
+    "fa": "20 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 21 {item:4338}",
+    "fa": "21 تا {item:4338} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 28 Copper Bars",
+    "fa": "28 تا Copper Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 28 Runecloths",
+    "fa": "28 تا Runecloths بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 28 {item:12365}",
+    "fa": "28 تا {item:12365} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 28 {item:2589}",
+    "fa": "28 تا {item:2589} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 3 {item:2838}",
+    "fa": "3 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 3 {item:4306}",
+    "fa": "3 تا {item:4306} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 30 Bronze Bars",
+    "fa": "30 تا Bronze Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 30 Iron Bars",
+    "fa": "30 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 30 {item:2592}",
+    "fa": "30 تا {item:2592} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 30 {item:2838}",
+    "fa": "30 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 40 {item:7912}",
+    "fa": "40 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 42 {item:7912}",
+    "fa": "42 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 5 Silver Bars",
+    "fa": "5 تا Silver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 5 {item:2319}",
+    "fa": "5 تا {item:2319} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 51 {item:2836}",
+    "fa": "51 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 56 {item:2835}",
+    "fa": "56 تا {item:2835} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 6 Bronze Bars",
+    "fa": "6 تا Bronze Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 6 Iron Bars",
+    "fa": "6 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 8 {item:4234}",
+    "fa": "8 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Get 80 {item:7912}",
+    "fa": "80 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Go to a forge",
+    "fa": "به یک کوره برو"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Go to an anvil",
+    "fa": "به یک سندان برو"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Green from 97; the Silver Contacts next carry on.",
+    "fa": "از 97 سبز می‌شود؛ Silver Contacts بعدی ادامه می‌دهند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3632}",
+    "fa": "{quest:3632} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3633}",
+    "fa": "{quest:3633} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3637}",
+    "fa": "{quest:3637} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3638}",
+    "fa": "{quest:3638} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3639}",
+    "fa": "{quest:3639} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3640}",
+    "fa": "{quest:3640} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3641}",
+    "fa": "{quest:3641} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3642}",
+    "fa": "{quest:3642} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:3643}",
+    "fa": "{quest:3643} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Hand in {quest:4181}",
+    "fa": "{quest:4181} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "It teaches {item:15994}.",
+    "fa": "{item:15994} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "It teaches {item:15997}.",
+    "fa": "{item:15997} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "It teaches {item:16000}.",
+    "fa": "{item:16000} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {skill:186}",
+    "fa": "{skill:186} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {skill:202}",
+    "fa": "{skill:202} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:10097}",
+    "fa": "{spell:10097} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12584}",
+    "fa": "{spell:12584} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12585}",
+    "fa": "{spell:12585} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12586}",
+    "fa": "{spell:12586} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12589}",
+    "fa": "{spell:12589} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12590}",
+    "fa": "{spell:12590} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12591}",
+    "fa": "{spell:12591} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12599}",
+    "fa": "{spell:12599} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:12619}",
+    "fa": "{spell:12619} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:16153}",
+    "fa": "{spell:16153} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:19788}",
+    "fa": "{spell:19788} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:2659}",
+    "fa": "{spell:2659} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3304}",
+    "fa": "{spell:3304} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3307}",
+    "fa": "{spell:3307} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3308}",
+    "fa": "{spell:3308} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3569}",
+    "fa": "{spell:3569} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3922}",
+    "fa": "{spell:3922} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3923}",
+    "fa": "{spell:3923} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3929}",
+    "fa": "{spell:3929} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3931}",
+    "fa": "{spell:3931} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3938}",
+    "fa": "{spell:3938} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3942}",
+    "fa": "{spell:3942} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3945}",
+    "fa": "{spell:3945} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3953}",
+    "fa": "{spell:3953} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3955}",
+    "fa": "{spell:3955} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3958}",
+    "fa": "{spell:3958} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3961}",
+    "fa": "{spell:3961} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3962}",
+    "fa": "{spell:3962} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3965}",
+    "fa": "{spell:3965} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3967}",
+    "fa": "{spell:3967} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3973}",
+    "fa": "{spell:3973} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:3978}",
+    "fa": "{spell:3978} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Learn {spell:7430}",
+    "fa": "{spell:7430} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 120 {item:3858}",
+    "fa": "120 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 122 {item:7912}",
+    "fa": "122 تا {item:7912} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 15 {item:2770} and 15 {item:2771}",
+    "fa": "15 تا {item:2770} و 15 تا {item:2771} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 18 {item:3858}",
+    "fa": "18 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 25 {item:2770} and 25 {item:2771}",
+    "fa": "25 تا {item:2770} و 25 تا {item:2771} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 28 {item:10620}",
+    "fa": "28 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 28 {item:2770}",
+    "fa": "28 تا {item:2770} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 3 {item:2772}",
+    "fa": "3 تا {item:2772} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 34 {item:2770}",
+    "fa": "34 تا {item:2770} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 39 {item:3858}",
+    "fa": "39 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 4 {item:2772}",
+    "fa": "4 تا {item:2772} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 40 {item:2838}",
+    "fa": "40 تا {item:2838} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 51 {item:2836}",
+    "fa": "51 تا {item:2836} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 56 {item:2835}",
+    "fa": "56 تا {item:2835} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 84 {item:10620}",
+    "fa": "84 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 88 {item:12365}",
+    "fa": "88 تا {item:12365} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine 90 {item:10620}",
+    "fa": "90 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Chunk of Amber and Copper until {skill:186} 50",
+    "fa": "Chunk of Amber و Copper معدن‌کاری کن تا {skill:186} به 50 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Chunk of Amber and Copper until {skill:186} 65",
+    "fa": "Chunk of Amber و Copper معدن‌کاری کن تا {skill:186} به 65 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Copper and Tin until {skill:186} 125",
+    "fa": "Copper و Tin معدن‌کاری کن تا {skill:186} به 125 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Gold, Mithril and Truesilver until {skill:186} 245",
+    "fa": "Gold، Mithril و Truesilver معدن‌کاری کن تا {skill:186} به 245 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Iron, Gold and Mithril until {skill:186} 200",
+    "fa": "Iron، Gold و Mithril معدن‌کاری کن تا {skill:186} به 200 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Iron, Gold and Mithril until {skill:186} 230",
+    "fa": "Iron، Gold و Mithril معدن‌کاری کن تا {skill:186} به 230 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Mithril, Truesilver and Small Thorium until {skill:186} 275",
+    "fa": "Mithril، Truesilver و Small Thorium معدن‌کاری کن تا {skill:186} به 275 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Tin, Silver and Iron until {skill:186} 155",
+    "fa": "Tin، Silver و Iron معدن‌کاری کن تا {skill:186} به 155 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Tin, Silver and Iron until {skill:186} 175",
+    "fa": "Tin، Silver و Iron معدن‌کاری کن تا {skill:186} به 175 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Mine Truesilver, Small Thorium and Rich Thorium until {skill:186} 300",
+    "fa": "Truesilver، Small Thorium و Rich Thorium معدن‌کاری کن تا {skill:186} به 300 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "None listed, or too dear",
+    "fa": "هیچ‌کدام لیست نشده، یا خیلی گران است"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Not now",
+    "fa": "الان نه"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Part of what the next crafts need; the rest after.",
+    "fa": "بخشی از چیزی که کرفت‌های بعدی لازم دارند؛ بقیه بعداً."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Reach level 30",
+    "fa": "به لول 30 برس"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Saves 62 Thorium Bars; each craft makes 200 shells.",
+    "fa": "62 Thorium Bars صرفه‌جویی می‌کند؛ هر کرفت 200 گلوله می‌سازد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 120 Mithril Bars · Professions tab (K by default)",
+    "fa": "120 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 15 Bronze Bars · Professions tab (K by default)",
+    "fa": "15 تا Bronze Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 15 Copper Bars · Professions tab (K by default)",
+    "fa": "15 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 15 Tin Bars · Professions tab (K by default)",
+    "fa": "15 تا Tin Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 18 Mithril Bars · Professions tab (K by default)",
+    "fa": "18 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 21 Mithril Bars · Professions tab (K by default)",
+    "fa": "21 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 25 Bronze Bars · Professions tab (K by default)",
+    "fa": "25 تا Bronze Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 25 Copper Bars · Professions tab (K by default)",
+    "fa": "25 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 25 Tin Bars · Professions tab (K by default)",
+    "fa": "25 تا Tin Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 28 Copper Bars · Professions tab (K by default)",
+    "fa": "28 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 28 Thorium Bars · Professions tab (K by default)",
+    "fa": "28 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 3 Iron Bars · Professions tab (K by default)",
+    "fa": "3 تا Iron Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 34 Copper Bars · Professions tab (K by default)",
+    "fa": "34 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 4 Iron Bars · Professions tab (K by default)",
+    "fa": "4 تا Iron Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 4 Steel Bars · Professions tab (K by default)",
+    "fa": "4 تا Steel Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 84 Thorium Bars · Professions tab (K by default)",
+    "fa": "84 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelt 90 Thorium Bars · Professions tab (K by default)",
+    "fa": "90 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelting needs a forge.",
+    "fa": "ذوب کردن به کوره نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Smelting {item:3859} takes 1 Coal a bar.",
+    "fa": "ذوب کردن {item:3859} برای هر شمش 1 Coal می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 105, earlier in the guide.",
+    "fa": "در 105 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 125, earlier in the guide.",
+    "fa": "در 125 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 150, earlier in the guide.",
+    "fa": "در 150 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 175, earlier in the guide.",
+    "fa": "در 175 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 200, earlier in the guide.",
+    "fa": "در 200 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 215, earlier in the guide.",
+    "fa": "در 215 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 250, earlier in the guide.",
+    "fa": "در 250 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 35, earlier in the guide.",
+    "fa": "در 35 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at 75, earlier in the guide.",
+    "fa": "در 75 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at {skill:186} 125, earlier in the guide.",
+    "fa": "در {skill:186} 125 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at {skill:186} 165, earlier in the guide.",
+    "fa": "در {skill:186} 165 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at {skill:186} 175, earlier in the guide.",
+    "fa": "در {skill:186} 175 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at {skill:186} 250, earlier in the guide.",
+    "fa": "در {skill:186} 250 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Taught at {skill:186} 65, earlier in the guide.",
+    "fa": "در {skill:186} 65 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "The bars next are smelted from what you mine.",
+    "fa": "شمش‌های بعدی از چیزی که معدن‌کاری می‌کنی ذوب می‌شوند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "The next crafts need {skill:186} 175.",
+    "fa": "کرفت‌های بعدی {skill:186} 175 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "The next crafts need {skill:186} 65.",
+    "fa": "کرفت‌های بعدی {skill:186} 65 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "The quests ask for level 30.",
+    "fa": "کوئست‌ها لول 30 می‌خواهند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "The {item:15997} at 286 use 14, with those plans.",
+    "fa": "{item:15997} در 286 با آن پلن‌ها 14 تا مصرف می‌کنند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "These give points too.",
+    "fa": "این‌ها هم پوینت می‌دهند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 125.",
+    "fa": "{skill:202} را تا حدود 125 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 150.",
+    "fa": "{skill:202} را تا حدود 150 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 160.",
+    "fa": "{skill:202} را تا حدود 160 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 193.",
+    "fa": "{skill:202} را تا حدود 193 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 215.",
+    "fa": "{skill:202} را تا حدود 215 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 238.",
+    "fa": "{skill:202} را تا حدود 238 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 35.",
+    "fa": "{skill:202} را تا حدود 35 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 55.",
+    "fa": "{skill:202} را تا حدود 55 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "They take {skill:202} to about 90.",
+    "fa": "{skill:202} را تا حدود 90 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Train Artisan {skill:186}",
+    "fa": "{skill:186} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Train Artisan {skill:202}",
+    "fa": "{skill:202} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Train Expert {skill:186}",
+    "fa": "{skill:186} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Train Expert {skill:202}",
+    "fa": "{skill:202} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Train Journeyman {skill:186}",
+    "fa": "{skill:186} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Train Journeyman {skill:202}",
+    "fa": "{skill:202} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:10792}",
+    "fa": "از {item:10792} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:10793}",
+    "fa": "از {item:10793} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:10794}",
+    "fa": "از {item:10794} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:13310}",
+    "fa": "از {item:13310} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:16042}",
+    "fa": "از {item:16042} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:16047}",
+    "fa": "از {item:16047} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Use {item:16051}",
+    "fa": "از {item:16051} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "Yellow from 295: short of 300? A few more do it.",
+    "fa": "از 295 زرد می‌شود: به 300 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "{quest:3526} at 200 asks for 5 of these.",
+    "fa": "{quest:3526} در 200، ‏5 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-engineering",
+    "en": "{spell:20220} at 200 asks for 6 of these.",
+    "fa": "{spell:20220} در 200، ‏6 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "A tool: it stays in your bags; every corpse needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ هر جسد به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Buy a {item:7005}",
+    "fa": "یک {item:7005} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Higher beasts become skinnable as the skill rises.",
+    "fa": "هرچه اسکیل بالاتر می‌رود جانورهای بالاتر پوست‌کندنی می‌شوند."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Learn {skill:393}",
+    "fa": "{skill:393} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Needs skill 125; no points past 150 without it.",
+    "fa": "اسکیل 125 لازم است؛ بدون آن از 150 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Needs skill 200; no points past 225 without it.",
+    "fa": "اسکیل 200 لازم است؛ بدون آن از 225 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Needs skill 50; starting-area trainers stop at 75.",
+    "fa": "اسکیل 50 لازم است؛ مربی‌های منطقهٔ شروع در 75 متوقف می‌شوند."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "No level needed; a {zone:2521} book teaches it too.",
+    "fa": "لول لازم نیست؛ یک کتاب {zone:2521} هم آن را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 1-10 until 50",
+    "fa": "از جانورهای لول 1-10 پوست بکن تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 1-15 until 75",
+    "fa": "از جانورهای لول 1-15 پوست بکن تا به 75 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 1-17 until 100",
+    "fa": "از جانورهای لول 1-17 پوست بکن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 10-20 until 125",
+    "fa": "از جانورهای لول 10-20 پوست بکن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 13-25 until 150",
+    "fa": "از جانورهای لول 13-25 پوست بکن تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 16-30 until 175",
+    "fa": "از جانورهای لول 16-30 پوست بکن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 18-35 until 200",
+    "fa": "از جانورهای لول 18-35 پوست بکن تا به 200 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 21-40 until 225",
+    "fa": "از جانورهای لول 21-40 پوست بکن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 35-45 until 250",
+    "fa": "از جانورهای لول 35-45 پوست بکن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 40-50 until 275",
+    "fa": "از جانورهای لول 40-50 پوست بکن تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Skin beasts of level 48-55 until 300",
+    "fa": "از جانورهای لول 48-55 پوست بکن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Starting-area beasts give points all the way to 75.",
+    "fa": "جانورهای منطقهٔ شروع تا 75 پوینت می‌دهند."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "The cave yetis come back fast.",
+    "fa": "یتی‌های غار سریع برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "They come back fast.",
+    "fa": "سریع برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Train Artisan {skill:393}",
+    "fa": "{skill:393} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Train Expert {skill:393}",
+    "fa": "{skill:393} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning",
+    "en": "Train Journeyman {skill:393}",
+    "fa": "{skill:393} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "A tool: it stays in your bags, and skinning needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند و پوست‌کنی به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "A {item:279981} placed from your bags counts too.",
+    "fa": "{item:279981}ای که از کیفت بگذاری هم حساب می‌شود."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Accept {quest:6610}",
+    "fa": "{quest:6610} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Boars near your starting town drop the meat.",
+    "fa": "گرازهای نزدیک شهر شروع‌کننده‌ات گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 172 {item:3713}",
+    "fa": "172 تا {item:3713} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 20 {item:2692}",
+    "fa": "20 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 227 {item:3713}",
+    "fa": "227 تا {item:3713} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 28 {item:2692}",
+    "fa": "28 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 37 {item:2678}",
+    "fa": "37 تا {item:2678} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 55 Shiny Red Apples",
+    "fa": "55 تا Shiny Red Apples بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 55 {item:2678}",
+    "fa": "55 تا {item:2678} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 55 {item:2692}",
+    "fa": "55 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy 83 {item:2692}",
+    "fa": "83 تا {item:2692} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy a {item:7005}",
+    "fa": "یک {item:7005} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:12228} · {npc:2810}, {npc:4897} or {npc:734}",
+    "fa": "{item:12228} را بخر · {npc:2810}، {npc:4897} یا {npc:734}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:12228} · {npc:2821}, {npc:4879} or {npc:1148}",
+    "fa": "{item:12228} را بخر · {npc:2821}، {npc:4879} یا {npc:1148}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:16072} · {npc:12033}",
+    "fa": "{item:16072} را بخر · {npc:12033}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:16072} · {npc:3955}",
+    "fa": "{item:16072} را بخر · {npc:3955}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:16110} · {npc:2803} or {npc:11187}",
+    "fa": "{item:16110} را بخر · {npc:2803} یا {npc:11187}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:16110} · {npc:2806} or {npc:11187}",
+    "fa": "{item:16110} را بخر · {npc:2806} یا {npc:11187}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:18046} · {npc:4782}, {npc:7733}, {npc:8125} or {npc:255894}",
+    "fa": "{item:18046} را بخر · {npc:4782}، {npc:7733}، {npc:8125} یا {npc:255894}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:18046} · {npc:7733}, {npc:8125} or {npc:255894}",
+    "fa": "{item:18046} را بخر · {npc:7733}، {npc:8125} یا {npc:255894}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:3682} · {npc:340}",
+    "fa": "{item:3682} را بخر · {npc:340}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:3734} · {npc:3960}",
+    "fa": "{item:3734} را بخر · {npc:3960}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:3735} · {npc:3489}",
+    "fa": "{item:3735} را بخر · {npc:3489}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:5486} · {npc:3482}",
+    "fa": "{item:5486} را بخر · {npc:3482}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Buy {item:5488} · {npc:3482}",
+    "fa": "{item:5488} را بخر · {npc:3482}"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 20 Big Bear Steaks until 150",
+    "fa": "20 تا Big Bear Steaks بپز تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 28 Curiously Tasty Omelets until 175",
+    "fa": "28 تا Curiously Tasty Omelets بپز تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 28 {spell:3398} until 175",
+    "fa": "28 تا {spell:3398} بپز تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 37 Crab Cakes until 130",
+    "fa": "37 تا Crab Cakes بپز تا به 130 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Charred Wolf Meats until 50",
+    "fa": "55 تا Charred Wolf Meats بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Coyote Steaks until 100",
+    "fa": "55 تا Coyote Steaks بپز تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Crispy Lizard Tails until 150",
+    "fa": "55 تا Crispy Lizard Tails بپز تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Herb Baked Eggs until 50",
+    "fa": "55 تا Herb Baked Eggs بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Roast Raptors until 225",
+    "fa": "55 تا Roast Raptors بپز تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Roasted Boar Meats until 50",
+    "fa": "55 تا Roasted Boar Meats بپز تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Strider Stews until 100",
+    "fa": "55 تا Strider Stews بپز تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 55 Tender Wolf Steaks until 275",
+    "fa": "55 تا Tender Wolf Steaks بپز تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Cook 86 Monster Omelets until 300",
+    "fa": "86 تا Monster Omelets بپز تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Crawlers of the {zone:1436} and {zone:1439} coasts.",
+    "fa": "خزنده‌های ساحل‌های {zone:1436} و {zone:1439}."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 20 Big Bear Steaks.",
+    "fa": "برای 20 تا Big Bear Steaks."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 20 Big Bear Steaks. {skill:393} 125 to 150 on the way.",
+    "fa": "برای 20 تا Big Bear Steaks. در راه {skill:393} از 125 به 150 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 28 Curiously Tasty Omelets and 55 Roast Raptors.",
+    "fa": "برای 28 تا Curiously Tasty Omelets و 55 Roast Raptors."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 28 Curiously Tasty Omelets.",
+    "fa": "برای 28 تا Curiously Tasty Omelets."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 28 {spell:3398} and 55 Roast Raptors.",
+    "fa": "برای 28 تا {spell:3398} و 55 Roast Raptors."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 28 {spell:3398}.",
+    "fa": "برای 28 تا {spell:3398}."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 37 Crab Cakes.",
+    "fa": "برای 37 تا Crab Cakes."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Charred Wolf Meats. {skill:393} 1 to 50 on the way.",
+    "fa": "برای 55 تا Charred Wolf Meats. در راه {skill:393} از 1 به 50 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Coyote Steaks. {skill:393} 1 to 50 on the way.",
+    "fa": "برای 55 تا Coyote Steaks. در راه {skill:393} از 1 به 50 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Crispy Lizard Tails.",
+    "fa": "برای 55 تا Crispy Lizard Tails."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Herb Baked Eggs.",
+    "fa": "برای 55 تا Herb Baked Eggs."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Roast Raptors.",
+    "fa": "برای 55 تا Roast Raptors."
+  }
+]

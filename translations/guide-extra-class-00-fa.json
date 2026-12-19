@@ -1,0 +1,1767 @@
+[
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "At the {area:2362}",
+    "fa": "در {area:2362}"
+  },
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "Zeppelin to {zone:1458}",
+    "fa": "زپلین به {zone:1458}"
+  },
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "{item:15877}, from a {object:177785} in the lake",
+    "fa": "{item:15877}، از یک {object:177785} در دریاچه"
+  },
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "{item:15882}, from the {object:177790}",
+    "fa": "{item:15882}، از {object:177790}"
+  },
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "{item:15882}, from the {object:177844}",
+    "fa": "{item:15882}، از {object:177844}"
+  },
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "{item:15883}, from the {object:177792}",
+    "fa": "{item:15883}، از {object:177792}"
+  },
+  {
+    "guide": "forever/class/druid/aquatic-form",
+    "en": "{item:15883}, from the {object:177794}",
+    "fa": "{item:15883}، از {object:177794}"
+  },
+  {
+    "guide": "forever/class/druid/bear-form",
+    "en": "Speak with the {quest:5929}",
+    "fa": "با {quest:5929} حرف بزن"
+  },
+  {
+    "guide": "forever/class/druid/bear-form",
+    "en": "The {object:177525}",
+    "fa": "{object:177525}"
+  },
+  {
+    "guide": "forever/class/druid/bear-form",
+    "en": "{npc:255853} and {npc:258443}",
+    "fa": "{npc:255853} و {npc:258443}"
+  },
+  {
+    "guide": "forever/class/druid/bear-form",
+    "en": "{spell:5487} and {area:493}",
+    "fa": "{spell:5487} و {area:493}"
+  },
+  {
+    "guide": "forever/class/druid/bloodpetal-poison",
+    "en": "The {area:1417}",
+    "fa": "{area:1417}"
+  },
+  {
+    "guide": "forever/class/druid/cat-form",
+    "en": "Back to {npc:11802}",
+    "fa": "برگرد پیش {npc:11802}"
+  },
+  {
+    "guide": "forever/class/druid/cat-form",
+    "en": "Cast {spell:18960}. {npc:11802} stands upstairs in his building in {area:2361}: go up inside, the arrow cannot tell the floors apart.",
+    "fa": "{spell:18960} را کست کن. {npc:11802} در طبقهٔ بالای ساختمانش در {area:2361} ایستاده است: داخل ساختمان بالا برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+  },
+  {
+    "guide": "forever/class/druid/cat-form",
+    "en": "Cast {spell:18960}. {npc:11802} stands upstairs in his building in {area:2361}: go up inside, the arrow cannot tell the floors apart. No {area:493} flight path yet? Learn it from {npc:10897}, south of the lake: the flight master in {area:2361} flies only Druids, from her gossip, and has none to learn.",
+    "fa": "{spell:18960} را کست کن. {npc:11802} طبقهٔ بالای ساختمانش در {area:2361} ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد. هنوز مسیر پرواز {area:493} نداری؟ آن را از {npc:10897} یاد بگیر، جنوب دریاچه: مسئول پرواز در {area:2361} از گفت‌وگویش فقط درویدها را پرواز می‌دهد و مسیری برای یادگیری ندارد."
+  },
+  {
+    "guide": "forever/class/druid/cat-form",
+    "en": "The relics of the Barrow Dens",
+    "fa": "یادگارهای Barrow Dens"
+  },
+  {
+    "guide": "forever/class/druid/cat-form",
+    "en": "The {area:2363}",
+    "fa": "{area:2363}"
+  },
+  {
+    "guide": "forever/class/druid/cure-poison",
+    "en": "{item:15851} and {item:2449}",
+    "fa": "{item:15851} و {item:2449}"
+  },
+  {
+    "guide": "forever/class/druid/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/druid/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/druid/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/druid/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/druid/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/hunter/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/hunter/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/hunter/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/hunter/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/hunter/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/hunter/dungeon-set-2",
+    "en": "{quest:8968}: {npc:16101} and {npc:16102}",
+    "fa": "{quest:8968}: {npc:16101} و {npc:16102}"
+  },
+  {
+    "guide": "forever/class/hunter/rhokdelar",
+    "en": "Back to the Ancients",
+    "fa": "برگرد به Ancients"
+  },
+  {
+    "guide": "forever/class/hunter/rhokdelar",
+    "en": "The {item:18703}",
+    "fa": "{item:18703}"
+  },
+  {
+    "guide": "forever/class/hunter/rhokdelar",
+    "en": "{item:18704}, from {npc:6109}",
+    "fa": "{item:18704}، از {npc:6109}"
+  },
+  {
+    "guide": "forever/class/hunter/rhokdelar",
+    "en": "{item:18705}, from Onyxia",
+    "fa": "{item:18705}، از Onyxia"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "Tame {npc:1922}",
+    "fa": "{npc:1922} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "Tame {npc:250874}",
+    "fa": "{npc:250874} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "Tame {npc:251707}",
+    "fa": "{npc:251707} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "Tame {npc:254588}",
+    "fa": "{npc:254588} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "Tame {npc:524}",
+    "fa": "{npc:524} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "Tame {npc:822}",
+    "fa": "{npc:822} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:10090} in {zone:1455}",
+    "fa": "{npc:10090} در {zone:1455}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:1231} in {area:131}",
+    "fa": "{npc:1231} در {area:131}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:1231}: the first {item:15911}",
+    "fa": "{npc:1231}: اولین {item:15911}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:251507} in {area:87}",
+    "fa": "{npc:251507} در {area:87}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:251507}: the first {item:15911}",
+    "fa": "{npc:251507}: اولین {item:15911}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:252389} in {area:16638}",
+    "fa": "{npc:252389} در {area:16638}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:252389}: the first {item:15911}",
+    "fa": "{npc:252389}: اولین {item:15911}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:258930}, beside her: {spell:5149}",
+    "fa": "{npc:258930}، کنار او: {spell:5149}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:3601} in {area:186}",
+    "fa": "{npc:3601} در {area:186}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:3601}: the first {item:15911}",
+    "fa": "{npc:3601}: اولین {item:15911}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{npc:4146} in {zone:1457}",
+    "fa": "{npc:4146} در {zone:1457}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-alliance",
+    "en": "{quest:6063} (Alliance)",
+    "fa": "{quest:6063} (Alliance)"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "Tame {npc:250874}",
+    "fa": "{npc:250874} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "Tame {npc:251707}",
+    "fa": "{npc:251707} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "Tame {npc:254588}",
+    "fa": "{npc:254588} را رام کن"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:252389} in {area:16638}",
+    "fa": "{npc:252389} در {area:16638}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:252389}: the first {item:15914}",
+    "fa": "{npc:252389}: اولین {item:15914}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:3039} in {zone:1456}",
+    "fa": "{npc:3039} در {zone:1456}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:3065}: the first {item:15914}",
+    "fa": "{npc:3065}: اولین {item:15914}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:3171} in {area:362}",
+    "fa": "{npc:3171} در {area:362}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:3171}: the first {item:15914}",
+    "fa": "{npc:3171}: اولین {item:15914}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{npc:3352} in {zone:1454}",
+    "fa": "{npc:3352} در {zone:1454}"
+  },
+  {
+    "guide": "forever/class/hunter/taming-the-beast-horde",
+    "en": "{quest:6061} (Horde)",
+    "fa": "{quest:6061} (Horde)"
+  },
+  {
+    "guide": "forever/class/hunter/the-hunters-charm",
+    "en": "{item:20017}, from Mosshoof Coursers",
+    "fa": "{item:20017}، از Mosshoof Coursers"
+  },
+  {
+    "guide": "forever/class/hunter/the-hunters-charm",
+    "en": "{quest:8151} (Alliance)",
+    "fa": "{quest:8151} (Alliance)"
+  },
+  {
+    "guide": "forever/class/hunter/the-hunters-charm",
+    "en": "{quest:8151} (Horde)",
+    "fa": "{quest:8151} (Horde)"
+  },
+  {
+    "guide": "forever/class/mage/arcane-refreshment",
+    "en": "Back to Lydros",
+    "fa": "برگرد به Lydros"
+  },
+  {
+    "guide": "forever/class/mage/astral-knot-garment",
+    "en": "Back to Andromath",
+    "fa": "برگرد به Andromath"
+  },
+  {
+    "guide": "forever/class/mage/astral-knot-garment",
+    "en": "The {area:96}",
+    "fa": "{area:96}"
+  },
+  {
+    "guide": "forever/class/mage/atiesh",
+    "en": "Back to {npc:15192}",
+    "fa": "برگرد پیش {npc:15192}"
+  },
+  {
+    "guide": "forever/class/mage/atiesh",
+    "en": "The Staff Head and the Base",
+    "fa": "The Staff Head و Base"
+  },
+  {
+    "guide": "forever/class/mage/celestial-orb",
+    "en": "{quest:2846} in {area:978}",
+    "fa": "{quest:2846} در {area:978}"
+  },
+  {
+    "guide": "forever/class/mage/destroy-morphaz",
+    "en": "The {item:20085}",
+    "fa": "{item:20085}"
+  },
+  {
+    "guide": "forever/class/mage/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/mage/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/mage/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/mage/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/mage/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/mage/dungeon-set-2",
+    "en": "{quest:8991}: {npc:16101} and {npc:16102}",
+    "fa": "{quest:8991}: {npc:16101} و {npc:16102}"
+  },
+  {
+    "guide": "forever/class/mage/ju-ju-heaps",
+    "en": "Back to Anastasia",
+    "fa": "برگرد به Anastasia"
+  },
+  {
+    "guide": "forever/class/mage/ju-ju-heaps",
+    "en": "Back to Un'thuwa",
+    "fa": "برگرد به Un'thuwa"
+  },
+  {
+    "guide": "forever/class/mage/ju-ju-heaps",
+    "en": "Ley or {item:9514} or Orb (Horde)",
+    "fa": "Ley یا {item:9514} یا Orb (Horde)"
+  },
+  {
+    "guide": "forever/class/mage/ju-ju-heaps",
+    "en": "The {quest:1884}",
+    "fa": "{quest:1884}"
+  },
+  {
+    "guide": "forever/class/mage/ju-ju-heaps",
+    "en": "{npc:4568}: {item:7507} or {item:9514}",
+    "fa": "{npc:4568}: {item:7507} یا {item:9514}"
+  },
+  {
+    "guide": "forever/class/mage/manaweave-robe",
+    "en": "Back to {npc:5497}",
+    "fa": "برگرد پیش {npc:5497}"
+  },
+  {
+    "guide": "forever/class/mage/manaweave-robe",
+    "en": "The {area:149}",
+    "fa": "{area:149}"
+  },
+  {
+    "guide": "forever/class/mage/nether-lace-garment",
+    "en": "Back to {npc:5885}",
+    "fa": "برگرد پیش {npc:5885}"
+  },
+  {
+    "guide": "forever/class/mage/nether-lace-garment",
+    "en": "The {object:174797}",
+    "fa": "{object:174797}"
+  },
+  {
+    "guide": "forever/class/mage/nether-lace-garment",
+    "en": "The {quest:1945}",
+    "fa": "{quest:1945}"
+  },
+  {
+    "guide": "forever/class/mage/spellfire-robes",
+    "en": "Back to {npc:4568}",
+    "fa": "برگرد پیش {npc:4568}"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "Back to {npc:256507}",
+    "fa": "برگرد پیش {npc:256507}"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "Back to {npc:5144}",
+    "fa": "برگرد پیش {npc:5144}"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "Back to {npc:5497}",
+    "fa": "برگرد پیش {npc:5497}"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "Ley or {item:9514} or Orb (Alliance)",
+    "fa": "Ley یا {item:9514} یا Orb (Alliance)"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "The Windstone Formations",
+    "fa": "Windstone Formationها"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "{npc:5144}: {item:7507} or {item:9514}",
+    "fa": "{npc:5144}: {item:7507} یا {item:9514}"
+  },
+  {
+    "guide": "forever/class/mage/staff-or-orb-alliance",
+    "en": "{npc:5497}: {item:7508} or {item:9513}",
+    "fa": "{npc:5497}: {item:7508} یا {item:9513}"
+  },
+  {
+    "guide": "forever/class/mage/teleports-alliance",
+    "en": "Teleports and Portals (Alliance)",
+    "fa": "Teleports و Portals (Alliance)"
+  },
+  {
+    "guide": "forever/class/mage/teleports-horde",
+    "en": "Teleports and Portals (Horde)",
+    "fa": "Teleports و Portals (Horde)"
+  },
+  {
+    "guide": "forever/class/paladin/cloak-of-the-divine-storm",
+    "en": "Back to {npc:5495}",
+    "fa": "برگرد پیش {npc:5495}"
+  },
+  {
+    "guide": "forever/class/paladin/cloak-of-the-divine-storm",
+    "en": "The {object:409289}",
+    "fa": "{object:409289}"
+  },
+  {
+    "guide": "forever/class/paladin/cloak-of-the-divine-storm",
+    "en": "The {object:409311}",
+    "fa": "{object:409311}"
+  },
+  {
+    "guide": "forever/class/paladin/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/paladin/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/paladin/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/paladin/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/paladin/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/paladin/holy-mightstone",
+    "en": "Scourgestones drop only while you wear it",
+    "fa": "Scourgestoneها فقط وقتی آن را پوشیده‌ای دراپ می‌شوند"
+  },
+  {
+    "guide": "forever/class/paladin/holy-mightstone",
+    "en": "The {area:1417}",
+    "fa": "{area:1417}"
+  },
+  {
+    "guide": "forever/class/paladin/holy-mightstone",
+    "en": "The {quest:5401}",
+    "fa": "{quest:5401}"
+  },
+  {
+    "guide": "forever/class/paladin/lumina-windsinger",
+    "en": "Back to the {area:228}",
+    "fa": "برگرد به {area:228}"
+  },
+  {
+    "guide": "forever/class/paladin/lumina-windsinger",
+    "en": "The {item:267361}",
+    "fa": "{item:267361}"
+  },
+  {
+    "guide": "forever/class/paladin/lumina-windsinger",
+    "en": "The {item:272448}",
+    "fa": "{item:272448}"
+  },
+  {
+    "guide": "forever/class/paladin/lumina-windsinger",
+    "en": "The {item:6995}",
+    "fa": "{item:6995}"
+  },
+  {
+    "guide": "forever/class/paladin/tome-of-divinity",
+    "en": "The {item:6846}",
+    "fa": "{item:6846}"
+  },
+  {
+    "guide": "forever/class/paladin/tome-of-divinity",
+    "en": "The {item:6847}",
+    "fa": "{item:6847}"
+  },
+  {
+    "guide": "forever/class/paladin/tome-of-divinity",
+    "en": "The {item:6866}",
+    "fa": "{item:6866}"
+  },
+  {
+    "guide": "forever/class/paladin/tome-of-divinity",
+    "en": "{item:6846}: Defias Rogue Wizards",
+    "fa": "{item:6846}: Defias Rogue Wizardها"
+  },
+  {
+    "guide": "forever/class/paladin/tome-of-divinity",
+    "en": "{item:6847}: Dark Iron Spies",
+    "fa": "{item:6847}: Dark Iron Spyها"
+  },
+  {
+    "guide": "forever/class/paladin/tome-of-divinity",
+    "en": "{spell:7328} (Alliance)",
+    "fa": "{spell:7328} (Alliance)"
+  },
+  {
+    "guide": "forever/class/paladin/tyrs-watch",
+    "en": "The {item:6866}",
+    "fa": "{item:6866}"
+  },
+  {
+    "guide": "forever/class/paladin/tyrs-watch",
+    "en": "{npc:246349}: {item:246164} or {item:246165}",
+    "fa": "{npc:246349}: {item:246164} یا {item:246165}"
+  },
+  {
+    "guide": "forever/class/paladin/tyrs-watch",
+    "en": "{npc:246389} and {npc:259190}",
+    "fa": "{npc:246389} و {npc:259190}"
+  },
+  {
+    "guide": "forever/class/paladin/verigans-fist",
+    "en": "Back to {npc:6241}",
+    "fa": "برگرد پیش {npc:6241}"
+  },
+  {
+    "guide": "forever/class/paladin/verigans-fist",
+    "en": "The {item:6995}",
+    "fa": "{item:6995}"
+  },
+  {
+    "guide": "forever/class/paladin/verigans-fist",
+    "en": "The {item:7083}",
+    "fa": "{item:7083}"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{npc:1226}: take his {quest:94817} letter",
+    "fa": "{npc:1226}: نامهٔ {quest:94817} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{npc:376}: take her {quest:94817} letter",
+    "fa": "{npc:376}: نامهٔ {quest:94817} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{npc:376}: take her {quest:94818} letter",
+    "fa": "{npc:376}: نامهٔ {quest:94818} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{npc:377}: take her {quest:94817} letter",
+    "fa": "{npc:377}: نامهٔ {quest:94817} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{quest:94817} and {quest:94818}",
+    "fa": "{quest:94817} و {quest:94818}"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{quest:94820}: a letter from another trainer",
+    "fa": "{quest:94820}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{quest:94823}: a letter from another trainer",
+    "fa": "{quest:94823}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{quest:94824}: {npc:1226}'s letter",
+    "fa": "{quest:94824}: نامهٔ {npc:1226}"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{quest:94825}: a letter from another trainer",
+    "fa": "{quest:94825}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/confounding-flash-and-contingency-plan",
+    "en": "{quest:94826}: a letter from another trainer",
+    "fa": "{quest:94826}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:11397}: take her {quest:5634} letter",
+    "fa": "{npc:11397}: نامهٔ {quest:5634} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:11401}: take her {quest:5634} letter",
+    "fa": "{npc:11401}: نامهٔ {quest:5634} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:11401}: take her {quest:5641} letter",
+    "fa": "{npc:11401}: نامهٔ {quest:5641} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:1226}: take his {quest:5634} letter",
+    "fa": "{npc:1226}: نامهٔ {quest:5634} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:3600}: take her {quest:5634} letter",
+    "fa": "{npc:3600}: نامهٔ {quest:5634} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:376}: take her {quest:5641} letter",
+    "fa": "{npc:376}: نامهٔ {quest:5641} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{npc:377}: take her {quest:5634} letter",
+    "fa": "{npc:377}: نامهٔ {quest:5634} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{quest:5634} and {quest:5641}",
+    "fa": "{quest:5634} و {quest:5641}"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{quest:5636}: {npc:3600}'s letter",
+    "fa": "{quest:5636}: نامهٔ {npc:3600}"
+  },
+  {
+    "guide": "forever/class/priest/desperate-prayer-and-chastise",
+    "en": "{quest:5637}: {npc:1226}'s letter",
+    "fa": "{quest:5637}: نامهٔ {npc:1226}"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{npc:11401}: take her {quest:5676} letter",
+    "fa": "{npc:11401}: نامهٔ {quest:5676} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{npc:11406}: take his {quest:5676} letter",
+    "fa": "{npc:11406}: نامهٔ {quest:5676} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{npc:3600}: take her {quest:94773} letter",
+    "fa": "{npc:3600}: نامهٔ {quest:94773} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{npc:377}: take her {quest:94773} letter",
+    "fa": "{npc:377}: نامهٔ {quest:94773} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{quest:94773} and {spell:13896}",
+    "fa": "{quest:94773} و {spell:13896}"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{quest:94775}: {npc:3600}'s letter",
+    "fa": "{quest:94775}: نامهٔ {npc:3600}"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{quest:94776}: a letter from another trainer",
+    "fa": "{quest:94776}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{quest:94777}: a letter from another trainer",
+    "fa": "{quest:94777}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{quest:94778}: a letter from another trainer",
+    "fa": "{quest:94778}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/divine-grace-and-feedback",
+    "en": "{quest:94779}: a letter from another trainer",
+    "fa": "{quest:94779}: نامه‌ای از یک مربی دیگر"
+  },
+  {
+    "guide": "forever/class/priest/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/priest/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/priest/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/priest/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/priest/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/priest/dungeon-set-2",
+    "en": "{quest:8991}: {npc:16101} and {npc:16102}",
+    "fa": "{quest:8991}: {npc:16101} و {npc:16102}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{npc:3044}: take his {quest:5642} letter",
+    "fa": "{npc:3044}: نامهٔ {quest:5642} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{npc:3044}: take his {quest:5652} letter",
+    "fa": "{npc:3044}: نامهٔ {quest:5652} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{npc:3706}: take his {quest:5652} letter",
+    "fa": "{npc:3706}: نامهٔ {quest:5652} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{npc:4606}: take her {quest:5642} letter",
+    "fa": "{npc:4606}: نامهٔ {quest:5642} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{npc:4606}: take her {quest:5652} letter",
+    "fa": "{npc:4606}: نامهٔ {quest:5652} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5642}: {npc:3044}'s letter",
+    "fa": "{quest:5642}: نامهٔ {npc:3044}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5643}: {npc:4606}'s letter",
+    "fa": "{quest:5643}: نامهٔ {npc:4606}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5652} and {quest:5642}",
+    "fa": "{quest:5652} و {quest:5642}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5654}: {npc:3706}'s letter",
+    "fa": "{quest:5654}: نامهٔ {npc:3706}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5655}: {npc:11407}'s letter",
+    "fa": "{quest:5655}: نامهٔ {npc:11407}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5656}: {npc:3044}'s letter",
+    "fa": "{quest:5656}: نامهٔ {npc:3044}"
+  },
+  {
+    "guide": "forever/class/priest/hex-of-weakness-and-shadowguard",
+    "en": "{quest:5657}: {npc:4606}'s letter",
+    "fa": "{quest:5657}: نامهٔ {npc:4606}"
+  },
+  {
+    "guide": "forever/class/priest/priest-robes-alliance",
+    "en": "Heal and fortify {npc:12423}",
+    "fa": "{npc:12423} را هیل و تقویت کن"
+  },
+  {
+    "guide": "forever/class/priest/priest-robes-alliance",
+    "en": "Heal and fortify {npc:12427}",
+    "fa": "{npc:12427} را هیل و تقویت کن"
+  },
+  {
+    "guide": "forever/class/priest/priest-robes-alliance",
+    "en": "Heal and fortify {npc:12429}",
+    "fa": "{npc:12429} را هیل و تقویت کن"
+  },
+  {
+    "guide": "forever/class/priest/priest-robes-horde",
+    "en": "Heal and fortify {npc:12428}",
+    "fa": "{npc:12428} را هیل و تقویت کن"
+  },
+  {
+    "guide": "forever/class/priest/priest-robes-horde",
+    "en": "Heal and fortify {npc:12430}",
+    "fa": "{npc:12430} را هیل و تقویت کن"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:11406}: take his {spell:2651} letter",
+    "fa": "{npc:11406}: نامهٔ {spell:2651} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:1226}: take {quest:5628}",
+    "fa": "{npc:1226}: {quest:5628} را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:3600}: take {quest:5628}",
+    "fa": "{npc:3600}: {quest:5628} را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:376}: take her {spell:2651} letter",
+    "fa": "{npc:376}: نامهٔ {spell:2651} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:377}: take {quest:5628}",
+    "fa": "{npc:377}: {quest:5628} را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:5142}: take {quest:5628}",
+    "fa": "{npc:5142}: {quest:5628} را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{npc:5489}: take {quest:5628}",
+    "fa": "{npc:5489}: {quest:5628} را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{spell:10797} and {spell:2651}",
+    "fa": "{spell:10797} و {spell:2651}"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{spell:10797}: {npc:1226}'s letter",
+    "fa": "{spell:10797}: نامهٔ {npc:1226}"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{spell:10797}: {npc:3600}'s letter",
+    "fa": "{spell:10797}: نامهٔ {npc:3600}"
+  },
+  {
+    "guide": "forever/class/priest/starshards-and-elunes-grace",
+    "en": "{spell:10797}: {npc:5142}'s letter",
+    "fa": "{spell:10797}: نامهٔ {npc:5142}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{npc:3044}: take his {quest:5644} letter",
+    "fa": "{npc:3044}: نامهٔ {quest:5644} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{npc:3044}: take his {spell:2652} letter",
+    "fa": "{npc:3044}: نامهٔ {spell:2652} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{npc:3706}: take his {spell:2652} letter",
+    "fa": "{npc:3706}: نامهٔ {spell:2652} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{npc:6018}: take his {quest:5644} letter",
+    "fa": "{npc:6018}: نامهٔ {quest:5644} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{npc:6018}: take his {spell:2652} letter",
+    "fa": "{npc:6018}: نامهٔ {spell:2652} او را بگیر"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{quest:5644}: {npc:3044}'s letter",
+    "fa": "{quest:5644}: نامهٔ {npc:3044}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{quest:5646}: {npc:6018}'s letter",
+    "fa": "{quest:5646}: نامهٔ {npc:6018}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{quest:5660}: {npc:3706}'s letter",
+    "fa": "{quest:5660}: نامهٔ {npc:3706}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{quest:5661}: {npc:11407}'s letter",
+    "fa": "{quest:5661}: نامهٔ {npc:11407}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{quest:5662}: {npc:6018}'s letter",
+    "fa": "{quest:5662}: نامهٔ {npc:6018}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{quest:5663}: {npc:3044}'s letter",
+    "fa": "{quest:5663}: نامهٔ {npc:3044}"
+  },
+  {
+    "guide": "forever/class/priest/touch-of-weakness-and-dark-sacrifice",
+    "en": "{spell:2652} and {quest:5644}",
+    "fa": "{spell:2652} و {quest:5644}"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-alliance",
+    "en": "Back to Mathias Shaw",
+    "fa": "برگرد به Mathias Shaw"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-alliance",
+    "en": "Back to {npc:4163}",
+    "fa": "برگرد پیش {npc:4163}"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-alliance",
+    "en": "Back to {npc:5165}",
+    "fa": "برگرد پیش {npc:5165}"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-alliance",
+    "en": "{item:7298} (Alliance)",
+    "fa": "{item:7298} (Alliance)"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-horde",
+    "en": "Back to {npc:6446}",
+    "fa": "برگرد پیش {npc:6446}"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-horde",
+    "en": "Back to {npc:6467}",
+    "fa": "برگرد پیش {npc:6467}"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-horde",
+    "en": "The {object:36073}",
+    "fa": "{object:36073}"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-horde",
+    "en": "{item:7298} (Horde)",
+    "fa": "{item:7298} (Horde)"
+  },
+  {
+    "guide": "forever/class/rogue/blade-of-cunning-horde",
+    "en": "{npc:6467} and {npc:2425}",
+    "fa": "{npc:6467} و {npc:2425}"
+  },
+  {
+    "guide": "forever/class/rogue/certificate-of-thievery",
+    "en": "Back to {npc:6966}",
+    "fa": "برگرد پیش {npc:6966}"
+  },
+  {
+    "guide": "forever/class/rogue/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/rogue/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/rogue/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/rogue/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/rogue/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/rogue/dungeon-set-2",
+    "en": "{quest:8968}: {npc:16101} and {npc:16102}",
+    "fa": "{quest:8968}: {npc:16101} و {npc:16102}"
+  },
+  {
+    "guide": "forever/class/rogue/plundering-the-plunderers",
+    "en": "Back to {npc:6467}",
+    "fa": "برگرد پیش {npc:6467}"
+  },
+  {
+    "guide": "forever/class/rogue/plundering-the-plunderers",
+    "en": "Back to {npc:7161}",
+    "fa": "برگرد پیش {npc:7161}"
+  },
+  {
+    "guide": "forever/class/rogue/plundering-the-plunderers",
+    "en": "{npc:3401} and {quest:2379}",
+    "fa": "{npc:3401} و {quest:2379}"
+  },
+  {
+    "guide": "forever/class/rogue/poisons-alliance",
+    "en": "Back to {npc:7207}",
+    "fa": "برگرد پیش {npc:7207}"
+  },
+  {
+    "guide": "forever/class/rogue/poisons-alliance",
+    "en": "Poisons (Alliance)",
+    "fa": "Poisons (Alliance)"
+  },
+  {
+    "guide": "forever/class/rogue/poisons-alliance",
+    "en": "{item:4371}: the Auction House",
+    "fa": "{item:4371}: Auction House"
+  },
+  {
+    "guide": "forever/class/rogue/poisons-horde",
+    "en": "Back to {npc:3401}",
+    "fa": "برگرد پیش {npc:3401}"
+  },
+  {
+    "guide": "forever/class/rogue/poisons-horde",
+    "en": "Poisons (Horde)",
+    "fa": "Poisons (Horde)"
+  },
+  {
+    "guide": "forever/class/rogue/ravenholdt",
+    "en": "Back to {npc:13085}",
+    "fa": "برگرد پیش {npc:13085}"
+  },
+  {
+    "guide": "forever/class/rogue/ravenholdt",
+    "en": "The {item:17126}",
+    "fa": "{item:17126}"
+  },
+  {
+    "guide": "forever/class/rogue/ravenholdt",
+    "en": "{quest:96784}: the {item:275706}",
+    "fa": "{quest:96784}: {item:275706}"
+  },
+  {
+    "guide": "forever/class/rogue/the-azure-key",
+    "en": "Back to Xylem",
+    "fa": "برگرد به Xylem"
+  },
+  {
+    "guide": "forever/class/rogue/the-azure-key",
+    "en": "{quest:8233} (Alliance)",
+    "fa": "{quest:8233} (Alliance)"
+  },
+  {
+    "guide": "forever/class/rogue/the-azure-key",
+    "en": "{quest:8233} (Horde)",
+    "fa": "{quest:8233} (Horde)"
+  },
+  {
+    "guide": "forever/class/rogue/the-eye-of-bhossca",
+    "en": "The {area:796}",
+    "fa": "{area:796}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-alliance",
+    "en": "{item:212792}, from the {npc:216474}",
+    "fa": "{item:212792}، از {npc:216474}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-alliance",
+    "en": "{item:274463}, from {npc:4421}",
+    "fa": "{item:274463}، از {npc:4421}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-alliance",
+    "en": "{quest:94789} and the Tempest's Weapons (Alliance)",
+    "fa": "{quest:94789} و Tempest's Weapons (Alliance)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-horde",
+    "en": "{item:212792}, from the {npc:216474}",
+    "fa": "{item:212792}، از {npc:216474}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-horde",
+    "en": "{item:274463}, from {npc:4421}",
+    "fa": "{item:274463}، از {npc:4421}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-horde",
+    "en": "{npc:5905}: your {item:5178}",
+    "fa": "{npc:5905}: {item:5178} تو"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-air-horde",
+    "en": "{quest:1531} and the Tempest's Weapons (Horde)",
+    "fa": "{quest:1531} و Tempest's Weapons (Horde)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-alliance",
+    "en": "Lost the {quest:94472}?",
+    "fa": "{quest:94472} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-alliance",
+    "en": "{item:6635}, beside the Spirit Stone",
+    "fa": "{item:6635}، کنار Spirit Stone"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-alliance",
+    "en": "{npc:257446}: a new {quest:94472}",
+    "fa": "{npc:257446}: یک {quest:94472} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-alliance",
+    "en": "{quest:94373} (Alliance)",
+    "fa": "{quest:94373} (Alliance)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-horde",
+    "en": "Lost the {quest:1462}?",
+    "fa": "{quest:1462} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-horde",
+    "en": "Lost the {quest:1463}?",
+    "fa": "{quest:1463} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-horde",
+    "en": "The {area:16988}",
+    "fa": "{area:16988}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-horde",
+    "en": "{npc:5887}: a new {quest:1463}",
+    "fa": "{npc:5887}: یک {quest:1463} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-horde",
+    "en": "{npc:5888}: a new {quest:1462}",
+    "fa": "{npc:5888}: یک {quest:1462} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-earth-horde",
+    "en": "{quest:1516} (Horde)",
+    "fa": "{quest:1516} (Horde)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-alliance",
+    "en": "Lost the {quest:94473}?",
+    "fa": "{quest:94473} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-alliance",
+    "en": "The {object:61934}",
+    "fa": "{object:61934}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-alliance",
+    "en": "{npc:257808}: a new {quest:94473}",
+    "fa": "{npc:257808}: یک {quest:94473} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-alliance",
+    "en": "{quest:94449} (Alliance)",
+    "fa": "{quest:94449} (Alliance)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "Lost the {quest:1464}?",
+    "fa": "{quest:1464} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "Once taken, the {object:148418} lasts six minutes, so the walk to the {npc:268679} beside {npc:252382} in {area:16638} has no room for detours. If it runs out, the quest can be taken again from {npc:268592}.",
+    "fa": "وقتی برداشته شود، {object:148418} شش دقیقه دوام می‌آورد، پس پیاده‌روی تا {npc:268679} کنار {npc:252382} در {area:16638} جایی برای انحراف ندارد. اگر تمام شود، کوئست را می‌توان دوباره از {npc:268592} گرفت."
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "The {npc:5893}",
+    "fa": "{npc:5893}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "The {object:148418}",
+    "fa": "{object:148418}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "The {object:61934}",
+    "fa": "{object:61934}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "{npc:5900}: a new {quest:1464}",
+    "fa": "{npc:5900}: یک {quest:1464} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "{npc:5907}: {npc:3066}'s letter",
+    "fa": "{npc:5907}: نامهٔ {npc:3066}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "{npc:5907}: {npc:3173}'s letter",
+    "fa": "{npc:5907}: نامهٔ {npc:3173}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "{npc:5907}: {npc:5892}'s letter",
+    "fa": "{npc:5907}: نامهٔ {npc:5892}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "{npc:5907}: {npc:5906}'s letter",
+    "fa": "{npc:5907}: نامهٔ {npc:5906}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-fire-horde",
+    "en": "{quest:1522} (Horde)",
+    "fa": "{quest:1522} (Horde)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-alliance",
+    "en": "Lost the {quest:94616}?",
+    "fa": "{quest:94616} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-alliance",
+    "en": "{npc:258043}: a new {quest:94616}",
+    "fa": "{npc:258043}: یک {quest:94616} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-alliance",
+    "en": "{quest:94494} (Alliance)",
+    "fa": "{quest:94494} (Alliance)"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "Lost the {quest:972}?",
+    "fa": "{quest:972} را گم کردی؟"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "The {npc:5895}",
+    "fa": "{npc:5895}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "The {object:107045}",
+    "fa": "{object:107045}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "The {object:107046}",
+    "fa": "{object:107046}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "The {object:113791}",
+    "fa": "{object:113791}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "{npc:5901}: a new {quest:972}",
+    "fa": "{npc:5901}: یک {quest:972} تازه"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "{npc:5901}: {npc:5892}'s letter",
+    "fa": "{npc:5901}: نامهٔ {npc:5892}"
+  },
+  {
+    "guide": "forever/class/shaman/call-of-water-horde",
+    "en": "{quest:63} (Horde)",
+    "fa": "{quest:63} (Horde)"
+  },
+  {
+    "guide": "forever/class/shaman/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/shaman/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/shaman/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/shaman/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/shaman/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/shaman/spirit-totem",
+    "en": "The {area:1417}",
+    "fa": "{area:1417}"
+  },
+  {
+    "guide": "forever/class/shaman/spirit-totem",
+    "en": "{quest:8412} and {quest:8413}",
+    "fa": "{quest:8412} و {quest:8413}"
+  },
+  {
+    "guide": "forever/class/warlock/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/warlock/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/warlock/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/warlock/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/warlock/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/warlock/enchanted-gold-bloodrobe",
+    "en": "Back to {npc:6266}",
+    "fa": "برگرد پیش {npc:6266}"
+  },
+  {
+    "guide": "forever/class/warlock/enchanted-gold-bloodrobe",
+    "en": "{item:3577}: the Auction House",
+    "fa": "{item:3577}: Auction House"
+  },
+  {
+    "guide": "forever/class/warlock/enchanted-gold-bloodrobe",
+    "en": "{item:5770}: the Auction House",
+    "fa": "{item:5770}: Auction House"
+  },
+  {
+    "guide": "forever/class/warlock/felhunter-alliance",
+    "en": "Back to {npc:6294}",
+    "fa": "برگرد پیش {npc:6294}"
+  },
+  {
+    "guide": "forever/class/warlock/felhunter-alliance",
+    "en": "Felhunter (Alliance)",
+    "fa": "Felhunter (Alliance)"
+  },
+  {
+    "guide": "forever/class/warlock/felhunter-alliance",
+    "en": "{item:6997}, in the {object:92423}",
+    "fa": "{item:6997}، در {object:92423}"
+  },
+  {
+    "guide": "forever/class/warlock/felhunter-horde",
+    "en": "Back to {npc:6293}",
+    "fa": "برگرد پیش {npc:6293}"
+  },
+  {
+    "guide": "forever/class/warlock/felhunter-horde",
+    "en": "Felhunter (Horde)",
+    "fa": "Felhunter (Horde)"
+  },
+  {
+    "guide": "forever/class/warlock/felhunter-horde",
+    "en": "{item:6997}, in the {object:92423}",
+    "fa": "{item:6997}، در {object:92423}"
+  },
+  {
+    "guide": "forever/class/warlock/imp-alliance",
+    "en": "Imp (Alliance)",
+    "fa": "Imp (Alliance)"
+  },
+  {
+    "guide": "forever/class/warlock/imp-alliance",
+    "en": "The {object:83763}",
+    "fa": "{object:83763}"
+  },
+  {
+    "guide": "forever/class/warlock/imp-alliance",
+    "en": "{item:6785}, from the {object:83763}",
+    "fa": "{item:6785}، از {object:83763}"
+  },
+  {
+    "guide": "forever/class/warlock/imp-horde",
+    "en": "Imp (Horde)",
+    "fa": "Imp (Horde)"
+  },
+  {
+    "guide": "forever/class/warlock/impsys-request",
+    "en": "The {area:1417}",
+    "fa": "{area:1417}"
+  },
+  {
+    "guide": "forever/class/warlock/incubus-alliance",
+    "en": "Succubus and Incubus (Alliance)",
+    "fa": "Succubus و Incubus (Alliance)"
+  },
+  {
+    "guide": "forever/class/warlock/incubus-alliance",
+    "en": "The {item:190309}",
+    "fa": "{item:190309}"
+  },
+  {
+    "guide": "forever/class/warlock/incubus-horde",
+    "en": "Succubus and Incubus (Horde)",
+    "fa": "Succubus و Incubus (Horde)"
+  },
+  {
+    "guide": "forever/class/warlock/orb-of-orahil",
+    "en": "The {item:15107}",
+    "fa": "{item:15107}"
+  },
+  {
+    "guide": "forever/class/warlock/orb-of-orahil",
+    "en": "The {item:15108}",
+    "fa": "{item:15108}"
+  },
+  {
+    "guide": "forever/class/warlock/orb-of-orahil",
+    "en": "{item:7291}, from the Burning Blade Summoners",
+    "fa": "{item:7291}، از Burning Blade Summoners"
+  },
+  {
+    "guide": "forever/class/warlock/orb-of-soranruk",
+    "en": "Back to {npc:6247}",
+    "fa": "برگرد پیش {npc:6247}"
+  },
+  {
+    "guide": "forever/class/warlock/shard-of-the-green-flame",
+    "en": "Back to {npc:14469}",
+    "fa": "برگرد پیش {npc:14469}"
+  },
+  {
+    "guide": "forever/class/warlock/tome-of-sacrifice",
+    "en": "Back to {npc:14463}",
+    "fa": "برگرد پیش {npc:14463}"
+  },
+  {
+    "guide": "forever/class/warlock/voidwalker-alliance",
+    "en": "Voidwalker (Alliance)",
+    "fa": "Voidwalker (Alliance)"
+  },
+  {
+    "guide": "forever/class/warlock/voidwalker-horde",
+    "en": "Voidwalker (Horde)",
+    "fa": "Voidwalker (Horde)"
+  },
+  {
+    "guide": "forever/class/warlock/voidwalker-horde",
+    "en": "{item:6285}, in {object:37098}",
+    "fa": "{item:6285}، در {object:37098}"
+  },
+  {
+    "guide": "forever/class/warlock/voidwalker-horde",
+    "en": "{item:6535}, in the {object:58595}",
+    "fa": "{item:6535}، در {object:58595}"
+  },
+  {
+    "guide": "forever/class/warrior/brutal-armor",
+    "en": "{item:6840}, from the {npc:6167}",
+    "fa": "{item:6840}، از {npc:6167}"
+  },
+  {
+    "guide": "forever/class/warrior/brutal-armor",
+    "en": "{item:6841}, from Roogug",
+    "fa": "{item:6841}، از Roogug"
+  },
+  {
+    "guide": "forever/class/warrior/brutal-armor",
+    "en": "{item:7127}, from the Hillsbrad Miners",
+    "fa": "{item:7127}، از Hillsbrad Miners"
+  },
+  {
+    "guide": "forever/class/warrior/dungeon-set-2",
+    "en": "{area:1584}: the Ring of Law",
+    "fa": "{area:1584}: Ring of Law"
+  },
+  {
+    "guide": "forever/class/warrior/dungeon-set-2",
+    "en": "{item:21936} and the {item:21939}",
+    "fa": "{item:21936} و {item:21939}"
+  },
+  {
+    "guide": "forever/class/warrior/dungeon-set-2",
+    "en": "{npc:16014}: the Distiller",
+    "fa": "{npc:16014}: Distiller"
+  },
+  {
+    "guide": "forever/class/warrior/dungeon-set-2",
+    "en": "{npc:16014}: the Ghost Revealer",
+    "fa": "{npc:16014}: Ghost Revealer"
+  },
+  {
+    "guide": "forever/class/warrior/dungeon-set-2",
+    "en": "{npc:16032}, in the Athenaeum",
+    "fa": "{npc:16032}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/warrior/fire-hardened-armor",
+    "en": "The {area:98}",
+    "fa": "{area:98}"
+  },
+  {
+    "guide": "forever/class/warrior/fire-hardened-armor",
+    "en": "{item:6840}, from the {npc:6167}",
+    "fa": "{item:6840}، از {npc:6167}"
+  },
+  {
+    "guide": "forever/class/warrior/fire-hardened-armor",
+    "en": "{item:6841}, from Roogug",
+    "fa": "{item:6841}، از Roogug"
+  },
+  {
+    "guide": "forever/class/warrior/fire-hardened-armor",
+    "en": "{item:6845}, from {npc:6170}",
+    "fa": "{item:6845}، از {npc:6170}"
+  },
+  {
+    "guide": "forever/class/warrior/fire-hardened-armor",
+    "en": "{item:6848}, from {quest:1708}",
+    "fa": "{item:6848}، از {quest:1708}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "Back to {npc:294}",
+    "fa": "برگرد پیش {npc:294}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{item:263993}, from {npc:257196}",
+    "fa": "{item:263993}، از {npc:257196}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{item:6782}, from {object:85563}",
+    "fa": "{item:6782}، از {object:85563}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{item:6800}, from {object:85562}",
+    "fa": "{item:6800}، از {object:85562}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{item:6808}, from Crates of Elunite",
+    "fa": "{item:6808}، از Crates of Elunite"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{item:6809}, from the {npc:6133}",
+    "fa": "{item:6809}، از {npc:6133}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{npc:252377} in {area:16638}",
+    "fa": "{npc:252377} در {area:16638}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{quest:1679} in {zone:1455}",
+    "fa": "{quest:1679} در {zone:1455}"
+  },
+  {
+    "guide": "forever/class/warrior/haggards-weapons",
+    "en": "{quest:1684} in {zone:1457}",
+    "fa": "{quest:1684} در {zone:1457}"
+  },
+  {
+    "guide": "forever/class/warrior/heirloom-weapon",
+    "en": "Back to {npc:1500}",
+    "fa": "برگرد پیش {npc:1500}"
+  },
+  {
+    "guide": "forever/class/warrior/heirloom-weapon",
+    "en": "The {area:158}",
+    "fa": "{area:158}"
+  },
+  {
+    "guide": "forever/class/warrior/heirloom-weapon",
+    "en": "{item:263993}, from {npc:257196}",
+    "fa": "{item:263993}، از {npc:257196}"
+  },
+  {
+    "guide": "forever/class/warrior/heirloom-weapon",
+    "en": "{item:6534}, from the {object:58369}",
+    "fa": "{item:6534}، از {object:58369}"
+  },
+  {
+    "guide": "forever/class/warrior/heirloom-weapon",
+    "en": "{npc:252377} in {area:16638}",
+    "fa": "{npc:252377} در {area:16638}"
+  },
+  {
+    "guide": "forever/class/warrior/quelserrar",
+    "en": "{npc:14368}, in the Athenaeum",
+    "fa": "{npc:14368}، در Athenaeum"
+  },
+  {
+    "guide": "forever/class/warrior/voodoo-feathers",
+    "en": "Back to the {npc:10996}",
+    "fa": "برگرد پیش {npc:10996}"
+  },
+  {
+    "guide": "forever/class/warrior/voodoo-feathers",
+    "en": "The {area:1417}",
+    "fa": "{area:1417}"
+  },
+  {
+    "guide": "forever/class/warrior/voodoo-feathers",
+    "en": "The {npc:7572}",
+    "fa": "{npc:7572}"
+  },
+  {
+    "guide": "forever/class/warrior/voodoo-feathers",
+    "en": "{item:20606}, from Gasher and {npc:5716}",
+    "fa": "{item:20606}، از Gasher و {npc:5716}"
+  },
+  {
+    "guide": "forever/class/warrior/voodoo-feathers",
+    "en": "{item:20607}, from Hukku and Mijan",
+    "fa": "{item:20607}، از Hukku و Mijan"
+  },
+  {
+    "guide": "forever/class/warrior/voodoo-feathers",
+    "en": "{item:20608}, from Zolo and Loro",
+    "fa": "{item:20608}، از Zolo و Loro"
+  },
+  {
+    "guide": "forever/class/warrior/whirlwind-weapon",
+    "en": "Bloodscalp Tusks",
+    "fa": "Bloodscalp Tuskها"
+  },
+  {
+    "guide": "forever/class/warrior/whirlwind-weapon",
+    "en": "{item:4479}, from Burning Exiles",
+    "fa": "{item:4479}، از Burning Exiles"
+  },
+  {
+    "guide": "forever/class/warrior/whirlwind-weapon",
+    "en": "{item:4480}, from Thundering Exiles",
+    "fa": "{item:4480}، از Thundering Exiles"
+  },
+  {
+    "guide": "forever/class/warrior/whirlwind-weapon",
+    "en": "{item:4481}, from Cresting Exiles",
+    "fa": "{item:4481}، از Cresting Exiles"
+  },
+  {
+    "guide": "forever/class/warrior/whirlwind-weapon",
+    "en": "{item:6894}, from {quest:1712}",
+    "fa": "{item:6894}، از {quest:1712}"
+  }
+]

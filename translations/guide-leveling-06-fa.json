@@ -1,0 +1,2702 @@
+[
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Take rubbings of the three {quest:3449} scattered through the {area:1221}.",
+    "comment": "Step 85: Ruins of Eldarath: Arcane Runes | {quest:3449} Arcane Runes · {area:1221} Ruins of Eldarath",
+    "fa": "از سه {quest:3449} پراکنده در {area:1221} مالش‌برداری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Gather {npc:239822}'s Eldarath Relics from the Spitelash naga (50-51) and slay {npc:239939} (52) in the southern ruins.",
+    "comment": "{npc:239822} Commander Truesong · {npc:239939} Lord Sarthiss | plural, as words: Eldarath Relics = {item:280608} Eldarath Relic",
+    "fa": "Eldarath Relicهای {npc:239822} را از nagaهای Spitelash (50-51) جمع کن و {npc:239939} (52) را در خرابه‌های جنوبی بکش."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{item:280608}, from the Spitelash naga",
+    "comment": "{item:280608} Eldarath Relic",
+    "fa": "{item:280608}، از nagaهای Spitelash"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Back east to {npc:239831}.",
+    "comment": "Step 87: Saria Fairmoon: Highborne Tablets | {npc:239831} Saria Fairmoon",
+    "fa": "برگرد شرق پیش {npc:239831}."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The three {quest:88884} lie in the ruins along the beach south of {npc:239831}.",
+    "comment": "Step 88: Southridge Beach: Highborne Tablets | {quest:88884} Highborne Tablets · {npc:239831} Saria Fairmoon",
+    "fa": "سه {quest:88884} در خرابه‌های کنار ساحل، جنوب {npc:239831}، قرار دارند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The fourth Arcane Rune stands just west of {area:1231}.",
+    "comment": "Step 89: Rune of Sael'hai | {area:1231} Southridge Beach",
+    "fa": "چهارمین Arcane Rune درست غرب {area:1231} ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Back north to {npc:239831} to pick up {quest:89037} for {npc:239971} on the eastern shore.",
+    "comment": "Step 90: Saria Fairmoon: Murloc Thieves | {npc:239831} Saria Fairmoon · {quest:89037} Murloc Thieves · {npc:239971} Razorgill",
+    "fa": "برگرد شمال پیش {npc:239831} تا {quest:89037} را برای {npc:239971} در ساحل شرقی بگیری."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north-west to {npc:8405} at the {area:1224} in the hills above the road.",
+    "comment": "Step 91: Ogtinc | {npc:8405} Ogtinc · {area:1224} Bear's Head",
+    "fa": "به شمال‌غرب سواری کن پیش {npc:8405} در {area:1224}، در تپه‌های بالای جاده."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:8405}: catch-up if 8254 was handed in before this guide",
+    "comment": "Step 92: Ogtinc: Of Coursers We Know | {npc:8405} Ogtinc",
+    "fa": "{npc:8405}: جبران، اگر 8254 پیش از این راهنما تحویل داده شده باشد"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Mosshoof Coursers",
+    "comment": "Step 93: Mosshoof Coursers | plural, as words: Mosshoof Coursers = {npc:8761} Mosshoof Courser",
+    "fa": "Mosshoof Courserها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The nearest Mosshoof Coursers graze the hills north-east of the {area:1224} toward the {area:1219}.",
+    "comment": "{area:1224} Bear's Head · {area:1219} Legashi Encampment | plural, as words: Mosshoof Coursers = {npc:8761} Mosshoof Courser",
+    "fa": "نزدیک‌ترین Mosshoof Courserها در تپه‌های شمال‌شرق {area:1224} به سمت {area:1219} می‌چرند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:235903} camps by the road north to {npc:8420}: his satyrs are in {npc:8420}'s western camp.",
+    "comment": "Step 95: Ekkal | {npc:235903} Ekkal · {npc:8420} Kim'jael",
+    "fa": "{npc:235903} کنار جادهٔ شمالی به سمت {npc:8420} کمپ زده است: satyrهایش در کمپ غربی {npc:8420} هستند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:8420} camps at the {area:1219} in the north; his equipment lies in crates at the eastern edge of the {area:1220} south-east of him.",
+    "comment": "Step 96: Kim'jael | {npc:8420} Kim'jael · {area:1219} Legashi Encampment · {area:1220} Thalassian Base Camp",
+    "fa": "{npc:8420} در {area:1219} در شمال کمپ زده است؛ تجهیزاتش در صندوق‌هایی در لبهٔ شرقی {area:1220}، جنوب‌شرق او، قرار دارد."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Loot {npc:8420}'s four crates strictly along the eastern edge of the {area:1220}, clear of the Blackmaw Thralls (55-57, elite) patrolling the western and northern borders.\nCareful: the Blood Elf Surveyors are 51-52 and the Reclaimers 52-53, with {npc:6647} (53) among them: pull the elves one at a time along the eastern crates.",
+    "comment": "{npc:8420} Kim'jael · {area:1220} Thalassian Base Camp · {npc:6647} Magister Hawkhelm | plural, as words: Blackmaw Thralls = {npc:250023} Blackmaw Thrall · Blood Elf Surveyors = {npc:6198} Blood Elf Surveyor",
+    "fa": "چهار صندوق {npc:8420} را دقیقاً در امتداد لبهٔ شرقی {area:1220} لوت کن، دور از Blackmaw Thrallها (55-57، الیت) که در مرزهای غربی و شمالی گشت می‌زنند.\nمواظب باش: Blood Elf Surveyorها 51-52 و Reclaimerها 52-53 هستند و {npc:6647} (53) میانشان است: elfها را در امتداد صندوق‌های شرقی یکی‌یکی پول کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{item:274966}, from the blood elf surveyors and reclaimers",
+    "comment": "{item:274966} Silvermoon Shimmerwine",
+    "fa": "{item:274966}، از blood elf surveyorها و reclaimerها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{item:20028}, from the blood elf surveyors and reclaimers",
+    "comment": "{item:20028} Glittering Dust",
+    "fa": "{item:20028}، از blood elf surveyorها و reclaimerها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:8420} and Legashi satyrs",
+    "comment": "Step 98: Kim'jael and Legashi satyrs | {npc:8420} Kim'jael",
+    "fa": "{npc:8420} و satyrهای Legashi"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Hand the equipment back to {npc:8420} (skip his follow-up back south to the {area:1228}), and clear {npc:235903}'s satyrs, rogues and hellcallers (51-53) in the western camp around {npc:8420}.",
+    "comment": "{npc:8420} Kim'jael · {area:1228} Shattered Strand · {npc:235903} Ekkal",
+    "fa": "تجهیزات را به {npc:8420} برگردان (ادامه‌اش به جنوب تا {area:1228} را رد کن) و satyrها، rogueها و hellcallerهای {npc:235903} (51-53) را در کمپ غربی دور {npc:8420} پاک کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Back south-west to {npc:235903} to hand in his satyrs.",
+    "comment": "Step 99: Ekkal: The Legashi Threat | {npc:235903} Ekkal",
+    "fa": "برگرد جنوب‌غرب پیش {npc:235903} تا satyrهایش را تحویل بدهی."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Once you are Neutral with {area:1769}, {npc:235903} offers {quest:86752} for {area:1225}.",
+    "comment": "Step 100: Ekkal: Report to Rageroar | {area:1769} Timbermaw Hold · {npc:235903} Ekkal · {quest:86752} Report to Rageroar · {area:1225} Ursolan",
+    "fa": "وقتی با {area:1769} به Neutral رسیدی، {npc:235903} کوئست {quest:86752} را برای {area:1225} می‌دهد."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north-east up the road to the furbolg camp at {area:1225}: take {quest:86799} from {npc:235909} and speak with {npc:235906} just north-west of him.",
+    "comment": "Step 101: Ursolan | {area:1225} Ursolan · {quest:86799} Encroaching Corruption · {npc:235909} Furze · {npc:235906} Elder Bramblesnap",
+    "fa": "در جاده به شمال‌شرق سواری کن تا کمپ furbolg در {area:1225}: {quest:86799} را از {npc:235909} بگیر و با {npc:235906}، درست شمال‌غرب او، صحبت کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:235906}: {object:506307} to the east",
+    "comment": "{npc:235906} Elder Bramblesnap · {object:506307} Legashi Cauldron",
+    "fa": "{npc:235906}: {object:506307} در شرق"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:236573}, beside {npc:235906}",
+    "comment": "Step 102: Gatekeeper Rageroar | {npc:236573} Gatekeeper Rageroar · {npc:235906} Elder Bramblesnap",
+    "fa": "{npc:236573}، کنار {npc:235906}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:236573}: {npc:236770} at {area:16234}",
+    "comment": "{npc:236573} Gatekeeper Rageroar · {npc:236770} Korsa · {area:16234} Legashi Stronghold",
+    "fa": "{npc:236573}: {npc:236770} در {area:16234}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride east to the {object:506307} in the satyr camp: kill nearby Legashi satyrs (51-54) for the Firewater Recipe, then gather a {item:235471} beside the cauldron.",
+    "comment": "Step 103: Legashi Encampment | {object:506307} Legashi Cauldron · {item:235471} Fel Mote",
+    "fa": "به شرق سواری کن پیش {object:506307} در کمپ satyr: satyrهای Legashi نزدیک (51-54) را برای Firewater Recipe بکش، بعد یک {item:235471} کنار دیگ جمع کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Gather five {item:235470} along the northern and eastern side of the camp, well clear of the {npc:250023} (55-57, elite) patrolling to the west.",
+    "comment": "Step 104: Legashi Encampment: Satyrweed | {item:235470} Satyrweed · {npc:250023} Blackmaw Thrall",
+    "fa": "پنج {item:235470} در امتداد سمت شمالی و شرقی کمپ جمع کن، کاملاً دور از {npc:250023} (55-57، الیت) که در غرب گشت می‌زند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:86927}: back to {npc:235906} at {area:1225}",
+    "comment": "Step 105: Legashi Cauldron: Running Firewater | {quest:86927} Running Firewater · {npc:235906} Elder Bramblesnap · {area:1225} Ursolan",
+    "fa": "{quest:86927}: برگرد پیش {npc:235906} در {area:1225}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Step east to {npc:236770} outside {area:16234} for {quest:86777} (53) and {quest:86792} (53-54).",
+    "comment": "Step 106: Korsa: Legashi Stronghold | {npc:236770} Korsa · {area:16234} Legashi Stronghold · {quest:86777} Master Feardred · {quest:86792} Thinning Their Forces",
+    "fa": "به شرق قدم بردار پیش {npc:236770} بیرون {area:16234} برای {quest:86777} (53) و {quest:86792} (53-54)."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{area:16234}: Blackguards",
+    "comment": "Step 107: Legashi Stronghold: Blackguards | {area:16234} Legashi Stronghold",
+    "fa": "{area:16234}: Blackguardها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Kill Legashi Blackguards along the northern rim of the stronghold, well clear of {npc:235892} (55, elite) deeper inside.",
+    "comment": "{npc:235892} Prince Halanox | plural, as words: Legashi Blackguards = {npc:236876} Legashi Blackguard",
+    "fa": "Legashi Blackguardها را در امتداد لبهٔ شمالی دژ بکش، کاملاً دور از {npc:235892} (55، الیت) در عمق داخل."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Find {npc:237007} caged along the northern edge of {area:16234} and escort him back to {npc:236770} outside the camp.",
+    "comment": "Step 108: Graal: Later, Satyr | {npc:237007} Graal · {area:16234} Legashi Stronghold · {npc:236770} Korsa",
+    "fa": "{npc:237007} را در قفس در امتداد لبهٔ شمالی {area:16234} پیدا کن و او را تا پیش {npc:236770} بیرون کمپ اسکورت کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Help {npc:237007} break out of {area:16234}",
+    "comment": "{npc:237007} Graal · {area:16234} Legashi Stronghold",
+    "fa": "به {npc:237007} کمک کن از {area:16234} فرار کند"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:236770}: hand-in",
+    "comment": "Step 109: Korsa: hand-in | {npc:236770} Korsa",
+    "fa": "{npc:236770}: تحویل"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:86797} at {area:1225}",
+    "comment": "{quest:86797} Return to Rageroar · {area:1225} Ursolan",
+    "fa": "{quest:86797} در {area:1225}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:235906} and Rageroar",
+    "comment": "Step 110: Elder Bramblesnap and Rageroar | {npc:235906} Elder Bramblesnap",
+    "fa": "{npc:235906} و Rageroar"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride west back to {area:1225}: test {npc:235906}'s tincture and panacea on the beasts beside camp, and report back to {npc:236573} for {npc:11555} in {area:1769}.",
+    "comment": "{area:1225} Ursolan · {npc:235906} Elder Bramblesnap · {npc:236573} Gatekeeper Rageroar · {npc:11555} Gorn One Eye · {area:1769} Timbermaw Hold",
+    "fa": "به غرب برگرد و تا {area:1225} سواری کن: tincture و panaceaی {npc:235906} را روی جانوران کنار کمپ آزمایش کن و به {npc:236573} برای {npc:11555} در {area:1769} گزارش بده."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "For {npc:11555} in {area:1769}, ahead on this guide: keep it",
+    "comment": "Step 111: Gatekeeper Rageroar: Timbermaw Reinforcements | {npc:11555} Gorn One Eye · {area:1769} Timbermaw Hold",
+    "fa": "برای {npc:11555} در {area:1769}، جلوتر در این راهنما: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride south-east to the coast near the {area:1229}: {npc:239971} (52) leads the murlocs there and drops the {item:238385}.",
+    "comment": "Step 112: Razorgill | {area:1229} Tower of Eldara · {npc:239971} Razorgill · {item:238385} Memory Crystal",
+    "fa": "به جنوب‌شرق تا ساحل نزدیک {area:1229} سواری کن: {npc:239971} (52) murlocهای آنجا را رهبری می‌کند و {item:238385} را دراپ می‌کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride south-west to {npc:239831} with the {item:238385} and pick up {quest:89038} for {area:1232}.",
+    "comment": "Step 113: Saria Fairmoon: A Monumental Task | {npc:239831} Saria Fairmoon · {item:238385} Memory Crystal · {quest:89038} A Monumental Task · {area:1232} Ravencrest Monument",
+    "fa": "با {item:238385} به جنوب‌غرب پیش {npc:239831} سواری کن و {quest:89038} را برای {area:1232} بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:89038}: {item:238517} at {area:1232}",
+    "comment": "{quest:89038} A Monumental Task · {item:238517} Mark of the Queen · {area:1232} Ravencrest Monument",
+    "fa": "{quest:89038}: {item:238517} در {area:1232}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Swim to the small island off the southern tip of {zone:1447}: if {npc:8392} isn't there, fire your {item:10444} to signal him, and wait for him to land.",
+    "comment": "Step 114: Pilot Xiggs Fuselighter | {zone:1447} Azshara · {npc:8392} Pilot Xiggs Fuselighter · {item:10444} Standard Issue Flare Gun",
+    "fa": "تا جزیرهٔ کوچک کنار نوک جنوبی {zone:1447} شنا کن: اگر {npc:8392} آنجا نیست، {item:10444} خودت را شلیک کن تا به او علامت بدهی و صبر کن فرود بیاید."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:3461}: handed in on {zone:1455} arrival in 01-burning-steppes",
+    "comment": "{quest:3461} Return to Tymor · {zone:1455} Ironforge",
+    "fa": "{quest:3461}: هنگام رسیدن به {zone:1455} در 01-burning-steppes تحویل داده می‌شود"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:8392}: catch-up if 3449 was handed in before this guide",
+    "comment": "Step 115: Pilot Xiggs Fuselighter: Return to Tymor | {npc:8392} Pilot Xiggs Fuselighter",
+    "fa": "{npc:8392}: جبران، اگر 3449 پیش از این راهنما تحویل داده شده باشد"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north-east to {area:1232} to clear both {item:238517} and {quest:88812} in one visit: loot the {item:238517} while slaying the Spitelash Battlemasters and Enchantresses around the monument.",
+    "comment": "{area:1232} Ravencrest Monument · {item:238517} Mark of the Queen · {quest:88812} Reclaiming Ravencrest | plural, as words: Spitelash Battlemasters = {npc:7885} Spitelash Battlemaster",
+    "fa": "به شمال‌شرق تا {area:1232} سواری کن تا هم {item:238517} و هم {quest:88812} را در یک سر زدن تمام کنی: {item:238517} را لوت کن و Spitelash Battlemasterها و Enchantressها را دور بنای یادبود بکش."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Finish slaying five Spitelash Battlemasters (53-54) and five Enchantresses (54-55) and nullify the three Naga Power Stones around {area:1232} with {npc:239822}'s {item:238449} before riding back to {npc:239831} and {area:3137}.",
+    "comment": "{area:1232} Ravencrest Monument · {npc:239822} Commander Truesong · {item:238449} Nullifying Ward · {npc:239831} Saria Fairmoon · {area:3137} Talrendis Point | plural, as words: Spitelash Battlemasters = {npc:7885} Spitelash Battlemaster",
+    "fa": "کشتن پنج Spitelash Battlemaster (53-54) و پنج Enchantress (54-55) را تمام کن و سه Naga Power Stone دور {area:1232} را با {item:238449} متعلق به {npc:239822} خنثی کن، پیش از آن‌که برگردی پیش {npc:239831} و {area:3137} سواری کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{item:238449} on the three Naga Power Stones around {area:1232}",
+    "comment": "{item:238449} Nullifying Ward · {area:1232} Ravencrest Monument",
+    "fa": "{item:238449} روی سه Naga Power Stone دور {area:1232}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "finish nullifying all three Naga Power Stones",
+    "comment": "",
+    "fa": "خنثی کردن هر سه Naga Power Stone را تمام کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride back north-west to {npc:239831}: she springs an ambush on {quest:89053}, then loot her knapsack beside camp for {npc:239822}.",
+    "comment": "Step 118: Saria Fairmoon: Your Final Reward | {npc:239831} Saria Fairmoon · {quest:89053} Your Final Reward · {npc:239822} Commander Truesong",
+    "fa": "برگرد شمال‌غرب پیش {npc:239831}: او در {quest:89053} کمین می‌کند؛ بعد کوله‌اش را کنار کمپ برای {npc:239822} لوت کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{item:7972}: the {npc:7864}, about 10%",
+    "comment": "Step 119: Ichor of Undeath | {item:7972} Ichor of Undeath · {npc:7864} Lingering Highborne",
+    "fa": "{item:7972}: {npc:7864}، حدود 10%"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride west to {npc:8395}'s camp and get off your mount: he teleports you up to Xylem again.",
+    "comment": "Step 120: Sanath Lim-yo: Magic Dust | {npc:8395} Sanath Lim-yo",
+    "fa": "به غرب تا کمپ {npc:8395} سواری کن و از مانت پیاده شو: او دوباره تو را بالا پیش Xylem تلپورت می‌کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The {area:1223}",
+    "comment": "Step 122: The Temple of Zin-Malor | {area:1223} Temple of Zin-Malor",
+    "fa": "{area:1223}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The Spitelash Sirens wander the ruins and the beach around the {area:1223}, just south of {npc:8395}. Only the Sirens carry the coral, not the Screamers.",
+    "comment": "{area:1223} Temple of Zin-Malor · {npc:8395} Sanath Lim-yo | plural, as words: Spitelash Sirens = {npc:6195} Spitelash Siren",
+    "fa": "Spitelash Sirenها در خرابه‌ها و ساحل دور {area:1223}، درست جنوب {npc:8395}، پرسه می‌زنند. فقط Sirenها مرجان دارند، نه Screamerها."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Back north to {npc:8395}'s camp at the foot of the cliff and get off your mount: he teleports you up to Xylem again.",
+    "comment": "Step 123: Sanath Lim-yo: The Siren's Coral | {npc:8395} Sanath Lim-yo",
+    "fa": "برگرد شمال تا کمپ {npc:8395} پای صخره و از مانت پیاده شو: او دوباره تو را بالا پیش Xylem تلپورت می‌کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Back up through {npc:8395}'s teleport.",
+    "comment": "Step 124: Archmage Xylem: The Siren's Coral | {npc:8395} Sanath Lim-yo",
+    "fa": "دوباره از تلپورت {npc:8395} بالا برو."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Xylem's last task, Destroy Morphaz, is in the {area:1417}: skip it.",
+    "comment": "{area:1417} Sunken Temple",
+    "fa": "آخرین کار Xylem، یعنی Destroy Morphaz، در {area:1417} است: ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:8405}: Ichor hand-in",
+    "comment": "Step 125: Ogtinc: Ichor hand-in | {npc:8405} Ogtinc",
+    "fa": "{npc:8405}: تحویل Ichor"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{area:3137}: Eldarath and {quest:89470}",
+    "comment": "Step 126: Talrendis Point: Eldarath and Ill Tidings | {area:3137} Talrendis Point · {quest:89470} Ill Tidings",
+    "fa": "{area:3137}: Eldarath و {quest:89470}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride west to {area:3137} to turn in all three {npc:239822} quests together before riding west into {zone:1448}.",
+    "comment": "{area:3137} Talrendis Point · {npc:239822} Commander Truesong · {zone:1448} Felwood",
+    "fa": "به غرب تا {area:3137} سواری کن تا هر سه کوئست {npc:239822} را با هم تحویل بدهی، پیش از آن‌که به غرب وارد {zone:1448} شوی."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{area:3137}: {quest:88812} hand-in",
+    "comment": "Step 127: Talrendis Point: Reclaiming Ravencrest hand-in | {area:3137} Talrendis Point · {quest:88812} Reclaiming Ravencrest",
+    "fa": "{area:3137}: تحویل {quest:88812}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Optional: {npc:8408} in the {area:1221} is level 55; take him on if you are 54+ or skip straight west into {zone:1448}.",
+    "comment": "Step 128: Commander Truesong: The Head of the Serpent | {npc:8408} Warlord Krellian · {area:1221} Ruins of Eldarath · {zone:1448} Felwood",
+    "fa": "اختیاری: {npc:8408} در {area:1221} لول 55 است؛ اگر 54+ هستی با او درگیر شو یا مستقیم به غرب وارد {zone:1448} شو."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:239822}: {npc:8408} in the {area:1221}",
+    "comment": "{npc:239822} Commander Truesong · {npc:8408} Warlord Krellian · {area:1221} Ruins of Eldarath",
+    "fa": "{npc:239822}: {npc:8408} در {area:1221}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Optional: ride east into the {area:1221} and slay {npc:8408} (55) for his head.",
+    "comment": "Step 129: Warlord Krellian | {area:1221} Ruins of Eldarath · {npc:8408} Warlord Krellian",
+    "fa": "اختیاری: به شرق وارد {area:1221} شو و {npc:8408} (55) را برای سرش بکش."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Back west to {npc:239822} before riding west into {zone:1448}.",
+    "comment": "Step 130: Talrendis Point: The Head of the Serpent | {npc:239822} Commander Truesong · {zone:1448} Felwood",
+    "fa": "برگرد غرب پیش {npc:239822}، پیش از آن‌که به غرب وارد {zone:1448} شوی."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Into {zone:1448}",
+    "comment": "Step 131: Into Felwood | {zone:1448} Felwood",
+    "fa": "وارد {zone:1448} شو"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride west from {area:3137} across {zone:1440} and north up the road into {zone:1448} to {area:2480}.",
+    "comment": "{area:3137} Talrendis Point · {zone:1440} Ashenvale · {zone:1448} Felwood · {area:2480} Jadefire Glen",
+    "fa": "از {area:3137} به غرب از میان {zone:1440} سواری کن و در جاده به شمال وارد {zone:1448} شو تا {area:2480}."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north to the back of the {area:2481} around 32.2,67.1 for {npc:9454} (54), finishing {quest:4421}. Clear the stealthed Shadowstalkers around him first, then pull {npc:9454} alone at full health.",
+    "comment": "Step 132: Ruins of Constellas: Xavathras | {area:2481} Ruins of Constellas · {npc:9454} Xavathras · {quest:4421} The Corruption of the Jadefire",
+    "fa": "به شمال تا پشت {area:2481}، حدود 32.2,67.1، برای {npc:9454} (54) سواری کن و {quest:4421} را تمام کن. اول Shadowstalkerهای مخفی دورش را پاک کن، بعد {npc:9454} را تنها و با سلامتی کامل پول کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride south to {npc:9116} at the Sanctuary to turn in {quest:4421} and take {quest:4906}: clear the satyrs at {area:2618} on your ride north to {area:1762}, and leave {npc:10648} (55) for your return at 57+.",
+    "comment": "Step 133: The Emerald Sanctuary | {npc:9116} Eridan Bluewind · {quest:4421} The Corruption of the Jadefire · {quest:4906} Further Corruption · {area:2618} Jadefire Run · {area:1762} Felpaw Village · {npc:10648} Xavaric",
+    "fa": "به جنوب پیش {npc:9116} در Sanctuary سواری کن تا {quest:4421} را تحویل بدهی و {quest:4906} را بگیری: satyrهای {area:2618} را در سواری به شمال تا {area:1762} پاک کن و {npc:10648} (55) را برای برگشتت در 57+ بگذار."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:4906}: clear the satyrs now; {npc:10648} (55) waits for 04-western-plaguelands",
+    "comment": "{quest:4906} Further Corruption · {npc:10648} Xavaric",
+    "fa": "{quest:4906}: satyrها را همین حالا پاک کن؛ {npc:10648} (55) منتظر 04-western-plaguelands می‌ماند"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{area:2618}: satyrs",
+    "comment": "Step 134: Jadefire Run: satyrs | {area:2618} Jadefire Run",
+    "fa": "{area:2618}: satyrها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north up the road to {area:2618} on your way to {area:1762} and clear the level 52-54 Jadefire satyrs; skip {npc:10648} (55) at the back of the camp until your return pass at 57+.",
+    "comment": "{area:2618} Jadefire Run · {area:1762} Felpaw Village · {npc:10648} Xavaric",
+    "fa": "در جاده به شمال تا {area:2618}، در راهت به {area:1762}، سواری کن و satyrهای Jadefire لول 52-54 را پاک کن؛ {npc:10648} (55) را پشت کمپ تا گذر برگشتت در 57+ رد کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north up the road to {area:1762}, west of {area:1769}'s cave mouth. Hand {quest:86798} to {npc:11555} inside the tunnel, and hold {quest:87346} (level 55-56) for the {zone:1422} guide's return through {area:1769} at 56+.\nCareful: Den Watchers are level 53-54 and the Avengers 54-55; they call nearby allies within 25 yd once below 50% health and run off for help below 15%.",
+    "comment": "Step 135: Felpaw Village | {area:1762} Felpaw Village · {area:1769} Timbermaw Hold · {quest:86798} Timbermaw Reinforcements · {npc:11555} Gorn One Eye · {quest:87346} Chieftain Bloodmaw · {zone:1422} Western Plaguelands",
+    "fa": "در جاده به شمال تا {area:1762}، غرب دهانهٔ غار {area:1769}، سواری کن. {quest:86798} را داخل تونل تحویل {npc:11555} بده و {quest:87346} (لول 55-56) را برای برگشت راهنمای {zone:1422} از میان {area:1769} در 56+ نگه دار.\nمواظب باش: Den Watcherها لول 53-54 و Avengerها 54-55 هستند؛ وقتی سلامتی‌شان زیر 50% می‌شود متحدان نزدیک در 25 yd را صدا می‌زنند و زیر 15% برای کمک فرار می‌کنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Only if the Timbermaw are already Neutral to you: the Deadwood furbolgs drop a {quest:8470} about one kill in thirty, and {npc:11558} just inside {area:1769} takes it. Below Neutral she refuses the quest: skip it.",
+    "comment": "Step 136: Deadwood Ritual Totem | {quest:8470} Deadwood Ritual Totem · {npc:11558} Kernda · {area:1769} Timbermaw Hold",
+    "fa": "فقط اگر Timbermawها از قبل با تو Neutral هستند: furbolgهای Deadwood حدود یک کشتن از هر سی تا یک {quest:8470} دراپ می‌کنند و {npc:11558} درست داخل {area:1769} آن را می‌گیرد. پایین‌تر از Neutral کوئست را رد می‌کند: ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11556} stands at the {zone:1452} end of the tunnel",
+    "comment": "Step 137: Nafien | {npc:11556} Salfa · {zone:1452} Winterspring",
+    "fa": "{npc:11556} در انتهای {zone:1452} تونل ایستاده است"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:15395}: Feathers",
+    "comment": "Step 138: Nafien: Feathers | {npc:15395} Nafien",
+    "fa": "{npc:15395}: Featherها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Step into the cave mouth of {area:1769}.",
+    "comment": "Step 139: Timbermaw Hold | {area:1769} Timbermaw Hold",
+    "fa": "وارد دهانهٔ غار {area:1769} شو."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11558} stands just inside the {area:1769} cave: she takes the totem only from Neutral with the Timbermaw; otherwise skip it.",
+    "comment": "Step 140: Kernda | {npc:11558} Kernda · {area:1769} Timbermaw Hold",
+    "fa": "{npc:11558} درست داخل غار {area:1769} ایستاده است: او totem را فقط از Neutral با Timbermaw می‌گیرد؛ وگرنه ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11558}: walks around here: look inside the circle on the map",
+    "comment": "{npc:11558} Kernda",
+    "fa": "{npc:11558}: همین دوروبر راه می‌رود: داخل دایره روی نقشه را ببین"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Hand Rageroar's letter to {npc:11555} inside {area:1769} and hold {quest:87346} for your return pass at 56+.",
+    "comment": "Step 141: Gorn One Eye: Timbermaw Reinforcements | {npc:11555} Gorn One Eye · {area:1769} Timbermaw Hold · {quest:87346} Chieftain Bloodmaw",
+    "fa": "نامهٔ Rageroar را داخل {area:1769} تحویل {npc:11555} بده و {quest:87346} را برای گذر برگشتت در 56+ نگه دار."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:87346}, worked on 04-western-plaguelands at 56+",
+    "comment": "{quest:87346} Chieftain Bloodmaw",
+    "fa": "{quest:87346}، در 04-western-plaguelands در 56+ انجام می‌شود"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11557}, just inside the cave beside {npc:11558}, takes thirty {quest:6031} only from Friendly with the Timbermaw; otherwise skip it.",
+    "comment": "Step 142: Meilosh | {npc:11557} Meilosh · {npc:11558} Kernda · {quest:6031} Runecloth",
+    "fa": "{npc:11557}، درست داخل غار کنار {npc:11558}، سی تا {quest:6031} را فقط از Friendly با Timbermaw می‌گیرد؛ وگرنه ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:6031}, for {npc:11557}, if you are Friendly with the Timbermaw",
+    "comment": "{quest:6031} Runecloth · {npc:11557} Meilosh | was: [\"{item:14047}, for {npc:11557}, if you are Friendly with the Timbermaw\"] = \"{item:14047}, {npc:11557} için, Timbermaw ile Friendly isen\"",
+    "fa": "{quest:6031}، برای {npc:11557}، اگر با Timbermaw در Friendly هستی"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11557}; below ground",
+    "comment": "{npc:11557} Meilosh",
+    "fa": "{npc:11557}؛ زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Through {area:1769}'s tunnel to its {zone:1452} end.",
+    "comment": "{area:1769} Timbermaw Hold · {zone:1452} Winterspring",
+    "fa": "از تونل {area:1769} تا انتهای {zone:1452} آن برو."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11556} stands right at the {zone:1452} exit of {area:1769}'s tunnel, where you come out.",
+    "comment": "Step 144: Salfa | {npc:11556} Salfa · {zone:1452} Winterspring · {area:1769} Timbermaw Hold",
+    "fa": "{npc:11556} درست در خروجی {zone:1452} تونل {area:1769} ایستاده است، جایی که بیرون می‌آیی."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride on to {npc:9298}'s camp beside the hot springs: hand in {npc:10302}'s note and take {quest:4842} (worked at {area:2256} later in this guide), then ride east along the road for {area:2255} and {quest:5250} before clearing the Winterfall camp at 56+.",
+    "comment": "Step 145: Donova Snowden | {npc:9298} Donova Snowden · {npc:10302} Krakle · {quest:4842} Strange Sources · {area:2256} Darkwhisper Gorge · {area:2255} Everlook · {quest:5250} Starfall",
+    "fa": "ادامه بده تا کمپ {npc:9298} کنار چشمه‌های آب گرم: یادداشت {npc:10302} را تحویل بده و {quest:4842} را بگیر (بعداً در این راهنما در {area:2256} انجام می‌شود)، بعد در امتداد جاده به شرق سواری کن برای {area:2255} و {quest:5250}، پیش از پاک کردن کمپ Winterfall در 56+."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:4842}: worked at {area:2256} later in this guide",
+    "comment": "{quest:4842} Strange Sources · {area:2256} Darkwhisper Gorge",
+    "fa": "{quest:4842}: بعداً در این راهنما در {area:2256} انجام می‌شود"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The road to {area:2255}: yeti furs",
+    "comment": "Step 146: The road to Everlook: yeti furs | {area:2255} Everlook",
+    "fa": "جادهٔ {area:2255}: خزهای yeti"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The Rogue Ice Thistles (53-55) live along the road east toward {area:2255}. The hills east of {area:2255} hold the higher Ice Thistle Yetis (55-56), Matriarchs and Patriarchs: hunt the Rogue Ice Thistles here along the road.",
+    "comment": "{area:2255} Everlook | plural, as words: Rogue Ice Thistles = {npc:7457} Rogue Ice Thistle · Ice Thistle Yetis = {npc:7458} Ice Thistle Yeti",
+    "fa": "Rogue Ice Thistleها (53-55) در امتداد جادهٔ شرقی به سمت {area:2255} زندگی می‌کنند. تپه‌های شرق {area:2255} Ice Thistle Yetiهای بالاتر (55-56)، Matriarchها و Patriarchها را دارند: Rogue Ice Thistleها را اینجا در امتداد جاده شکار کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{item:12366}, from the Rogue Ice Thistles",
+    "comment": "{item:12366} Thick Yeti Fur | plural, as words: Rogue Ice Thistles = {npc:7457} Rogue Ice Thistle",
+    "fa": "{item:12366}، از Rogue Ice Thistleها"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride east into {area:2255}: hold {quest:977} part 2 (Matriarchs 56-58) for the {zone:1422} guide's {area:2255} pass at 56+.",
+    "comment": "Step 147: Everlook | {area:2255} Everlook · {quest:977} Are We There, Yeti? · {zone:1422} Western Plaguelands",
+    "fa": "به شرق وارد {area:2255} شو: بخش 2 {quest:977} (Matriarchهای 56-58) را برای گذر {area:2255} راهنمای {zone:1422} در 56+ نگه دار."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:11755}: for {npc:10301} in {area:2253}, just back up the road",
+    "comment": "{npc:11755} Harlo Wigglesworth · {npc:10301} Jaron Stoneshaper · {area:2253} Starfall Village",
+    "fa": "{npc:11755}: برای {npc:10301} در {area:2253}، درست برگرد بالا در جاده"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:10431}: keep it for the Plaguelands, after {zone:1428}; inside",
+    "comment": "{npc:10431} Gregor Greystone · {zone:1428} Burning Steppes",
+    "fa": "{npc:10431}: برای Plaguelands نگهش دار، بعد از {zone:1428}؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride back north-west to {area:2253} on its hill: {npc:11079} and {npc:10301} stand together.",
+    "comment": "Step 148: Starfall Village | {area:2253} Starfall Village · {npc:11079} Wynd Nightchaser · {npc:10301} Jaron Stoneshaper",
+    "fa": "برگرد شمال‌غرب تا {area:2253} روی تپه‌اش: {npc:11079} و {npc:10301} با هم ایستاده‌اند."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The relics are in the ruins just south of {quest:5250}",
+    "comment": "{quest:5250} Starfall",
+    "fa": "عتیقه‌ها در خرابه‌های درست جنوب {quest:5250} هستند"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:10304} in the {zone:1423} takes the four relic fragments, in the Plaguelands guide.",
+    "comment": "{npc:10304} Aurora Skycaller · {zone:1423} Eastern Plaguelands | was: [\"{npc:10304} in the {zone:1423} takes the four relic fragments, in the next guide.\"] = \"{zone:1423} bölgesindeki {npc:10304} dört kalıntı parçasını sonraki rehberde alır.\"",
+    "fa": "{npc:10304} در {zone:1423} چهار تکهٔ عتیقه را می‌گیرد، در راهنمای Plaguelands."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:10301}'s camp",
+    "comment": "Step 150: Jaron Stoneshaper's camp | {npc:10301} Jaron Stoneshaper",
+    "fa": "کمپ {npc:10301}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride south-east down the valley to {npc:10301}'s damaged crate in the snow at {area:2245}, with his wrecked wagon just east of it. Leave {quest:4861} (56-58 owlbeasts) for the {zone:1422} guide's {area:2255} pass at 56+.",
+    "comment": "{npc:10301} Jaron Stoneshaper · {area:2245} Mazthoril · {quest:4861} Enraged Wildkin · {zone:1422} Western Plaguelands · {area:2255} Everlook",
+    "fa": "به جنوب‌شرق پایین دره سواری کن تا صندوق آسیب‌دیدهٔ {npc:10301} در برف در {area:2245}، با واگن خراب‌شده‌اش درست شرق آن. {quest:4861} (owlbeastهای 56-58) را برای گذر {area:2255} راهنمای {zone:1422} در 56+ بگذار."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Skirt the road south from {area:2245} to {area:2256}'s mouth for {quest:4842}, and turn back as soon as discovery ticks.\nCareful: Frostmaul Giants and Preservers (59-60, elite) flank {area:2249} and Hederine demons (59-60, elite) hold {area:2256}: stay at the mouth.",
+    "comment": "{area:2245} Mazthoril · {area:2256} Darkwhisper Gorge · {quest:4842} Strange Sources · {area:2249} Frostwhisper Gorge | plural, as words: Frostmaul Giants = {npc:7428} Frostmaul Giant",
+    "fa": "از {area:2245} در امتداد جاده به جنوب تا دهانهٔ {area:2256} برای {quest:4842} از کنار رد شو و همین که کشف ثبت شد برگرد.\nمواظب باش: Frostmaul Giantها و Preserverها (59-60، الیت) دو طرف {area:2249} هستند و دیوهای Hederine (59-60، الیت) {area:2256} را گرفته‌اند: در دهانه بمان."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Discover {area:2256}",
+    "comment": "{area:2256} Darkwhisper Gorge",
+    "fa": "{area:2256} را کشف کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north-west back to {npc:9298} beside {area:2246} on your way to {npc:11556}.",
+    "comment": "Step 152: Donova Snowden: Strange Sources | {npc:9298} Donova Snowden · {area:2246} Frostfire Hot Springs · {npc:11556} Salfa",
+    "fa": "در راهت پیش {npc:11556}، به شمال‌غرب برگرد پیش {npc:9298} کنار {area:2246}."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Ride north-west back past {npc:9298} to {npc:11556} at the tunnel mouth (hold {quest:5082} 5082 for the {zone:1422} guide's {area:2255}-to-{npc:9298} pass at 56+).",
+    "comment": "Step 153: Salfa: Winterfall Activity | {npc:9298} Donova Snowden · {npc:11556} Salfa · {quest:5082} Threat of the Winterfall · {zone:1422} Western Plaguelands · {area:2255} Everlook",
+    "fa": "به شمال‌غرب برگرد و از کنار {npc:9298} رد شو تا {npc:11556} در دهانهٔ تونل ({quest:5082} 5082 را برای گذر {area:2255} تا {npc:9298} راهنمای {zone:1422} در 56+ نگه دار)."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Worked from {area:2255} on 04-western-plaguelands at 56+: keep it",
+    "comment": "{area:2255} Everlook",
+    "fa": "در 04-western-plaguelands در 56+ از {area:2255} انجام می‌شود: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Take the {area:493} branch of {area:1769}'s tunnel down to {area:493}. {npc:10897}, {area:493}'s flight master, stands south of the lake, outside {area:2361}: learn the flight path from him. The flight master in {area:2361} itself flies only Druids, from her gossip, and has no flight path to learn.",
+    "comment": "Step 154: Sindrayl | {area:493} Moonglade · {area:1769} Timbermaw Hold · {npc:10897} Sindrayl · {area:2361} Nighthaven",
+    "fa": "شاخهٔ {area:493} تونل {area:1769} را پایین تا {area:493} بگیر. {npc:10897}، مسئول مسیر پرواز {area:493}، جنوب دریاچه بیرون {area:2361} ایستاده است: مسیر پرواز را از او یاد بگیر. مسئول مسیر پرواز خود {area:2361} از گفت‌وگویش فقط درویدها را پرواز می‌دهد و مسیر پروازی برای یادگیری ندارد."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Fly west from {area:493} to {area:702} for your final Kalimdor deliveries before hearthing to {zone:1455} for the {zone:1419} and {zone:1428}.",
+    "comment": "{area:493} Moonglade · {area:702} Rut'theran Village · {zone:1455} Ironforge · {zone:1419} Blasted Lands · {zone:1428} Burning Steppes",
+    "fa": "از {area:493} به غرب تا {area:702} پرواز کن برای تحویل‌های آخر Kalimdor، پیش از Hearthstone زدن به {zone:1455} برای {zone:1419} و {zone:1428}."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "The flight lands in {area:702}. {npc:7916} stands a short walk north-west of the flight master.",
+    "comment": "Step 156: Rut'theran Village | {area:702} Rut'theran Village · {npc:7916} Erelas Ambersky",
+    "fa": "پرواز در {area:702} فرود می‌آید. {npc:7916} کمی پیاده‌روی شمال‌غرب مسئول مسیر پرواز ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:979}: worked from {area:2255} on 04-western-plaguelands at 56+: keep it",
+    "comment": "{quest:979} Find Ranshalla · {area:2255} Everlook",
+    "fa": "{quest:979}: در 04-western-plaguelands در 56+ از {area:2255} انجام می‌شود: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "If you were under 52 on the {zone:1448} guide's stop, take {quest:978} now for your {zone:1452} pass on the {zone:1422} guide before {zone:2482}.",
+    "comment": "Step 158: Erelas Ambersky: Moontouched Wildkin | {zone:1448} Felwood · {quest:978} Moontouched Wildkin · {zone:1452} Winterspring · {zone:1422} Western Plaguelands · {zone:2482} Mount Hyjal",
+    "fa": "اگر در توقف راهنمای {zone:1448} زیر 52 بودی، {quest:978} را همین حالا برای گذر {zone:1452} در راهنمای {zone:1422}، پیش از {zone:2482}، بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:7916}: feathers along {zone:1452}'s road on 04-western-plaguelands",
+    "comment": "{npc:7916} Erelas Ambersky · {zone:1452} Winterspring",
+    "fa": "{npc:7916}: پرها در امتداد جادهٔ {zone:1452} در 04-western-plaguelands"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{npc:10878} stands by the Temple of the Moon.",
+    "comment": "Step 160: Herald Moonstalker | {npc:10878} Herald Moonstalker",
+    "fa": "{npc:10878} کنار Temple of the Moon ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Fandral stands at the top of the druids' building of the {area:1658}; {npc:4217}, next, is lower down inside it.",
+    "comment": "Step 163: Arch Druid Fandral Staghelm | {area:1658} Cenarion Enclave · {npc:4217} Mathrengyl Bearwalker",
+    "fa": "Fandral بالای ساختمان درویدهای {area:1658} ایستاده است؛ {npc:4217}، نفر بعدی، پایین‌تر داخل آن است."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "Fandral: {quest:3781}",
+    "comment": "Step 164: Fandral: Morrowgrain Research | {quest:3781} Morrowgrain Research",
+    "fa": "Fandral: {quest:3781}"
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "After {npc:4217}, the next guide hearths straight back to {zone:1455} for the {zone:1419} and {zone:1428}.",
+    "comment": "Step 166: Mathrengyl Bearwalker | {npc:4217} Mathrengyl Bearwalker · {zone:1455} Ironforge · {zone:1419} Blasted Lands · {zone:1428} Burning Steppes",
+    "fa": "بعد از {npc:4217}، راهنمای بعدی مستقیم با Hearthstone به {zone:1455} برمی‌گردد برای {zone:1419} و {zone:1428}."
+  },
+  {
+    "guide": "forever/alliance/50-60/03-winterspring",
+    "en": "{quest:6762} in {area:493}: {zone:2482}'s {area:493} errand takes you to her; keep it",
+    "comment": "{quest:6762} Rabine Saturna · {area:493} Moonglade · {zone:2482} Mount Hyjal",
+    "fa": "{quest:6762} در {area:493}: مأموریت {area:493} مربوط به {zone:2482} تو را پیش او می‌برد؛ نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Western & {zone:1423}, {zone:1452} & {zone:1448}",
+    "comment": "Guide | {zone:1423} Eastern Plaguelands · {zone:1452} Winterspring · {zone:1448} Felwood",
+    "fa": "Western و {zone:1423}، {zone:1452} و {zone:1448}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Both Plaguelands in one Eastern Kingdoms sweep, then {zone:1452} and {zone:1448} before {zone:2482}.",
+    "comment": "{zone:1452} Winterspring · {zone:1448} Felwood · {zone:2482} Mount Hyjal",
+    "fa": "هر دو Plaguelands در یک جاروی Eastern Kingdoms، بعد {zone:1452} و {zone:1448} پیش از {zone:2482}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:14724} and {npc:14723} each take sixty Wool, sixty Silk and sixty Mageweave, then sixty {item:14047}: hand in what you carry (or buy at the Auction House), skip the rest.",
+    "comment": "Step 1: Ironforge | {npc:14724} Bubulo Acerbus · {npc:14723} Mistina Steelshield · {item:14047} Runecloth",
+    "fa": "{npc:14724} و {npc:14723} هر کدام شصت Wool، شصت Silk و شصت Mageweave می‌گیرند، بعد شصت {item:14047}: آنچه همراه داری تحویل بده (یا از Auction House بخر)، بقیه را رد کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:15187}, by the flight master where you land: for {npc:15191} in {zone:1451}, on the last guide; keep it",
+    "comment": "{npc:15187} Cenarion Emissary Jademoon · {npc:15191} Windcaller Proudhorn · {zone:1451} Silithus",
+    "fa": "{npc:15187}، کنار مسئول مسیر پرواز جایی که فرود می‌آیی: برای {npc:15191} در {zone:1451}، در راهنمای آخر؛ نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:13843}: for {npc:13841}, on the way to {area:3197}",
+    "comment": "{npc:13843} Lieutenant Rotimer · {npc:13841} Lieutenant Haggerdin · {area:3197} Chillwind Camp",
+    "fa": "{npc:13843}: برای {npc:13841}، در راه {area:3197}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:2592}, from your bags",
+    "comment": "{item:2592} Wool Cloth",
+    "fa": "{item:2592}، از کیفت"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:4306}, from your bags",
+    "comment": "{item:4306} Silk Cloth",
+    "fa": "{item:4306}، از کیفت"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:4338}, from your bags",
+    "comment": "{item:4338} Mageweave Cloth",
+    "fa": "{item:4338}، از کیفت"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:14047}, from your bags",
+    "comment": "{item:14047} Runecloth",
+    "fa": "{item:14047}، از کیفت"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9616}, {object:32356}: fallback if not turned in on 01-burning-steppes",
+    "comment": "Step 2: Laris Geardawdle | {npc:9616} Laris Geardawdle · {object:32356} Hall of Explorers",
+    "fa": "{npc:9616}، {object:32356}: جایگزین اگر در 01-burning-steppes تحویل داده نشده باشد"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:8507}, {object:32362}: fallback if not turned in on 01-burning-steppes",
+    "comment": "Step 3: Tymor | {npc:8507} Tymor · {object:32362} Mystic Ward",
+    "fa": "{npc:8507}، {object:32362}: جایگزین اگر در 01-burning-steppes تحویل داده نشده باشد"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10877} walks the ring of {zone:1455} and sends you to {npc:10838} at {area:3197}.",
+    "comment": "Step 4: Courier Hammerfall | {npc:10877} Courier Hammerfall · {zone:1455} Ironforge · {npc:10838} Commander Ashlam Valorfist · {area:3197} Chillwind Camp",
+    "fa": "{npc:10877} در حلقهٔ {zone:1455} راه می‌رود و تو را پیش {npc:10838} در {area:3197} می‌فرستد."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north from {area:271} into Alterac and west to the walls of {area:279}: {npc:34365} stands outside them.",
+    "comment": "Step 6: Orphan Matron Aria | {area:271} Southshore · {area:279} Dalaran · {npc:34365} Orphan Matron Aria",
+    "fa": "از {area:271} به شمال وارد Alterac شو و به غرب تا دیوارهای {area:279} برو: {npc:34365} بیرون آن‌ها ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hand the {item:274966} to {npc:29049} beside the walls of {area:279} before riding north to {area:3197}.",
+    "comment": "Step 7: Arille Azuregaze: A Taste of Home | {item:274966} Silvermoon Shimmerwine · {npc:29049} Arille Azuregaze · {area:279} Dalaran · {area:3197} Chillwind Camp",
+    "fa": "{item:274966} را تحویل {npc:29049} کنار دیوارهای {area:279} بده، پیش از سواری به شمال تا {area:3197}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:13841} camps beside the road north to {area:3197}.",
+    "comment": "Step 8: Lieutenant Haggerdin | {npc:13841} Lieutenant Haggerdin · {area:3197} Chillwind Camp",
+    "fa": "{npc:13841} کنار جادهٔ شمالی به سمت {area:3197} کمپ زده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10838} stands in the middle of the camp. His {quest:5092} opens the camp's chain.",
+    "comment": "{npc:10838} Commander Ashlam Valorfist · {quest:5092} Clear the Way | was: [\"Without the {zone:1428} guide's {area:3197} quests: {npc:10838} stands in the middle of the camp. His {quest:5092} opens the camp's chain.\"] = \"{zone:1428} rehberinin {area:3197} görevleri yoksa: {npc:10838} kampın ortasında durur. Verdiği {quest:5092} görevi kampın görev zincirini başlatır.\"",
+    "fa": "{npc:10838} وسط کمپ ایستاده است. کوئست {quest:5092} او زنجیرهٔ کمپ را باز می‌کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Skeletal Flayers and Slavering Ghouls (50) roam the fields just north of the camp.\nCareful: These undead notice you from far away, and other undead nearby join the fight when one is pulled.",
+    "comment": "Step 10: Sorrow Hill: Clear the Way | plural, as words: Skeletal Flayers = {npc:1783} Skeletal Flayer · Slavering Ghouls = {npc:1791} Slavering Ghoul",
+    "fa": "Skeletal Flayerها و Slavering Ghoulها (50) در دشت‌های درست شمال کمپ پرسه می‌زنند.\nمواظب باش: این آنددها تو را از دور می‌بینند و آنددهای نزدیک دیگر وقتی یکی پول شود وارد درگیری می‌شوند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:3197}: the cauldrons",
+    "comment": "Step 11: Chillwind Camp: the cauldrons | {area:3197} Chillwind Camp",
+    "fa": "{area:3197}: دیگ‌ها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Back to the camp: Valorfist, then {npc:11053} beside him.",
+    "comment": "{npc:11053} High Priestess MacDonnell",
+    "fa": "برگرد به کمپ: Valorfist، بعد {npc:11053} کنار او."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:199}'s cauldron, next on this loop",
+    "comment": "{area:199} Felstone Field",
+    "fa": "دیگ {area:199}، بعدی در این حلقه"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Pureheart, Dumah, Valorfist and MacDonnell stand around the middle of the camp, by the flight master.",
+    "comment": "Step 12: Chillwind Camp",
+    "fa": "Pureheart، Dumah، Valorfist و MacDonnell دور میانهٔ کمپ، کنار مسئول مسیر پرواز، ایستاده‌اند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11616}: the termites come later, in the {area:2277}",
+    "comment": "{npc:11616} Nathaniel Dumah · {area:2277} Plaguewood",
+    "fa": "{npc:11616}: موریانه‌ها بعداً می‌آیند، در {area:2277}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10838}: the watchtowers stand around Andorhal, on the way to {area:199}",
+    "comment": "{npc:10838} Commander Ashlam Valorfist · {area:199} Felstone Field",
+    "fa": "{npc:10838}: برج‌های نگهبانی دور Andorhal ایستاده‌اند، در راه {area:199}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "No {quest:5401} yet? Pureheart gives you one here. Wear it in a trinket slot: the Scourge drop Scourgestones only while it is worn.",
+    "comment": "Step 13: Argent Officer Pureheart | {quest:5401} Argent Dawn Commission",
+    "fa": "هنوز {quest:5401} نداری؟ Pureheart اینجا یکی به تو می‌دهد. آن را در اسلات trinket بپوش: Scourgeها فقط وقتی پوشیده باشد Scourgestone دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The Andorhal watchtowers",
+    "comment": "Step 14: The Andorhal watchtowers",
+    "fa": "برج‌های نگهبانی Andorhal"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Use the {item:12815} at the foot of each of the four watchtowers around the edge of Andorhal, north of the camp, on the way to {area:199}.\nCareful: Skeletal Warlords and Flesh Golems (57, elites) walk Andorhal's streets, and the {npc:7572} (59, elite) wanders between Andorhal and Northridge: keep to the towers at the town's edge and let them pass.",
+    "comment": "{item:12815} Beacon Torch · {area:199} Felstone Field · {npc:7572} Fallen Hero of the Horde | plural, as words: Skeletal Warlords = {npc:1788} Skeletal Warlord · Flesh Golems = {npc:1805} Flesh Golem",
+    "fa": "{item:12815} را پای هر یک از چهار برج نگهبانی دور لبهٔ Andorhal، شمال کمپ، در راه {area:199} استفاده کن.\nمواظب باش: Skeletal Warlordها و Flesh Golemها (57، الیت) در خیابان‌های Andorhal راه می‌روند و {npc:7572} (59، الیت) میان Andorhal و Northridge پرسه می‌زند: کنار برج‌های لبهٔ شهر بمان و بگذار رد شوند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Mark {npc:10902} with the {item:12815}",
+    "comment": "{npc:10902} Andorhal Tower One · {item:12815} Beacon Torch",
+    "fa": "{npc:10902} را با {item:12815} علامت بزن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Mark {npc:10903} with the {item:12815}",
+    "comment": "{npc:10903} Andorhal Tower Two · {item:12815} Beacon Torch",
+    "fa": "{npc:10903} را با {item:12815} علامت بزن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Mark {npc:10904} with the {item:12815}",
+    "comment": "{npc:10904} Andorhal Tower Three · {item:12815} Beacon Torch",
+    "fa": "{npc:10904} را با {item:12815} علامت بزن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Mark {npc:10905} with the {item:12815}",
+    "comment": "{npc:10905} Andorhal Tower Four · {item:12815} Beacon Torch",
+    "fa": "{npc:10905} را با {item:12815} علامت بزن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:199} cauldron",
+    "comment": "Step 15: Felstone Field cauldron | {area:199} Felstone Field",
+    "fa": "دیگ {area:199}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "West of Andorhal to {area:199}: {npc:11075} (53) guards the cauldron among the Jabbering Ghouls (54).\n{npc:10778}'s ghost wanders by the farmhouse at the field's edge, upstairs; her parcel lies inside the house: take it for {zone:1453}, at the end of this guide.",
+    "comment": "{area:199} Felstone Field · {npc:11075} Cauldron Lord Bilemaw · {npc:10778} Janice Felstone · {zone:1453} Stormwind | plural, as words: Jabbering Ghouls = {npc:10801} Jabbering Ghoul",
+    "fa": "غرب Andorhal تا {area:199}: {npc:11075} (53) میان Jabbering Ghoulها (54) از دیگ نگهبانی می‌دهد.\nروح {npc:10778} کنار خانهٔ مزرعه در لبهٔ دشت، طبقهٔ بالا، پرسه می‌زند؛ بسته‌اش داخل خانه است: آن را برای {zone:1453}، در پایان این راهنما، بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10778}, upstairs in the farmhouse",
+    "comment": "{npc:10778} Janice Felstone",
+    "fa": "{npc:10778}، طبقهٔ بالای خانهٔ مزرعه"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{object:175894}, inside",
+    "comment": "{object:175894} Janice's Parcel",
+    "fa": "{object:175894}، داخل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "For {zone:1453}: keep it",
+    "comment": "{zone:1453} Stormwind",
+    "fa": "برای {zone:1453}: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Back to {area:3197}.",
+    "comment": "Step 16: Chillwind Camp | {area:3197} Chillwind Camp",
+    "fa": "برگرد به {area:3197}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The cauldron is at {area:200}",
+    "comment": "{area:200} Dalson's Tears",
+    "fa": "دیگ در {area:200} است"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:211} is a group quest: {npc:1852} is a level 61 elite surrounded by level 60 Spectral Attendants in the center of Andorhal. Skip it if you are alone.",
+    "comment": "{quest:211} Alas, Andorhal · {npc:1852} Araj the Summoner | plural, as words: Spectral Attendants = {npc:11873} Spectral Attendant",
+    "fa": "{quest:211} یک کوئست پارتی است: {npc:1852} الیتی لول 61 است که Spectral Attendantهای لول 60 در مرکز Andorhal دورش را گرفته‌اند. اگر تنهایی ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:197}: kill these as you meet them",
+    "comment": "Step 18: Sorrow Hill: kill these as you meet them | {area:197} Sorrow Hill",
+    "fa": "{area:197}: این‌ها را هر وقت دیدی بکش"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Skeletal Flayers and Slavering Ghouls roam the fields north of the camp; all the Scourge here drop Scourgestones while you wear the {item:12846} (equip it as a trinket first).\nCareful: These undead notice you from far away, and other undead nearby join the fight when one is pulled.\nCareful: The {npc:10411} (3 spawns, 15 min respawn) turns invisible when out of combat and calls in Rockwing Gargoyles once a fight starts.",
+    "comment": "{item:12846} Argent Dawn Commission · {npc:10411} Eye of Naxxramas | plural, as words: Skeletal Flayers = {npc:1783} Skeletal Flayer · Slavering Ghouls = {npc:1791} Slavering Ghoul · Rockwing Gargoyles = {npc:10408} Rockwing Gargoyle",
+    "fa": "Skeletal Flayerها و Slavering Ghoulها در دشت‌های شمال کمپ پرسه می‌زنند؛ همهٔ Scourgeهای اینجا وقتی {item:12846} را پوشیده‌ای Scourgestone دراپ می‌کنند (اول آن را به‌عنوان trinket تجهیز کن).\nمواظب باش: این آنددها تو را از دور می‌بینند و آنددهای نزدیک دیگر وقتی یکی پول شود وارد درگیری می‌شوند.\nمواظب باش: {npc:10411} (3 اسپاون، ریسپاون 15 min) بیرون از درگیری نامرئی می‌شود و همین که درگیری شروع شود Rockwing Gargoyleها را صدا می‌زند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Scourgestones drop only while you wear it",
+    "comment": "",
+    "fa": "Scourgestoneها فقط وقتی آن را پوشیده‌ای دراپ می‌شوند"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12840} (optional {object:92525} rep while wearing the Commission)",
+    "comment": "{item:12840} Minion's Scourgestone · {object:92525} Argent Dawn",
+    "fa": "{item:12840} (شهرت اختیاری {object:92525} وقتی Commission را پوشیده‌ای)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "On the road east out of {area:3197}, {npc:10927}'s farmhouse stands on {area:197}: her {quest:5142} goes to the ghost in {area:2262}, the next stop.",
+    "comment": "Step 19: Marlene Redpath | {area:3197} Chillwind Camp · {npc:10927} Marlene Redpath · {area:197} Sorrow Hill · {quest:5142} Little Pamela · {area:2262} Darrowshire",
+    "fa": "در جادهٔ شرقی بیرون {area:3197}، خانهٔ مزرعهٔ {npc:10927} در {area:197} ایستاده است: کوئست {quest:5142} او پیش روح در {area:2262} می‌رود، توقف بعدی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10927}: keep it for {area:2262}",
+    "comment": "{npc:10927} Marlene Redpath · {area:2262} Darrowshire",
+    "fa": "{npc:10927}: برای {area:2262} نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Into {zone:1423}",
+    "comment": "Step 20: Into Eastern Plaguelands | {zone:1423} Eastern Plaguelands",
+    "fa": "وارد {zone:1423} شو"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Follow the southern road east out of the {zone:1422}.",
+    "comment": "{zone:1422} Western Plaguelands",
+    "fa": "جادهٔ جنوبی را به شرق بیرون {zone:1422} دنبال کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Stop at {npc:1855}'s hut just north of the river crossing and take his three hunts: clear his Plaguehound Runts along the southern road on the way to {area:2262}.",
+    "comment": "{npc:1855} Tirion Fordring · {area:2262} Darrowshire | plural, as words: Plaguehound Runts = {npc:8596} Plaguehound Runt",
+    "fa": "کنار کلبهٔ {npc:1855} درست شمال گذر رودخانه بایست و سه شکارش را بگیر: Plaguehound Runtهایش را در امتداد جادهٔ جنوبی در راه {area:2262} پاک کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Western {zone:1423}: Plaguehound Runts",
+    "comment": "{zone:1423} Eastern Plaguelands | plural, as words: Plaguehound Runts = {npc:8596} Plaguehound Runt",
+    "fa": "غرب {zone:1423}: Plaguehound Runtها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Kill the Plaguehound Runts (53-54) along the southern road as you ride east to {area:2262}.",
+    "comment": "{area:2262} Darrowshire | plural, as words: Plaguehound Runts = {npc:8596} Plaguehound Runt",
+    "fa": "Plaguehound Runtها (53-54) را در امتداد جادهٔ جنوبی بکش، در حالی که به شرق تا {area:2262} سواری می‌کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10926}'s ghost plays by the ruined house at the south end of {area:2262}.",
+    "comment": "Step 23: Pamela Redpath | {npc:10926} Pamela Redpath · {area:2262} Darrowshire",
+    "fa": "روح {npc:10926} کنار خانهٔ خراب در انتهای جنوبی {area:2262} بازی می‌کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10926}'s doll",
+    "comment": "Step 24: Pamela Redpath's doll | {npc:10926} Pamela Redpath",
+    "fa": "عروسک {npc:10926}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The three doll pieces are in the ruined houses of {area:2262}. Picking one up can call out ghosts.",
+    "comment": "{area:2262} Darrowshire",
+    "fa": "سه تکهٔ عروسک در خانه‌های خراب {area:2262} هستند. برداشتن یکی می‌تواند روح‌ها را صدا بزند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12886}; inside",
+    "comment": "{item:12886} Pamela's Doll's Head",
+    "fa": "{item:12886}؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12888}; inside",
+    "comment": "{item:12888} Pamela's Doll's Right Side",
+    "fa": "{item:12888}؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5152}, back in the {zone:1422}: keep it",
+    "comment": "Step 25: Pamela Redpath | {quest:5152} Auntie Marlene · {zone:1422} Western Plaguelands",
+    "fa": "{quest:5152}، برگرد در {zone:1422}: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11063} at {area:2268}, on this guide's second ride east: keep it",
+    "comment": "{npc:11063} Carlin Redpath · {area:2268} Light's Hope Chapel",
+    "fa": "{npc:11063} در {area:2268}، در دومین سواری این راهنما به شرق: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride back west along the road to {npc:10927}'s farmhouse; {npc:10936}'s monument is just north of it.",
+    "comment": "Step 26: Marlene Redpath | {npc:10927} Marlene Redpath · {npc:10936} Joseph Redpath",
+    "fa": "در امتداد جاده به غرب برگرد تا خانهٔ مزرعهٔ {npc:10927}؛ بنای یادبود {npc:10936} درست شمال آن است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10667} in Andorhal, later on this loop: keep it",
+    "comment": "{npc:10667} Chromie",
+    "fa": "{npc:10667} در Andorhal، بعداً در این حلقه: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12894}, at the monument",
+    "comment": "{item:12894} Joseph's Wedding Ring",
+    "fa": "{item:12894}، کنار بنای یادبود"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10739} stands by the farm at the {area:202}, north of {npc:10927}.",
+    "comment": "Step 27: Mulgris Deepriver | {npc:10739} Mulgris Deepriver · {area:202} Writhing Haunt · {npc:10927} Marlene Redpath",
+    "fa": "{npc:10739} کنار مزرعه در {area:202}، شمال {npc:10927}، ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:202}: kill these as you meet them",
+    "comment": "Step 28: Writhing Haunt: kill these as you meet them | {area:202} Writhing Haunt",
+    "fa": "{area:202}: این‌ها را هر وقت دیدی بکش"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12841}: wear the {item:12846} while you kill (optional)",
+    "comment": "{item:12841} Invader's Scourgestone · {item:12846} Argent Dawn Commission | was: [\"{item:12841}: wear the {item:12846} while you kill\"] = \"{item:12841}: öldürürken {item:12846} takılı olsun\"",
+    "fa": "{item:12841}: وقتی می‌کشی {item:12846} را بپوش (اختیاری)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Diseased Grizzlies",
+    "comment": "Step 30: Diseased Grizzlies",
+    "fa": "Diseased Grizzlyها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The Diseased Grizzlies (55-56) roam the woods around the {area:202}, east and north of {npc:10739}.",
+    "comment": "{area:202} Writhing Haunt · {npc:10739} Mulgris Deepriver",
+    "fa": "Diseased Grizzlyها (55-56) در جنگل‌های دور {area:202}، شرق و شمال {npc:10739}، پرسه می‌زنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:4986}: for {npc:4217} on this guide's {zone:1457} stop: keep it",
+    "comment": "Step 31: Mulgris Deepriver | {quest:4986} Glyphed Oaken Branch · {npc:4217} Mathrengyl Bearwalker · {zone:1457} Darnassus",
+    "fa": "{quest:4986}: برای {npc:4217} در توقف {zone:1457} این راهنما: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north past {area:200} to Northridge Lumber Mill: {npc:11610} hides at the southern edge of the camp.",
+    "comment": "Step 32: Kirsta Deepshadow | {area:200} Dalson's Tears · {npc:11610} Kirsta Deepshadow",
+    "fa": "به شمال از کنار {area:200} تا Northridge Lumber Mill سواری کن: {npc:11610} در لبهٔ جنوبی کمپ پنهان شده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The Scarlet Crusade",
+    "comment": "Step 33: The Scarlet Crusade",
+    "fa": "Scarlet Crusade"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Work the southern camp and road south of {npc:11610} for Scarlet Medics (52-54), Hunters (52-53), Knights (54-55) and Mages (55-56); watch for Scarlet Avengers (56-57) and the {npc:10996} (58-60, elite) patrolling the western road.",
+    "comment": "{npc:11610} Kirsta Deepshadow · {npc:10996} Fallen Hero | plural, as words: Scarlet Medics = {npc:10605} Scarlet Medic · Scarlet Avengers = {npc:4493} Scarlet Avenger",
+    "fa": "کمپ جنوبی و جادهٔ جنوب {npc:11610} را بزن برای Scarlet Medicها (52-54)، Hunterها (52-53)، Knightها (54-55) و Mageها (55-56)؛ مراقب Scarlet Avengerها (56-57) و {npc:10996} (58-60، الیت) باش که در جادهٔ غربی گشت می‌زند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hold {quest:6004} part 2 (Radley and Durgen, level 56-57) until after the {zone:1423}, when you return to Northridge at 56+.",
+    "comment": "Step 34: Kirsta Deepshadow | {quest:6004} Unfinished Business · {zone:1423} Eastern Plaguelands",
+    "fa": "بخش 2 {quest:6004} (Radley و Durgen، لول 56-57) را تا بعد از {zone:1423} نگه دار، وقتی در 56+ به Northridge برمی‌گردی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Worked after {zone:1423} at 56+: keep it",
+    "comment": "{zone:1423} Eastern Plaguelands",
+    "fa": "بعد از {zone:1423} در 56+ انجام می‌شود: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-west past {area:200} to the west side of Andorhal, upstairs in the ruined inn, to hand {item:12894} to {npc:10667} and take {quest:5154}.",
+    "comment": "Step 35: Chromie | {area:200} Dalson's Tears · {item:12894} Joseph's Wedding Ring · {npc:10667} Chromie · {quest:5154} The Annals of Darrowshire",
+    "fa": "به جنوب‌غرب از کنار {area:200} تا سمت غربی Andorhal سواری کن، طبقهٔ بالای مسافرخانهٔ خراب، تا {item:12894} را تحویل {npc:10667} بدهی و {quest:5154} را بگیری."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Andorhal",
+    "comment": "Step 36: Andorhal",
+    "fa": "Andorhal"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5154} is one of the musty tomes in the town hall: enter from the south side to avoid the {npc:10996} (58-60, elite) patrolling outside the northern door.\nCareful: Skeletal Warlords and Flesh Golems (57, elites) walk the streets, and {npc:1852} (61, elite) stands in the middle of town: stay to the western side and let them pass.",
+    "comment": "{quest:5154} The Annals of Darrowshire · {npc:10996} Fallen Hero · {npc:1852} Araj the Summoner | plural, as words: Skeletal Warlords = {npc:1788} Skeletal Warlord · Flesh Golems = {npc:1805} Flesh Golem",
+    "fa": "{quest:5154} یکی از کتاب‌های کپک‌زده در تالار شهر است: از سمت جنوب وارد شو تا از {npc:10996} (58-60، الیت) که بیرون در شمالی گشت می‌زند دوری کنی.\nمواظب باش: Skeletal Warlordها و Flesh Golemها (57، الیت) در خیابان‌ها راه می‌روند و {npc:1852} (61، الیت) وسط شهر ایستاده است: در سمت غربی بمان و بگذار رد شوند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Return to {npc:10667} upstairs in the ruined inn, then ride north-east to {area:200} at 55+.",
+    "comment": "Step 37: Chromie: The Annals of Darrowshire | {npc:10667} Chromie · {area:200} Dalson's Tears",
+    "fa": "برگرد پیش {npc:10667} طبقهٔ بالای مسافرخانهٔ خراب، بعد در 55+ به شمال‌شرق تا {area:200} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5210}, at {area:2268}: keep it",
+    "comment": "{quest:5210} Brother Carlin · {area:2268} Light's Hope Chapel",
+    "fa": "{quest:5210}، در {area:2268}: نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north-east to {area:200}: clear the {object:177289} south-west of the farmhouse first; {quest:5058} lies in the barn, a wandering skeleton carries the outhouse key, and {npc:10836} (56) waits in the outhouse with the cabinet key.",
+    "comment": "Step 38: Dalson's Tears | {area:200} Dalson's Tears · {object:177289} Scourge Cauldron · {quest:5058} Mrs. Dalson's Diary · {npc:10836} Farmer Dalson",
+    "fa": "به شمال‌شرق تا {area:200} سواری کن: اول {object:177289} جنوب‌غرب خانهٔ مزرعه را پاک کن؛ {quest:5058} در انبار است، یک اسکلت سرگردان کلید مستراح را حمل می‌کند و {npc:10836} (56) با کلید کابینت در مستراح منتظر است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{object:175924}, in the farmhouse; inside",
+    "comment": "{object:175924} Locked Cabinet",
+    "fa": "{object:175924}، در خانهٔ مزرعه؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride back south to {area:3197}.",
+    "comment": "Step 39: Argent Officer Pureheart | {area:3197} Chillwind Camp",
+    "fa": "برگرد جنوب تا {area:3197} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south to {area:3197}: pick up the {area:202} cauldron and {npc:11056}'s {quest:5537} before clearing Andorhal and the {area:202} in one pass.",
+    "comment": "Step 41: Chillwind Camp | {area:3197} Chillwind Camp · {area:202} Writhing Haunt · {npc:11056} Alchemist Arbington · {quest:5537} Skeletal Fragments",
+    "fa": "به جنوب تا {area:3197} سواری کن: دیگ {area:202} و کوئست {quest:5537} متعلق به {npc:11056} را بگیر، پیش از پاک کردن Andorhal و {area:202} در یک گذر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10838} (from level 55)",
+    "comment": "{npc:10838} Commander Ashlam Valorfist",
+    "fa": "{npc:10838} (از لول 55)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The skeletons at the south edge of Andorhal on your way north",
+    "comment": "",
+    "fa": "اسکلت‌های لبهٔ جنوبی Andorhal در راهت به شمال"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Andorhal: {quest:5537}",
+    "comment": "Step 42: Andorhal: Skeletal Fragments | {quest:5537} Skeletal Fragments",
+    "fa": "Andorhal: {quest:5537}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Work the southern outer edge of Andorhal along this loop (well south of {npc:1852} and the town-center elites): every skeleton here drops {quest:5537}.",
+    "comment": "{npc:1852} Araj the Summoner · {quest:5537} Skeletal Fragments",
+    "fa": "لبهٔ بیرونی جنوبی Andorhal را در امتداد این حلقه بزن (کاملاً جنوب {npc:1852} و الیت‌های مرکز شهر): هر اسکلت اینجا {quest:5537} دراپ می‌کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5537}, southern outer edge away from {npc:1852}",
+    "comment": "{quest:5537} Skeletal Fragments · {npc:1852} Araj the Summoner",
+    "fa": "{quest:5537}، لبهٔ بیرونی جنوبی دور از {npc:1852}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "West side of Andorhal, upstairs in the ruined inn: take {quest:4972} for the grain silos on the north side of town.",
+    "comment": "Step 43: Chromie: Counting Out Time | {quest:4972} Counting Out Time",
+    "fa": "سمت غربی Andorhal، طبقهٔ بالای مسافرخانهٔ خراب: {quest:4972} را برای سیلوهای غله در سمت شمالی شهر بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:4972}: grain silos on the north side of Andorhal",
+    "comment": "{quest:4972} Counting Out Time",
+    "fa": "{quest:4972}: سیلوهای غله در سمت شمالی Andorhal"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:1852} is a level 61 elite with level 60 Spectral Attendants in the center of Andorhal: fight him with a group and loot his phylactery.",
+    "comment": "{npc:1852} Araj the Summoner | plural, as words: Spectral Attendants = {npc:11873} Spectral Attendant",
+    "fa": "{npc:1852} الیتی لول 61 با Spectral Attendantهای لول 60 در مرکز Andorhal است: با پارتی با او بجنگ و phylacteryاش را لوت کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Andorhal's grain silos",
+    "comment": "Step 45: Andorhal's grain silos",
+    "fa": "سیلوهای غلهٔ Andorhal"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Stand by each grain silo on the north side of town to draw out Temporal Parasites (55-57), one silo after another.\nCareful: the Temporal Parasites are 55-57: draw them out one silo at a time, away from the Skeletal Warlords and Flesh Golems (57, elites) in the streets.",
+    "comment": "plural, as words: Temporal Parasites = {npc:10717} Temporal Parasite · Skeletal Warlords = {npc:1788} Skeletal Warlord · Flesh Golems = {npc:1805} Flesh Golem | was: [\"Use the {item:12627} by each grain silo on the north side of town to draw out Temporal Parasites, one silo after another.\\nCareful: the Temporal Parasites are 55-57: draw them out one silo at a time, away from the Skeletal Warlords and Flesh Golems (57, elites) in the streets.\"] = \"Kasabanın kuzey tarafındaki her tahıl silosunun yanında {item:12627} kullanarak Temporal Parasites yaratıklarını silo silo, sırayla ortaya çıkar.\\nDikkat: Temporal Parasites 55-57 seviyesindedir: onları her seferinde tek bir silodan, sokaklardaki Skeletal Warlords ve Flesh Golems (57, elit) yaratıklarından uzakta çıkar.\"",
+    "fa": "کنار هر سیلوی غله در سمت شمالی شهر بایست تا Temporal Parasiteها (55-57) را بیرون بکشی، سیلو به سیلو.\nمواظب باش: Temporal Parasiteها 55-57 هستند: آن‌ها را هر بار از یک سیلو بیرون بکش، دور از Skeletal Warlordها و Flesh Golemها (57، الیت) در خیابان‌ها."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10667}: {item:12650} watches",
+    "comment": "Step 46: Chromie: Attuned Dampener watches | {npc:10667} Chromie · {item:12650} Attuned Dampener",
+    "fa": "{npc:10667}: ساعت‌های {item:12650}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Andorhal: {item:12650} watches",
+    "comment": "Step 47: Andorhal: Attuned Dampener watches | {item:12650} Attuned Dampener",
+    "fa": "Andorhal: ساعت‌های {item:12650}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Small lockboxes lie in the rubble all over Andorhal; each holds a watch.\nCareful: Ghouls and skeletons usually stand next to the boxes and attack when you come close. Searing ghouls also hurt anyone nearby and will break stealth.",
+    "comment": "",
+    "fa": "صندوقچه‌های کوچک در آوار سراسر Andorhal قرار دارند؛ هر کدام یک ساعت دارد.\nمواظب باش: Ghoulها و اسکلت‌ها معمولاً کنار صندوق‌ها می‌ایستند و وقتی نزدیک شوی حمله می‌کنند. Searing ghoulها هم به هر کس نزدیک آسیب می‌زنند و stealth را می‌شکنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10667}: {quest:4972} hand-in",
+    "comment": "Step 48: Chromie: Counting Out Time hand-in | {npc:10667} Chromie · {quest:4972} Counting Out Time",
+    "fa": "{npc:10667}: تحویل {quest:4972}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:202} cauldron",
+    "comment": "Step 49: Writhing Haunt cauldron | {area:202} Writhing Haunt",
+    "fa": "دیگ {area:202}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-east to the {area:202} cauldron beside {npc:10739}' farm for {npc:11076} (56).",
+    "comment": "{area:202} Writhing Haunt · {npc:10739} Mulgris Deepriver · {npc:11076} Cauldron Lord Razarch",
+    "fa": "به جنوب‌شرق تا دیگ {area:202} کنار مزرعهٔ {npc:10739} برای {npc:11076} (56) سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:3197}: {area:202} hand-in",
+    "comment": "Step 50: Chillwind Camp: Writhing Haunt hand-in | {area:3197} Chillwind Camp · {area:202} Writhing Haunt",
+    "fa": "{area:3197}: تحویل {area:202}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Quick stop back at {area:3197} to hand in {area:202} and {quest:5537} before heading east into the {zone:1423}. {area:201} ({npc:11078}, level 58) is optional.",
+    "comment": "{area:3197} Chillwind Camp · {area:202} Writhing Haunt · {quest:5537} Skeletal Fragments · {zone:1423} Eastern Plaguelands · {area:201} Gahrron's Withering · {npc:11078} Cauldron Lord Soulwrath",
+    "fa": "توقفی سریع برگرد در {area:3197} تا {area:202} و {quest:5537} را تحویل بدهی، پیش از رفتن به شرق وارد {zone:1423}. {area:201} ({npc:11078}، لول 58) اختیاری است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Optional: {npc:11078} is level 58",
+    "comment": "{npc:11078} Cauldron Lord Soulwrath",
+    "fa": "اختیاری: {npc:11078} لول 58 است"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5538}: for {npc:5411} in {area:976} on this guide's Kalimdor sweep",
+    "comment": "{quest:5538} Mold Rhymes With... · {npc:5411} Krinkle Goodsteel · {area:976} Gadgetzan",
+    "fa": "{quest:5538}: برای {npc:5411} در {area:976} در جاروی Kalimdor این راهنما"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10838}: {quest:211} hand-in",
+    "comment": "Step 51: Commander Ashlam Valorfist: Alas, Andorhal hand-in | {npc:10838} Commander Ashlam Valorfist · {quest:211} Alas, Andorhal",
+    "fa": "{npc:10838}: تحویل {quest:211}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{zone:1423}: Plaguebats",
+    "comment": "{zone:1423} Eastern Plaguelands | plural, as words: Plaguebats = {npc:8600} Plaguebat",
+    "fa": "{zone:1423}: Plaguebatها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride east along the southern road across the {zone:1423} to {area:2268}: Plaguebats fly beside the road.\nCareful: Gargantuan Plaguebats (60) fly among the smaller bats near the western border: take the Plaguebats of your level.",
+    "comment": "plural, as words: Plaguebats = {npc:8600} Plaguebat · Gargantuan Plaguebats = {npc:272342} Gargantuan Plaguebat | was: [\"Ride east along the southern road across the {zone:1423} to {area:2268}: Plaguehound Runts and Plaguebats roam beside it.\\nCareful: Gargantuan Plaguebats (60) fly among the smaller bats near the western border: take the Plaguebats of your level.\"] = \"Güney yolunu doğuya takip ederek {zone:1423} bölgesini geç ve {area:2268}'a git: yolun kenarında Plaguehound Runts ve Plaguebats dolaşır.\\nDikkat: Batı sınırının yakınında küçük yarasaların arasında Gargantuan Plaguebats (60) uçar: kendi seviyendeki Plaguebats yaratıklarını avla.\"",
+    "fa": "در امتداد جادهٔ جنوبی به شرق از میان {zone:1423} تا {area:2268} سواری کن: Plaguebatها کنار جاده پرواز می‌کنند.\nمواظب باش: Gargantuan Plaguebatها (60) میان خفاش‌های کوچک‌تر نزدیک مرز غربی پرواز می‌کنند: Plaguebatهای هم‌لول خودت را بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11063}: {quest:5211}, free 15 spirits from ghouls around {area:2623} and {area:2624}",
+    "comment": "Step 53: Light's Hope Chapel | {npc:11063} Carlin Redpath · {quest:5211} Defenders of Darrowshire · {area:2623} Infectis Scar · {area:2624} Blackwood Lake",
+    "fa": "{npc:11063}: {quest:5211}، 15 روح را از ghoulهای دور {area:2623} و {area:2624} آزاد کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11038}: {quest:6021} (54-55), in the {area:2261} south-west of {area:2262}",
+    "comment": "{npc:11038} Caretaker Alen · {quest:6021} Zaeldarr the Outcast · {area:2261} Undercroft · {area:2262} Darrowshire",
+    "fa": "{npc:11038}: {quest:6021} (54-55)، در {area:2261} جنوب‌غرب {area:2262}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The libram is inside {area:190} among elite Scarlet guards, and {item:12955} among Haunting Visions at {area:201}: a group quest.",
+    "comment": "{area:190} Hearthglen · {item:12955} Redpath's Shield · {area:201} Gahrron's Withering | plural, as words: Haunting Visions = {npc:4472} Haunting Vision",
+    "fa": "libram داخل {area:190} میان نگهبان‌های الیت Scarlet است و {item:12955} میان Haunting Visionها در {area:201}: یک کوئست پارتی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Villains and {quest:5211}",
+    "comment": "Step 55: Villains and Defenders of Darrowshire | {quest:5211} Defenders of Darrowshire",
+    "fa": "Villainها و {quest:5211}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "West into the middle of the zone: Marduk's sword lies in the {area:2623} and Horgus' skull at {area:2624}, north of it, each where ghosts fight; grown Plaguehounds hunt the plains between. Talk to the Darrowshire Spirits that rise when you slay Cannibal Ghouls, Gibbering Ghouls and Diseased Flayers around the Scar and {area:2624} (stay clear of {area:2264}'s higher-level Scourge).",
+    "comment": "{area:2623} Infectis Scar · {area:2624} Blackwood Lake · {area:2264} Corin's Crossing | plural, as words: Plaguehounds = {npc:8597} Plaguehound · Darrowshire Spirits = {npc:11064} Darrowshire Spirit · Cannibal Ghouls = {npc:8530} Cannibal Ghoul · Gibbering Ghouls = {npc:8531} Gibbering Ghoul · Diseased Flayers = {npc:8532} Diseased Flayer",
+    "fa": "به غرب وارد میانهٔ زون شو: شمشیر Marduk در {area:2623} و جمجمهٔ Horgus در {area:2624}، شمال آن، قرار دارد، هر کدام جایی که روح‌ها می‌جنگند؛ Plaguehoundهای بالغ در دشت‌های میانشان شکار می‌کنند. با Darrowshire Spiritهایی صحبت کن که وقتی Cannibal Ghoulها، Gibbering Ghoulها و Diseased Flayerها را دور Scar و {area:2624} می‌کشی برمی‌خیزند (از Scourgeهای لول‌بالاتر {area:2264} دور بمان)."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12956}; underwater",
+    "comment": "{item:12956} Skull of Horgus",
+    "fa": "{item:12956}؛ زیر آب"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-west to the {area:2261}, south-west of {area:2262}: {quest:6021} (54-55) waits inside the crypt.",
+    "comment": "Step 56: Zaeldarr the Outcast | {area:2261} Undercroft · {area:2262} Darrowshire · {quest:6021} Zaeldarr the Outcast",
+    "fa": "به جنوب‌غرب تا {area:2261}، جنوب‌غرب {area:2262}، سواری کن: {quest:6021} (54-55) داخل سردابه منتظر است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:15785}; below ground",
+    "comment": "{item:15785} Zaeldarr's Head",
+    "fa": "{item:15785}؛ زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Back east to {npc:11063} and {npc:11038} at the chapel.",
+    "comment": "Step 57: Light's Hope Chapel | {npc:11063} Carlin Redpath · {npc:11038} Caretaker Alen",
+    "fa": "برگرد شرق پیش {npc:11063} و {npc:11038} در کلیسا."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11038}, by the graves south of the chapel: {npc:11140} is in {area:2627}, ahead on this ride",
+    "comment": "{npc:11038} Caretaker Alen · {npc:11140} Egan · {area:2627} Terrordale",
+    "fa": "{npc:11038}، کنار قبرهای جنوب کلیسا: {npc:11140} در {area:2627} است، جلوتر در این سواری"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north-west to {area:2276}, at the edge of the {area:2277}.",
+    "comment": "Step 58: Aurora Skycaller | {area:2276} Quel'Lithien Lodge · {area:2277} Plaguewood",
+    "fa": "به شمال‌غرب تا {area:2276}، در لبهٔ {area:2277}، سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:2277}: Termites and Carrion Worms",
+    "comment": "Step 59: Plaguewood: Termites and Carrion Worms | {area:2277} Plaguewood",
+    "fa": "{area:2277}: موریانه‌ها و Carrion Wormها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride west into the {area:2277} for Dumah's termite mounds and any last Carrion Worm meat; save the level 57-58 Frenzied Plaguehounds until after {area:3197} once you reach 56.",
+    "comment": "{area:2277} Plaguewood · {area:3197} Chillwind Camp | plural, as words: Frenzied Plaguehounds = {npc:8598} Frenzied Plaguehound",
+    "fa": "به غرب وارد {area:2277} شو برای تپه‌های موریانهٔ Dumah و هر گوشت Carrion Worm باقی‌مانده؛ Frenzied Plaguehoundهای لول 57-58 را تا بعد از {area:3197}، وقتی به 56 رسیدی، نگه دار."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Continue west into {area:2627} to hand {npc:11038}'s note to {npc:11140}.\nCareful: a {npc:16184} (60, elite) walks {area:2627} and the {area:2626} south-west of it. Look for him before you ride in, and wait for him to pass.",
+    "comment": "Step 60: Egan | {area:2627} Terrordale · {npc:11038} Caretaker Alen · {npc:11140} Egan · {npc:16184} Nerubian Overseer · {area:2626} Terrorweb Tunnel",
+    "fa": "به غرب ادامه بده وارد {area:2627} تا یادداشت {npc:11038} را تحویل {npc:11140} بدهی.\nمواظب باش: یک {npc:16184} (60، الیت) در {area:2627} و {area:2626} جنوب‌غرب آن راه می‌رود. پیش از سواری به داخل دنبالش بگرد و صبر کن رد شود."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Augustus's errand beside {npc:11140} sends you into {area:2627}'s ruined inn among level 60 {npc:16117} for little experience: skip it.",
+    "comment": "{npc:11140} Egan · {area:2627} Terrordale · {npc:16117} Plagued Swine",
+    "fa": "مأموریت Augustus کنار {npc:11140} تو را به مسافرخانهٔ خراب {area:2627} میان {npc:16117}های لول 60 می‌فرستد برای تجربهٔ کم: ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:1855}: Bats and Carrion Worms",
+    "comment": "Step 61: Tirion Fordring: Bats and Carrion Worms | {npc:1855} Tirion Fordring",
+    "fa": "{npc:1855}: خفاش‌ها و Carrion Wormها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Cross south-west from {area:2627} past the {area:2626} — watch for the level 60 elite {npc:16184} patrolling the {area:2626} mouth — to {npc:1855}'s hut to turn in {quest:5543} and {quest:5544} before clearing Dumah's termites at Chillwind.",
+    "comment": "{area:2627} Terrordale · {area:2626} Terrorweb Tunnel · {npc:16184} Nerubian Overseer · {npc:1855} Tirion Fordring · {quest:5543} Blood Tinged Skies · {quest:5544} Carrion Grubbage",
+    "fa": "از {area:2627} به جنوب‌غرب از کنار {area:2626} رد شو — مراقب {npc:16184} الیت لول 60 باش که در دهانهٔ {area:2626} گشت می‌زند — تا کلبهٔ {npc:1855} تا {quest:5543} و {quest:5544} را تحویل بدهی، پیش از پاک کردن موریانه‌های Dumah در Chillwind."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Cross back into {zone:1422} to {area:3197} to hand in {item:15043} and pick up Dumah's {object:177491} — you will place it at Northridge Lumber Mill on the same visit as Radley and Durgen after {npc:1855}'s chain.",
+    "comment": "Step 62: Chillwind Camp: Termite Barrel | {zone:1422} Western Plaguelands · {area:3197} Chillwind Camp · {item:15043} Plagueland Termites · {object:177491} Termite Barrel · {npc:1855} Tirion Fordring",
+    "fa": "برگرد وارد {zone:1422} شو تا {area:3197} تا {item:15043} را تحویل بدهی و {object:177491} متعلق به Dumah را بگیری — آن را در Northridge Lumber Mill در همان سر زدن Radley و Durgen، بعد از زنجیرهٔ {npc:1855}، می‌گذاری."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5903}: placed at Northridge Lumber Mill alongside Radley and Durgen",
+    "comment": "{quest:5903} A Plague Upon Thee",
+    "fa": "{quest:5903}: در Northridge Lumber Mill کنار Radley و Durgen گذاشته می‌شود"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Level 56",
+    "comment": "Step 63: Level 56",
+    "fa": "لول 56"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Frenzied Plaguehounds (57-58), {npc:11886} (57) and {npc:11611} (57) come next. Still short of 56? Clear Cannibal Ghouls (54) on the western ridge near {npc:1855}'s hut until level 56.",
+    "comment": "{npc:11886} Mercutio Filthgorger · {npc:11611} Cavalier Durgen · {npc:1855} Tirion Fordring | plural, as words: Frenzied Plaguehounds = {npc:8598} Frenzied Plaguehound · Cannibal Ghouls = {npc:8530} Cannibal Ghoul",
+    "fa": "Frenzied Plaguehoundها (57-58)، {npc:11886} (57) و {npc:11611} (57) بعدی می‌آیند. هنوز از 56 کم داری؟ Cannibal Ghoulها (54) را در خط‌الرأس غربی نزدیک کلبهٔ {npc:1855} تا لول 56 پاک کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Cannibal Ghouls",
+    "comment": "plural, as words: Cannibal Ghouls = {npc:8530} Cannibal Ghoul",
+    "fa": "Cannibal Ghoulها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "grind on {npc:8530} (54)",
+    "comment": "{npc:8530} Cannibal Ghoul",
+    "fa": "روی {npc:8530} (54) گرایند کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:2277}: Frenzied Plaguehounds",
+    "comment": "{area:2277} Plaguewood | plural, as words: Frenzied Plaguehounds = {npc:8598} Frenzied Plaguehound",
+    "fa": "{area:2277}: Frenzied Plaguehoundها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Cross east into the {zone:1423} and up to the {area:2277} (now at 56+) for {npc:1855}'s five Frenzied Plaguehounds.\nCareful: The Frenzied Plaguehounds are level 57-58, so pulling more than one is dangerous.",
+    "comment": "{zone:1423} Eastern Plaguelands · {area:2277} Plaguewood · {npc:1855} Tirion Fordring | plural, as words: Frenzied Plaguehounds = {npc:8598} Frenzied Plaguehound",
+    "fa": "به شرق وارد {zone:1423} شو و بالا تا {area:2277} (حالا در 56+) برای پنج Frenzied Plaguehound متعلق به {npc:1855} برو.\nمواظب باش: Frenzied Plaguehoundها لول 57-58 هستند، پس پول کردن بیش از یکی خطرناک است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-west to {npc:1855}'s hut.",
+    "comment": "Step 65: Tirion Fordring | {npc:1855} Tirion Fordring",
+    "fa": "به جنوب‌غرب تا کلبهٔ {npc:1855} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Listen to his story",
+    "comment": "Step 67: Tirion Fordring",
+    "fa": "به داستانش گوش کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5781}: {npc:11886} (57) in the {area:2261}",
+    "comment": "{quest:5781} Of Forgotten Memories · {npc:11886} Mercutio Filthgorger · {area:2261} Undercroft",
+    "fa": "{quest:5781}: {npc:11886} (57) در {area:2261}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Cross the river south-east to the {area:2261}, the crypt in the south-west of the zone. Click the loose dirt mound to summon {npc:11886} (57) and his four non-elite adds.\nCareful: About four non-elite adds come with Mercutio. They walk to the grave instead of appearing on the spot: clear the ghouls nearby first and pull carefully.",
+    "comment": "Step 68: Undercroft | {area:2261} Undercroft · {npc:11886} Mercutio Filthgorger",
+    "fa": "از رودخانه به جنوب‌شرق تا {area:2261}، سردابه در جنوب‌غرب زون، رد شو. روی تپهٔ خاک سست کلیک کن تا {npc:11886} (57) و چهار اد غیرالیتش را احضار کنی.\nمواظب باش: حدود چهار اد غیرالیت با Mercutio می‌آیند. آن‌ها تا قبر راه می‌روند به‌جای آن‌که همانجا ظاهر شوند: اول ghoulهای نزدیک را پاک کن و با احتیاط پول کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:14613}, from {npc:11886}",
+    "comment": "{item:14613} Taelan's Hammer · {npc:11886} Mercutio Filthgorger | was: [\"{item:14613}, from {npc:11886} (57, elite)\"] = \"{item:14613}, {npc:11886}'dan (57, elit)\"",
+    "fa": "{item:14613}، از {npc:11886}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5845}: the symbol lies underwater in the lake south of the {area:2277}",
+    "comment": "Step 69: Tirion Fordring | {quest:5845} Of Lost Honor · {area:2277} Plaguewood",
+    "fa": "{quest:5845}: نماد زیر آب در دریاچهٔ جنوب {area:2277} قرار دارد"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride to the lake south of the {area:2277}, north-west of {area:2268}.",
+    "comment": "Step 70: Eastern Plaguelands | {area:2277} Plaguewood · {area:2268} Light's Hope Chapel",
+    "fa": "تا دریاچهٔ جنوب {area:2277}، شمال‌غرب {area:2268}، سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The lake for {quest:5845}",
+    "comment": "{quest:5845} Of Lost Honor",
+    "fa": "دریاچه برای {quest:5845}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "West across the zone to {npc:1855}'s hut on the way back to the {zone:1422}.",
+    "comment": "{npc:1855} Tirion Fordring · {zone:1422} Western Plaguelands | was: [\"West across the zone to {npc:1855}'s hut on the way back to {area:3197}.\"] = \"{area:3197}'e dönüş yolunda bölgeyi batıya geçip {npc:1855}'in kulübesine git.\"",
+    "fa": "به غرب از میان زون تا کلبهٔ {npc:1855} در راه برگشت به {zone:1422}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5846}: {npc:11936} stands at {area:2298}, south of Andorhal on the way back to {area:3197}",
+    "comment": "{quest:5846} Of Love and Family · {npc:11936} Artist Renfray · {area:2298} Caer Darrow · {area:3197} Chillwind Camp",
+    "fa": "{quest:5846}: {npc:11936} در {area:2298} ایستاده است، جنوب Andorhal در راه برگشت به {area:3197}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Northridge {area:3422}: {object:177491}",
+    "comment": "Step 73: Northridge Lumber Mill: Termite Barrel | {area:3422} Lumber Mill · {object:177491} Termite Barrel",
+    "fa": "Northridge {area:3422}: {object:177491}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Cross back into the {zone:1422} and ride north-west to Northridge Lumber Mill: set Dumah's termite barrel down in the center of the camp on the way to Radley and Durgen.",
+    "comment": "{zone:1422} Western Plaguelands",
+    "fa": "برگرد وارد {zone:1422} شو و به شمال‌غرب تا Northridge Lumber Mill سواری کن: بشکهٔ موریانهٔ Dumah را وسط کمپ بگذار، در راه Radley و Durgen."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Radley and Durgen",
+    "comment": "Step 74: Radley and Durgen",
+    "fa": "Radley و Durgen"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11613} (56) walks the camp east of {npc:11610} and {npc:11611} (57) guards the tower at {area:190}'s southern approach.\nCareful: Guards stand at the tower's base and one more circles it on patrol. Clear them before you engage Durgen so they don't join the fight.",
+    "comment": "{npc:11613} Huntsman Radley · {npc:11610} Kirsta Deepshadow · {npc:11611} Cavalier Durgen · {area:190} Hearthglen | was: [\"{npc:11613} (56) walks the Northridge camp east of {npc:11610}; {npc:11611} (57) guards the tower at {area:190}'s southern approach.\\nCareful: Guards stand at the tower's base and one more circles it on patrol. Clear them before you engage Durgen so they don't join the fight.\"] = \"{npc:11613} (56), Northridge kampında, {npc:11610}'nun doğusunda dolaşır; {npc:11611} (57) ise {area:190}'in güney girişindeki kuleyi korur.\\nDikkat: Kulenin dibinde muhafızlar durur, bir tanesi de devriye gezerek kulenin etrafında döner. Savaşa katılmasınlar diye Durgen ile dövüşmeden önce onları temizle.\"",
+    "fa": "{npc:11613} (56) در کمپ شرق {npc:11610} راه می‌رود و {npc:11611} (57) از برج در ورودی جنوبی {area:190} نگهبانی می‌دهد.\nمواظب باش: نگهبان‌ها پای برج ایستاده‌اند و یکی دیگر در گشت دور آن می‌چرخد. پیش از درگیر شدن با Durgen پاکشان کن تا وارد درگیری نشوند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11610} hides at the lumber camp's edge.",
+    "comment": "Step 75: Kirsta Deepshadow | {npc:11610} Kirsta Deepshadow",
+    "fa": "{npc:11610} در لبهٔ کمپ چوب‌بری پنهان شده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:190} overlook",
+    "comment": "Step 76: Hearthglen overlook | {area:190} Hearthglen",
+    "fa": "چشم‌انداز {area:190}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Climb the hill west of {area:190} to look down on the town.\nCareful: Sentinels posted at the gate can detect stealthed players. Additional sentinels are found within the town, and an elite walks a patrol route nearby.",
+    "comment": "{area:190} Hearthglen",
+    "fa": "از تپهٔ غرب {area:190} بالا برو تا به شهر نگاه کنی.\nمواظب باش: Sentinelهای مستقر در دروازه می‌توانند بازیکن‌های مخفی را تشخیص بدهند. Sentinelهای بیشتری داخل شهر هستند و یک الیت در مسیر گشت نزدیک راه می‌رود."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Optional: {area:201} lies south-east of Northridge. {npc:11078} is level 58 and hits hard solo at 56 — clear him if you are 57+ or with a partner, or skip straight to {area:2298}.",
+    "comment": "Step 78: Gahrron's Withering | {area:201} Gahrron's Withering · {npc:11078} Cauldron Lord Soulwrath · {area:2298} Caer Darrow",
+    "fa": "اختیاری: {area:201} جنوب‌شرق Northridge قرار دارد. {npc:11078} لول 58 است و سولو در 56 سخت می‌زند — اگر 57+ هستی یا با یک همراه پاکش کن، یا مستقیم تا {area:2298} رد شو."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "For {npc:11053} at {area:3197}, next",
+    "comment": "{npc:11053} High Priestess MacDonnell · {area:3197} Chillwind Camp",
+    "fa": "برای {npc:11053} در {area:3197}، بعدی"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Careful: Scarlet Paladins (55-56) and priests guard {item:12954} inside {area:190}'s town hall. They are elite, and a {npc:1839} (63, elite) stands near the book. Go in with your group; stay out of the Clerist's reach.",
+    "comment": "{item:12954} Davil's Libram · {area:190} Hearthglen · {npc:1839} Scarlet High Clerist | plural, as words: Scarlet Paladins = {npc:1834} Scarlet Paladin",
+    "fa": "مواظب باش: Scarlet Paladinها (55-56) و کشیش‌ها از {item:12954} داخل تالار شهر {area:190} نگهبانی می‌دهند. آن‌ها الیت‌اند و یک {npc:1839} (63، الیت) نزدیک کتاب ایستاده است. با پارتی‌ات وارد شو؛ از دسترس Clerist دور بمان."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12954}; inside",
+    "comment": "{item:12954} Davil's Libram",
+    "fa": "{item:12954}؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The shield lies east of the barn at {area:201}. Take your group around the barn to reach it.",
+    "comment": "Step 80: Redpath's Shield | {area:201} Gahrron's Withering",
+    "fa": "سپر شرق انبار در {area:201} قرار دارد. پارتی‌ات را دور انبار ببر تا به آن برسی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Back to {npc:11063} at {area:2268} with your group.",
+    "comment": "Step 81: Carlin Redpath | {npc:11063} Carlin Redpath · {area:2268} Light's Hope Chapel",
+    "fa": "با پارتی‌ات برگرد پیش {npc:11063} در {area:2268}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south to {area:2298}, the island in {area:2297}: {npc:11936} stands outside the ruins.",
+    "comment": "Step 82: Artist Renfray | {area:2298} Caer Darrow · {area:2297} Darrowmere Lake · {npc:11936} Artist Renfray",
+    "fa": "به جنوب تا {area:2298}، جزیره در {area:2297}، سواری کن: {npc:11936} بیرون خرابه‌ها ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride west from {area:2298} to {area:3197}.",
+    "comment": "Step 83: Western Plaguelands | {area:2298} Caer Darrow · {area:3197} Chillwind Camp",
+    "fa": "از {area:2298} به غرب تا {area:3197} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:3197}: {area:201} hand-in",
+    "comment": "Step 85: Chillwind Camp: Gahrron's Withering hand-in | {area:3197} Chillwind Camp · {area:201} Gahrron's Withering",
+    "fa": "{area:3197}: تحویل {area:201}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:3197} flight master",
+    "comment": "{area:3197} Chillwind Camp",
+    "fa": "مسئول مسیر پرواز {area:3197}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10778}'s parcel goes to {npc:10782} in the {object:2096}, then {npc:3520} takes her own errand on the canals. {npc:14722} takes sixty Silk, sixty Mageweave and sixty {item:14047}: hand in what you carry (or buy at the Auction House), skip the rest.",
+    "comment": "{npc:10778} Janice Felstone · {npc:10782} Royal Factor Bathrilor · {object:2096} Trade District · {npc:3520} Ol' Emma · {npc:14722} Clavicus Knavingham · {item:14047} Runecloth | was: [\"Without the flight to {zone:1453} at 56 earlier in this guide: {npc:10778}'s parcel goes to {npc:10782} in the {object:2096}, then {npc:3520} takes her own errand on the canals. {npc:14722} takes sixty Silk, sixty Mageweave and sixty {item:14047}: hand in what you carry (or buy at the Auction House), skip the rest.\"] = \"Bu rehberde daha önce 56. seviyede {zone:1453}'e uçmadıysan: {npc:10778}'un paketi {object:2096}'teki {npc:10782}'a gider, ardından kanallardaki {npc:3520} kendi işini verir. {npc:14722} 60 Silk, 60 Mageweave ve 60 {item:14047} alır: üzerinde olanı teslim et (ya da Auction House'tan satın al), gerisini atla.\"",
+    "fa": "بستهٔ {npc:10778} پیش {npc:10782} در {object:2096} می‌رود، بعد {npc:3520} مأموریت خودش را در کانال‌ها می‌گیرد. {npc:14722} شصت Silk، شصت Mageweave و شصت {item:14047} می‌گیرد: آنچه همراه داری تحویل بده (یا از Auction House بخر)، بقیه را رد کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:3520}, who walks the canals",
+    "comment": "{npc:3520} Ol' Emma",
+    "fa": "{npc:3520}، که در کانال‌ها راه می‌رود"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Emma's charm goes back to {npc:10778} in the {zone:1422}, behind you now: skip it.",
+    "comment": "{npc:10778} Janice Felstone · {zone:1422} Western Plaguelands",
+    "fa": "طلسم Emma برمی‌گردد پیش {npc:10778} در {zone:1422}، حالا پشت سرت: ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:14722}, in the {object:2096}",
+    "comment": "{npc:14722} Clavicus Knavingham · {object:2096} Trade District",
+    "fa": "{npc:14722}، در {object:2096}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Take the boat to Theramore to finish your level 55-57 Un'Goro, {zone:1452} and {zone:1448} quests before {zone:2482}.",
+    "comment": "Step 89: Boat to Theramore | {zone:1452} Winterspring · {zone:1448} Felwood · {zone:2482} Mount Hyjal",
+    "fa": "کشتی را به Theramore بگیر تا کوئست‌های لول 55-57 Un'Goro، {zone:1452} و {zone:1448} را پیش از {zone:2482} تمام کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Fly south from Theramore to {area:976} for {quest:4005} and Un'Goro's level 55-56 finishes.",
+    "comment": "{area:976} Gadgetzan · {quest:4005} Aquementas",
+    "fa": "از Theramore به جنوب تا {area:976} پرواز کن برای {quest:4005} و پایان‌های لول 55-56 Un'Goro."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Before riding out from {area:976}, grab {quest:4507} from {npc:5594} inside town for the {npc:10041} (level 56) in southern Un'Goro, and hand Arbington's note to {npc:5411}.",
+    "comment": "Step 91: Gadgetzan: Pawn Captures Queen | {area:976} Gadgetzan · {quest:4507} Pawn Captures Queen · {npc:5594} Alchemist Pestlezugg · {npc:10041} Gorishi Hive Queen · {npc:5411} Krinkle Goodsteel",
+    "fa": "پیش از سواری بیرون از {area:976}، {quest:4507} را از {npc:5594} داخل شهر برای {npc:10041} (لول 56) در جنوب Un'Goro بگیر و یادداشت Arbington را تحویل {npc:5411} بده."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:5411}, in {area:976}",
+    "comment": "Step 92: Krinkle Goodsteel: Mold Rhymes With... | {npc:5411} Krinkle Goodsteel · {area:976} Gadgetzan",
+    "fa": "{npc:5411}، در {area:976}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-east from {area:976} to the stone circle in the desert to summon {quest:4005} (54).",
+    "comment": "Step 93: Aquementas | {area:976} Gadgetzan · {quest:4005} Aquementas",
+    "fa": "از {area:976} به جنوب‌شرق تا حلقهٔ سنگی در صحرا سواری کن تا {quest:4005} (54) را احضار کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride west from {zone:1446} down the ramp into {zone:1449} and north to {npc:9684}'s lair (56) in the eastern jungle to draw him out and claim his head.",
+    "comment": "Step 94: The Bait for Lar'korwi | {zone:1446} Tanaris · {zone:1449} Un'Goro Crater · {npc:9684} Lar'korwi",
+    "fa": "از {zone:1446} به غرب پایین رمپ وارد {zone:1449} شو و به شمال تا لانهٔ {npc:9684} (56) در جنگل شرقی برو تا او را بیرون بکشی و سرش را بگیری."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north-west to {area:1943}'s deepest cave for {npc:9622} (55), then hand his pelt to {npc:9619} by the ramp.",
+    "comment": "Step 95: The Mighty U'cha | {area:1943} Ironstone Plateau · {npc:9622} U'cha · {npc:9619} Torwa Pathfinder",
+    "fa": "به شمال‌غرب تا عمیق‌ترین غار {area:1943} برای {npc:9622} (55) سواری کن، بعد پوستش را تحویل {npc:9619} کنار رمپ بده."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-west into the {area:540} hive to the crystal chamber: triggering the lure beside the crystal calls out waves of Gorishi guards before the {npc:10041} (56) appears.",
+    "comment": "Step 97: Slithering Scar: Pawn Captures Queen | {area:540} Slithering Scar · {npc:10041} Gorishi Hive Queen",
+    "fa": "به جنوب‌غرب وارد کندوی {area:540} شو تا اتاق کریستال: فعال کردن طعمه کنار کریستال موج‌های نگهبان Gorishi را صدا می‌زند، پیش از آن‌که {npc:10041} (56) ظاهر شود."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:11833}, at the crystal",
+    "comment": "{item:11833} Gorishi Queen Lure",
+    "fa": "{item:11833}، کنار کریستال"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north-west to {area:541} and hand in {quest:4005} to {npc:9117} in the cave behind {npc:8737}.",
+    "comment": "Step 98: Marshal's Refuge: Linken's Adventure | {area:541} Marshal's Refuge · {quest:4005} Aquementas · {npc:9117} J.D. Collie · {npc:8737} Linken",
+    "fa": "به شمال‌غرب تا {area:541} سواری کن و {quest:4005} را تحویل {npc:9117} در غار پشت {npc:8737} بده."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Fly to {area:976}: {quest:4507}",
+    "comment": "Step 100: Fly to Gadgetzan: Pawn Captures Queen | {area:976} Gadgetzan · {quest:4507} Pawn Captures Queen",
+    "fa": "به {area:976} پرواز کن: {quest:4507}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hop east to {area:976} to turn in the {item:11835} before flying north to {area:2255}.",
+    "comment": "{area:976} Gadgetzan · {item:11835} Gorishi Queen Brain · {area:2255} Everlook",
+    "fa": "به شرق تا {area:976} بپر تا {item:11835} را تحویل بدهی، پیش از پرواز به شمال تا {area:2255}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:4508}: for {npc:7740} in {zone:1457} on 06-silithus, keep it",
+    "comment": "Step 101: Gadgetzan: Calm Before the Storm | {quest:4508} Calm Before the Storm · {npc:7740} Gracina Spiritmight · {zone:1457} Darnassus",
+    "fa": "{quest:4508}: برای {npc:7740} در {zone:1457} در 06-silithus، نگهش دار"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Fly north to {area:2255} in {zone:1452} for the level 55-57 {zone:1452} and {zone:1448} quests before entering {zone:2482} at 57+.",
+    "comment": "{area:2255} Everlook · {zone:1452} Winterspring · {zone:1448} Felwood · {zone:2482} Mount Hyjal",
+    "fa": "به شمال تا {area:2255} در {zone:1452} پرواز کن برای کوئست‌های لول 55-57 {zone:1452} و {zone:1448}، پیش از ورود به {zone:2482} در 57+."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hand Tinkee's letter to {quest:4808} and pick up {quest:4809} — the Chillwind Chimaeras around {area:2255} carry them.",
+    "comment": "{quest:4808} Felnok Steelspring · {quest:4809} Chillwind Horns · {area:2255} Everlook | plural, as words: Chillwind Chimaeras = {npc:7448} Chillwind Chimaera",
+    "fa": "نامهٔ Tinkee را تحویل {quest:4808} بده و {quest:4809} را بگیر — Chillwind Chimaeraهای دور {area:2255} آن‌ها را حمل می‌کنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Bind your Hearthstone at {npc:11118} for the {area:2255} and {zone:2482} sweeps ahead, and take {quest:92859} from {npc:11188} before heading east and south — it rewards three Potions of Winterspring Shrouding to get past the elite demons in {area:2256} on your way into {zone:2482}.",
+    "comment": "Step 105: Everlook: Shroud of the Winter Wilds | {npc:11118} Innkeeper Vizzie · {area:2255} Everlook · {zone:2482} Mount Hyjal · {quest:92859} Shroud of the Winter Wilds · {npc:11188} Evie Whirlbrew · {area:2256} Darkwhisper Gorge",
+    "fa": "Hearthstone خودت را پیش {npc:11118} بایند کن برای جاروهای {area:2255} و {zone:2482} پیش رو و {quest:92859} را از {npc:11188} بگیر، پیش از رفتن به شرق و جنوب — سه Potion of Winterspring Shrouding پاداش می‌دهد تا از دیوهای الیت در {area:2256} در راهت وارد {zone:2482} رد شوی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:4809} and Chimaera Fur",
+    "comment": "Step 106: Chillwind Horns and Chimaera Fur | {quest:4809} Chillwind Horns",
+    "fa": "{quest:4809} و Chimaera Fur"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Kill Chillwind Chimaeras around {area:2255} for {npc:10468}'s eight Uncracked Chillwind Horns and {npc:11188}'s five {item:281241}.",
+    "comment": "{area:2255} Everlook · {npc:10468} Felnok Steelspring · {npc:11188} Evie Whirlbrew · {item:281241} Chillwind Chimaera Fur | plural, as words: Chillwind Chimaeras = {npc:7448} Chillwind Chimaera · Uncracked Chillwind Horns = {item:12444} Uncracked Chillwind Horn",
+    "fa": "Chillwind Chimaeraهای دور {area:2255} را بکش برای هشت Uncracked Chillwind Horn متعلق به {npc:10468} و پنج {item:281241} متعلق به {npc:11188}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Pristine Yeti Horns",
+    "comment": "Step 107: Pristine Yeti Horns | plural, as words: Pristine Yeti Horns = {item:12367} Pristine Yeti Horn",
+    "fa": "Pristine Yeti Hornها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Loot two Pristine Yeti Horns from the Ice Thistle Matriarchs and Patriarchs in the hills east of {area:2255}.",
+    "comment": "{area:2255} Everlook | plural, as words: Pristine Yeti Horns = {item:12367} Pristine Yeti Horn · Ice Thistle Matriarchs = {npc:7459} Ice Thistle Matriarch",
+    "fa": "دو Pristine Yeti Horn از Ice Thistle Matriarchها و Patriarchها در تپه‌های شرق {area:2255} لوت کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12367}, from Ice Thistle Matriarchs and Patriarchs",
+    "comment": "{item:12367} Pristine Yeti Horn | plural, as words: Ice Thistle Matriarchs = {npc:7459} Ice Thistle Matriarch",
+    "fa": "{item:12367}، از Ice Thistle Matriarchها و Patriarchها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Clear {area:2244} just east of the yetis for {npc:11556} (55-58), working the western entrance along this loop away from {npc:10738}.",
+    "comment": "Step 108: Winterfall Village | {area:2244} Winterfall Village · {npc:11556} Salfa · {npc:10738} High Chief Winterfall",
+    "fa": "{area:2244} درست شرق yetiها را برای {npc:11556} (55-58) پاک کن و ورودی غربی را در امتداد این حلقه، دور از {npc:10738}، بزن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:7439}, western entrance away from {npc:10738}",
+    "comment": "{npc:7439} Winterfall Shaman · {npc:10738} High Chief Winterfall",
+    "fa": "{npc:7439}، ورودی غربی دور از {npc:10738}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-east from {area:2244} to {object:175586} at {area:2245} to start {quest:4863} and loot {item:12525} right beside it.",
+    "comment": "Step 109: Jaron's Wagon: Enraged Wildkin | {area:2244} Winterfall Village · {object:175586} Jaron's Wagon · {area:2245} Mazthoril · {quest:4863} Enraged Wildkin · {item:12525} Jaron's Supplies",
+    "fa": "از {area:2244} به جنوب‌شرق تا {object:175586} در {area:2245} سواری کن تا {quest:4863} را شروع کنی و {item:12525} را درست کنارش لوت کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Mazthoril Owlbeasts: {item:12524}",
+    "comment": "Step 110: Mazthoril Owlbeasts: Blue-feathered Amulet | {item:12524} Blue-feathered Amulet",
+    "fa": "Mazthoril Owlbeastها: {item:12524}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Kill Crazed and Moontouched Owlbeasts (56-58) strictly west of {area:2245} along this loop, clear of Hailspite patrolling east of the ruins.",
+    "comment": "{area:2245} Mazthoril | plural, as words: Moontouched Owlbeasts = {npc:7453} Moontouched Owlbeast",
+    "fa": "Crazed و Moontouched Owlbeastها (56-58) را دقیقاً غرب {area:2245} در امتداد این حلقه بکش، دور از Hailspite که شرق خرابه‌ها گشت می‌زند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south-east from {area:2244} to {area:2245} and find {npc:10300} by the campfire. Her follow-up, {quest:4901}, is an optional cave escort into {area:2250}.",
+    "comment": "Step 111: Ranshalla | {area:2244} Winterfall Village · {area:2245} Mazthoril · {npc:10300} Ranshalla · {quest:4901} Guardians of the Altar · {area:2250} Owl Wing Thicket",
+    "fa": "از {area:2244} به جنوب‌شرق تا {area:2245} سواری کن و {npc:10300} را کنار آتش کمپ پیدا کن. ادامه‌اش، {quest:4901}، یک اسکورت اختیاری غار وارد {area:2250} است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:4901} (optional cave escort)",
+    "comment": "{quest:4901} Guardians of the Altar",
+    "fa": "{quest:4901} (اسکورت اختیاری غار)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Escort {npc:10300}",
+    "comment": "Step 113: Escort Ranshalla | {npc:10300} Ranshalla",
+    "fa": "{npc:10300} را اسکورت کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Escort {npc:10300} into {area:2250} to light the five braziers at the {object:177404}.",
+    "comment": "{npc:10300} Ranshalla · {area:2250} Owl Wing Thicket · {object:177404} Altar of Elune",
+    "fa": "{npc:10300} را وارد {area:2250} اسکورت کن تا پنج آتشدان کنار {object:177404} را روشن کند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Escort {npc:10300} to the {object:177404}",
+    "comment": "{npc:10300} Ranshalla · {object:177404} Altar of Elune",
+    "fa": "{npc:10300} را تا {object:177404} اسکورت کن"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Winterspring Owls",
+    "comment": "Step 114: Winterspring Owls | plural, as words: Winterspring Owls = {npc:7455} Winterspring Owl",
+    "fa": "Winterspring Owlها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "On the ride back north toward {area:2255}, kill Winterspring Owls west of town for five Winterspring Owl Feathers.",
+    "comment": "{area:2255} Everlook | plural, as words: Winterspring Owls = {npc:7455} Winterspring Owl · Winterspring Owl Feathers = {item:281242} Winterspring Owl Feather",
+    "fa": "در سواری برگشت به شمال به سمت {area:2255}، Winterspring Owlهای غرب شهر را برای پنج Winterspring Owl Feather بکش."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{area:2255} hand-ins",
+    "comment": "Step 115: Everlook hand-ins | {area:2255} Everlook",
+    "fa": "تحویل‌های {area:2255}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Keep the Potions of Winterspring Shrouding Evie Whirlbrew gives you — you will drink one at the mouth of {area:2256} to ride past the elite demons into {zone:2482}.",
+    "comment": "{area:2256} Darkwhisper Gorge · {zone:2482} Mount Hyjal",
+    "fa": "Potion of Winterspring Shroudingهایی را که Evie Whirlbrew به تو می‌دهد نگه دار — یکی را در دهانهٔ {area:2256} می‌نوشی تا از کنار دیوهای الیت وارد {zone:2482} سواری کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10468}: {quest:4809} hand-in",
+    "comment": "Step 116: Felnok Steelspring: Chillwind Horns hand-in | {npc:10468} Felnok Steelspring · {quest:4809} Chillwind Horns",
+    "fa": "{npc:10468}: تحویل {quest:4809}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hand the Pristine Yeti Horns to {npc:10305} (skip her final {npc:12257} delivery across {zone:1446} and Un'Goro).",
+    "comment": "{npc:10305} Umi Rumplesnicker · {npc:12257} Mechanical Yeti · {zone:1446} Tanaris | plural, as words: Pristine Yeti Horns = {item:12367} Pristine Yeti Horn",
+    "fa": "Pristine Yeti Hornها را تحویل {npc:10305} بده (تحویل نهایی {npc:12257} او از میان {zone:1446} و Un'Goro را رد کن)."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride west to {area:2253} on the way to {npc:9298} to hand in {quest:4864}.",
+    "comment": "Step 118: Starfall Village: Enraged Wildkin | {area:2253} Starfall Village · {npc:9298} Donova Snowden · {quest:4864} Enraged Wildkin",
+    "fa": "به غرب تا {area:2253} در راه {npc:9298} سواری کن تا {quest:4864} را تحویل بدهی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Road west: Moontouched Feathers",
+    "comment": "Step 119: Road west: Moontouched Feathers | plural, as words: Moontouched Feathers = {item:12383} Moontouched Feather",
+    "fa": "جادهٔ غربی: Moontouched Featherها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Pick up ten Moontouched Feathers lying along the road west toward {npc:9298} if you took {quest:978} at 52+.",
+    "comment": "{npc:9298} Donova Snowden · {quest:978} Moontouched Wildkin | plural, as words: Moontouched Feathers = {item:12383} Moontouched Feather",
+    "fa": "ده Moontouched Feather را که در امتداد جادهٔ غربی به سمت {npc:9298} قرار دارند بردار، اگر {quest:978} را در 52+ گرفتی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Clear the Winterfall camp at {area:2246} north of {npc:9298}: any furbolg here can drop an {item:12771} for {npc:9298}, and Winterfall Ritual Totems for {npc:11558} inside {area:1769} if you are Neutral.",
+    "comment": "{area:2246} Frostfire Hot Springs · {npc:9298} Donova Snowden · {item:12771} Empty Firewater Flask · {npc:11558} Kernda · {area:1769} Timbermaw Hold | plural, as words: Winterfall Ritual Totems = {quest:8471} Winterfall Ritual Totem",
+    "fa": "کمپ Winterfall در {area:2246} شمال {npc:9298} را پاک کن: هر furbolg اینجا می‌تواند یک {item:12771} برای {npc:9298} دراپ کند و Winterfall Ritual Totemهایی برای {npc:11558} داخل {area:1769}، اگر Neutral هستی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:12771}, from the Winterfall furbolgs at {area:2246}",
+    "comment": "{item:12771} Empty Firewater Flask · {area:2246} Frostfire Hot Springs",
+    "fa": "{item:12771}، از furbolgهای Winterfall در {area:2246}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11558} takes the totem only from Neutral with the Timbermaw; otherwise skip it.",
+    "comment": "Step 121: Winterfall Ritual Totem | {npc:11558} Kernda",
+    "fa": "{npc:11558} totem را فقط از Neutral با Timbermaw می‌گیرد؛ وگرنه ردش کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "For {npc:11558} in {area:1769} on the way into {zone:1448}",
+    "comment": "{npc:11558} Kernda · {area:1769} Timbermaw Hold · {zone:1448} Felwood",
+    "fa": "برای {npc:11558} در {area:1769} در راه ورود به {zone:1448}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5084}: {object:176091} just outside the {zone:1448} end of the tunnel",
+    "comment": "Step 122: Donova Snowden: Threat of the Winterfall | {quest:5084} Falling to Corruption · {object:176091} Deadwood Cauldron · {zone:1448} Felwood",
+    "fa": "{quest:5084}: {object:176091} درست بیرون انتهای {zone:1448} تونل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north to {npc:11556} outside {area:1769}'s tunnel.",
+    "comment": "Step 123: Salfa | {npc:11556} Salfa · {area:1769} Timbermaw Hold",
+    "fa": "به شمال پیش {npc:11556} بیرون تونل {area:1769} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11556}: Beads",
+    "comment": "Step 124: Salfa: Beads | {npc:11556} Salfa",
+    "fa": "{npc:11556}: Beadها"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11558}: Winterfall totem",
+    "comment": "Step 125: Kernda: Winterfall totem | {npc:11558} Kernda",
+    "fa": "{npc:11558}: totem Winterfall"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hand the {quest:8471} to {npc:11558} inside {area:1769} on your way into {zone:1448}.",
+    "comment": "{quest:8471} Winterfall Ritual Totem · {npc:11558} Kernda · {area:1769} Timbermaw Hold · {zone:1448} Felwood",
+    "fa": "{quest:8471} را تحویل {npc:11558} داخل {area:1769} بده، در راهت وارد {zone:1448}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Step into {area:1769} from {zone:1452}: hand Rageroar's letter to {npc:11555} and pick up {quest:87346} for {area:1762} just outside the {zone:1448} mouth.",
+    "comment": "Step 126: Gorn One Eye: Timbermaw Reinforcements | {area:1769} Timbermaw Hold · {zone:1452} Winterspring · {npc:11555} Gorn One Eye · {quest:87346} Chieftain Bloodmaw · {area:1762} Felpaw Village · {zone:1448} Felwood",
+    "fa": "از {zone:1452} وارد {area:1769} شو: نامهٔ Rageroar را تحویل {npc:11555} بده و {quest:87346} را برای {area:1762} درست بیرون دهانهٔ {zone:1448} بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:87346}, in {area:1762} just outside the tunnel",
+    "comment": "{quest:87346} Chieftain Bloodmaw · {area:1762} Felpaw Village",
+    "fa": "{quest:87346}، در {area:1762} درست بیرون تونل"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11555}: catch-up if 86798 was handed in before this guide",
+    "comment": "Step 127: Gorn One Eye: Chieftain Bloodmaw | {npc:11555} Gorn One Eye",
+    "fa": "{npc:11555}: جبران، اگر 86798 پیش از این راهنما تحویل داده شده باشد"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Step out into {area:1762} and touch the {object:176091} for {quest:5085}.",
+    "comment": "Step 128: Deadwood Cauldron | {area:1762} Felpaw Village · {object:176091} Deadwood Cauldron · {quest:5085} Mystery Goo",
+    "fa": "بیرون وارد {area:1762} شو و {object:176091} را برای {quest:5085} لمس کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5085}: right back through the tunnel to {npc:9298}",
+    "comment": "{quest:5085} Mystery Goo · {npc:9298} Donova Snowden",
+    "fa": "{quest:5085}: مستقیم برگرد از میان تونل پیش {npc:9298}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Slay {npc:9462} (55-56) at the north end of {area:1762}, then hand his basher back to {npc:11555} inside {area:1769}.",
+    "comment": "Step 129: Chieftain Bloodmaw | {npc:9462} Chieftain Bloodmaw · {area:1762} Felpaw Village · {npc:11555} Gorn One Eye · {area:1769} Timbermaw Hold",
+    "fa": "{npc:9462} (55-56) را در انتهای شمالی {area:1762} بکش، بعد basherاش را برگردان تحویل {npc:11555} داخل {area:1769} بده."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11555}, inside {area:1769}",
+    "comment": "{npc:11555} Gorn One Eye · {area:1769} Timbermaw Hold",
+    "fa": "{npc:11555}، داخل {area:1769}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Step back through the tunnel to {npc:9298}'s camp beside {area:2246} to hand in {quest:5085} and pick up {quest:5086}.",
+    "comment": "Step 130: Donova Snowden: Mystery Goo | {npc:9298} Donova Snowden · {area:2246} Frostfire Hot Springs · {quest:5085} Mystery Goo · {quest:5086} Toxic Horrors",
+    "fa": "برگرد از میان تونل تا کمپ {npc:9298} کنار {area:2246} تا {quest:5085} را تحویل بدهی و {quest:5086} را بگیری."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:5086}: just south of {area:1769}'s {zone:1448} mouth",
+    "comment": "{quest:5086} Toxic Horrors · {area:1769} Timbermaw Hold · {zone:1448} Felwood",
+    "fa": "{quest:5086}: درست جنوب دهانهٔ {zone:1448} مربوط به {area:1769}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Head south from {area:1769} to the north-eastern edge of {area:1767} for three Toxic Horror Droplets.\nCareful: Ancient Irontree Walkers, level 59 elites, stand among the {quest:5086}: work the Horrors along the north-eastern edge (50.4,22.0 to 50.6,22.4), one at a time, and look for a walker before each pull.",
+    "comment": "{area:1769} Timbermaw Hold · {area:1767} Irontree Woods · {quest:5086} Toxic Horrors | plural, as words: Toxic Horror Droplets = {item:12822} Toxic Horror Droplet · Ancient Irontree Walkers = {npc:235912} Ancient Irontree Walker",
+    "fa": "از {area:1769} به جنوب تا لبهٔ شمال‌شرقی {area:1767} برو برای سه Toxic Horror Droplet.\nمواظب باش: Ancient Irontree Walkerها، الیت‌های لول 59، میان {quest:5086} ایستاده‌اند: Horrorها را در امتداد لبهٔ شمال‌شرقی (50.4,22.0 تا 50.6,22.4) یکی‌یکی بزن و پیش از هر پول دنبال یک walker بگرد."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Step back through the tunnel to {npc:9298}: kill {quest:5087} along the road outside her camp and hand the crate straight back.\nCareful: Turning in {quest:5087} spawns three or four level 56-57 Winterfall ambushers: mount up or slip aside as they spawn.",
+    "comment": "Step 133: Donova Snowden: Winterfall Runners | {npc:9298} Donova Snowden · {quest:5087} Winterfall Runners",
+    "fa": "برگرد از میان تونل پیش {npc:9298}: {quest:5087} را در امتداد جاده بیرون کمپش بکش و صندوق را مستقیم برگردان.\nمواظب باش: تحویل {quest:5087} سه یا چهار کمین‌گر Winterfall لول 56-57 اسپاون می‌کند: وقتی اسپاون می‌شوند سوار مانت شو یا کنار بکش."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride back through {area:1769} into {zone:1448} and south into {area:1770}: kill {npc:9518} (56) beside Trey Lightforge's remains before continuing into the deepest chamber. Clear nearby cultists first.",
+    "comment": "Step 134: Shadow Hold: Rakaiah | {area:1769} Timbermaw Hold · {zone:1448} Felwood · {area:1770} Shadow Hold · {npc:9518} Rakaiah",
+    "fa": "برگرد از میان {area:1769} وارد {zone:1448} شو و به جنوب وارد {area:1770}: {npc:9518} (56) را کنار بقایای Trey Lightforge بکش، پیش از ادامه به عمیق‌ترین اتاق. اول cultistهای نزدیک را پاک کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9518}, below ground",
+    "comment": "{npc:9518} Rakaiah",
+    "fa": "{npc:9518}، زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:11020}, below ground",
+    "comment": "{npc:11020} Remains of Trey Lightforge",
+    "fa": "{npc:11020}، زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Continue into {area:1770}'s deepest chamber for {npc:9861} (52), {npc:9860} (54) and {npc:9517} (57). Clear nearby cultists first; if you carry a {item:11511} from {npc:9528}, they can also drop optional Corrupted Soul Shards.",
+    "comment": "{area:1770} Shadow Hold · {npc:9861} Moora · {npc:9860} Salia · {npc:9517} Shadow Lord Fel'dan · {item:11511} Cenarion Beacon · {npc:9528} Arathandris Silversky | plural, as words: Corrupted Soul Shards = {item:11515} Corrupted Soul Shard",
+    "fa": "ادامه بده وارد عمیق‌ترین اتاق {area:1770} شو برای {npc:9861} (52)، {npc:9860} (54) و {npc:9517} (57). اول cultistهای نزدیک را پاک کن؛ اگر یک {item:11511} از {npc:9528} همراه داری، آن‌ها می‌توانند Corrupted Soul Shardهای اختیاری هم دراپ کنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9861}, below ground",
+    "comment": "{npc:9861} Moora",
+    "fa": "{npc:9861}، زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9860}, below ground",
+    "comment": "{npc:9860} Salia",
+    "fa": "{npc:9860}، زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9517}; below ground",
+    "comment": "{npc:9517} Shadow Lord Fel'dan",
+    "fa": "{npc:9517}؛ زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{item:11515}, if you carry a {item:11511}",
+    "comment": "{item:11515} Corrupted Soul Shard · {item:11511} Cenarion Beacon",
+    "fa": "{item:11515}، اگر یک {item:11511} همراه داری"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The {area:2479}: {npc:10922}",
+    "comment": "Step 137: The Emerald Sanctuary: Greta Mosshoof | {area:2479} Emerald Sanctuary · {npc:10922} Greta Mosshoof",
+    "fa": "{area:2479}: {npc:10922}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hand in {quest:5242} before clearing {area:2618}.",
+    "comment": "{quest:5242} A Final Blow · {area:2618} Jadefire Run",
+    "fa": "{quest:5242} را تحویل بده، پیش از پاک کردن {area:2618}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The {area:2479}: {npc:11019}",
+    "comment": "Step 138: The Emerald Sanctuary: Jessir Moonbow | {area:2479} Emerald Sanctuary · {npc:11019} Jessir Moonbow",
+    "fa": "{area:2479}: {npc:11019}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9528} takes the six Corrupted Soul Shards from {area:1770} on the spot.",
+    "comment": "{npc:9528} Arathandris Silversky · {area:1770} Shadow Hold | plural, as words: Corrupted Soul Shards = {item:11515} Corrupted Soul Shard",
+    "fa": "{npc:9528} شش Corrupted Soul Shard از {area:1770} را همانجا می‌گیرد."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride north-west from the {area:2479} to {area:2618} for {npc:10648} (55) and any remaining satyrs; loot the {quest:939} from {npc:10648} and take his quest while clearing satyrs for {item:11674}.",
+    "comment": "Step 140: Jadefire Run | {area:2479} Emerald Sanctuary · {area:2618} Jadefire Run · {npc:10648} Xavaric · {quest:939} Flute of Xavaric · {item:11674} Jadefire Felbind",
+    "fa": "از {area:2479} به شمال‌غرب تا {area:2618} سواری کن برای {npc:10648} (55) و هر satyr باقی‌مانده؛ {quest:939} را از {npc:10648} لوت کن و کوئستش را بگیر، در حالی که satyrها را برای {item:11674} پاک می‌کنی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "The {area:2479}: {quest:4906}",
+    "comment": "Step 141: The Emerald Sanctuary: Further Corruption | {area:2479} Emerald Sanctuary · {quest:4906} Further Corruption",
+    "fa": "{area:2479}: {quest:4906}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Back to {npc:9116} at the {area:2479}.",
+    "comment": "{npc:9116} Eridan Bluewind · {area:2479} Emerald Sanctuary",
+    "fa": "برگرد پیش {npc:9116} در {area:2479}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:9116}'s next task, {quest:4441}, bounces to {zone:1457} and back to {zone:1448}, and {quest:4261} escorts Arei across {zone:1448} to {npc:3848} in {zone:1440}: skip them.",
+    "comment": "{npc:9116} Eridan Bluewind · {quest:4441} Felbound Ancients · {zone:1457} Darnassus · {zone:1448} Felwood · {quest:4261} Ancient Spirit · {npc:3848} Kayneth Stillwind · {zone:1440} Ashenvale",
+    "fa": "کار بعدی {npc:9116}، یعنی {quest:4441}، به {zone:1457} می‌رود و به {zone:1448} برمی‌گردد و {quest:4261}، Arei را از میان {zone:1448} تا {npc:3848} در {zone:1440} اسکورت می‌کند: ردشان کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south to {area:415} (or north to {area:1998}) and fly to {area:702} for your {zone:1457} turn-ins (and {npc:7916} / {npc:7907} if you carry Moontouched Feathers or a completed {item:9328}) before hearthing to {area:2255} for {zone:2482}.",
+    "comment": "{area:415} Astranaar · {area:1998} Talonbranch Glade · {area:702} Rut'theran Village · {zone:1457} Darnassus · {npc:7916} Erelas Ambersky · {npc:7907} Daryn Lightwind · {item:9328} Super Snapper FX · {area:2255} Everlook · {zone:2482} Mount Hyjal | plural, as words: Moontouched Feathers = {item:12383} Moontouched Feather",
+    "fa": "به جنوب تا {area:415} (یا به شمال تا {area:1998}) سواری کن و به {area:702} پرواز کن برای تحویل‌های {zone:1457} (و {npc:7916} / {npc:7907} اگر Moontouched Feather یا یک {item:9328} تمام‌شده همراه داری)، پیش از Hearthstone زدن به {area:2255} برای {zone:2482}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Fly to {area:702}: {quest:2944}",
+    "comment": "Step 143: Fly to Rut'theran Village: The Super Snapper FX | {area:702} Rut'theran Village · {quest:2944} The Super Snapper FX",
+    "fa": "به {area:702} پرواز کن: {quest:2944}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Ride south to {area:415} (or north to {area:1998}) and fly to {area:702} to hand your Gammerita snapshot to {npc:7907} before returning to {area:2255} for {zone:2482}.",
+    "comment": "{area:415} Astranaar · {area:1998} Talonbranch Glade · {area:702} Rut'theran Village · {npc:7907} Daryn Lightwind · {area:2255} Everlook · {zone:2482} Mount Hyjal",
+    "fa": "به جنوب تا {area:415} (یا به شمال تا {area:1998}) سواری کن و به {area:702} پرواز کن تا عکس Gammerita را تحویل {npc:7907} بدهی، پیش از برگشت به {area:2255} برای {zone:2482}."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "If you picked up {quest:978} late, hand the feathers to {npc:7916} beside the flight master and take {quest:979} for {area:2255}'s stop before {zone:2482}.",
+    "comment": "Step 144: Erelas Ambersky: Moontouched Wildkin | {quest:978} Moontouched Wildkin · {npc:7916} Erelas Ambersky · {quest:979} Find Ranshalla · {area:2255} Everlook · {zone:2482} Mount Hyjal",
+    "fa": "اگر {quest:978} را دیر گرفتی، پرها را تحویل {npc:7916} کنار مسئول مسیر پرواز بده و {quest:979} را برای توقف {area:2255} پیش از {zone:2482} بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:7916}: {quest:979} (late catch-up)",
+    "comment": "Step 145: Erelas Ambersky: Find Ranshalla (late catch-up) | {npc:7916} Erelas Ambersky · {quest:979} Find Ranshalla",
+    "fa": "{npc:7916}: {quest:979} (جبران دیرهنگام)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{quest:978} is already handed in: take {quest:979} from {npc:7916} beside the flight master.",
+    "comment": "{quest:978} Moontouched Wildkin · {quest:979} Find Ranshalla · {npc:7916} Erelas Ambersky",
+    "fa": "{quest:978} از قبل تحویل داده شده است: {quest:979} را از {npc:7916} کنار مسئول مسیر پرواز بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:7907} stands upstairs, above {npc:7916}: go up inside, the arrow cannot tell the floors apart. If you photographed Gammerita in the {zone:1425}, hand it in here (his follow-up, Return to Troyas, goes back to {area:1116} in {zone:1444}: skip it).",
+    "comment": "Step 146: Daryn Lightwind: The Super Snapper FX | {npc:7907} Daryn Lightwind · {npc:7916} Erelas Ambersky · {zone:1425} Hinterlands · {area:1116} Feathermoon Stronghold · {zone:1444} Feralas",
+    "fa": "{npc:7907} طبقهٔ بالا، بالای {npc:7916}، ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد. اگر از Gammerita در {zone:1425} عکس گرفتی، اینجا تحویلش بده (ادامه‌اش، Return to Troyas، برمی‌گردد به {area:1116} در {zone:1444}: ردش کن)."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:7907}, upstairs",
+    "comment": "{npc:7907} Daryn Lightwind",
+    "fa": "{npc:7907}، طبقهٔ بالا"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:7740} stands in the Temple of the Moon, then take {npc:4155}'s hand-in at the {zone:1457} bank just north of the temple.",
+    "comment": "Step 148: Gracina Spiritmight: Calm Before the Storm | {npc:7740} Gracina Spiritmight · {npc:4155} Idriana · {zone:1457} Darnassus",
+    "fa": "{npc:7740} در Temple of the Moon ایستاده است، بعد تحویل {npc:4155} را در بانک {zone:1457} درست شمال معبد بگیر."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:4155}, {zone:1457} bank",
+    "comment": "{npc:4155} Idriana · {zone:1457} Darnassus",
+    "fa": "{npc:4155}، بانک {zone:1457}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Return to {area:2255}",
+    "comment": "Step 151: Return to Everlook | {area:2255} Everlook",
+    "fa": "برگرد به {area:2255}"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Hearth back to {area:2255} (or fly from {area:702}) to enter {zone:2482} at 57.3+.",
+    "comment": "{area:2255} Everlook · {area:702} Rut'theran Village · {zone:2482} Mount Hyjal",
+    "fa": "با Hearthstone برگرد به {area:2255} (یا از {area:702} پرواز کن) تا در 57.3+ وارد {zone:2482} شوی."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "{npc:10300} (late catch-up)",
+    "comment": "Step 152: Ranshalla (late catch-up) | {npc:10300} Ranshalla",
+    "fa": "{npc:10300} (جبران دیرهنگام)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "If you just handed {quest:978} to {npc:7916} at {area:702}, ride south to {npc:10300}'s campfire at {area:2245} before {zone:2482}. Her follow-up, {quest:4901}, is an optional cave escort into {area:2250}.",
+    "comment": "{quest:978} Moontouched Wildkin · {npc:7916} Erelas Ambersky · {area:702} Rut'theran Village · {npc:10300} Ranshalla · {area:2245} Mazthoril · {zone:2482} Mount Hyjal · {quest:4901} Guardians of the Altar · {area:2250} Owl Wing Thicket",
+    "fa": "اگر تازه {quest:978} را تحویل {npc:7916} در {area:702} دادی، به جنوب تا آتش کمپ {npc:10300} در {area:2245}، پیش از {zone:2482}، سواری کن. ادامه‌اش، {quest:4901}، یک اسکورت اختیاری غار وارد {area:2250} است."
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Escort {npc:10300} (late catch-up)",
+    "comment": "Step 153: Escort Ranshalla (late catch-up) | {npc:10300} Ranshalla",
+    "fa": "{npc:10300} را اسکورت کن (جبران دیرهنگام)"
+  },
+  {
+    "guide": "forever/alliance/50-60/04-western-plaguelands",
+    "en": "Escort {npc:10300} into {area:2250} to light the five braziers at the {object:177404}, then return north to {area:2255} for {zone:2482}.",
+    "comment": "{npc:10300} Ranshalla · {area:2250} Owl Wing Thicket · {object:177404} Altar of Elune · {area:2255} Everlook · {zone:2482} Mount Hyjal",
+    "fa": "{npc:10300} را وارد {area:2250} اسکورت کن تا پنج آتشدان کنار {object:177404} را روشن کند، بعد برگرد شمال تا {area:2255} برای {zone:2482}."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{area:2255} follow-ups and {zone:1451} to 60, finishing in {area:493} and {zone:1457}.",
+    "comment": "Guide | {area:2255} Everlook · {zone:1451} Silithus · {area:493} Moonglade · {zone:1457} Darnassus",
+    "fa": "ادامه‌های {area:2255} و {zone:1451} تا 60، با پایان در {area:493} و {zone:1457}."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Back from {zone:2482} in {area:2255}: {npc:11118}'s mail went astray in the hills east of town, where the Ice Thistle yetis carry it off.",
+    "comment": "Step 1: Innkeeper Vizzie | {zone:2482} Mount Hyjal · {area:2255} Everlook · {npc:11118} Innkeeper Vizzie",
+    "fa": "برگشته از {zone:2482} در {area:2255}: نامهٔ {npc:11118} در تپه‌های شرق شهر گم شده است، جایی که yetiهای Ice Thistle آن را می‌برند."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Take {quest:969} from {npc:10307} before heading east and south.",
+    "comment": "Step 2: Everlook | {quest:969} Luck Be With You · {npc:10307} Witch Doctor Mau'ari",
+    "fa": "{quest:969} را از {npc:10307} بگیر، پیش از رفتن به شرق و جنوب."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "East of Everlook: loot {item:258323} from the Ice Thistle yetis along the hills.",
+    "comment": "Step 3: Missing Mail | {item:258323} Missing Mail",
+    "fa": "شرق Everlook: {item:258323} را از yetiهای Ice Thistle در امتداد تپه‌ها لوت کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride south from {area:2255} along the northern lip of {area:2249} for four {item:12334}, keeping clear of the Frostmaul Giants and Preservers (59-60, elite) deeper in the gorge.",
+    "comment": "{area:2255} Everlook · {area:2249} Frostwhisper Gorge · {item:12334} Frostmaul Shards | plural, as words: Frostmaul Giants = {npc:7428} Frostmaul Giant",
+    "fa": "از {area:2255} به جنوب در امتداد لبهٔ شمالی {area:2249} سواری کن برای چهار {item:12334} و از Frostmaul Giantها و Preserverها (59-60، الیت) عمیق‌تر در دره دور بمان."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{item:12334}, northern lip of the gorge",
+    "comment": "{item:12334} Frostmaul Shards",
+    "fa": "{item:12334}، لبهٔ شمالی دره"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Fly straight from {area:2255} to {area:541} in {zone:1449}, the way into {zone:1451}.",
+    "comment": "{area:2255} Everlook · {area:541} Marshal's Refuge · {zone:1449} Un'Goro Crater · {zone:1451} Silithus",
+    "fa": "مستقیم از {area:2255} به {area:541} در {zone:1449} پرواز کن، راه ورود به {zone:1451}."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Maethrya, the Alliance flight master",
+    "comment": "",
+    "fa": "Maethrya، مسئول مسیر پرواز Alliance"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Fly to {area:541} in {zone:1449}, the way into {zone:1451}.",
+    "comment": "Step 7: Fly to Marshal's Refuge | {area:541} Marshal's Refuge · {zone:1449} Un'Goro Crater · {zone:1451} Silithus",
+    "fa": "به {area:541} در {zone:1449} پرواز کن، راه ورود به {zone:1451}."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Into {zone:1451}",
+    "comment": "Step 8: Into Silithus | {zone:1451} Silithus",
+    "fa": "وارد {zone:1451} شو"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride west from {area:541} to the crater's north-western pass into {zone:1451}.",
+    "comment": "{area:541} Marshal's Refuge · {zone:1451} Silithus",
+    "fa": "از {area:541} به غرب تا گردنهٔ شمال‌غربی دهانه وارد {zone:1451} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:13220} stands at {area:3077}, where the pass comes out.",
+    "comment": "Step 9: Layo Starstrike | {npc:13220} Layo Starstrike · {area:3077} Valor's Rest",
+    "fa": "{npc:13220} در {area:3077} ایستاده است، جایی که گردنه بیرون می‌آید."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride on west to {area:3425}. {npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+    "comment": "Step 12: Cenarion Hold | {area:3425} Cenarion Hold · {npc:15189} Beetix Ficklespragg",
+    "fa": "ادامه بده به غرب تا {area:3425}. {npc:15189} طبقهٔ بالای ساختمانش ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15183}: the tablet fragments come from the Twilight dig",
+    "comment": "{npc:15183} Geologist Larksbane",
+    "fa": "{npc:15183}: تکه‌های لوح از حفاری Twilight می‌آیند"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15306}: his Twilight texts come from the dig",
+    "comment": "{npc:15306} Bor Wildmane",
+    "fa": "{npc:15306}: متن‌های Twilight او از حفاری می‌آیند"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{zone:1451}: kill these as you meet them",
+    "comment": "Step 13: Silithus: kill these as you meet them | {zone:1451} Silithus",
+    "fa": "{zone:1451}: این‌ها را هر وقت دیدی بکش"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Dredge Strikers dig in the dunes north-west of the hold; Stonelash Scorpids and Sand Skitterers roam all around.\nCareful: {npc:15185} (62, elite) guard the Caverns of Time's mouth in the south-west, around 21,82: stay out of there.",
+    "comment": "{npc:15185} Brood of Nozdormu | plural, as words: Dredge Strikers = {npc:11740} Dredge Striker · Stonelash Scorpids = {npc:11735} Stonelash Scorpid · Sand Skitterers = {npc:11738} Sand Skitterer",
+    "fa": "Dredge Strikerها در تپه‌های شنی شمال‌غرب دژ حفر می‌کنند؛ Stonelash Scorpidها و Sand Skittererها همه‌جا پرسه می‌زنند.\nمواظب باش: {npc:15185} (62، الیت) از دهانهٔ Caverns of Time در جنوب‌غرب، حدود 21,82، نگهبانی می‌دهند: از آنجا دور بمان."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Back to {area:3425}. {npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+    "comment": "Step 14: Cenarion Hold | {area:3425} Cenarion Hold · {npc:15189} Beetix Ficklespragg",
+    "fa": "برگرد به {area:3425}. {npc:15189} طبقهٔ بالای ساختمانش ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15189}, upstairs",
+    "comment": "{npc:15189} Beetix Ficklespragg",
+    "fa": "{npc:15189}، طبقهٔ بالا"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "From the hold, west into the sands: Dredge Crushers dig there; Stonelash Pincers, Flayers and Rock Stalkers hunt the same sands.",
+    "comment": "Step 15: Silithus: kill these as you meet them | plural, as words: Dredge Crushers = {npc:11741} Dredge Crusher · Stonelash Pincers = {npc:11736} Stonelash Pincer · Rock Stalkers = {npc:11739} Rock Stalker",
+    "fa": "از دژ، به غرب وارد شن‌ها شو: Dredge Crusherها آنجا حفر می‌کنند؛ Stonelash Pincerها، Flayerها و Rock Stalkerها در همان شن‌ها شکار می‌کنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:11741} walks around here: look inside the circle on the map",
+    "comment": "{npc:11741} Dredge Crusher",
+    "fa": "{npc:11741} همین دوروبر راه می‌رود: داخل دایره روی نقشه را ببین"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+    "comment": "Step 16: Cenarion Hold | {npc:15189} Beetix Ficklespragg",
+    "fa": "{npc:15189} طبقهٔ بالای ساختمانش ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15190}, upstairs beside {npc:15189}",
+    "comment": "{npc:15190} Noggle Ficklespragg · {npc:15189} Beetix Ficklespragg",
+    "fa": "{npc:15190}، طبقهٔ بالا کنار {npc:15189}"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15181} (from level 58): Bronzebeard's Encampment comes later, on the way south",
+    "comment": "{npc:15181} Commander Mar'alith",
+    "fa": "{npc:15181} (از لول 58): Bronzebeard's Encampment بعداً می‌آید، در راه جنوب"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{area:2742}: kill these as you meet them",
+    "comment": "Step 17: Hive'Ashi: kill these as you meet them | {area:2742} Hive'Ashi",
+    "fa": "{area:2742}: این‌ها را هر وقت دیدی بکش"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "The Twilight's Hammer dig fills the north-west corner: tablet fragments lie on the ground and the Dust Stormers and Desert Rumblers carry them too. Every cultist can drop an {item:20404}: keep twenty, ten for {npc:15306} and ten for {npc:15194} later.\nCareful: take the texts from the Twilight Avengers and Geolords; leave the Twilight Flamereavers (60) and stay out of the hive's mouth, where the {area:2742} elites (59-60) wait.\nThe {area:2742} silithids sometimes drop {quest:8308}: keep it for Bronzebeard's Encampment in the south.",
+    "comment": "{item:20404} Encrypted Twilight Text · {npc:15306} Bor Wildmane · {npc:15194} Hermit Ortell · {area:2742} Hive'Ashi · {quest:8308} Brann Bronzebeard's Lost Letter | plural, as words: Dust Stormers = {npc:11744} Dust Stormer · Desert Rumblers = {npc:11746} Desert Rumbler · Twilight Avengers = {npc:11880} Twilight Avenger · Twilight Flamereavers = {npc:15201} Twilight Flamereaver",
+    "fa": "حفاری Twilight's Hammer گوشهٔ شمال‌غرب را پر کرده است: تکه‌های لوح روی زمین قرار دارند و Dust Stormerها و Desert Rumblerها هم آن‌ها را حمل می‌کنند. هر cultist می‌تواند یک {item:20404} دراپ کند: بیست تا نگه دار، ده تا برای {npc:15306} و ده تا برای {npc:15194} بعداً.\nمواظب باش: متن‌ها را از Twilight Avengerها و Geolordها بگیر؛ Twilight Flamereaverها (60) را رها کن و از دهانهٔ کندو دور بمان، جایی که الیت‌های {area:2742} (59-60) منتظرند.\nسیلیتیدهای {area:2742} گاهی {quest:8308} دراپ می‌کنند: آن را برای Bronzebeard's Encampment در جنوب نگه دار."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Twilight's Hammer cultists",
+    "comment": "",
+    "fa": "cultistهای Twilight's Hammer"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Twilight Tablet Fragments",
+    "comment": "plural, as words: Twilight Tablet Fragments = {item:20378} Twilight Tablet Fragment",
+    "fa": "Twilight Tablet Fragmentها"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ten more for {quest:8323}",
+    "comment": "{quest:8323} True Believers",
+    "fa": "ده تای دیگر برای {quest:8323}"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "The tortured druids and sentinels haunt the ruined village east of the hold.",
+    "comment": "Step 19: Southwind Village",
+    "fa": "درویدها و sentinelهای شکنجه‌شده در روستای خراب شرق دژ پرسه می‌زنند."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride north-east to {npc:13220} at {area:3077}.",
+    "comment": "Step 20: Layo Starstrike | {npc:13220} Layo Starstrike · {area:3077} Valor's Rest",
+    "fa": "به شمال‌شرق پیش {npc:13220} در {area:3077} سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "The {area:2742} tower",
+    "comment": "Step 21: The Hive'Ashi tower | {area:2742} Hive'Ashi",
+    "fa": "برج {area:2742}"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride back south-west to the {area:2742} tower in {area:2738}; climb it and kill the ambushers that rise for the encrusted object.",
+    "comment": "{area:2742} Hive'Ashi · {area:2738} Southwind Village",
+    "fa": "برگرد جنوب‌غرب تا برج {area:2742} در {area:2738}؛ از آن بالا برو و کمین‌گرهایی را که برای شیء پوسته‌پوش برمی‌خیزند بکش."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{quest:6844}: for {area:2361}, {area:493} at the end of this guide",
+    "comment": "Step 22: Layo Starstrike | {quest:6844} Umber, Archivist · {area:2361} Nighthaven · {area:493} Moonglade",
+    "fa": "{quest:6844}: برای {area:2361}، {area:493} در پایان این راهنما"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "The hermit hides among the rocks south-east of {area:2738}.",
+    "comment": "Step 23: Hermit Ortell | {area:2738} Southwind Village",
+    "fa": "زاهد میان سنگ‌های جنوب‌شرق {area:2738} پنهان شده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Bronzebeard's Encampment",
+    "comment": "Step 24: Bronzebeard's Encampment",
+    "fa": "Bronzebeard's Encampment"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride south-west to the dwarves' camp near the southern mountains and question {npc:15171} and {npc:15170}. {npc:15190}'s satchel lies in the sand south-east of the camp, where Deathclasp, an elite scorpid, patrols: grab it while he is away.",
+    "comment": "{npc:15171} Frankal Stonebridge · {npc:15170} Rutgar Glyphshaper · {npc:15190} Noggle Ficklespragg",
+    "fa": "به جنوب‌غرب تا کمپ dwarfها نزدیک کوه‌های جنوبی سواری کن و از {npc:15171} و {npc:15170} سؤال کن. کیف {npc:15190} در شن جنوب‌شرق کمپ قرار دارد، جایی که Deathclasp، یک scorpid الیت، گشت می‌زند: وقتی او دور است برش دار."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "From a {area:2742} silithid: for {npc:15170} at Bronzebeard's Encampment",
+    "comment": "Step 25: Brann Bronzebeard's Lost Letter | {area:2742} Hive'Ashi · {npc:15170} Rutgar Glyphshaper",
+    "fa": "از یک سیلیتید {area:2742}: برای {npc:15170} در Bronzebeard's Encampment"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "The {area:3098}",
+    "comment": "Step 27: The Twilight Post | {area:3098} Twilight Post",
+    "fa": "{area:3098}"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Careful: the Twilight Keepers are level 60: clear the cultists around each one first and fight the keeper at full health.\n{npc:11803} holds the cultists' camp in the far south-west.",
+    "comment": "{npc:11803} Twilight Keeper Exeter",
+    "fa": "مواظب باش: Twilight Keeperها لول 60 هستند: اول cultistهای دور هر کدام را پاک کن و با keeper با سلامتی کامل بجنگ.\n{npc:11803} کمپ cultistها را در دورترین جنوب‌غرب نگه داشته است."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride north along the west side to Mayna's small camp.\nCareful: Mayna is level 60: clear her camp first and fight her at full health.",
+    "comment": "Step 28: Twilight Keeper Mayna",
+    "fa": "در امتداد سمت غربی به شمال تا کمپ کوچک Mayna سواری کن.\nمواظب باش: Mayna لول 60 است: اول کمپش را پاک کن و با او با سلامتی کامل بجنگ."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Havunth's camp sits just west of {area:3425}.\nCareful: Havunth is level 60: clear his camp first and fight him at full health.",
+    "comment": "Step 29: Twilight Keeper Havunth | {area:3425} Cenarion Hold",
+    "fa": "کمپ Havunth درست غرب {area:3425} قرار دارد.\nمواظب باش: Havunth لول 60 است: اول کمپش را پاک کن و با او با سلامتی کامل بجنگ."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Ride back south-east to the hermit.",
+    "comment": "Step 30: Hermit Ortell",
+    "fa": "برگرد جنوب‌شرق پیش زاهد سواری کن."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Hand him the ten texts you kept",
+    "comment": "",
+    "fa": "ده متنی را که نگه داشتی تحویلش بده"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:15190} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+    "comment": "Step 31: Cenarion Hold | {npc:15190} Noggle Ficklespragg",
+    "fa": "{npc:15190} طبقهٔ بالای ساختمانش ایستاده است: داخل برو بالا، فلش نمی‌تواند طبقه‌ها را از هم تشخیص بدهد."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Fly north to {area:493}, then hop to {zone:1457} for your final deliveries past 60.",
+    "comment": "{area:493} Moonglade · {zone:1457} Darnassus",
+    "fa": "به شمال تا {area:493} پرواز کن، بعد بپر تا {zone:1457} برای تحویل‌های نهایی‌ات بعد از 60."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{npc:11939} stands near the south side of {area:2361} and {npc:11801} stands in the village to the east.",
+    "comment": "Step 33: Nighthaven | {npc:11939} Umber · {area:2361} Nighthaven · {npc:11801} Rabine Saturna",
+    "fa": "{npc:11939} نزدیک سمت جنوبی {area:2361} ایستاده است و {npc:11801} در روستای شرق ایستاده است."
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{quest:4902}: for {npc:3516} in {zone:1457}",
+    "comment": "Step 36: Erelas Ambersky | {quest:4902} Wildkin of Elune · {npc:3516} Arch Druid Fandral Staghelm · {zone:1457} Darnassus",
+    "fa": "{quest:4902}: برای {npc:3516} در {zone:1457}"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "Level 60",
+    "comment": "Step 41: Level 60",
+    "fa": "لول 60"
+  },
+  {
+    "guide": "forever/alliance/50-60/06-silithus",
+    "en": "{area:3425}'s last hand-ins can leave a player who followed only this route short of 60 (up to about a level for the slowest; most players less).\nWith a group: run the {area:2057} dungeon or the {area:2279} dungeon, in the Plaguelands by {area:3197} and {area:2268}.\nAlone: the Twilight's Hammer camps of {zone:1451}'s north-west (Twilight Avengers 57-59 and Geolords 58-60; leave the Flamereavers, 60) and the Stonelash Flayers and Rock Stalkers (57-59) around {area:3425} are at your level. {area:3425}'s repeatable quests open only at 60.",
+    "comment": "{area:3425} Cenarion Hold · {area:2057} Scholomance · {area:2279} Stratholme · {area:3197} Chillwind Camp · {area:2268} Light's Hope Chapel · {zone:1451} Silithus | plural, as words: Twilight Avengers = {npc:11880} Twilight Avenger · Stonelash Flayers = {npc:11737} Stonelash Flayer · Rock Stalkers = {npc:11739} Rock Stalker",
+    "fa": "آخرین تحویل‌های {area:3425} می‌توانند بازیکنی را که فقط این مسیر را دنبال کرده از 60 کم بیاورند (تا حدود یک لول برای کندترین؛ برای بیشتر بازیکن‌ها کمتر).\nبا پارتی: دانجن {area:2057} یا دانجن {area:2279} را ران کن، در Plaguelands کنار {area:3197} و {area:2268}.\nتنها: کمپ‌های Twilight's Hammer در شمال‌غرب {zone:1451} (Twilight Avengerهای 57-59 و Geolordهای 58-60؛ Flamereaverها، 60، را رها کن) و Stonelash Flayerها و Rock Stalkerها (57-59) دور {area:3425} هم‌لول تو هستند. کوئست‌های تکرارشوندهٔ {area:3425} فقط در 60 باز می‌شوند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "You start in front of {area:77}, the stone hall at the north end of the valley. {npc:658} waits outside the door.",
+    "comment": "Step 1: Sten Stoutarm | {area:77} Anvilmar · {npc:658} Sten Stoutarm",
+    "fa": "جلوی {area:77}، تالار سنگی در انتهای شمالی دره، شروع می‌کنی. {npc:658} بیرون در منتظر است."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Young wolves",
+    "comment": "Step 2: Young wolves",
+    "fa": "گرگ‌های جوان"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Ragged Young Wolves roam the snow just south of {area:77}.",
+    "comment": "{area:77} Anvilmar",
+    "fa": "Ragged Young Wolfها در برف درست جنوب {area:77} پرسه می‌زنند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:658}: a rune for {npc:895}",
+    "comment": "Step 3: Anvilmar | {npc:658} Sten Stoutarm · {npc:895} Thorgas Grimson",
+    "fa": "{npc:658}: یک rune برای {npc:895}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:658}: read the {quest:98581}",
+    "comment": "{npc:658} Sten Stoutarm · {quest:98581} Archaic Rune",
+    "fa": "{npc:658}: {quest:98581} را بخوان"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:713}, next to {npc:658}",
+    "comment": "{npc:713} Balir Frosthammer · {npc:658} Sten Stoutarm",
+    "fa": "{npc:713}، کنار {npc:658}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:912}, the warrior trainer; inside",
+    "comment": "{npc:912} Thran Khorman",
+    "fa": "{npc:912}، مربی warrior؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:926}, the paladin trainer",
+    "comment": "{npc:926} Bromos Grummner",
+    "fa": "{npc:926}، مربی paladin"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:895}, the hunter trainer",
+    "comment": "{npc:895} Thorgas Grimson",
+    "fa": "{npc:895}، مربی hunter"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:916}, the rogue trainer",
+    "comment": "{npc:916} Solm Hargrin",
+    "fa": "{npc:916}، مربی rogue"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:837}, the priest trainer",
+    "comment": "{npc:837} Branstock Khalder",
+    "fa": "{npc:837}، مربی priest"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:257446}, inside {area:77}",
+    "comment": "{npc:257446} Teo Hammerstorm · {area:77} Anvilmar",
+    "fa": "{npc:257446}، داخل {area:77}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Inside {area:77}",
+    "comment": "{area:77} Anvilmar",
+    "fa": "داخل {area:77}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:460}, inside {area:77}",
+    "comment": "{npc:460} Alamar Grimm · {area:77} Anvilmar",
+    "fa": "{npc:460}، داخل {area:77}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "The troggs",
+    "comment": "Step 4: The troggs",
+    "fa": "تراگ‌ها"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Rockjaw Troggs and Burly Rockjaw Troggs dig all over the valley floor south of {area:77}.",
+    "comment": "{area:77} Anvilmar | plural, as words: Rockjaw Troggs = {npc:707} Rockjaw Trogg · Burly Rockjaw Troggs = {npc:724} Burly Rockjaw Trogg",
+    "fa": "Rockjaw Troggها و Burly Rockjaw Troggها همه‌جای کف دره، جنوب {area:77}، حفر می‌کنند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Back to {area:77}",
+    "comment": "Step 5: Back to Anvilmar | {area:77} Anvilmar",
+    "fa": "برگرد به {area:77}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:8416}, by the door of {area:77}; inside",
+    "comment": "{npc:8416} Felix Whindlebolt · {area:77} Anvilmar",
+    "fa": "{npc:8416}، کنار در {area:77}؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:714}'s camp is at the west end of the valley. {item:10438} lies in the snow south of it, his Chest by the troll cave and his Bucket of Bolts east of the cave: grab them as you pass.",
+    "comment": "Step 6: Talin Keeneye | {npc:714} Talin Keeneye · {item:10438} Felix's Box",
+    "fa": "کمپ {npc:714} در انتهای غربی دره است. {item:10438} در برف جنوب آن قرار دارد، Chest او کنار غار troll و Bucket of Bolts او شرق غار: وقتی رد می‌شوی برشان دار."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "The boars",
+    "comment": "Step 7: The boars",
+    "fa": "گرازها"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Small Crag Boars graze around {npc:714}'s camp and along the west side of the valley.",
+    "comment": "{npc:714} Talin Keeneye | plural, as words: Small Crag Boars = {npc:708} Small Crag Boar",
+    "fa": "Small Crag Boarها دور کمپ {npc:714} و در امتداد سمت غربی دره می‌چرند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:786} and {npc:12738} camp at the south-west edge of the valley, below the troll cave.",
+    "comment": "Step 9: Grelin Whitebeard | {npc:786} Grelin Whitebeard · {npc:12738} Nori Pridedrift",
+    "fa": "{npc:786} و {npc:12738} در لبهٔ جنوب‌غربی دره، پایین غار troll، کمپ زده‌اند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{area:132}: kill these as you meet them",
+    "comment": "Step 10: Coldridge Valley: kill these as you meet them | {area:132} Coldridge Valley",
+    "fa": "{area:132}: این‌ها را هر وقت دیدی بکش"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Frostmane Troll Whelps fill the slopes south and east of {npc:786}'s camp.",
+    "comment": "{npc:786} Grelin Whitebeard | plural, as words: Frostmane Troll Whelps = {npc:706} Frostmane Troll Whelp",
+    "fa": "Frostmane Troll Whelpها دامنه‌های جنوب و شرق کمپ {npc:786} را پر کرده‌اند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Feather Charms, from the Frostmane Novices",
+    "comment": "plural, as words: Feather Charms = {item:6753} Feather Charm · Frostmane Novices = {npc:946} Frostmane Novice",
+    "fa": "Feather Charmها، از Frostmane Noviceها"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:12738}: timed, five minutes to reach {npc:836} in {area:77}",
+    "comment": "Step 11: Grelin Whitebeard | {npc:12738} Nori Pridedrift · {npc:836} Durnan Furcutter · {area:77} Anvilmar",
+    "fa": "{npc:12738}: زمان‌دار، پنج دقیقه تا رسیدن به {npc:836} در {area:77}"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "The Scalding Mornbrew lasts five minutes: go straight north to {npc:836} inside {area:77}.",
+    "comment": "Step 12: Anvilmar | {npc:836} Durnan Furcutter · {area:77} Anvilmar",
+    "fa": "Scalding Mornbrew پنج دقیقه دوام می‌آورد: مستقیم به شمال پیش {npc:836} داخل {area:77} برو."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:836}, inside {area:77}; below ground",
+    "comment": "{npc:836} Durnan Furcutter · {area:77} Anvilmar",
+    "fa": "{npc:836}، داخل {area:77}؛ زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Level 4 spells",
+    "comment": "",
+    "fa": "اسپل‌های لول 4"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:8416}, at the door on the way out; inside",
+    "comment": "{npc:8416} Felix Whindlebolt",
+    "fa": "{npc:8416}، کنار در در راه خروج؛ داخل"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "The troll cave",
+    "comment": "",
+    "fa": "غار troll"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:808} is inside the troll cave east of {npc:786}'s camp, not on the hill above it: go in at the mouth and follow the tunnel to the back.",
+    "comment": "Step 13: Grik'nir the Cold | {npc:808} Grik'nir the Cold · {npc:786} Grelin Whitebeard",
+    "fa": "{npc:808} داخل غار troll شرق کمپ {npc:786} است، نه روی تپهٔ بالای آن: از دهانه وارد شو و تونل را تا انتها دنبال کن."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{item:2004}; below ground",
+    "comment": "{item:2004} Grelin Whitebeard's Journal",
+    "fa": "{item:2004}؛ زیر زمین"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:12738}, next to him",
+    "comment": "Step 14: Grelin Whitebeard | {npc:12738} Nori Pridedrift",
+    "fa": "{npc:12738}، کنار او"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Iceclaw Bear Pendants, from the Frostmane Troll Whelps on the slopes above the camp",
+    "comment": "plural, as words: Iceclaw Bear Pendants = {item:264356} Iceclaw Bear Pendant · Frostmane Troll Whelps = {npc:706} Frostmane Troll Whelp",
+    "fa": "Iceclaw Bear Pendantها، از Frostmane Troll Whelpها در دامنه‌های بالای کمپ"
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "Back north to {area:77} on the way to the tunnel: {npc:2756} stands by {npc:8416} at its door. Gozwin's camp is in the hills just north-west; the {npc:269075} (level 6) prowls around it.",
+    "comment": "Step 15: Grund and Gozwin | {area:77} Anvilmar · {npc:2756} Grund Drokda · {npc:8416} Felix Whindlebolt · {npc:269075} Snow Leopard Prowler",
+    "fa": "برگرد شمال تا {area:77} در راه تونل: {npc:2756} کنار {npc:8416} در در آن ایستاده است. کمپ Gozwin در تپه‌های درست شمال‌غرب است؛ {npc:269075} (لول 6) دور آن پرسه می‌زند."
+  },
+  {
+    "guide": "forever/alliance/dwarf/01-dun-morogh",
+    "en": "{npc:2756}, inside",
+    "comment": "{npc:2756} Grund Drokda",
+    "fa": "{npc:2756}، داخل"
+  }
+]

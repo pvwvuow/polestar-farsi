@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Roast Raptors. {skill:393} 200 to 225 on the way.",
+    "fa": "برای 55 تا Roast Raptors. در راه {skill:393} از 200 به 225 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Roasted Boar Meats. {skill:393} 1 to 50 on the way.",
+    "fa": "برای 55 تا Roasted Boar Meats. در راه {skill:393} از 1 به 50 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Strider Stews.",
+    "fa": "برای 55 تا Strider Stews."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Strider Stews. {skill:393} 50 to 75 on the way.",
+    "fa": "برای 55 تا Strider Stews. در راه {skill:393} از 50 به 75 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Tender Wolf Steaks and 86 Monster Omelets.",
+    "fa": "برای 55 تا Tender Wolf Steaks و 86 Monster Omelets."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 55 Tender Wolf Steaks.",
+    "fa": "برای 55 تا Tender Wolf Steaks."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For 86 Monster Omelets.",
+    "fa": "برای 86 تا Monster Omelets."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "For {quest:6610}, which teaches Artisan {skill:185}.",
+    "fa": "برای {quest:6610} که Artisan {skill:185} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 10 {item:7974}",
+    "fa": "10 تا {item:7974} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 12 Giant Eggs",
+    "fa": "12 تا Giant Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 20 {item:8932}",
+    "fa": "20 تا {item:8932} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 28 {item:3731}",
+    "fa": "28 تا {item:3731} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 37 {item:2674}",
+    "fa": "37 تا {item:2674} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 55 Small Eggs",
+    "fa": "55 تا Small Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Get 86 Giant Eggs",
+    "fa": "86 تا Giant Eggs بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Go to a cooking fire",
+    "fa": "به یک آتش آشپزی برو"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Hand in {quest:6610}",
+    "fa": "{quest:6610} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches Artisan {skill:185}.",
+    "fa": "Artisan {skill:185} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches Expert {skill:185} from your bags.",
+    "fa": "Expert {skill:185} را از کیف‌هایت یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {item:12210}.",
+    "fa": "{item:12210} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {item:12218}.",
+    "fa": "{item:12218} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {item:18045}.",
+    "fa": "{item:18045} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {item:5477}.",
+    "fa": "{item:5477} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {item:5479}.",
+    "fa": "{item:5479} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {spell:3376}.",
+    "fa": "{spell:3376} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {spell:3397}.",
+    "fa": "{spell:3397} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "It teaches {spell:3398}.",
+    "fa": "{spell:3398} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Learn {skill:185}",
+    "fa": "{skill:185} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Learn {skill:393}",
+    "fa": "{skill:393} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Learn {spell:2541}",
+    "fa": "{spell:2541} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Learn {spell:2544}",
+    "fa": "{spell:2544} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Reach level 35",
+    "fa": "به لول 35 برس"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Read {item:16072}",
+    "fa": "{item:16072} را بخوان"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 20 {item:3730}",
+    "fa": "برای 20 تا {item:3730} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 28 {item:3685}",
+    "fa": "برای 28 تا {item:3685} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:12184}",
+    "fa": "برای 55 تا {item:12184} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:12208}",
+    "fa": "برای 55 تا {item:12208} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:2672}",
+    "fa": "برای 55 تا {item:2672} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:2673}",
+    "fa": "برای 55 تا {item:2673} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:5469}",
+    "fa": "برای 55 تا {item:5469} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:5470}",
+    "fa": "برای 55 تا {item:5470} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts for 55 {item:769}",
+    "fa": "برای 55 تا {item:769} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 1-10 until {skill:393} 50",
+    "fa": "از جانورهای لول 1-10 پوست بکن تا {skill:393} به 50 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 1-15 until {skill:393} 75",
+    "fa": "از جانورهای لول 1-15 پوست بکن تا {skill:393} به 75 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 1-17 until {skill:393} 100",
+    "fa": "از جانورهای لول 1-17 پوست بکن تا {skill:393} به 100 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 10-20 until {skill:393} 125",
+    "fa": "از جانورهای لول 10-20 پوست بکن تا {skill:393} به 125 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 13-25 until {skill:393} 150",
+    "fa": "از جانورهای لول 13-25 پوست بکن تا {skill:393} به 150 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 16-30 until {skill:393} 175",
+    "fa": "از جانورهای لول 16-30 پوست بکن تا {skill:393} به 175 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 18-35 until {skill:393} 200",
+    "fa": "از جانورهای لول 18-35 پوست بکن تا {skill:393} به 200 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 35-40 until {skill:393} 225",
+    "fa": "از جانورهای لول 35-40 پوست بکن تا {skill:393} به 225 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 35-45 until {skill:393} 250",
+    "fa": "از جانورهای لول 35-45 پوست بکن تا {skill:393} به 250 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 41-50 until {skill:393} 275",
+    "fa": "از جانورهای لول 41-50 پوست بکن تا {skill:393} به 275 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Skin beasts of level 48-55 until {skill:393} 300",
+    "fa": "از جانورهای لول 48-55 پوست بکن تا {skill:393} به 300 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Stranglethorn and Arathi raptors drop the flesh.",
+    "fa": "رپتورهای Stranglethorn و Arathi گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next areas need {skill:393} 100.",
+    "fa": "منطقه‌های بعدی {skill:393} 100 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next areas need {skill:393} 225.",
+    "fa": "منطقه‌های بعدی {skill:393} 225 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next areas need {skill:393} 250.",
+    "fa": "منطقه‌های بعدی {skill:393} 250 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next areas need {skill:393} 50.",
+    "fa": "منطقه‌های بعدی {skill:393} 50 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next areas need {skill:393} 75.",
+    "fa": "منطقه‌های بعدی {skill:393} 75 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next crafts need {skill:393} 125.",
+    "fa": "کرفت‌های بعدی {skill:393} 125 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next crafts need {skill:393} 200.",
+    "fa": "کرفت‌های بعدی {skill:393} 200 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The next crafts need {skill:393} 50.",
+    "fa": "کرفت‌های بعدی {skill:393} 50 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "The {zone:1437} raptors drop the eggs.",
+    "fa": "رپتورهای {zone:1437} تخم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Tirisfal's darkhounds drop the meat.",
+    "fa": "دارک‌هاوندهای Tirisfal گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Train Artisan {skill:393}",
+    "fa": "{skill:393} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Train Expert {skill:393}",
+    "fa": "{skill:393} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Train Journeyman {skill:185}",
+    "fa": "{skill:185} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Train Journeyman {skill:393}",
+    "fa": "{skill:393} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:12228}",
+    "fa": "از {item:12228} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:16110}",
+    "fa": "از {item:16110} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:18046}",
+    "fa": "از {item:18046} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:3682}",
+    "fa": "از {item:3682} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:3734}",
+    "fa": "از {item:3734} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:3735}",
+    "fa": "از {item:3735} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:5486}",
+    "fa": "از {item:5486} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "Use {item:5488}",
+    "fa": "از {item:5488} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{area:287}'s mountain lions drop the meat.",
+    "fa": "شیرهای کوهی {area:287} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{quest:6610} asks for level 35.",
+    "fa": "{quest:6610} لول 35 می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{skill:393} 275 first: the guide ends with {skill:185}.",
+    "fa": "اول {skill:393} 275: راهنما با {skill:185} تمام می‌شود."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{skill:393} 300 first: the guide ends with {skill:185}.",
+    "fa": "اول {skill:393} 300: راهنما با {skill:185} تمام می‌شود."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1413}' plainstriders drop the meat.",
+    "fa": "پلین‌استرایدرهای {zone:1413} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1413}' thunder lizards drop the tails.",
+    "fa": "مارمولک‌های تندر {zone:1413} دم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1425} owlbeasts and rocs drop the eggs.",
+    "fa": "جغدجانورها و رخ‌های {zone:1425} تخم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1436}'s coyotes drop the meat.",
+    "fa": "کایوت‌های {zone:1436} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1438}'s owls drop the eggs.",
+    "fa": "جغدهای {zone:1438} تخم‌ها را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1440}'s bears drop the meat.",
+    "fa": "خرس‌های {zone:1440} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-cooking",
+    "en": "{zone:1444} and {zone:1425} wolves drop the meat.",
+    "fa": "گرگ‌های {zone:1444} و {zone:1425} گوشت را دراپ می‌کنند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "A tool: it stays in your bags, and skinning needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند و پوست‌کنی به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2847}",
+    "fa": "{quest:2847} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2848}",
+    "fa": "{quest:2848} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2849}",
+    "fa": "{quest:2849} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2850}",
+    "fa": "{quest:2850} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2851}",
+    "fa": "{quest:2851} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2852}",
+    "fa": "{quest:2852} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2853}",
+    "fa": "{quest:2853} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2854}",
+    "fa": "{quest:2854} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2855}",
+    "fa": "{quest:2855} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2856}",
+    "fa": "{quest:2856} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2857}",
+    "fa": "{quest:2857} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2858}",
+    "fa": "{quest:2858} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2859}",
+    "fa": "{quest:2859} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:2860}",
+    "fa": "{quest:2860} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:5141}",
+    "fa": "{quest:5141} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:5143}",
+    "fa": "{quest:5143} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:5144}",
+    "fa": "{quest:5144} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:5145}",
+    "fa": "{quest:5145} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:5146}",
+    "fa": "{quest:5146} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Accept {quest:5148}",
+    "fa": "{quest:5148} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "At {area:2268}. It binds when picked up.",
+    "fa": "در {area:2268}. وقتی برداری بایند می‌شود."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 10 Salt",
+    "fa": "10 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 144 {item:4291}",
+    "fa": "144 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 20 Salt",
+    "fa": "20 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 20 {item:2321}",
+    "fa": "20 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 20 {item:4340}",
+    "fa": "20 تا {item:4340} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 30 Salt",
+    "fa": "30 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 32 {item:2321}",
+    "fa": "32 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 36 {item:14341}",
+    "fa": "36 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 36 {item:2325}",
+    "fa": "36 تا {item:2325} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 40 {item:2320}",
+    "fa": "40 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 40 {item:2321}",
+    "fa": "40 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 44 {item:2320}",
+    "fa": "44 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 44 {item:4291}",
+    "fa": "44 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 45 Salt",
+    "fa": "45 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 49 {item:14341}",
+    "fa": "49 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 50 {item:2321}",
+    "fa": "50 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 54 {item:4291}",
+    "fa": "54 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 72 {item:2321}",
+    "fa": "72 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 75 Salt",
+    "fa": "75 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 84 {item:2320}",
+    "fa": "84 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 85 {item:14341}",
+    "fa": "85 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy 95 Salt",
+    "fa": "95 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy a {item:7005}",
+    "fa": "یک {item:7005} بخر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy {item:15725} · {npc:12942}",
+    "fa": "{item:15725} را بخر · {npc:12942}"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy {item:15725} · {npc:12943}",
+    "fa": "{item:15725} را بخر · {npc:12943}"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy {item:15756} · {npc:12941}",
+    "fa": "{item:15756} را بخر · {npc:12941}"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy {item:8385} · {npc:7852}",
+    "fa": "{item:8385} را بخر · {npc:7852}"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Buy {item:8385} · {npc:7854}",
+    "fa": "{item:8385} را بخر · {npc:7854}"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Choose your specialisation",
+    "fa": "تخصصت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 1 {item:8211}",
+    "fa": "1 تا {item:8211} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 1 {item:8214}",
+    "fa": "1 تا {item:8214} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 Cured Heavy Hides",
+    "fa": "10 تا Cured Heavy Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 Cured Light Hides",
+    "fa": "10 تا Cured Light Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 Cured Light Hides · keep them for the pants at 70",
+    "fa": "10 تا Cured Light Hides کرفت کن · آن‌ها را برای شلوارها در 70 نگه دار"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 {item:5739} until 185",
+    "fa": "10 تا {item:5739} کرفت کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 {item:5966} until 175",
+    "fa": "10 تا {item:5966} کرفت کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 {spell:3756} until 70",
+    "fa": "10 تا {spell:3756} کرفت کن تا به 70 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 10 {spell:3759} until 80",
+    "fa": "10 تا {spell:3759} کرفت کن تا به 80 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 15 Cured Heavy Hides",
+    "fa": "15 تا Cured Heavy Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 15 {item:5964} until 165",
+    "fa": "15 تا {item:5964} کرفت کن تا به 165 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 Cured Thick Hides",
+    "fa": "2 تا Cured Thick Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 Nightscape Headbands",
+    "fa": "2 تا Nightscape Headbands کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 Nightscape Tunics",
+    "fa": "2 تا Nightscape Tunics کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 Tough Scorpid Breastplates",
+    "fa": "2 تا Tough Scorpid Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 Turtle Scale Breastplates",
+    "fa": "2 تا Turtle Scale Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 Turtle Scale Helms",
+    "fa": "2 تا Turtle Scale Helms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 {item:8187}",
+    "fa": "2 تا {item:8187} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 {item:8193}",
+    "fa": "2 تا {item:8193} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 {item:8197}",
+    "fa": "2 تا {item:8197} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 {item:8198}",
+    "fa": "2 تا {item:8198} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 2 {item:8204}",
+    "fa": "2 تا {item:8204} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 20 Cured Medium Hides",
+    "fa": "20 تا Cured Medium Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 20 Cured Medium Hides · keep them for the belts at 105",
+    "fa": "20 تا Cured Medium Hides کرفت کن · آن‌ها را برای کمربندها در 105 نگه دار"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 20 Dark Leather Belts until 125",
+    "fa": "20 تا Dark Leather Belts کرفت کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 20 Fine Leather Belts",
+    "fa": "20 تا Fine Leather Belts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 20 {spell:3756} until 60",
+    "fa": "20 تا {spell:3756} کرفت کن تا به 60 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 22 Fine Leather Belts · keep 20 for the Dark Leather Belts",
+    "fa": "22 تا Fine Leather Belts کرفت کن · 20 تا را برای Dark Leather Belts نگه دار"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 22 Nightscape Headbands until 205",
+    "fa": "22 تا Nightscape Headbands کرفت کن تا به 205 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 25 Cured Heavy Hides · keep them for the shoulders and gloves",
+    "fa": "25 تا Cured Heavy Hides کرفت کن · آن‌ها را برای شانه‌ها و دستکش‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 35 {item:2318} · keep it for the gloves",
+    "fa": "35 تا {item:2318} کرفت کن · آن را برای دستکش‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 36 {item:15083} until 265",
+    "fa": "36 تا {item:15083} کرفت کن تا به 265 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 36 {item:8193} until 235",
+    "fa": "36 تا {item:8193} کرفت کن تا به 235 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 49 Runic Leather Headbands until 300",
+    "fa": "49 تا Runic Leather Headbands کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 6 Thick Armor Kits",
+    "fa": "6 تا Thick Armor Kits کرفت کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 8 {item:4234} · keep it for the shoulders at 150",
+    "fa": "8 تا {item:4234} کرفت کن · آن را برای شانه‌ها در 150 نگه دار"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Craft 8 {spell:3764} until 150",
+    "fa": "8 تا {spell:3764} کرفت کن تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Druid leather, {item:8345}",
+    "fa": "چرم دروید، {item:8345}"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Final once you finish its quest. Unlearning {skill:165} resets it.",
+    "fa": "وقتی کوئستش را تمام کنی نهایی می‌شود. فراموش کردن {skill:165} آن را ریست می‌کند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Fire and nature resistance",
+    "fa": "مقاومت آتش و طبیعت"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 1 {quest:2849}.",
+    "fa": "برای 1 تا {quest:2849}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 10 Cured Heavy Hides, if yours are gone.",
+    "fa": "برای 10 تا Cured Heavy Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 10 Cured Light Hides, if yours are gone.",
+    "fa": "برای 10 تا Cured Light Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 10 Cured Light Hides.",
+    "fa": "برای 10 تا Cured Light Hides."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 10 {item:5739}.",
+    "fa": "برای 10 تا {item:5739}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 10 {item:5966} and 22 Nightscape Headbands.",
+    "fa": "برای 10 تا {item:5966} و 22 Nightscape Headbands."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 130-143: taught now, saving a trip.",
+    "fa": "برای 130-143: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 143-150: taught now, saving a trip.",
+    "fa": "برای 143-150: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 15 Cured Heavy Hides, if yours are gone.",
+    "fa": "برای 15 تا Cured Heavy Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 15 {item:5964} and 10 {item:5739}.",
+    "fa": "برای 15 تا {item:5964} و 10 {item:5739}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 15 {item:5964} and 10 {item:5966}.",
+    "fa": "برای 15 تا {item:5964} و 10 {item:5966}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 175-185: taught now, saving a trip.",
+    "fa": "برای 175-185: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 2 Cured Thick Hides.",
+    "fa": "برای 2 تا Cured Thick Hides."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 2 Tough Scorpid Breastplates.",
+    "fa": "برای 2 تا Tough Scorpid Breastplates."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 2 Turtle Scale Breastplates.",
+    "fa": "برای 2 تا Turtle Scale Breastplates."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 2 Turtle Scale Helms.",
+    "fa": "برای 2 تا Turtle Scale Helms."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 2 {item:8193}.",
+    "fa": "برای 2 تا {item:8193}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 2 {item:8197}.",
+    "fa": "برای 2 تا {item:8197}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 Cured Medium Hides and 25 Cured Heavy Hides.",
+    "fa": "برای 20 تا Cured Medium Hides و 25 Cured Heavy Hides."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 Cured Medium Hides, if yours are gone.",
+    "fa": "برای 20 تا Cured Medium Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 Cured Medium Hides.",
+    "fa": "برای 20 تا Cured Medium Hides."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 Dark Leather Belts.",
+    "fa": "برای 20 تا Dark Leather Belts."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 Fine Leather Belts, if yours are gone.",
+    "fa": "برای 20 تا Fine Leather Belts، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 {spell:3756}.",
+    "fa": "برای 20 تا {spell:3756}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 20 {spell:3756}; your 35 count too.",
+    "fa": "برای 20 تا {spell:3756}؛ 35 تای خودت هم حساب می‌شوند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 22 Fine Leather Belts.",
+    "fa": "برای 22 تا Fine Leather Belts."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 22 Nightscape Headbands.",
+    "fa": "برای 22 تا Nightscape Headbands."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 25 Cured Heavy Hides.",
+    "fa": "برای 25 تا Cured Heavy Hides."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 35 {item:2318}. {skill:393} 75 to 89 on the way.",
+    "fa": "برای 35 تا {item:2318}. در راه {skill:393} از 75 به 89 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 36 {item:15083}.",
+    "fa": "برای 36 تا {item:15083}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 36 {item:8193}.",
+    "fa": "برای 36 تا {item:8193}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 49 Runic Leather Headbands.",
+    "fa": "برای 49 تا Runic Leather Headbands."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 6 Thick Armor Kits.",
+    "fa": "برای 6 تا Thick Armor Kits."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 70-80: taught now, saving a trip.",
+    "fa": "برای 70-80: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 8 {item:4234}.",
+    "fa": "برای 8 تا {item:4234}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 8 {spell:3764}.",
+    "fa": "برای 8 تا {spell:3764}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For 95-105: taught now, saving a trip.",
+    "fa": "برای 95-105: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For the crafts to 150.",
+    "fa": "برای کرفت‌های تا 150."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For the crafts to 300.",
+    "fa": "برای کرفت‌های تا 300."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For the crafts to 80. {skill:393} 100 to 105 on the way.",
+    "fa": "برای کرفت‌های تا 80. در راه {skill:393} از 100 به 105 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For {quest:2847}.",
+    "fa": "برای {quest:2847}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For {quest:2848}.",
+    "fa": "برای {quest:2848}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For {quest:2851}.",
+    "fa": "برای {quest:2851}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For {quest:5141}.",
+    "fa": "برای {quest:5141}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "For {quest:5144}.",
+    "fa": "برای {quest:5144}."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 1 {item:8395}",
+    "fa": "1 تا {item:8395} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 1 {item:8398}",
+    "fa": "1 تا {item:8398} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 10 Heavy Hides",
+    "fa": "10 تا Heavy Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 10 Iron Buckles",
+    "fa": "10 تا Iron Buckles بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 10 Light Hides",
+    "fa": "10 تا Light Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 10 Worn Dragonscales",
+    "fa": "10 تا Worn Dragonscales بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 10 {item:4304}",
+    "fa": "10 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 104 {item:4304}",
+    "fa": "104 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 12 {item:4291}",
+    "fa": "12 تا {item:4291} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 120 {item:2318}",
+    "fa": "120 تا {item:2318} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 14 {item:4291}",
+    "fa": "14 تا {item:4291} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 15 Heavy Hides",
+    "fa": "15 تا Heavy Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 2 Breaths of Wind",
+    "fa": "2 تا Breaths of Wind بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 2 Cores of Earth",
+    "fa": "2 تا Cores of Earth بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 2 Globes of Water",
+    "fa": "2 تا Globes of Water بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 2 Hearts of Fire",
+    "fa": "2 تا Hearts of Fire بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 2 Thick Hides",
+    "fa": "2 تا Thick Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 2 {item:8150}",
+    "fa": "2 تا {item:8150} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 20 Medium Hides",
+    "fa": "20 تا Medium Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 22 {item:4304}",
+    "fa": "22 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 25 Heavy Hides",
+    "fa": "25 تا Heavy Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 3 {item:8153}",
+    "fa": "3 تا {item:8153} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 36 {item:4304}",
+    "fa": "36 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 4 {item:8153}",
+    "fa": "4 تا {item:8153} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 4 {item:8343}",
+    "fa": "4 تا {item:8343} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 40 Scorpid Scales",
+    "fa": "40 تا Scorpid Scales بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 40 Turtle Scales",
+    "fa": "40 تا Turtle Scales بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 490 Runecloths",
+    "fa": "490 تا Runecloths بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 72 Turtle Scales",
+    "fa": "72 تا Turtle Scales بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 78 {item:4304}",
+    "fa": "78 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 8 {item:4291}",
+    "fa": "8 تا {item:4291} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Get 8 {item:8343}",
+    "fa": "8 تا {item:8343} بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2847}",
+    "fa": "{quest:2847} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2848}",
+    "fa": "{quest:2848} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2849}",
+    "fa": "{quest:2849} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2850}",
+    "fa": "{quest:2850} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2851}",
+    "fa": "{quest:2851} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2852}",
+    "fa": "{quest:2852} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2853}",
+    "fa": "{quest:2853} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2854}",
+    "fa": "{quest:2854} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2855}",
+    "fa": "{quest:2855} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2856}",
+    "fa": "{quest:2856} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2857}",
+    "fa": "{quest:2857} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2858}",
+    "fa": "{quest:2858} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2859}",
+    "fa": "{quest:2859} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:2860}",
+    "fa": "{quest:2860} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:5141}",
+    "fa": "{quest:5141} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:5143}",
+    "fa": "{quest:5143} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:5144}",
+    "fa": "{quest:5144} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:5145}",
+    "fa": "{quest:5145} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:5146}",
+    "fa": "{quest:5146} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Hand in {quest:5148}",
+    "fa": "{quest:5148} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "It binds when picked up.",
+    "fa": "وقتی برداری بایند می‌شود."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "It teaches {item:15083}.",
+    "fa": "{item:15083} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "It teaches {item:15094}.",
+    "fa": "{item:15094} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {skill:165}",
+    "fa": "{skill:165} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {skill:393}",
+    "fa": "{skill:393} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10482}",
+    "fa": "{spell:10482} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10487}",
+    "fa": "{spell:10487} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10499}",
+    "fa": "{spell:10499} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10507}",
+    "fa": "{spell:10507} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10511}",
+    "fa": "{spell:10511} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10518}",
+    "fa": "{spell:10518} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10548}",
+    "fa": "{spell:10548} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10552}",
+    "fa": "{spell:10552} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:10558}",
+    "fa": "{spell:10558} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:20649}",
+    "fa": "{spell:20649} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3756}",
+    "fa": "{spell:3756} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3759}",
+    "fa": "{spell:3759} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3763}",
+    "fa": "{spell:3763} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3764}",
+    "fa": "{spell:3764} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3766}",
+    "fa": "{spell:3766} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3816}",
+    "fa": "{spell:3816} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3817}",
+    "fa": "{spell:3817} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:3818}",
+    "fa": "{spell:3818} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:6661}",
+    "fa": "{spell:6661} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:7151}",
+    "fa": "{spell:7151} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Learn {spell:7156}",
+    "fa": "{spell:7156} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Mail for hunters and shamans",
+    "fa": "Mail برای هانترها و شمن‌ها"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "No points past 225 until Artisan is trained.",
+    "fa": "تا وقتی Artisan را یاد نگیری، از 225 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "No points past 75 until Journeyman is trained.",
+    "fa": "تا وقتی Journeyman را یاد نگیری، از 75 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Not now",
+    "fa": "الان نه"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Orange to 185: they can stand in for the harness.",
+    "fa": "تا 185 نارنجی است: می‌توانند جای harness را بگیرند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Part of what the next crafts need; the rest after.",
+    "fa": "بخشی از چیزی که کرفت‌های بعدی لازم دارند؛ بقیه بعداً."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Reach level 40",
+    "fa": "به لول 40 برس"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 105 {item:2934}",
+    "fa": "برای 105 تا {item:2934} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 110 {item:4304}",
+    "fa": "برای 110 تا {item:4304} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 112 {item:2319}",
+    "fa": "برای 112 تا {item:2319} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 132 {item:2318}",
+    "fa": "برای 132 تا {item:2318} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 140 {item:4234}",
+    "fa": "برای 140 تا {item:4234} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 152 {item:4234}",
+    "fa": "برای 152 تا {item:4234} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 25 {item:2318}",
+    "fa": "برای 25 تا {item:2318} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 288 {item:8170}",
+    "fa": "برای 288 تا {item:8170} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 40 {item:2319}",
+    "fa": "برای 40 تا {item:2319} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 504 {item:4304}",
+    "fa": "برای 504 تا {item:4304} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 686 {item:8170}",
+    "fa": "برای 686 تا {item:8170} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts for 90 {item:2318}",
+    "fa": "برای 90 تا {item:2318} از جانورها پوست بکن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 1-10 until {skill:393} 50",
+    "fa": "از جانورهای لول 1-10 پوست بکن تا {skill:393} به 50 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 1-15 until {skill:393} 75",
+    "fa": "از جانورهای لول 1-15 پوست بکن تا {skill:393} به 75 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 1-17 until {skill:393} 100",
+    "fa": "از جانورهای لول 1-17 پوست بکن تا {skill:393} به 100 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 10-20 until {skill:393} 125",
+    "fa": "از جانورهای لول 10-20 پوست بکن تا {skill:393} به 125 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 13-25 until {skill:393} 150",
+    "fa": "از جانورهای لول 13-25 پوست بکن تا {skill:393} به 150 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 16-30 until {skill:393} 175",
+    "fa": "از جانورهای لول 16-30 پوست بکن تا {skill:393} به 175 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 18-35 until {skill:393} 200",
+    "fa": "از جانورهای لول 18-35 پوست بکن تا {skill:393} به 200 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 35-40 until {skill:393} 225",
+    "fa": "از جانورهای لول 35-40 پوست بکن تا {skill:393} به 225 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 35-45 until {skill:393} 250",
+    "fa": "از جانورهای لول 35-45 پوست بکن تا {skill:393} به 250 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 41-50 until {skill:393} 275",
+    "fa": "از جانورهای لول 41-50 پوست بکن تا {skill:393} به 275 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Skin beasts of level 48-55 until {skill:393} 300",
+    "fa": "از جانورهای لول 48-55 پوست بکن تا {skill:393} به 300 برسد"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Taught at 125, earlier in the guide.",
+    "fa": "در 125 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Taught at 165, earlier in the guide.",
+    "fa": "در 165 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Taught at 30, earlier in the guide.",
+    "fa": "در 30 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Taught at 40, earlier in the guide.",
+    "fa": "در 40 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Taught at 60, earlier in the guide.",
+    "fa": "در 60 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Taught at 80, earlier in the guide.",
+    "fa": "در 80 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "The quests ask for level 40.",
+    "fa": "کوئست‌ها لول 40 می‌خواهند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "They take {skill:165} to about 105.",
+    "fa": "{skill:165} را تا حدود 105 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "They take {skill:165} to about 130.",
+    "fa": "{skill:165} را تا حدود 130 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "They take {skill:165} to about 143.",
+    "fa": "{skill:165} را تا حدود 143 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "They take {skill:165} to about 30.",
+    "fa": "{skill:165} را تا حدود 30 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "They take {skill:165} to about 40.",
+    "fa": "{skill:165} را تا حدود 40 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "They take {skill:165} to about 95.",
+    "fa": "{skill:165} را تا حدود 95 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Train Artisan {skill:165}",
+    "fa": "{skill:165} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Train Artisan {skill:393}",
+    "fa": "{skill:393} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Train Expert {skill:165}",
+    "fa": "{skill:165} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Train Expert {skill:393}",
+    "fa": "{skill:393} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Train Journeyman {skill:165}",
+    "fa": "{skill:165} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Train Journeyman {skill:393}",
+    "fa": "{skill:393} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:15725}",
+    "fa": "از {item:15725} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:15756}",
+    "fa": "از {item:15756} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:8385}",
+    "fa": "از {item:8385} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:8395}",
+    "fa": "از {item:8395} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:8398}",
+    "fa": "از {item:8398} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:8404}",
+    "fa": "از {item:8404} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Use {item:8405}",
+    "fa": "از {item:8405} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/skinning-leatherworking",
+    "en": "Yellow from 285, green from 295.",
+    "fa": "از 285 زرد، از 295 سبز می‌شود."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "A rarer world drop: with it, the turbans reach 300.",
+    "fa": "یک دراپ جهانی کمیاب‌تر: با آن عمامه‌ها به 300 می‌رسند."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "A world drop: with it, the shoulders reach 300.",
+    "fa": "یک دراپ جهانی: با آن شانه‌ها به 300 می‌رسند."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 10 {item:6260}",
+    "fa": "10 تا {item:6260} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 100 {item:4291}",
+    "fa": "100 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 11 {item:14341}",
+    "fa": "11 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 24 {item:14341}",
+    "fa": "24 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 28 {item:2320}",
+    "fa": "28 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 31 {item:14341}",
+    "fa": "31 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 32 {item:2321}",
+    "fa": "32 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 34 {item:2604}",
+    "fa": "34 تا {item:2604} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 34 {item:4291}",
+    "fa": "34 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 34 {item:8343}",
+    "fa": "34 تا {item:8343} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 39 {item:14341}",
+    "fa": "39 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 40 {item:2321}",
+    "fa": "40 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 40 {item:2604}",
+    "fa": "40 تا {item:2604} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 44 {item:8343}",
+    "fa": "44 تا {item:8343} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 45 {item:2321}",
+    "fa": "45 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 5 {item:2321}",
+    "fa": "5 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 58 {item:14341}",
+    "fa": "58 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 66 {item:4291}",
+    "fa": "66 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 74 {item:14341}",
+    "fa": "74 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 74 {item:2604}",
+    "fa": "74 تا {item:2604} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy 82 {item:2321}",
+    "fa": "82 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy {item:14481} · {npc:11189}",
+    "fa": "{item:14481} را بخر · {npc:11189}"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy {item:14504} at the Auction House",
+    "fa": "{item:14504} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy {item:14505} at the Auction House",
+    "fa": "{item:14505} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Buy {item:254124} · {npc:266901}",
+    "fa": "{item:254124} را بخر · {npc:266901}"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 10 Bolts of Silk Cloth",
+    "fa": "10 تا Bolts of Silk Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 11 {item:13863} until 250",
+    "fa": "11 تا {item:13863} کرفت کن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 15 Bolts of Mageweave",
+    "fa": "15 تا Bolts of Mageweave کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 15 Bolts of Woolen Cloth",
+    "fa": "15 تا Bolts of Woolen Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 15 Small Silk Packs until 140",
+    "fa": "15 تا Small Silk Packs کرفت کن تا به 140 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 155 Bolts of Runecloth",
+    "fa": "155 تا Bolts of Runecloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 17 Red Mageweave Bags until 225",
+    "fa": "17 تا Red Mageweave Bags کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 17 {item:7062} until 185",
+    "fa": "17 تا {item:7062} کرفت کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 195 Bolts of Runecloth",
+    "fa": "195 تا Bolts of Runecloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 20 Crimson Silk Vests until 170",
+    "fa": "20 تا Crimson Silk Vests کرفت کن تا به 170 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 21 Bolts of Mageweave",
+    "fa": "21 تا Bolts of Mageweave کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 22 Bolts of Woolen Cloth",
+    "fa": "22 تا Bolts of Woolen Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 22 Woolen Capes until 95",
+    "fa": "22 تا Woolen Capes کرفت کن تا به 95 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 22 {item:9999} until 200",
+    "fa": "22 تا {item:9999} کرفت کن تا به 200 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 23 Bolts of Mageweave · keep them for the leggings at 185",
+    "fa": "23 تا Bolts of Mageweave کرفت کن · آن‌ها را برای شلوارها در 185 نگه دار"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 23 Bolts of Runecloth · keep them for the belts at 225",
+    "fa": "23 تا Bolts of Runecloth کرفت کن · آن‌ها را برای کمربندها در 225 نگه دار"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 24 Runecloth Belts until 240",
+    "fa": "24 تا Runecloth Belts کرفت کن تا به 240 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 28 Bolts of Linen Cloth",
+    "fa": "28 تا Bolts of Linen Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 28 Linen Belts until 55",
+    "fa": "28 تا Linen Belts کرفت کن تا به 55 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 30 Bolts of Linen Cloth · keep them for the belts",
+    "fa": "30 تا Bolts of Linen Cloth کرفت کن · آن‌ها را برای کمربندها نگه دار"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 31 {item:254123} until 290",
+    "fa": "31 تا {item:254123} کرفت کن تا به 290 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 348 Bolts of Runecloth",
+    "fa": "348 تا Bolts of Runecloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 37 Bolts of Woolen Cloth · keep them for the capes and shoulders",
+    "fa": "37 تا Bolts of Woolen Cloth کرفت کن · آن‌ها را برای شنل‌ها و شانه‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 39 {item:254123} until 280",
+    "fa": "39 تا {item:254123} کرفت کن تا به 280 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 406 Bolts of Runecloth",
+    "fa": "406 تا Bolts of Runecloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 44 Bolts of Runecloth",
+    "fa": "44 تا Bolts of Runecloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 45 Bolts of Silk Cloth",
+    "fa": "45 تا Bolts of Silk Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 49 Bolts of Runecloth",
+    "fa": "49 تا Bolts of Runecloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 5 Azure Silk Hoods until 125",
+    "fa": "5 تا Azure Silk Hoods کرفت کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 5 {item:10027} until 205",
+    "fa": "5 تا {item:10027} کرفت کن تا به 205 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 5 {spell:3848} until 100",
+    "fa": "5 تا {spell:3848} کرفت کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 55 Bolts of Silk Cloth · keep them for the hoods and packs",
+    "fa": "55 تا Bolts of Silk Cloth کرفت کن · آن‌ها را برای کلاه‌ها و کیف‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 58 Wizardweave Turbans until 300",
+    "fa": "58 تا Wizardweave Turbans کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 58 {item:13867} until 300",
+    "fa": "58 تا {item:13867} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 68 Bolts of Mageweave",
+    "fa": "68 تا Bolts of Mageweave کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 68 Bolts of Silk Cloth",
+    "fa": "68 تا Bolts of Silk Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "Craft 80 Bolts of Silk Cloth",
+    "fa": "80 تا Bolts of Silk Cloth کرفت کن"
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 10 Bolts of Silk Cloth, if yours are gone.",
+    "fa": "برای 10 تا Bolts of Silk Cloth، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 11 {item:13863}.",
+    "fa": "برای 11 تا {item:13863}."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 15 Bolts of Mageweave.",
+    "fa": "برای 15 تا Bolts of Mageweave."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 15 Bolts of Woolen Cloth, if yours are gone.",
+    "fa": "برای 15 تا Bolts of Woolen Cloth، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 15 Small Silk Packs.",
+    "fa": "برای 15 تا Small Silk Packs."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 155 Bolts of Runecloth.",
+    "fa": "برای 155 تا Bolts of Runecloth."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 17 Red Mageweave Bags.",
+    "fa": "برای 17 تا Red Mageweave Bags."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 17 {item:7062}.",
+    "fa": "برای 17 تا {item:7062}."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 185-200: taught now, saving a trip.",
+    "fa": "برای 185-200: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 195 Bolts of Runecloth.",
+    "fa": "برای 195 تا Bolts of Runecloth."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 20 Crimson Silk Vests.",
+    "fa": "برای 20 تا Crimson Silk Vests."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 200-205: taught now, saving a trip.",
+    "fa": "برای 200-205: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 21 Bolts of Mageweave.",
+    "fa": "برای 21 تا Bolts of Mageweave."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 215-225: taught now, saving a trip.",
+    "fa": "برای 215-225: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 22 Bolts of Woolen Cloth, if yours are gone.",
+    "fa": "برای 22 تا Bolts of Woolen Cloth، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 22 {item:9999}.",
+    "fa": "برای 22 تا {item:9999}."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 23 Bolts of Mageweave.",
+    "fa": "برای 23 تا Bolts of Mageweave."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 23 Bolts of Runecloth.",
+    "fa": "برای 23 تا Bolts of Runecloth."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 24 Runecloth Belts.",
+    "fa": "برای 24 تا Runecloth Belts."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 28 Bolts of Linen Cloth, if yours are gone.",
+    "fa": "برای 28 تا Bolts of Linen Cloth، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 28 Linen Belts.",
+    "fa": "برای 28 تا Linen Belts."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 30 Bolts of Linen Cloth.",
+    "fa": "برای 30 تا Bolts of Linen Cloth."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 31 {item:254123}.",
+    "fa": "برای 31 تا {item:254123}."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 348 Bolts of Runecloth.",
+    "fa": "برای 348 تا Bolts of Runecloth."
+  },
+  {
+    "guide": "forever/professions/tailoring",
+    "en": "For 37 Bolts of Woolen Cloth.",
+    "fa": "برای 37 تا Bolts of Woolen Cloth."
+  }
+]

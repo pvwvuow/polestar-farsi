@@ -1,0 +1,2702 @@
+[
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:2596}, underwater",
+  "comment": "{npc:2596} Daggerspine Sorceress",
+  "fa": "{npc:2596}، زیر آب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{object:2709}; underwater",
+  "comment": "{object:2709} Maiden's Folly Log",
+  "fa": "{object:2709}؛ زیر آب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{object:2707}; underwater",
+  "comment": "{object:2707} Maiden's Folly Charts",
+  "fa": "{object:2707}؛ زیر آب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{object:2710}; underwater",
+  "comment": "{object:2710} Spirit of Silverpine Log",
+  "fa": "{object:2710}؛ زیر آب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{object:2708}; underwater",
+  "comment": "{object:2708} Spirit of Silverpine Charts",
+  "fa": "{object:2708}؛ زیر آب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "For {npc:2487} in {area:35}, next via Hearthstone",
+  "comment": "Step 102: Faldir's Cove | {npc:2487} Fleet Master Seahorn · {area:35} Booty Bay",
+  "fa": "برای {npc:2487} در {area:35}، بعدی با Hearthstone"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "Hearth back to {area:35} (your Hearthstone is still bound here), hand in Seahorn's {quest:669} upstairs (leave his follow-up back to {area:327}), then fly to {zone:1453}.",
+  "comment": "Step 103: Booty Bay: Sunken Treasure | {area:35} Booty Bay · {quest:669} Sunken Treasure · {area:327} Faldir's Cove · {zone:1453} Stormwind",
+  "fa": "با Hearthstone به {area:35} برگرد (Hearthstone تو هنوز همین‌جا بایند است)، کوئست {quest:669} از Seahorn را طبقهٔ بالا تحویل بده (کوئست بعدی‌اش برای برگشت به {area:327} را رها کن)، بعد به {zone:1453} پرواز کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:2487}, top floor",
+  "comment": "{npc:2487} Fleet Master Seahorn",
+  "fa": "{npc:2487}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "for {npc:5635} at {area:348}: keep it",
+  "comment": "Step 104: Stormwind | {npc:5635} Falstad Wildhammer · {area:348} Aerie Peak",
+  "fa": "برای {npc:5635} در {area:348}: نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:5637} stands in the Reclaimers' hall by the {object:32356}.",
+  "comment": "Step 107: Roetten Stonehammer | {npc:5637} Roetten Stonehammer · {object:32356} Hall of Explorers",
+  "fa": "{npc:5637} در تالار Reclaimers کنار {object:32356} ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{zone:1453} has no shaman trainer",
+  "comment": "Step 109: Ironforge | {zone:1453} Stormwind",
+  "fa": "{zone:1453} مربی shaman ندارد"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "At 40 with 100 gold you can learn to ride, and your first mount is free: take the trainer's quest, {quest:97018}, as you train, then the mount quest at the stables beside the trainer. {npc:4772} teaches Dwarves at {area:803}, east of {area:131} on the road to {zone:1432}, beside {npc:1261}'s rams. Forever may let any race learn from any riding trainer (unconfirmed), but only your own race's trainer and stables give the free first mount. Collectibles, Mounts · Level 40 lists every colour.",
+  "comment": "Step 111: Riding at 40 | {quest:97018} Learning to Ride · {npc:4772} Ultham Ironhorn · {area:803} Amberstill Ranch · {area:131} Kharanos · {zone:1432} Loch Modan · {npc:1261} Veron Amberstill",
+  "fa": "در لول 40 با 100 طلا می‌توانی سواری یاد بگیری و اولین مانت تو رایگان است: هنگام آموزش، کوئست مربی، {quest:97018}، را بگیر، بعد کوئست مانت را در اصطبل کنار مربی بگیر. {npc:4772} به Dwarfها در {area:803} آموزش می‌دهد، شرق {area:131} در جادهٔ {zone:1432}، کنار قوچ‌های {npc:1261}. شاید Forever بگذارد هر نژادی از هر مربی سواری یاد بگیرد (تأیید نشده)، اما فقط مربی و اصطبل نژاد خودت اولین مانت رایگان را می‌دهند. در Collectibles، بخش Mounts · Level 40 همهٔ رنگ‌ها آمده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{quest:97018}: take it as you train",
+  "comment": "{quest:97018} Learning to Ride",
+  "fa": "{quest:97018}: هنگام آموزش بگیرش"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:1261}: other colours, 20g",
+  "comment": "{npc:1261} Veron Amberstill",
+  "fa": "{npc:1261}: رنگ‌های دیگر، 20g"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{quest:97018} to {npc:1261}",
+  "comment": "Step 112: Learning to Ride to Veron Amberstill | {quest:97018} Learning to Ride · {npc:1261} Veron Amberstill",
+  "fa": "{quest:97018} به {npc:1261}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:1261} takes {quest:97018} once you have trained, then gives you your first ram for free through the next quest.",
+  "comment": "{npc:1261} Veron Amberstill · {quest:97018} Learning to Ride",
+  "fa": "{npc:1261} بعد از آموزش، {quest:97018} را تحویل می‌گیرد، بعد با کوئست بعدی اولین قوچت را رایگان می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "Your free ram",
+  "comment": "Step 113: Your free ram",
+  "fa": "قوچ رایگان تو"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:1261}'s {quest:97017}: talk to each ram on show, then go back to {npc:1261} and pick the one you like as your reward. It's free, one first mount per character.",
+  "comment": "{npc:1261} Veron Amberstill · {quest:97017} Your First Riding Ram",
+  "fa": "کوئست {quest:97017} از {npc:1261}: با هر قوچ نمایشی صحبت کن، بعد پیش {npc:1261} برگرد و آن را که دوست داری به‌عنوان جایزه انتخاب کن. رایگان است، برای هر شخصیت یک مانت اول."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "pick your ram",
+  "comment": "",
+  "fa": "قوچت را انتخاب کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "At 40 with 100 gold you can learn to ride, and your first mount is free: take the trainer's quest, {quest:97188}, as you train, then the mount quest at the stables beside the trainer. {npc:7954} teaches Gnomes at {area:189}, just east of {area:131}, beside {npc:7955}'s mechanostriders. Forever may let any race learn from any riding trainer (unconfirmed), but only your own race's trainer and stables give the free first mount. Collectibles, Mounts · Level 40 lists every colour.",
+  "comment": "Step 115: Riding at 40 | {quest:97188} Learning to Ride · {npc:7954} Binjy Featherwhistle · {area:189} Steelgrill's Depot · {area:131} Kharanos · {npc:7955} Milli Featherwhistle",
+  "fa": "در لول 40 با 100 طلا می‌توانی سواری یاد بگیری و اولین مانت تو رایگان است: هنگام آموزش، کوئست مربی، {quest:97188}، را بگیر، بعد کوئست مانت را در اصطبل کنار مربی بگیر. {npc:7954} به Gnomeها در {area:189} آموزش می‌دهد، درست شرق {area:131}، کنار mechanostriderهای {npc:7955}. شاید Forever بگذارد هر نژادی از هر مربی سواری یاد بگیرد (تأیید نشده)، اما فقط مربی و اصطبل نژاد خودت اولین مانت رایگان را می‌دهند. در Collectibles، بخش Mounts · Level 40 همهٔ رنگ‌ها آمده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{quest:97188}: take it as you train",
+  "comment": "{quest:97188} Learning to Ride",
+  "fa": "{quest:97188}: هنگام آموزش بگیرش"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:7955}: other colours, 20g",
+  "comment": "{npc:7955} Milli Featherwhistle",
+  "fa": "{npc:7955}: رنگ‌های دیگر، 20g"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{quest:97188} to {npc:7955}",
+  "comment": "Step 116: Learning to Ride to Milli Featherwhistle | {quest:97188} Learning to Ride · {npc:7955} Milli Featherwhistle",
+  "fa": "{quest:97188} به {npc:7955}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:7955} takes {quest:97188} once you have trained, then gives you your first mechanostrider for free through the next quest.",
+  "comment": "{npc:7955} Milli Featherwhistle · {quest:97188} Learning to Ride",
+  "fa": "{npc:7955} بعد از آموزش، {quest:97188} را تحویل می‌گیرد، بعد با کوئست بعدی اولین mechanostrider تو را رایگان می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "Your free mechanostrider",
+  "comment": "Step 117: Your free mechanostrider",
+  "fa": "mechanostrider رایگان تو"
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "{npc:7955}'s {quest:97046}: talk to each mechanostrider on show, then go back to {npc:7955} and pick the one you like as your reward. It's free, one first mount per character.",
+  "comment": "{npc:7955} Milli Featherwhistle · {quest:97046} Your First Mechanostrider",
+  "fa": "کوئست {quest:97046} از {npc:7955}: با هر mechanostrider نمایشی صحبت کن، بعد پیش {npc:7955} برگرد و آن را که دوست داری به‌عنوان جایزه انتخاب کن. رایگان است، برای هر شخصیت یک مانت اول."
+ },
+ {
+  "guide": "forever/alliance/40-50/01-stranglethorn-vale",
+  "en": "pick your mechanostrider",
+  "comment": "",
+  "fa": "mechanostrider خودت را انتخاب کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "About 90 quests in Forever's new zone, from {area:16724}: the level for its port and Western Front.",
+  "comment": "Guide | {area:16724} Farholde Keep",
+  "fa": "حدود 90 کوئست در منطقهٔ جدید Forever، از {area:16724}: لول بندر و Western Front آن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Stranglethorn guide leaves Dwarves and Gnomes at their riding trainer in {zone:1426}: ride back west into {zone:1455}, where the flight to {area:69} leaves from the gryphon master.",
+  "comment": "{zone:1426} Dun Morogh · {zone:1455} Ironforge · {area:69} Lakeshire",
+  "fa": "راهنمای Stranglethorn، Dwarfها و Gnomeها را پیش مربی سواری‌شان در {zone:1426} رها می‌کند: به سمت غرب به {zone:1455} برگرد، جایی که پرواز به {area:69} از پیش مسئول گریفون حرکت می‌کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Into the {zone:2548}",
+  "comment": "Step 2: Into the Riverglades | {zone:2548} Riverglades",
+  "fa": "به {zone:2548}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Fly from {zone:1455} to {area:69} in Redridge, then follow the road north out of town and up through {area:2417}: it comes down into the western {zone:2548} by the {area:16737}.",
+  "comment": "{zone:1455} Ironforge · {area:69} Lakeshire · {area:2417} Blackrock Pass · {zone:2548} Riverglades · {area:16737} Bristle Hills",
+  "fa": "از {zone:1455} به {area:69} در Redridge پرواز کن، بعد جاده را به سمت شمال از شهر بیرون و از میان {area:2417} بالا دنبال کن: کنار {area:16737} به غرب {zone:2548} پایین می‌آید."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The western {zone:2548}",
+  "comment": "{zone:2548} Riverglades",
+  "fa": "غرب {zone:2548}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:260026} waits beside the road east of the pass.\nThis guide is written for levels 41-45: the route comes here at about 41, after {zone:1434}. The port's second wave and the Western Front's camps in the north are 43-45, with elite Twilight Enforcers (45) on patrol and {npc:256881} (46, elite) for groups only: below 41, do Stranglethorn first.",
+  "comment": "{npc:260026} Scout Bolain · {zone:1434} Stranglethorn Vale · {npc:256881} Overlord Kilgar | plural, as words: Twilight Enforcers = {npc:256800} Twilight Enforcer",
+  "fa": "{npc:260026} کنار جاده، شرق گذرگاه منتظر است.\nاین راهنما برای لول‌های 41-45 نوشته شده: مسیر حدود لول 41، بعد از {zone:1434} به اینجا می‌رسد. موج دوم بندر و کمپ‌های Western Front در شمال لول 43-45 هستند، با Twilight Enforcerهای الیت (45) در گشت و {npc:256881} (46، الیت) فقط برای گروه‌ها: زیر لول 41، اول Stranglethorn را انجام بده."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Follow the road east to {area:16744}, the Alliance outpost above the river. The gnolls you passed on the way in are Captain Dalton's job: you go back for them after the lumber camp.",
+  "comment": "Step 4: Southern Watch | {area:16744} Southern Watch",
+  "fa": "جاده را به سمت شرق تا {area:16744} دنبال کن، پایگاه Alliance بالای رودخانه. gnollهایی که در راه آمدن از کنارشان گذشتی کار Captain Dalton هستند: بعد از کمپ چوب‌بری برایشان برمی‌گردی."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95148}: for {npc:257558} in {area:16724}, keep it",
+  "comment": "{quest:95148} Southern Watch Gnoll Report · {npc:257558} Demar Brant · {area:16724} Farholde Keep",
+  "fa": "{quest:95148}: برای {npc:257558} در {area:16724}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:255906} is an elite gnoll (level 40) who roams the south-western camps of the {area:16737}: grouping up is advised.",
+  "comment": "Step 5: Snargl's Snout | {npc:255906} Snargl · {area:16737} Bristle Hills",
+  "fa": "{npc:255906} یک gnoll الیت (لول 40) است که در کمپ‌های جنوب‌غربی {area:16737} پرسه می‌زند: پارتی بستن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North up the road to the lumber camp. {npc:256438} runs it; his third job, the saplings, comes once his plant food is in.",
+  "comment": "Step 6: Turner's Logging Camp | {npc:256438} Halligan Turner",
+  "fa": "از جاده به سمت شمال تا کمپ چوب‌بری برو. {npc:256438} آن را اداره می‌کند؛ کار سومش، نهال‌ها، وقتی می‌آید که غذای گیاهش برسد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The {area:16737}",
+  "comment": "Step 7: The Bristle Hills | {area:16737} Bristle Hills",
+  "fa": "{area:16737}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "West into the {area:16737}: the Redridge gnolls camp on the slopes all the way from the hills west of the lumber camp to the pass you came in by. The stolen saw blades lie only in the western camps, near the pass.\nCareful: {npc:255906}, an elite gnoll (level 40), roams the south-western camps: pull the gnolls away from him.",
+  "comment": "{area:16737} Bristle Hills · {npc:255906} Snargl",
+  "fa": "به سمت غرب وارد {area:16737} شو: gnollهای Redridge در دامنه‌ها کمپ زده‌اند، از تپه‌های غرب کمپ چوب‌بری تا گذرگاهی که از آن آمدی. تیغه‌های ارهٔ دزدیده‌شده فقط در کمپ‌های غربی، نزدیک گذرگاه هستند.\nمراقب باش: {npc:255906}، یک gnoll الیت (لول 40)، در کمپ‌های جنوب‌غربی پرسه می‌زند: gnollها را از او دور پول کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "East from the {area:16737} on the way back to {area:16744}: {npc:262399}, a prospector, has camped by the Cinderscale dragonkin's hollow.",
+  "comment": "Step 9: Gelinda Coppergleam | {area:16737} Bristle Hills · {area:16744} Southern Watch · {npc:262399} Gelinda Coppergleam",
+  "fa": "از {area:16737} به سمت شرق در راه برگشت به {area:16744}: {npc:262399}، یک معدن‌یاب، کنار گودال dragonkinهای Cinderscale کمپ زده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Cinderscale hollow",
+  "comment": "Step 10: The Cinderscale hollow",
+  "fa": "گودال Cinderscale"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The whelps nest all over the hollow; the warriors (level 41-42) guard its back, by the {item:271611}. Scaldaron, a rare elite drake, can be up here too: leave him be unless you have a group.",
+  "comment": "{item:271611} Cubic Draconia",
+  "fa": "whelpها همه‌جای گودال لانه دارند؛ warriorها (لول 41-42) از پشت آن، کنار {item:271611} نگهبانی می‌دهند. Scaldaron، یک drake الیت ریر، هم ممکن است اینجا باشد: مگر پارتی داشته باشی، رهایش کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back east along the road to {area:16744}.",
+  "comment": "Step 12: Southern Watch | {area:16744} Southern Watch",
+  "fa": "در امتداد جاده به سمت شرق به {area:16744} برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Holmsby farm",
+  "comment": "Step 14: Holmsby farm",
+  "fa": "مزرعهٔ Holmsby"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back past {area:16744} and south to the Holmsbys' farm by the river.",
+  "comment": "{area:16744} Southern Watch",
+  "fa": "از کنار {area:16744} برگرد و به سمت جنوب تا مزرعهٔ Holmsbyها کنار رودخانه برو."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North-east across the fields to {area:16725}: {npc:258317} wants the Mudfin murlocs on the river thinned out, the same murlocs whose heads {npc:256438} needs, so one pass along the river does both.",
+  "comment": "Step 15: Benjy Wheeler | {area:16725} Wheeler's Grange · {npc:258317} Benjy Wheeler · {npc:256438} Halligan Turner",
+  "fa": "به سمت شمال‌شرق از میان مزرعه‌ها تا {area:16725} برو: {npc:258317} می‌خواهد murlocهای Mudfin کنار رودخانه کم شوند، همان murlocهایی که {npc:256438} سرهایشان را لازم دارد، پس یک دور در امتداد رودخانه هر دو را انجام می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{area:16735} and the river",
+  "comment": "Step 16: Meadowsbrook and the river | {area:16735} Meadowsbrook",
+  "fa": "{area:16735} و رودخانه"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back south-west along the river: kill the Mudfin Warriors and Oracles on the banks for {npc:258317} (they drop {npc:256438}'s heads) and the {npc:258588} in the shallows for the shells. {npc:258935}, one of {npc:256438}'s lumberjacks, is stuck on the bank just north-west of the murlocs; {npc:259049}'s hat lies on the riverbank among them; the fresh manure is in the fields of {area:16735}, between the river and the farm. {npc:263380}, an elite (level 42), prowls the river: if he comes your way, back off and let him pass.",
+  "comment": "{npc:258317} Benjy Wheeler · {npc:256438} Halligan Turner · {npc:258588} Jumbo Crawfish · {npc:258935} Curly · {npc:259049} Robbie Holmsby · {area:16735} Meadowsbrook · {npc:263380} Ghostmaw | plural, as words: Mudfin Warriors = {npc:258574} Mudfin Warrior",
+  "fa": "در امتداد رودخانه به سمت جنوب‌غرب برگرد: Mudfin Warriorها و Oracleها را در ساحل‌ها برای {npc:258317} بکش (سرهای مورد نیاز {npc:256438} را دراپ می‌کنند) و {npc:258588} را در آب‌های کم‌عمق برای صدف‌ها بکش. {npc:258935}، یکی از چوب‌برهای {npc:256438}، در ساحل درست شمال‌غرب murlocها گیر افتاده؛ کلاه {npc:259049} در ساحل رودخانه میان آن‌ها افتاده؛ کود تازه در مزرعه‌های {area:16735}، میان رودخانه و مزرعه است. {npc:263380}، یک الیت (لول 42)، کنار رودخانه پرسه می‌زند: اگر به سمت تو آمد، عقب بکش و بگذار رد شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{area:16735}: Jumbo Crawfish Shells",
+  "comment": "{area:16735} Meadowsbrook | plural, as words: Jumbo Crawfish Shells = {item:266157} Jumbo Crawfish Shell",
+  "fa": "{area:16735}: Jumbo Crawfish Shellها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Work the crawfish along the southern riverbanks along this loop. Careful: {npc:263380} (elite, 42) patrols the river here — watch the water and let him pass before pulling.",
+  "comment": "{npc:263380} Ghostmaw",
+  "fa": "در این دور، crawfishها را در امتداد ساحل‌های جنوبی رودخانه بزن. مراقب باش: {npc:263380} (الیت، 42) اینجا کنار رودخانه گشت می‌زند — آب را زیر نظر بگیر و قبل از پول‌کردن بگذار رد شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259051} keeps the west end of {area:16744}.",
+  "comment": "Step 19: Watcher Fredericks | {npc:259051} Watcher Fredericks · {area:16744} Southern Watch",
+  "fa": "{npc:259051} انتهای غربی {area:16744} را نگه می‌دارد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North up the road to the lumber camp.",
+  "comment": "Step 20: Turner's Logging Camp",
+  "fa": "از جاده به سمت شمال تا کمپ چوب‌بری برو."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Saplings",
+  "comment": "Step 21: Saplings",
+  "fa": "نهال‌ها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Use {npc:256438}'s {item:266161} on bare ground around the camp: five saplings.",
+  "comment": "{npc:256438} Halligan Turner · {item:266161} Tree Sprouting Kit",
+  "fa": "از {item:266161} متعلق به {npc:256438} روی زمین خالی اطراف کمپ استفاده کن: پنج نهال."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:258963} stands at the camp's south end. He sets off for {npc:258935}, south-east of the camp, as soon as you take {quest:94861}: go with him and keep the attackers off, and wait if {npc:263380} is in sight. If it fails, {npc:258963} offers the quest again.",
+  "comment": "Step 22: Hurley | {npc:258963} Hurley · {npc:258935} Curly · {quest:94861} Helping Hands · {npc:263380} Ghostmaw",
+  "fa": "{npc:258963} در انتهای جنوبی کمپ ایستاده است. به‌محض اینکه {quest:94861} را بگیری، به سمت {npc:258935}، جنوب‌شرق کمپ، راه می‌افتد: با او برو و مهاجم‌ها را از او دور نگه دار، و اگر {npc:263380} در دید است صبر کن. اگر شکست خورد، {npc:258963} کوئست را دوباره می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "go with {npc:258963} to save {npc:258935}",
+  "comment": "{npc:258963} Hurley · {npc:258935} Curly",
+  "fa": "با {npc:258963} برو تا {npc:258935} را نجات دهی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "East along the road towards {area:16724}: hand {npc:258317} his murlocs as you pass {area:16725}.",
+  "comment": "Step 24: Wheeler's Grange | {area:16724} Farholde Keep · {npc:258317} Benjy Wheeler · {area:16725} Wheeler's Grange",
+  "fa": "در امتداد جاده به سمت شرق به طرف {area:16724} برو: هنگام عبور از {area:16725}، murlocهای {npc:258317} را تحویلش بده."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "On east along the road to {area:16724}. {npc:257087}, the gryphon master, stands at its western gate; {npc:260070} and {npc:260080} are on the way in, {npc:263613} tends the wounded by the barracks, {npc:257558} and {npc:257591} wait in the keep at the east end, and the inn is in the south of the walls.",
+  "comment": "Step 25: Farholde Keep | {area:16724} Farholde Keep · {npc:257087} Gretchen Mayberry · {npc:260070} Bertrand Ironbrow · {npc:260080} Ember Bladewhisper · {npc:263613} Brother Lowley · {npc:257558} Demar Brant · {npc:257591} Ashe Amberhall",
+  "fa": "در امتداد جاده به سمت شرق تا {area:16724} ادامه بده. {npc:257087}، مسئول گریفون، در دروازهٔ غربی آن ایستاده؛ {npc:260070} و {npc:260080} در راه ورود هستند، {npc:263613} کنار سربازخانه از زخمی‌ها مراقبت می‌کند، {npc:257558} و {npc:257591} در قلعه در انتهای شرقی منتظرند و مسافرخانه در جنوب دیوارهاست."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257087}, at the western gate",
+  "comment": "{npc:257087} Gretchen Mayberry",
+  "fa": "{npc:257087}، در دروازهٔ غربی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257558}, in the keep",
+  "comment": "{npc:257558} Demar Brant",
+  "fa": "{npc:257558}، در قلعه"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257558}: {quest:95315}, from {zone:1417}",
+  "comment": "{npc:257558} Demar Brant · {quest:95315} The Riverglades Report · {zone:1417} Arathi Highlands",
+  "fa": "{npc:257558}: {quest:95315}، از {zone:1417}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257558}: {quest:94929}, from {zone:1435}",
+  "comment": "{npc:257558} Demar Brant · {quest:94929} Deliver the Second Shipment · {zone:1435} Swamp of Sorrows",
+  "fa": "{npc:257558}: {quest:94929}، از {zone:1435}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94877}: for later in this guide",
+  "comment": "{quest:94877} Saving Sunnyglade",
+  "fa": "{quest:94877}: برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257591}: {quest:94881}, for later in this guide",
+  "comment": "{npc:257591} Ashe Amberhall · {quest:94881} Curious Trinkets",
+  "fa": "{npc:257591}: {quest:94881}، برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94879}, for later in this guide",
+  "comment": "{quest:94879} Scraps of Knowledge",
+  "fa": "{quest:94879}، برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259863}, by the inn: {quest:95330}, for {area:16736} later in this guide",
+  "comment": "{npc:259863} Cassandra Wheeler · {quest:95330} Love Thy Neighbor · {area:16736} Turner's Logging Camp",
+  "fa": "{npc:259863}، کنار مسافرخانه: {quest:95330}، برای {area:16736} در ادامهٔ این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The cathedral",
+  "comment": "Step 26: The cathedral",
+  "fa": "کلیسای جامع"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:262031} keeps the old cathedral at the south-west corner of {area:16724}. The bats roost in its upper floor; {npc:272437} sells the holy candles beside it; the graves are in the chapel graveyard.\n{npc:271742}, an elite of level 53, stands in the cathedral: he leaves you be, so never attack him, and pull the bats away from him.",
+  "comment": "{npc:262031} Sister Rowland · {area:16724} Farholde Keep · {npc:272437} Marla Bell · {npc:271742} Abbot Schuncke",
+  "fa": "{npc:262031} کلیسای جامع قدیمی را در گوشهٔ جنوب‌غربی {area:16724} نگه می‌دارد. خفاش‌ها در طبقهٔ بالای آن لانه دارند؛ {npc:272437} شمع‌های مقدس را کنار آن می‌فروشد؛ قبرها در گورستان نمازخانه‌اند.\n{npc:271742}، یک الیت لول 53، در کلیسای جامع ایستاده است: کاری به تو ندارد، پس هرگز به او حمله نکن و خفاش‌ها را از او دور پول کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:17028}, from {npc:272437}",
+  "comment": "{item:17028} Holy Candle · {npc:272437} Marla Bell",
+  "fa": "{item:17028}، از {npc:272437}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:269997}, on the graves",
+  "comment": "{item:269997} Bundle of Candles",
+  "fa": "{item:269997}، روی قبرها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "West to {area:16725}: {npc:258317} stands by the farmhouse.",
+  "comment": "Step 27: Wheeler's Grange | {area:16725} Wheeler's Grange · {npc:258317} Benjy Wheeler",
+  "fa": "به سمت غرب تا {area:16725} برو: {npc:258317} کنار خانهٔ مزرعه ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The stables",
+  "comment": "Step 28: The stables",
+  "fa": "اصطبل‌ها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Search around the stables south of the farmhouse for the horses' tracks; the bundles of hay lie around the farm.",
+  "comment": "",
+  "fa": "اطراف اصطبل‌های جنوب خانهٔ مزرعه دنبال رد اسب‌ها بگرد؛ بسته‌های یونجه اطراف مزرعه افتاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The coyote den",
+  "comment": "Step 30: The coyote den",
+  "fa": "لانهٔ coyoteها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The coyotes den in the hills south of the farm: {npc:258522}, the big dark one, sits at the back of it; the Plains Coyotes around it drop the pelts.",
+  "comment": "{npc:258522} Sootfur | plural, as words: Plains Coyotes = {npc:259267} Plains Coyote",
+  "fa": "coyoteها در تپه‌های جنوب مزرعه لانه دارند: {npc:258522}، آن بزرگ تیره، در انتهای آن نشسته؛ Plains Coyoteهای اطرافش پوست‌ها را دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The lost horse",
+  "comment": "Step 31: The lost horse",
+  "fa": "اسب گمشده"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "One of Benjy's horses ran north up the river, past the farm. Give it the feed, then lead it home. There is only one {npc:259254}: if it isn't here, another player may be leading it home or it is respawning, so wait a few minutes for it to come back.",
+  "comment": "{npc:259254} Lost Horse",
+  "fa": "یکی از اسب‌های Benjy در امتداد رودخانه به سمت شمال، از کنار مزرعه فرار کرده است. خوراک را به آن بده، بعد به خانه برگردانش. فقط یک {npc:259254} هست: اگر اینجا نیست، شاید بازیکن دیگری دارد به خانه برش می‌گرداند یا دارد ریسپاون می‌شود، پس چند دقیقه صبر کن تا برگردد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "walk it back to {area:16725}",
+  "comment": "{area:16725} Wheeler's Grange",
+  "fa": "آن را پیاده به {area:16725} برگردان"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North up the track towards {area:16729}: the foreman's crate lies by the road.",
+  "comment": "Step 33: Foreman's Crate | {area:16729} Terral's Watch",
+  "fa": "از مسیر به سمت شمال به طرف {area:16729} برو: جعبهٔ سرکارگر کنار جاده افتاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259352} holds {area:16729}, the tower on the plains north-east of the crate.",
+  "comment": "Step 34: Terral's Watch | {npc:259352} Watcher Cornelius · {area:16729} Terral's Watch",
+  "fa": "{npc:259352} {area:16729} را نگه می‌دارد، برج دشت‌های شمال‌شرق جعبه."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The plains",
+  "comment": "Step 35: The plains",
+  "fa": "دشت‌ها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Rog'mar Poachers hunt the plains north of the tower; the Wildplains lions roam among them. A picked carcass lies in the grass east of the tower: its skull starts {quest:95983}.\nCareful: {npc:263380}, an elite (level 42), hunts along the river west of the plains: keep an eye on the riverbank.",
+  "comment": "{quest:95983} A Feast for Buzzards · {npc:263380} Ghostmaw | plural, as words: Rog'mar Poachers = {npc:259052} Rog'mar Poacher",
+  "fa": "Rog'mar Poacherها در دشت‌های شمال برج شکار می‌کنند؛ شیرهای Wildplains میان آن‌ها پرسه می‌زنند. لاشه‌ای دریده در علف‌های شرق برج افتاده: جمجمه‌اش {quest:95983} را شروع می‌کند.\nمراقب باش: {npc:263380}، یک الیت (لول 42)، در امتداد رودخانه غرب دشت‌ها شکار می‌کند: ساحل رودخانه را زیر نظر بگیر."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94928}: for {area:16727}, keep it",
+  "comment": "Step 36: Terral's Watch | {quest:94928} A Few Furs for Friz · {area:16727} Powderfuse Port",
+  "fa": "{quest:94928}: برای {area:16727}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95984}: for later, where the tallstriders graze by {npc:263367}'s workshop; keep it",
+  "comment": "{quest:95984} Song of the Strider · {npc:263367} Sleebo Fizzlespout",
+  "fa": "{quest:95984}: برای بعد، جایی که tallstriderها کنار کارگاه {npc:263367} می‌چرند؛ نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95064}: for later, at the Horde's training grounds north of {area:16743}",
+  "comment": "{quest:95064} Preventative Measures · {area:16743} Rog'mar",
+  "fa": "{quest:95064}: برای بعد، در زمین تمرین Horde شمال {area:16743}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:96125}: for {npc:259057} in {area:16726}, keep it",
+  "comment": "{quest:96125} In Need of Relief · {npc:259057} Dunston Willis · {area:16726} Bolder'ok",
+  "fa": "{quest:96125}: برای {npc:259057} در {area:16726}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95426}: for later, the same training grounds",
+  "comment": "{quest:95426} Rog'mar Supplies",
+  "fa": "{quest:95426}: برای بعد، همان زمین تمرین"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "South back to {area:16724}.",
+  "comment": "Step 37: Farholde Keep | {area:16724} Farholde Keep",
+  "fa": "به سمت جنوب به {area:16724} برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:96009}: for {area:16736} later in this guide",
+  "comment": "{quest:96009} High Stakes · {area:16736} Turner's Logging Camp",
+  "fa": "{quest:96009}: برای {area:16736} در ادامهٔ این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263380} is an elite (level 42) who hunts along the river between {area:16725} and {area:16729}, on your way north later in this guide: grouping up is advised. The poster hangs by the keep; {npc:259859}, who takes the fang, stands south of the inn.",
+  "comment": "Step 38: WANTED: Ghostmaw | {npc:263380} Ghostmaw · {area:16725} Wheeler's Grange · {area:16729} Terral's Watch · {npc:259859} Wheatley",
+  "fa": "{npc:263380} یک الیت (لول 42) است که در امتداد رودخانه میان {area:16725} و {area:16729} شکار می‌کند، در راه شمال تو در ادامهٔ این راهنما: پارتی بستن توصیه می‌شود. پوستر کنار قلعه آویزان است؛ {npc:259859}، که نیش را تحویل می‌گیرد، جنوب مسافرخانه ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "the {object:645166} poster",
+  "comment": "{object:645166} WANTED!",
+  "fa": "پوستر {object:645166}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263071} is an elite (level 42) at the Horde's training grounds north of {area:16743}, where this guide goes later: grouping up is advised.",
+  "comment": "Step 39: WANTED: Blademaster Kaijo | {npc:263071} Blademaster Kaijo · {area:16743} Rog'mar",
+  "fa": "{npc:263071} یک الیت (لول 42) در زمین تمرین Horde شمال {area:16743} است، جایی که این راهنما بعداً می‌رود: پارتی بستن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "the Wanted poster",
+  "comment": "",
+  "fa": "پوستر Wanted"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263380}, the elite, hunts along the river between {area:16725} and {area:16729}, on your way north.",
+  "comment": "Step 40: Ghostmaw | {npc:263380} Ghostmaw · {area:16725} Wheeler's Grange · {area:16729} Terral's Watch",
+  "fa": "{npc:263380}، الیت، در امتداد رودخانه میان {area:16725} و {area:16729}، در راه شمال تو شکار می‌کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North from {area:16724}, past {area:16729} and across the river, to {area:16723}, the farm town the Twilight cult holds; keep clear of {area:16743}, the Horde's fort east of the town. {npc:259158} the kobold waits in a cage at the arrow, {npc:256831} below ground in a cave at the town's eastern edge (the entrance is at 50.0,46.0), and {npc:258697} waits at his farm on the north-eastern edge.",
+  "comment": "Step 41: Sunnyglade | {area:16724} Farholde Keep · {area:16729} Terral's Watch · {area:16723} Sunnyglade · {area:16743} Rog'mar · {npc:259158} Fuzzle · {npc:256831} Apprentice Claire · {npc:258697} Farmer Elbrim",
+  "fa": "از {area:16724} به سمت شمال، از کنار {area:16729} و از روی رودخانه، تا {area:16723} برو، شهر مزرعه‌ای که فرقهٔ Twilight در دست دارد؛ از {area:16743}، دژ Horde شرق شهر، دور بمان. {npc:259158}، kobold، در قفسی در محل فلش منتظر است، {npc:256831} زیر زمین در غاری در لبهٔ شرقی شهر (ورودی در 50.0,46.0 است) و {npc:258697} در مزرعه‌اش در لبهٔ شمال‌شرقی منتظر است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259158}: {quest:94961}, in his cage",
+  "comment": "{npc:259158} Fuzzle · {quest:94961} Biting the Hand",
+  "fa": "{npc:259158}: {quest:94961}، در قفسش"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "the way in: she is below the town",
+  "comment": "",
+  "fa": "راه ورود: او زیر شهر است"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Claire's cave",
+  "comment": "",
+  "fa": "غار Claire"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Twilight cult",
+  "comment": "Step 42: The Twilight cult",
+  "fa": "فرقهٔ Twilight"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The cultists fill the streets and fields of {area:16723}, and any of them can drop the charms, pages and finger bones.\n{npc:263613} in {area:16724} asks for twenty {item:4338} later, and the cultists drop it.\nDanger: {npc:256899}, an elite level 41 ogre, walks the western streets of {area:16723} around 44-47,47-52. More players died here than anywhere else in the zone.\n{npc:263380}, a level 42 elite from the river, can wander up from the south-western fields.",
+  "comment": "{area:16723} Sunnyglade · {npc:263613} Brother Lowley · {area:16724} Farholde Keep · {item:4338} Mageweave Cloth · {npc:256899} Chogg'Zac · {npc:263380} Ghostmaw",
+  "fa": "فرقه‌گراها خیابان‌ها و مزرعه‌های {area:16723} را پر کرده‌اند و هرکدامشان می‌تواند طلسم‌ها، صفحه‌ها و استخوان‌های انگشت را دراپ کند.\n{npc:263613} در {area:16724} بعداً بیست {item:4338} می‌خواهد و فرقه‌گراها آن را دراپ می‌کنند.\nخطر: {npc:256899}، یک ogre الیت لول 41، در خیابان‌های غربی {area:16723} حدود 44-47,47-52 راه می‌رود. بازیکن‌های بیشتری اینجا مرده‌اند تا هر جای دیگر منطقه.\n{npc:263380}، یک الیت لول 42 از رودخانه، ممکن است از مزرعه‌های جنوب‌غربی بالا بیاید."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "fill the {item:269990} at the ritual circles",
+  "comment": "{item:269990} Crystal Catalyst",
+  "fa": "{item:269990} را در دایره‌های آیینی پر کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:266148}, from the Twilight Raiders: one for each grave",
+  "comment": "{item:266148} Farmers' Mementos | plural, as words: Twilight Raiders = {npc:256952} Twilight Raider",
+  "fa": "{item:266148}، از Twilight Raiderها: یکی برای هر قبر"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94885}, from the {area:16723} cultists",
+  "comment": "{quest:94885} Field Marshal's Log · {area:16723} Sunnyglade",
+  "fa": "{quest:94885}، از فرقه‌گراهای {area:16723}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94885}: for {npc:257558} in {area:16724}",
+  "comment": "{quest:94885} Field Marshal's Log · {npc:257558} Demar Brant · {area:16724} Farholde Keep",
+  "fa": "{quest:94885}: برای {npc:257558} در {area:16724}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The loose soil is north-east, west of Elbrim's farm, and each grave takes one memento.",
+  "comment": "Step 43: Loose Soil",
+  "fa": "خاک سست در شمال‌شرق، غرب مزرعهٔ Elbrim است و هر قبر یک یادگاری می‌گیرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{object:621813}, west of Elbrim's farm: each grave takes one of the {item:266148} the Twilight Raiders drop",
+  "comment": "{object:621813} Loose Soil · {item:266148} Farmers' Mementos | plural, as words: Twilight Raiders = {npc:256952} Twilight Raider",
+  "fa": "{object:621813}، غرب مزرعهٔ Elbrim: هر قبر یکی از {item:266148} را می‌گیرد که Twilight Raiderها دراپ می‌کنند"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Claire is in the cave under the eastern edge of {area:16723}: its entrance is at 50.0,46.0.",
+  "comment": "Step 44: Apprentice Claire | {area:16723} Sunnyglade",
+  "fa": "Claire در غار زیر لبهٔ شرقی {area:16723} است: ورودی‌اش در 50.0,46.0 است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:256899}, the two-headed ogre, is an elite (level 41) at the western edge of {area:16723}: grouping up is advised. Claire then has the filled catalyst for {npc:257591} in {area:16724}.",
+  "comment": "Step 45: Cut Off the Heads | {npc:256899} Chogg'Zac · {area:16723} Sunnyglade · {npc:257591} Ashe Amberhall · {area:16724} Farholde Keep",
+  "fa": "{npc:256899}، ogre دو سر، یک الیت (لول 41) در لبهٔ غربی {area:16723} است: پارتی بستن توصیه می‌شود. بعد Claire کاتالیزور پرشده را برای {npc:257591} در {area:16724} دارد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94884}: for {npc:257591} in {area:16724}",
+  "comment": "{quest:94884} An Unsettling Discovery · {npc:257591} Ashe Amberhall · {area:16724} Farholde Keep",
+  "fa": "{quest:94884}: برای {npc:257591} در {area:16724}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259158} wants out of {area:16723}: lead him west to his treasure at the edge of town and keep the cultists off him.",
+  "comment": "Step 46: Fuzzle | {npc:259158} Fuzzle · {area:16723} Sunnyglade",
+  "fa": "{npc:259158} می‌خواهد از {area:16723} بیرون برود: او را به سمت غرب تا گنجش در لبهٔ شهر ببر و فرقه‌گراها را از او دور نگه دار."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259158} in his cage",
+  "comment": "{npc:259158} Fuzzle",
+  "fa": "{npc:259158} در قفسش"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "lead {npc:259158} out of {area:16723} to his treasure, west of the town",
+  "comment": "{npc:259158} Fuzzle · {area:16723} Sunnyglade",
+  "fa": "{npc:259158} را از {area:16723} بیرون تا گنجش، غرب شهر، ببر"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back east through the town to Elbrim's farm: the doll and the locket are in the burnt farmhouse beside it.",
+  "comment": "Step 47: Farmer Elbrim",
+  "fa": "از میان شهر به سمت شرق به مزرعهٔ Elbrim برگرد: عروسک و گردنبند در خانهٔ مزرعهٔ سوخته کنار آن هستند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The {area:16743} training grounds",
+  "comment": "Step 48: The Rog'mar training grounds | {area:16743} Rog'mar",
+  "fa": "زمین تمرین {area:16743}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North-east of Elbrim's farm, the Horde drills its trainees in the fields north of {area:16743}. Stay north of the fort: its guards are far above your level. The supply crates lie around the drill grounds. Three elites work this ground: {npc:263071} (42) walks among the trainees, {npc:263615} (42) lurks at the north end, and Komuk (45), a Horde elite, patrols the hills to the east; give each of them room.\nCareful: Rog'mar Grunts (55) guard the fort's north wall, around 59,39 to 61,41. Leave the crates and trainees by the wall and take the ones further north, around 57-61,34-37.",
+  "comment": "{area:16743} Rog'mar · {npc:263071} Blademaster Kaijo · {npc:263615} Krek the Noxious | plural, as words: Rog'mar Grunts = {npc:255996} Rog'mar Grunt",
+  "fa": "شمال‌شرق مزرعهٔ Elbrim، Horde کارآموزهایش را در مزرعه‌های شمال {area:16743} تمرین می‌دهد. شمال دژ بمان: نگهبان‌هایش خیلی بالاتر از لول تو هستند. جعبه‌های تدارکات اطراف زمین تمرین افتاده‌اند. سه الیت در این زمین کار می‌کنند: {npc:263071} (42) میان کارآموزها راه می‌رود، {npc:263615} (42) در انتهای شمالی کمین کرده و Komuk (45)، یک الیت Horde، در تپه‌های شرق گشت می‌زند؛ از هرکدامشان فاصله بگیر.\nمراقب باش: Rog'mar Gruntها (55) از دیوار شمالی دژ نگهبانی می‌دهند، حدود 59,39 تا 61,41. جعبه‌ها و کارآموزهای کنار دیوار را رها کن و آن‌هایی را بگیر که شمالی‌ترند، حدود 57-61,34-37."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263071}, the elite, walks the training grounds.",
+  "comment": "Step 49: Blademaster Kaijo | {npc:263071} Blademaster Kaijo",
+  "fa": "{npc:263071}، الیت، در زمین تمرین راه می‌رود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263367}'s workshop",
+  "comment": "Step 50: Sleebo Fizzlespout's workshop | {npc:263367} Sleebo Fizzlespout",
+  "fa": "کارگاه {npc:263367}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "South-east, round {area:16743}'s east side, to {npc:263367}'s workshop on the hill. Komuk and the {area:16726} ogres walk the road east of the fort: let them pass before you cross it.",
+  "comment": "{area:16743} Rog'mar · {npc:263367} Sleebo Fizzlespout · {area:16726} Bolder'ok",
+  "fa": "به سمت جنوب‌شرق، دور سمت شرقی {area:16743}، تا کارگاه {npc:263367} روی تپه برو. Komuk و ogreهای {area:16726} در جادهٔ شرق دژ راه می‌روند: قبل از عبور از آن بگذار رد شوند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The tallstriders and the marsh",
+  "comment": "Step 51: The tallstriders and the marsh",
+  "fa": "tallstriderها و مرداب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Roving Tallstriders graze the meadows south-west of the workshop; further south-west the marsh bubbles with gas: fill the vials at the vents.",
+  "comment": "plural, as words: Roving Tallstriders = {npc:263348} Roving Tallstrider",
+  "fa": "Roving Tallstriderها در چمنزارهای جنوب‌غرب کارگاه می‌چرند؛ جنوبی‌تر از آن مرداب با گاز می‌جوشد: شیشه‌ها را در دریچه‌ها پر کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259352}'s tower stands just south-west of the marsh.",
+  "comment": "Step 52: Terral's Watch | {npc:259352} Watcher Cornelius",
+  "fa": "برج {npc:259352} درست جنوب‌غرب مرداب ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95066}: for {npc:257558} in {area:16724}, keep it",
+  "comment": "{quest:95066} The Rog'mar Situation · {npc:257558} Demar Brant · {area:16724} Farholde Keep",
+  "fa": "{quest:95066}: برای {npc:257558} در {area:16724}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "South across the plains to {area:16724}: {npc:257591} and {npc:257558} stand together in the keep at the east end, {npc:257591} first, her news is what Brant's next orders wait on. With {area:16723} saved, {npc:263089} by the orchard and {npc:263613} by the barracks have work for you too.",
+  "comment": "Step 53: Farholde Keep | {area:16724} Farholde Keep · {npc:257591} Ashe Amberhall · {npc:257558} Demar Brant · {area:16723} Sunnyglade · {npc:263089} Tessa Dawnbright · {npc:263613} Brother Lowley",
+  "fa": "از روی دشت‌ها به سمت جنوب تا {area:16724} برو: {npc:257591} و {npc:257558} با هم در قلعه در انتهای شرقی ایستاده‌اند، اول {npc:257591}، خبر اوست که دستورهای بعدی Brant منتظرش هستند. با نجات {area:16723}، {npc:263089} کنار باغ و {npc:263613} کنار سربازخانه هم برایت کار دارند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94907}: for later in this guide",
+  "comment": "{quest:94907} A Small Favor",
+  "fa": "{quest:94907}: برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95329}: for {npc:259352} at {area:16729}, keep it",
+  "comment": "{quest:95329} Out in the Field · {npc:259352} Watcher Cornelius · {area:16729} Terral's Watch",
+  "fa": "{quest:95329}: برای {npc:259352} در {area:16729}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94887}: for the Western Front later in this guide",
+  "comment": "{quest:94887} Saving Marshal Ryan",
+  "fa": "{quest:94887}: برای Western Front در ادامهٔ این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94886}: for later in this guide",
+  "comment": "{quest:94886} The Western Front",
+  "fa": "{quest:94886}: برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263613}: twenty {item:4338}, from {area:16723}'s cultists and the pirates; hand it in when you are back",
+  "comment": "{npc:263613} Brother Lowley · {item:4338} Mageweave Cloth · {area:16723} Sunnyglade",
+  "fa": "{npc:263613}: بیست {item:4338}، از فرقه‌گراهای {area:16723} و دزدهای دریایی؛ وقتی برگشتی تحویل بده"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263089} stands west of the inn, by the orchard: the apples hang on the trees around it.",
+  "comment": "Step 54: Tessa Dawnbright | {npc:263089} Tessa Dawnbright",
+  "fa": "{npc:263089} غرب مسافرخانه، کنار باغ ایستاده است: سیب‌ها روی درخت‌های اطراف آن آویزان‌اند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Coyote pelts",
+  "comment": "Step 55: Coyote pelts",
+  "fa": "پوست coyoteها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Plains Coyotes roam west and south-west of the keep, towards {area:16725}.",
+  "comment": "{area:16725} Wheeler's Grange | plural, as words: Plains Coyotes = {npc:259267} Plains Coyote",
+  "fa": "Plains Coyoteها غرب و جنوب‌غرب قلعه، به طرف {area:16725} پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95961}: for {npc:263120} in {area:16727}, keep it",
+  "comment": "Step 56: Tessa Dawnbright | {quest:95961} Stepped Out · {npc:263120} Gray Dawnbright · {area:16727} Powderfuse Port",
+  "fa": "{quest:95961}: برای {npc:263120} در {area:16727}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263315}, an elite lion (level 41), prowls the plains north of {area:16729}, on your way back north: grouping up is advised.",
+  "comment": "Step 57: King of the Wild Plains | {npc:263315} Ombassa · {area:16729} Terral's Watch",
+  "fa": "{npc:263315}، یک شیر الیت (لول 41)، در دشت‌های شمال {area:16729} پرسه می‌زند، در راه برگشتت به شمال: پارتی بستن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263315} only appears when called with the {item:271779} at the clearing.",
+  "comment": "Step 58: Ombassa | {npc:263315} Ombassa · {item:271779} Tallstrider Call",
+  "fa": "{npc:263315} فقط وقتی ظاهر می‌شود که با {item:271779} در محوطهٔ باز صدا زده شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North-east to {npc:263367}'s workshop. {npc:263367}'s stress test is a fight with his G45-B4G beside the workshop: hand the quest in once it's beaten.",
+  "comment": "Step 59: Sleebo Fizzlespout | {npc:263367} Sleebo Fizzlespout",
+  "fa": "به سمت شمال‌شرق تا کارگاه {npc:263367} برو. تست فشار {npc:263367} مبارزه با G45-B4G او کنار کارگاه است: وقتی شکست خورد کوئست را تحویل بده."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "the stress test: beat G45-B4G beside the workshop",
+  "comment": "",
+  "fa": "تست فشار: G45-B4G را کنار کارگاه شکست بده"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "East down the road to {area:16727}, the goblins' harbour. {npc:255897} keeps a stall at the west end of the docks. {npc:263120}, {npc:255894} and {npc:259962} are at the inn. Zizplink's drink needs three things the port's traders sell: the chum from {npc:260487}, the degreaser and the old poison from {npc:260565} and {npc:260560}, by {npc:255897}'s stall.",
+  "comment": "Step 60: Powderfuse Port | {area:16727} Powderfuse Port · {npc:255897} Friz Frazzlespark · {npc:263120} Gray Dawnbright · {npc:255894} Innkeeper Zizplink · {npc:259962} Fimbo Greasemitz · {npc:260487} Gritta Chumwater · {npc:260565} Kor'gar · {npc:260560} Krikshank",
+  "fa": "از جاده به سمت شرق پایین تا {area:16727} برو، بندر goblinها. {npc:255897} در انتهای غربی اسکله‌ها غرفه دارد. {npc:263120}، {npc:255894} و {npc:259962} در مسافرخانه‌اند. نوشیدنی Zizplink به سه چیز نیاز دارد که تاجرهای بندر می‌فروشند: chum از {npc:260487}، چربی‌زدا و سم قدیمی از {npc:260565} و {npc:260560}، کنار غرفهٔ {npc:255897}."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:255897}: {quest:94841}, from {area:608}",
+  "comment": "{npc:255897} Friz Frazzlespark · {quest:94841} Lost Shipping Crate · {area:608} Nijel's Point",
+  "fa": "{npc:255897}: {quest:94841}، از {area:608}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95059}: for {npc:257558} in {area:16724}, keep it",
+  "comment": "{quest:95059} Frazzlespark's Crate · {npc:257558} Demar Brant · {area:16724} Farholde Keep",
+  "fa": "{quest:95059}: برای {npc:257558} در {area:16724}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:271657}, from {npc:260487}",
+  "comment": "{item:271657} Fresh Chum · {npc:260487} Gritta Chumwater",
+  "fa": "{item:271657}، از {npc:260487}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:271653}, from {npc:260565}",
+  "comment": "{item:271653} Goblin Degreaser · {npc:260565} Kor'gar",
+  "fa": "{item:271653}، از {npc:260565}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:271654}, from {npc:260560}",
+  "comment": "{item:271654} Expired Poison · {npc:260560} Krikshank",
+  "fa": "{item:271654}، از {npc:260560}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The {object:628948} poster by the inn: {npc:260235}",
+  "comment": "{object:628948} WANTED! · {npc:260235} Trapclaw",
+  "fa": "پوستر {object:628948} کنار مسافرخانه: {npc:260235}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257001} is an elite (level 42) on the south shore: grouping up is advised.",
+  "comment": "Step 61: WANTED: Old Rot-Chum | {npc:257001} Old Rot-Chum",
+  "fa": "{npc:257001} یک الیت (لول 42) در ساحل جنوبی است: پارتی بستن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The {object:628948} poster by the inn",
+  "comment": "{object:628948} WANTED!",
+  "fa": "پوستر {object:628948} کنار مسافرخانه"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The north pier",
+  "comment": "Step 62: The north pier",
+  "fa": "اسکلهٔ شمالی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Find {npc:259961} on the north pier.",
+  "comment": "{npc:259961} Wharfmaster Whizzbuzz",
+  "fa": "{npc:259961} را روی اسکلهٔ شمالی پیدا کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The murlocs, south-west",
+  "comment": "Step 63: The murlocs, south-west",
+  "fa": "murlocها، جنوب‌غرب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "South-west along the shore from the port: the saltwater murlocs camp along this northern stretch of the beach — stay along this loop clear of {npc:257001} (42, elite) patrolling south-east around 77,73. On the way, a painted hide is stretched beside the path: it starts {quest:95260} for {npc:260231} at the docks.",
+  "comment": "{npc:257001} Old Rot-Chum · {quest:95260} Terrors From the Deep · {npc:260231} Argo Brinewhistle",
+  "fa": "از بندر در امتداد ساحل به سمت جنوب‌غرب برو: murlocهای آب شور در امتداد این بخش شمالی ساحل کمپ زده‌اند — در این دور از {npc:257001} (42، الیت) که در جنوب‌شرق حدود 77,73 گشت می‌زند دور بمان. در راه، پوست رنگ‌شده‌ای کنار مسیر کشیده شده: {quest:95260} را برای {npc:260231} در اسکله‌ها شروع می‌کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The sand crawlers, south-west",
+  "comment": "Step 64: The sand crawlers, south-west",
+  "fa": "sand crawlerها، جنوب‌غرب"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Work the sand crawlers along this stretch of the south-west beach for {npc:259962}'s meat before heading back to port — watch for {npc:257001} to the south and save {item:271650} for the Shore Crawlers east of the docks.",
+  "comment": "{npc:259962} Fimbo Greasemitz · {npc:257001} Old Rot-Chum · {item:271650} Crawler Spittle | plural, as words: Shore Crawlers = {npc:256807} Shore Crawler",
+  "fa": "قبل از برگشت به بندر، sand crawlerها را در این بخش ساحل جنوب‌غربی برای گوشت {npc:259962} بزن — مراقب {npc:257001} در جنوب باش و {item:271650} را برای Shore Crawlerهای شرق اسکله‌ها نگه دار."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back through the port",
+  "comment": "Step 66: Back through the port",
+  "fa": "برگشت از میان بندر"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back north along the shore: hand in the murlocs, the hide, and {npc:259962}'s Taste of the Sea on the docks on your way east to the Shore Crawlers and {npc:260235}.",
+  "comment": "{npc:259962} Fimbo Greasemitz · {npc:260235} Trapclaw | plural, as words: Shore Crawlers = {npc:256807} Shore Crawler",
+  "fa": "در امتداد ساحل به سمت شمال برگرد: murlocها، پوست و Taste of the Sea از {npc:259962} را روی اسکله‌ها در راه شرق به سمت Shore Crawlerها و {npc:260235} تحویل بده."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95261}: the beasts' entrails come as you go; the mushrooms are for later",
+  "comment": "{quest:95261} It Takes Guts",
+  "fa": "{quest:95261}: روده‌های جانورها در راه می‌آیند؛ قارچ‌ها برای بعدند"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:268632} as you go",
+  "comment": "Step 67: Beast Entrails as you go | {item:268632} Beast Entrails",
+  "fa": "{item:268632} در راه"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Most beasts in the {zone:2548} drop {item:268632} for {npc:260231}: the Shore Crawlers east of the docks and the Young Paletusks and Plains Prowlers on the ridge west of the pirates (72.4,39.9 to 73.0,41.0).\nCareful: {npc:257001} (elite, 42), Komuk (a Horde elite, 45) and {npc:263380} (elite, 42) range over the zone's wilds: take your beasts away from them.",
+  "comment": "{zone:2548} Riverglades · {item:268632} Beast Entrails · {npc:260231} Argo Brinewhistle · {npc:257001} Old Rot-Chum · {npc:263380} Ghostmaw | plural, as words: Shore Crawlers = {npc:256807} Shore Crawler · Young Paletusks = {npc:258331} Young Paletusk · Plains Prowlers = {npc:268831} Plains Prowler",
+  "fa": "بیشتر جانورهای {zone:2548} برای {npc:260231} {item:268632} دراپ می‌کنند: Shore Crawlerهای شرق اسکله‌ها و Young Paletuskها و Plains Prowlerها روی برآمدگی غرب دزدهای دریایی (72.4,39.9 تا 73.0,41.0).\nمراقب باش: {npc:257001} (الیت، 42)، Komuk (یک الیت Horde، 45) و {npc:263380} (الیت، 42) در بیابان‌های منطقه پرسه می‌زنند: جانورهایت را دور از آن‌ها بزن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Shore Crawlers: {item:271650}",
+  "comment": "{item:271650} Crawler Spittle | plural, as words: Shore Crawlers = {npc:256807} Shore Crawler",
+  "fa": "Shore Crawlerها: {item:271650}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "East of the docks along the outer shore rocks: only the Shore Crawlers here drop {item:271650} for {npc:255894} (and their entrails count for {npc:260231}). Careful: {npc:259758} (49, rare elite) roams further north along the coast.",
+  "comment": "{item:271650} Crawler Spittle · {npc:255894} Innkeeper Zizplink · {npc:260231} Argo Brinewhistle · {npc:259758} Gul'gash | plural, as words: Shore Crawlers = {npc:256807} Shore Crawler",
+  "fa": "شرق اسکله‌ها در امتداد صخره‌های ساحل بیرونی: فقط Shore Crawlerهای اینجا برای {npc:255894} {item:271650} دراپ می‌کنند (و روده‌هایشان برای {npc:260231} حساب می‌شود). مراقب باش: {npc:259758} (49، الیت ریر) شمالی‌تر در امتداد ساحل پرسه می‌زند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "East of the docks among the outer shore rocks: {npc:260235}, a big crab, scuttles along this stretch away from the town guards. {npc:259758}, a rare elite of level 49, roams the coast north to the pirates' camp: if you see him, keep well away.",
+  "comment": "Step 69: Trapclaw | {npc:260235} Trapclaw · {npc:259758} Gul'gash",
+  "fa": "شرق اسکله‌ها میان صخره‌های ساحل بیرونی: {npc:260235}، یک خرچنگ بزرگ، در این بخش دور از نگهبان‌های شهر می‌خزد. {npc:259758}، یک الیت ریر لول 49، در ساحل به سمت شمال تا کمپ دزدهای دریایی پرسه می‌زند: اگر دیدی‌اش، حسابی دور بمان."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Eastsea pirates",
+  "comment": "Step 70: The Eastsea pirates",
+  "fa": "دزدهای دریایی Eastsea"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North-east along the coast to the pirates' camp on the cliffs. The buccaneers and musketeers carry the smuggled goods. {npc:259758} walks the camp too: keep an eye out for him.",
+  "comment": "{npc:259758} Gul'gash",
+  "fa": "در امتداد ساحل به سمت شمال‌شرق تا کمپ دزدهای دریایی روی صخره‌ها برو. buccaneerها و musketeerها کالاهای قاچاق را حمل می‌کنند. {npc:259758} هم در کمپ راه می‌رود: حواست به او باشد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back to the port, from the north pier west through the docks.",
+  "comment": "Step 71: Powderfuse Port",
+  "fa": "به بندر برگرد، از اسکلهٔ شمالی به سمت غرب از میان اسکله‌ها."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95122}: for later in this guide",
+  "comment": "{quest:95122} Unchecked Expansion",
+  "fa": "{quest:95122}: برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95123}: for later in this guide",
+  "comment": "{quest:95123} A Blast Ye Scurvy Dogs!",
+  "fa": "{quest:95123}: برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95975}: for later, the wildflowers west of the port",
+  "comment": "{quest:95975} Her World",
+  "fa": "{quest:95975}: برای بعد، گل‌های وحشی غرب بندر"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95293}: for {npc:260390} at the pirates' camp",
+  "comment": "{quest:95293} Smuggler's Special · {npc:260390} Captain Bentcoin",
+  "fa": "{quest:95293}: برای {npc:260390} در کمپ دزدهای دریایی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Rotflesh Mushrooms",
+  "comment": "Step 73: Rotflesh Mushrooms | plural, as words: Rotflesh Mushrooms = {item:268664} Rotflesh Mushroom",
+  "fa": "Rotflesh Mushroomها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North-west up the ridge from the port: the Rotflesh Mushrooms grow among the rocks, close to the Twilight ogres' camp. The Mature Paletusks on the ridge give entrails too.",
+  "comment": "plural, as words: Rotflesh Mushrooms = {item:268664} Rotflesh Mushroom · Mature Paletusks = {npc:255851} Mature Paletusk | was: [\"West from the northern ship, up the ridge: the Rotflesh Mushrooms grow among the rocks, close to the Twilight ogres' camp. The Mature Paletusks on the ridge give entrails too.\"] = \"Kuzeydeki gemiden batıya, sırta tırman: Rotflesh Mushrooms, Twilight ogre'larının kampına yakın, kayaların arasında yetişir. Sırttaki Mature Paletusks da bağırsak verir.\"",
+  "fa": "از بندر به سمت شمال‌غرب بالای برآمدگی برو: Rotflesh Mushroomها میان صخره‌ها، نزدیک کمپ ogreهای Twilight می‌رویند. Mature Paletuskهای روی برآمدگی هم روده می‌دهند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North-west to {area:16726}, the ogres' town. Its ogres side with the Horde and attack you on sight, and Clugfist on his hill in the middle is an elite (level 50): keep to the town's north-eastern edge, where {npc:259057} hides.",
+  "comment": "Step 74: Bolder'ok | {area:16726} Bolder'ok · {npc:259057} Dunston Willis",
+  "fa": "به سمت شمال‌غرب تا {area:16726} برو، شهر ogreها. ogreهایش طرف Horde هستند و به‌محض دیدن حمله می‌کنند و Clugfist روی تپه‌اش در وسط یک الیت (لول 50) است: در لبهٔ شمال‌شرقی شهر بمان، جایی که {npc:259057} پنهان شده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263749} (level 44) carries the key: he paces the lanes south of {npc:259057}'s hut.\nThe {item:275043} lies just west of the lanes: its fighters (elites, 41-45) only fight in a bout, so leave them be.",
+  "comment": "Step 75: Gronok's Key | {npc:263749} Gronok the Butcher · {npc:259057} Dunston Willis · {item:275043} Bloodmaster's Ring",
+  "fa": "{npc:263749} (لول 44) کلید را حمل می‌کند: در کوچه‌های جنوب کلبهٔ {npc:259057} قدم می‌زند.\n{item:275043} درست غرب کوچه‌هاست: جنگجوهایش (الیت‌ها، 41-45) فقط در مسابقه می‌جنگند، پس رهایشان کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Free him, then get him out: {npc:259057} fights his way out of {area:16726}, and you keep the ogres off him. If he falls, take the quest from him again.",
+  "comment": "Step 76: Dunston Willis | {npc:259057} Dunston Willis · {area:16726} Bolder'ok",
+  "fa": "آزادش کن، بعد بیرونش بیاور: {npc:259057} با جنگ راهش را از {area:16726} بیرون باز می‌کند و تو ogreها را از او دور نگه می‌داری. اگر افتاد، کوئست را دوباره از او بگیر."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "help {npc:259057} break out of {area:16726}",
+  "comment": "{npc:259057} Dunston Willis · {area:16726} Bolder'ok",
+  "fa": "به {npc:259057} کمک کن از {area:16726} فرار کند"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Finish the {item:268632}",
+  "comment": "Step 77: Finish the Beast Entrails | {item:268632} Beast Entrails",
+  "fa": "{item:268632} را تمام کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "South-east back over the mushroom ridge towards the port: work the Young Paletusks and Plains Prowlers along this loop (72.4,39.9 to 73.0,41.0) to finish {item:268632} away from Komuk, the port bruisers, and {npc:259758}.",
+  "comment": "{item:268632} Beast Entrails · {npc:259758} Gul'gash | plural, as words: Young Paletusks = {npc:258331} Young Paletusk · Plains Prowlers = {npc:268831} Plains Prowler",
+  "fa": "به سمت جنوب‌شرق از روی برآمدگی قارچ‌ها به طرف بندر برگرد: Young Paletuskها و Plains Prowlerها را در این دور (72.4,39.9 تا 73.0,41.0) بزن تا {item:268632} را دور از Komuk، bruiserهای بندر و {npc:259758} تمام کنی."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Down to the port.",
+  "comment": "Step 78: Powderfuse Port",
+  "fa": "پایین تا بندر برو."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95267}: a level 42 threshadon in the shallows south-west of the port; keep clear of {npc:257001}, the elite",
+  "comment": "{quest:95267} The Monster Surfaces · {npc:257001} Old Rot-Chum",
+  "fa": "{quest:95267}: یک threshadon لول 42 در آب‌های کم‌عمق جنوب‌غرب بندر؛ از {npc:257001}، الیت، دور بمان"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The {npc:260244} only surfaces when called with the bait, in the shallows south-west of the port. {npc:257001}, an elite, walks the shore close by.",
+  "comment": "Step 79: The Monster Surfaces | {npc:260244} Monstrous Threshadon · {npc:257001} Old Rot-Chum",
+  "fa": "{npc:260244} فقط وقتی با طعمه صدا زده شود به سطح می‌آید، در آب‌های کم‌عمق جنوب‌غرب بندر. {npc:257001}، یک الیت، نزدیک آن در ساحل راه می‌رود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:268633}, where the Threshadon surfaces when you call him",
+  "comment": "{item:268633} Sea Monster's Head",
+  "fa": "{item:268633}، جایی که Threshadon وقتی صدایش می‌زنی به سطح می‌آید"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The meadows",
+  "comment": "Step 81: The meadows",
+  "fa": "چمنزارها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "West of the port, the wildflowers grow in the meadows below {npc:263367}'s workshop.",
+  "comment": "{npc:263367} Sleebo Fizzlespout",
+  "fa": "غرب بندر، گل‌های وحشی در چمنزارهای زیر کارگاه {npc:263367} می‌رویند."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "South-west across the plains to {area:16724}: {npc:257558} in the keep at the east end.",
+  "comment": "Step 82: Farholde Keep | {area:16724} Farholde Keep · {npc:257558} Demar Brant",
+  "fa": "از روی دشت‌ها به سمت جنوب‌غرب تا {area:16724} برو: {npc:257558} در قلعه در انتهای شرقی است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:263613} tends the wounded beside the barracks: bandage three of his soldiers, then he has a note for {npc:262031} in the cathedral.",
+  "comment": "Step 85: Brother Lowley | {npc:263613} Brother Lowley · {npc:262031} Sister Rowland",
+  "fa": "{npc:263613} کنار سربازخانه از زخمی‌ها مراقبت می‌کند: سه سربازش را باندپیچی کن، بعد یادداشتی برای {npc:262031} در کلیسای جامع دارد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{item:272126}, on the Wounded Soldiers beside him",
+  "comment": "{item:272126} Makeshift Bandages | plural, as words: Wounded Soldiers = {npc:263614} Wounded Soldier",
+  "fa": "{item:272126}، روی Wounded Soldierهای کنار او"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{area:16724}, the west side",
+  "comment": "Step 86: Farholde Keep, the west side | {area:16724} Farholde Keep",
+  "fa": "{area:16724}، سمت غربی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "West through the keep: {npc:263089} by the orchard, then the cathedral and {npc:259859} south of the inn if you have their errands.",
+  "comment": "{npc:263089} Tessa Dawnbright · {npc:259859} Wheatley",
+  "fa": "به سمت غرب از میان قلعه برو: {npc:263089} کنار باغ، بعد کلیسای جامع و {npc:259859} جنوب مسافرخانه اگر کارهایشان را داری."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:96084}: for later in this guide",
+  "comment": "Step 87: Sister Rowland | {quest:96084} Something's in the Water",
+  "fa": "{quest:96084}: برای بعد در این راهنما"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North past {area:16729}: fill {npc:262031}'s phial in the marsh water north-east of the tower.",
+  "comment": "Step 89: Something's in the Water | {area:16729} Terral's Watch · {npc:262031} Sister Rowland",
+  "fa": "به سمت شمال از کنار {area:16729} برو: شیشهٔ {npc:262031} را در آب مرداب شمال‌شرق برج پر کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:259352}'s tower.",
+  "comment": "Step 90: Terral's Watch | {npc:259352} Watcher Cornelius",
+  "fa": "برج {npc:259352}."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "West across the river to {area:16736}: the Peasant Woodpiles around the camp give the wood bundles.\nCareful: {npc:263380}, an elite (level 42), prowls the river by the camp: if he comes your way, back off and let him pass.",
+  "comment": "{area:16736} Turner's Logging Camp · {npc:263380} Ghostmaw | plural, as words: Peasant Woodpiles = {object:645516} Peasant Woodpile",
+  "fa": "به سمت غرب از روی رودخانه تا {area:16736} برو: Peasant Woodpileهای اطراف کمپ بسته‌های چوب را می‌دهند.\nمراقب باش: {npc:263380}، یک الیت (لول 42)، کنار رودخانه نزد کمپ پرسه می‌زند: اگر به سمت تو آمد، عقب بکش و بگذار رد شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Careful: the Western Front is written for level 44 and up. Its Twilight Champions are 43-44 and its Thralls 44, Twilight Enforcers (elites, 45) patrol through the camps, and {npc:256881} (46, elite) is for a group only. Below 44, top up on the Eastsea pirates by the port first, or come back with a friend.",
+  "comment": "{npc:256881} Overlord Kilgar | plural, as words: Twilight Champions = {npc:256799} Twilight Champion · Twilight Enforcers = {npc:256800} Twilight Enforcer",
+  "fa": "مراقب باش: Western Front برای لول 44 و بالاتر نوشته شده است. Twilight Championهایش 43-44 و Thrallهایش 44 هستند، Twilight Enforcerها (الیت‌ها، 45) در کمپ‌ها گشت می‌زنند و {npc:256881} (46، الیت) فقط برای پارتی است. زیر لول 44، اول پیش دزدهای دریایی Eastsea کنار بندر لول بگیر، یا با یک دوست برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North up the long valley towards {area:16685}: {npc:258023} holds a small camp below the Twilight cult's fortress.",
+  "comment": "Step 94: Sergeant Riftan | {area:16685} Twilight's Shroud · {npc:258023} Sergeant Riftan",
+  "fa": "از درهٔ طولانی به سمت شمال به طرف {area:16685} برو: {npc:258023} کمپ کوچکی زیر دژ فرقهٔ Twilight نگه می‌دارد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The ogre mine",
+  "comment": "Step 95: The ogre mine",
+  "fa": "معدن ogreها"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "North of the camps the cult works ogre miners (42-43) in a mine, driven by the Twilight Subjugators (41-42). Do the mine first before the tougher Twilight camps.\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in, and pull the miners and Subjugators back out to you.",
+  "comment": "plural, as words: Twilight Subjugators = {npc:260996} Twilight Subjugator · Twilight Enforcers = {npc:256800} Twilight Enforcer | was: [\"North of the camps the cult works ogre miners in a mine, driven by the Twilight Subjugators.\\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in, and pull the miners and Subjugators back out to you.\"] = \"Kampların kuzeyinde tarikat, Twilight Subjugators'ın gözetiminde ogre madencileri bir madende çalıştırır.\\nDikkat: Elit Twilight Enforcers (45. seviye) kamplardaki devriyeleri sırasında maden ağzının önünden geçer. İçeri girmeden önce birinin geçmesini bekle ve madencileri ve Subjugators'ı dışarıya, kendine çek.\"",
+  "fa": "شمال کمپ‌ها فرقه معدنچی‌های ogre (42-43) را در معدنی به کار می‌گیرد، زیر دست Twilight Subjugatorها (41-42). قبل از کمپ‌های سخت‌تر Twilight، اول معدن را انجام بده.\nمراقب باش: Twilight Enforcerها (الیت‌ها، لول 45) در راهشان از میان کمپ‌ها از جلوی دهانهٔ معدن رد می‌شوند. صبر کن یکی رد شود بعد داخل برو و معدنچی‌ها و Subjugatorها را بیرون به سمت خودت پول کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257250} lies wounded among the camps at the valley's western edge.\nCareful: {npc:256881} and {npc:256891} (elites, 46) hold the fortress north of him: come at Ryan from the south.",
+  "comment": "Step 96: Marshal Ryan | {npc:257250} Marshal Ryan · {npc:256881} Overlord Kilgar · {npc:256891} Executioner Morg",
+  "fa": "{npc:257250} زخمی میان کمپ‌ها در لبهٔ غربی دره افتاده است.\nمراقب باش: {npc:256881} و {npc:256891} (الیت‌ها، 46) دژ شمال او را نگه می‌دارند: از جنوب به Ryan نزدیک شو."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "find {npc:257250} and talk to him",
+  "comment": "{npc:257250} Marshal Ryan",
+  "fa": "{npc:257250} را پیدا کن و با او صحبت کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94892}: for {npc:257558} in {area:16724}",
+  "comment": "{quest:94892} Dying Wish · {npc:257558} Demar Brant · {area:16724} Farholde Keep",
+  "fa": "{quest:94892}: برای {npc:257558} در {area:16724}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The Twilight camps",
+  "comment": "Step 98: The Twilight camps",
+  "fa": "کمپ‌های Twilight"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The cult's camps fill the valley north and west of Riftan. Work the eastern and southern camp edges first so you stay clear of the patrolling elites. Free the captive Farholde Scouts in the southern camp, and kill a {npc:258652} for {npc:257591}: her soulstone takes it. Twilight Enforcers (elites, level 45) patrol through the camps: watch where they walk before each pull. {npc:256881} and {npc:256891} (elites, 46) hold the fortress at the valley's head: stay south of them.",
+  "comment": "{npc:258652} Twilight Thrall · {npc:257591} Ashe Amberhall · {npc:256881} Overlord Kilgar · {npc:256891} Executioner Morg | plural, as words: Farholde Scouts = {npc:256904} Farholde Scout · Twilight Enforcers = {npc:256800} Twilight Enforcer",
+  "fa": "کمپ‌های فرقه دره را در شمال و غرب Riftan پر کرده‌اند. اول لبه‌های شرقی و جنوبی کمپ را بزن تا از الیت‌های گشتی دور بمانی. Farholde Scoutهای اسیر را در کمپ جنوبی آزاد کن و یک {npc:258652} برای {npc:257591} بکش: soulstone او آن را می‌گیرد. Twilight Enforcerها (الیت‌ها، لول 45) در کمپ‌ها گشت می‌زنند: قبل از هر پول‌کردن ببین کجا راه می‌روند. {npc:256881} و {npc:256891} (الیت‌ها، 46) دژ سر دره را نگه می‌دارند: جنوب آن‌ها بمان."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "free five captive Farholde Scouts in the southern camp",
+  "comment": "plural, as words: Farholde Scouts = {npc:256904} Farholde Scout",
+  "fa": "پنج Farholde Scout اسیر را در کمپ جنوبی آزاد کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "kill a {npc:258652}",
+  "comment": "{npc:258652} Twilight Thrall",
+  "fa": "یک {npc:258652} بکش"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:256881} is an elite (level 46) in the fortress at the head of the valley, with the Enforcers around him: grouping up is advised.",
+  "comment": "Step 100: Bring Me His Head | {npc:256881} Overlord Kilgar",
+  "fa": "{npc:256881} یک الیت (لول 46) در دژ سر دره است، با Enforcerها اطرافش: پارتی بستن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94891}: for {npc:257591}",
+  "comment": "{quest:94891} News to Farholde · {npc:257591} Ashe Amberhall",
+  "fa": "{quest:94891}: برای {npc:257591}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The pirates' second wave",
+  "comment": "Step 101: The pirates' second wave",
+  "fa": "موج دوم دزدهای دریایی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Ride east across the plains to the Eastsea pirates' cliffs north of {area:16727}: the Eastsea raiders (44-45) and bombardiers (43-44) have dug in on the slopes west of the buccaneers' camp, among their powder kegs. Pull them one at a time. {npc:259758}, a rare elite of level 49, roams these cliffs and the beach below: if you see him, keep well away.",
+  "comment": "{area:16727} Powderfuse Port · {npc:259758} Gul'gash",
+  "fa": "از روی دشت‌ها به سمت شرق تا صخره‌های دزدهای دریایی Eastsea شمال {area:16727} بران: raiderهای Eastsea (44-45) و bombardierها (43-44) در دامنه‌های غرب کمپ buccaneerها، میان بشکه‌های باروتشان سنگر گرفته‌اند. آن‌ها را یکی‌یکی پول کن. {npc:259758}، یک الیت ریر لول 49، در این صخره‌ها و ساحل زیر آن پرسه می‌زند: اگر دیدی‌اش، حسابی دور بمان."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "East along the cliffs to the far end of the pirates' camp: {npc:260390} waits by the water, {npc:260391} beside him.",
+  "comment": "Step 102: Captain Bentcoin | {npc:260390} Captain Bentcoin · {npc:260391} Captain Haynes",
+  "fa": "در امتداد صخره‌ها به سمت شرق تا انتهای کمپ دزدهای دریایی برو: {npc:260390} کنار آب منتظر است، {npc:260391} کنار او."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back to the port. Take {npc:259961}'s ship jobs, and {npc:255897}'s deliveries for Feathermoon and {zone:1446}.",
+  "comment": "Step 103: Powderfuse Port | {npc:259961} Wharfmaster Whizzbuzz · {npc:255897} Friz Frazzlespark · {zone:1446} Tanaris",
+  "fa": "به بندر برگرد. کارهای کشتی {npc:259961} و تحویل‌های {npc:255897} برای Feathermoon و {zone:1446} را بگیر."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95219}: for {area:1116}, keep it",
+  "comment": "{quest:95219} From Port to Port · {area:1116} Feathermoon Stronghold",
+  "fa": "{quest:95219}: برای {area:1116}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95295}: for {npc:3945} in {area:35} on 40-50/05, keep it",
+  "comment": "{quest:95295} I Know a Guy · {npc:3945} Caravaneer Ruzzgot · {area:35} Booty Bay",
+  "fa": "{quest:95295}: برای {npc:3945} در {area:35} در 40-50/05، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:95296}: for {area:977} in {zone:1446}, keep it",
+  "comment": "{quest:95296} Shipping and Handling · {area:977} Steamwheedle Port · {zone:1446} Tanaris",
+  "fa": "{quest:95296}: برای {area:977} در {zone:1446}، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The pirates' ships",
+  "comment": "Step 104: The pirates' ships",
+  "fa": "کشتی‌های دزدهای دریایی"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Out to the pirates' cliffs once more. Plant Whizzbuzz's charges on the three ships moored below the camp, south to north. {quest:95124} (level 45) walks the middle ship's top deck; her loot chest is below deck. Keep an eye out for {npc:259758} on the way.",
+  "comment": "{quest:95124} Admiral Lamora · {npc:259758} Gul'gash",
+  "fa": "یک بار دیگر بیرون تا صخره‌های دزدهای دریایی برو. خرج‌های Whizzbuzz را روی سه کشتی پهلوگرفته زیر کمپ بکار، از جنوب به شمال. {quest:95124} (لول 45) روی عرشهٔ بالای کشتی میانی راه می‌رود؛ صندوق لوت او زیر عرشه است. در راه حواست به {npc:259758} باشد."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "on board, at the arrow",
+  "comment": "",
+  "fa": "روی کشتی، در محل فلش"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Plant a {item:268505} on the southern ship",
+  "comment": "{item:268505} Remote Explosive Charge",
+  "fa": "یک {item:268505} روی کشتی جنوبی بکار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Plant a {item:268505} on the middle ship",
+  "comment": "{item:268505} Remote Explosive Charge",
+  "fa": "یک {item:268505} روی کشتی میانی بکار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Plant a {item:268505} on the northern ship",
+  "comment": "{item:268505} Remote Explosive Charge",
+  "fa": "یک {item:268505} روی کشتی شمالی بکار"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Down to the port to hand in Whizzbuzz's ship jobs, then ride back to {area:16724} (keep your Hearthstone at {area:144} for the {zone:1418} guide).",
+  "comment": "Step 105: Powderfuse Port | {area:16724} Farholde Keep · {area:144} Thelsamar · {zone:1418} Badlands",
+  "fa": "پایین تا بندر برو تا کارهای کشتی Whizzbuzz را تحویل دهی، بعد به {area:16724} برگرد (Hearthstone خودت را در {area:144} برای راهنمای {zone:1418} نگه دار)."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Back to {area:16724}: turn in to {npc:260070} on the way in, then {npc:257558} and {npc:257591} in the keep.",
+  "comment": "Step 106: Farholde Keep | {area:16724} Farholde Keep · {npc:260070} Bertrand Ironbrow · {npc:257558} Demar Brant · {npc:257591} Ashe Amberhall",
+  "fa": "به {area:16724} برگرد: در راه ورود به {npc:260070} تحویل بده، بعد {npc:257558} و {npc:257591} در قلعه."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{quest:94893}: for {npc:278088} in {zone:1453}",
+  "comment": "Step 108: Demar Brant | {quest:94893} Delivering Closure · {npc:278088} Abigail Lawson · {zone:1453} Stormwind",
+  "fa": "{quest:94893}: برای {npc:278088} در {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257558}: Kilgar's head for {npc:1748} in {object:2117}",
+  "comment": "Step 109: The Twilight Threat | {npc:257558} Demar Brant · {npc:1748} Highlord Bolvar Fordragon · {object:2117} Stormwind Keep",
+  "fa": "{npc:257558}: سر Kilgar برای {npc:1748} در {object:2117}"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:262031}, in the cathedral at the keep's south-west corner.",
+  "comment": "Step 110: Sister Rowland | {npc:262031} Sister Rowland",
+  "fa": "{npc:262031}، در کلیسای جامع در گوشهٔ جنوب‌غربی قلعه."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "{npc:257087} flies to {zone:1453}. {npc:278088} waits in the {object:2098}.",
+  "comment": "Step 111: Stormwind | {npc:257087} Gretchen Mayberry · {zone:1453} Stormwind · {npc:278088} Abigail Lawson · {object:2098} Cathedral Square",
+  "fa": "{npc:257087} به {zone:1453} پرواز می‌کند. {npc:278088} در {object:2098} منتظر است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Train before the {zone:1418}",
+  "comment": "Step 113: Train before the Badlands | {zone:1418} Badlands",
+  "fa": "قبل از {zone:1418} آموزش ببین"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "No class trainer stands in the {zone:2548}, and the {zone:1418} & {zone:1425} guide passes none: {npc:257087} flies to {zone:1453}, where you train before you go on.",
+  "comment": "{zone:2548} Riverglades · {zone:1418} Badlands · {zone:1425} Hinterlands · {npc:257087} Gretchen Mayberry · {zone:1453} Stormwind",
+  "fa": "هیچ مربی کلاسی در {zone:2548} نیست و راهنمای {zone:1418} و {zone:1425} از کنار هیچ‌کدام رد نمی‌شود: {npc:257087} به {zone:1453} پرواز می‌کند، جایی که قبل از ادامه آموزش می‌بینی."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Your class trainer",
+  "comment": "Step 114: Your class trainer",
+  "fa": "مربی کلاس تو"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "No class trainer stands in the {zone:2548}: train here in {zone:1453} before you fly on.",
+  "comment": "{zone:2548} Riverglades · {zone:1453} Stormwind",
+  "fa": "هیچ مربی کلاسی در {zone:2548} نیست: اینجا در {zone:1453} قبل از پرواز بعدی آموزش ببین."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Shaman trainer",
+  "comment": "Step 116: Shaman trainer",
+  "fa": "مربی shaman"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "No shaman trainer stands in the {zone:2548} or in {zone:1453}, and the {zone:1418} & {zone:1425} guide passes none: fly to {area:1537} and train there; {area:144} is a short flight on.",
+  "comment": "{zone:2548} Riverglades · {zone:1453} Stormwind · {zone:1418} Badlands · {zone:1425} Hinterlands · {area:1537} Ironforge · {area:144} Thelsamar",
+  "fa": "هیچ مربی shaman در {zone:2548} یا در {zone:1453} نیست و راهنمای {zone:1418} و {zone:1425} از کنار هیچ‌کدام رد نمی‌شود: به {area:1537} پرواز کن و آنجا آموزش ببین؛ {area:144} یک پرواز کوتاه بعد از آن است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "Leave {zone:1453}",
+  "comment": "Step 117: Leave Stormwind | {zone:1453} Stormwind",
+  "fa": "از {zone:1453} بیرون برو"
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The next guide starts in the {zone:1418}, south of {zone:1432}: fly to {area:144}. {zone:1453}'s gryphon master stands in the {object:2096}.",
+  "comment": "{zone:1418} Badlands · {zone:1432} Loch Modan · {area:144} Thelsamar · {zone:1453} Stormwind · {object:2096} Trade District",
+  "fa": "راهنمای بعدی در {zone:1418} شروع می‌شود، جنوب {zone:1432}: به {area:144} پرواز کن. مسئول گریفون {zone:1453} در {object:2096} ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "No flight path to {area:144} yet: go to {zone:1455} (by the {area:2257} from {zone:1453}), ride out of its gates east through {zone:1426} and the tunnel into {zone:1432}, and on along the road to {area:144}.",
+  "comment": "Step 118: Loch Modan | {area:144} Thelsamar · {zone:1455} Ironforge · {area:2257} Deeprun Tram · {zone:1453} Stormwind · {zone:1426} Dun Morogh · {zone:1432} Loch Modan",
+  "fa": "هنوز مسیر پروازی به {area:144} نداری: به {zone:1455} برو (با {area:2257} از {zone:1453})، از دروازه‌هایش به سمت شرق از میان {zone:1426} و تونل وارد {zone:1432} شو و در امتداد جاده تا {area:144} ادامه بده."
+ },
+ {
+  "guide": "forever/alliance/40-50/01b-riverglades",
+  "en": "The next guide starts in the {zone:1418}, south of {zone:1432}: fly to {area:144}.",
+  "comment": "{zone:1418} Badlands · {zone:1432} Loch Modan · {area:144} Thelsamar",
+  "fa": "راهنمای بعدی در {zone:1418} شروع می‌شود، جنوب {zone:1432}: به {area:144} پرواز کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{zone:1418}, {zone:1432}, Arathi and Alterac clean-up, then Theramore.",
+  "comment": "Guide | {zone:1418} Badlands · {zone:1432} Loch Modan",
+  "fa": "{zone:1418}، {zone:1432}، پاک‌سازی Arathi و Alterac، بعد Theramore."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:1470} is below ground in {area:144}, by the inn, where the flight lands. His mushrooms grow in the {area:1517} dig at the {zone:1418}' northern edge, on this guide's loop back north.",
+  "comment": "Step 1: Thelsamar | {npc:1470} Ghak Healtouch · {area:144} Thelsamar · {area:1517} Uldaman · {zone:1418} Badlands",
+  "fa": "{npc:1470} زیر زمین در {area:144} است، کنار مسافرخانه، جایی که پرواز فرود می‌آید. قارچ‌هایش در حفاری {area:1517} در لبهٔ شمالی {zone:1418} می‌رویند، در دور برگشت این راهنما به شمال."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride south out of {zone:1432} through the pass into the {zone:1418}; {npc:2860} camps at the dig.",
+  "comment": "Step 3: Hammertoe's Digsite | {zone:1432} Loch Modan · {zone:1418} Badlands · {npc:2860} Sigrun Ironhew",
+  "fa": "از {zone:1432} به سمت جنوب از میان گذرگاه وارد {zone:1418} شو؛ {npc:2860} در حفاری کمپ زده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{quest:706}: its {item:4612} is a rare drop, so the work and hand-in are optional too",
+  "comment": "{quest:706} Fiery Blaze Enchantments · {item:4612} Black Drake's Heart",
+  "fa": "{quest:706}: {item:4612} آن دراپ ریری است، پس کار و تحویلش هم اختیاری‌اند"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2888} camps by himself in {area:1898}, south-east of the digsite.",
+  "comment": "Step 4: Garek | {npc:2888} Garek · {area:1898} Dustwind Gulch",
+  "fa": "{npc:2888} تنها در {area:1898} کمپ زده است، جنوب‌شرق محل حفاری."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2921} camps north-west of the {area:1877}, on the way to {npc:2944}'s western loop.",
+  "comment": "Step 5: Lotwil Veriatus | {npc:2921} Lotwil Veriatus · {area:1877} Valley of Fangs · {npc:2944} Boss Tho'grun",
+  "fa": "{npc:2921} شمال‌غرب {area:1877} کمپ زده است، در راه دور غربی {npc:2944}."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Greater Rock Elementals",
+  "comment": "Step 6: Greater Rock Elementals | plural, as words: Greater Rock Elementals = {npc:2736} Greater Rock Elemental",
+  "fa": "Greater Rock Elementalها"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "The Greater Rock Elementals (42-44) roam the rocky hills in the south-west of the {zone:1418}, beside {npc:2944}'s patrol path.",
+  "comment": "{zone:1418} Badlands · {npc:2944} Boss Tho'grun | plural, as words: Greater Rock Elementals = {npc:2736} Greater Rock Elemental",
+  "fa": "Greater Rock Elementalها (42-44) در تپه‌های سنگی جنوب‌غرب {zone:1418} پرسه می‌زنند، کنار مسیر گشت {npc:2944}."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2944} does not stay at {area:342}: he walks a long loop around the {zone:1418} with his guards, from the camp in the west along the south of the zone to about 61,69, north to about 49,49 and back west to the camp. The arrow follows his loop west from here until you meet him.",
+  "comment": "Step 7: Boss Tho'grun | {npc:2944} Boss Tho'grun · {area:342} Camp Boff · {zone:1418} Badlands",
+  "fa": "{npc:2944} در {area:342} نمی‌ماند: با نگهبان‌هایش دور طولانی‌ای دور {zone:1418} می‌زند، از کمپ در غرب در امتداد جنوب منطقه تا حدود 61,69، به سمت شمال تا حدود 49,49 و به سمت غرب به کمپ برمی‌گردد. فلش دور او را از اینجا به سمت غرب دنبال می‌کند تا به او برسی."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Hand the bracers back to {npc:2921} on the ride east to {npc:2888}.",
+  "comment": "Step 8: Lotwil Veriatus | {npc:2921} Lotwil Veriatus · {npc:2888} Garek",
+  "fa": "مچ‌بندها را در راه شرق به سمت {npc:2888} به {npc:2921} برگردان."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride back east to {area:1898}.",
+  "comment": "Step 9: Garek | {area:1898} Dustwind Gulch",
+  "fa": "به سمت شرق به {area:1898} برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2888}'s next task is an elite hunt: skip it.",
+  "comment": "{npc:2888} Garek",
+  "fa": "کار بعدی {npc:2888} یک شکار الیت است: ردش کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "The Scalding Whelps nest in the ravine east of {npc:2888}; leave the Scorched Guardians (elite) alone. The {item:4612} drops rarely: take it if it comes while you grind.",
+  "comment": "{npc:2888} Garek · {item:4612} Black Drake's Heart | plural, as words: Scalding Whelps = {npc:2725} Scalding Whelp · Scorched Guardians = {npc:2726} Scorched Guardian",
+  "fa": "Scalding Whelpها در درهٔ شرق {npc:2888} لانه دارند؛ Scorched Guardianها (الیت) را رها کن. {item:4612} به‌ندرت دراپ می‌شود: اگر هنگام گرایند آمد بگیرش."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "The {area:1517} dig",
+  "comment": "Step 12: Badlands | {area:1517} Uldaman",
+  "fa": "حفاری {area:1517}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "On the ride north out of the {zone:1418}: the Stonevault troggs dig outside {area:1517} at the northern edge. The carved urns and the magenta mushroom clusters sit in their caves and tunnels, outside the dungeon itself.",
+  "comment": "Step 13: The Uldaman dig | {zone:1418} Badlands · {area:1517} Uldaman",
+  "fa": "در راه شمال بیرون از {zone:1418}: troggهای Stonevault بیرون {area:1517} در لبهٔ شمالی حفر می‌کنند. کوزه‌های حکاکی‌شده و خوشه‌های قارچ سرخابی در غارها و تونل‌هایشان هستند، بیرون خود دانجن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{item:8047}; below ground",
+  "comment": "{item:8047} Magenta Fungus Cap",
+  "fa": "{item:8047}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{object:2743}; below ground",
+  "comment": "{object:2743} Carved Stone Urn",
+  "fa": "{object:2743}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Back to {zone:1432}",
+  "comment": "Step 14: Back to Loch Modan | {zone:1432} Loch Modan",
+  "fa": "به {zone:1432} برگرد"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride north through the pass into {zone:1432} and east along the south shore to Ironband's camp.",
+  "comment": "Step 15: Ironband's Excavation Site | {zone:1432} Loch Modan",
+  "fa": "به سمت شمال از میان گذرگاه وارد {zone:1432} شو و در امتداد ساحل جنوبی به سمت شرق تا کمپ Ironband برو."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride west along the loch to {area:144}.",
+  "comment": "Step 16: Thelsamar | {area:144} Thelsamar",
+  "fa": "در امتداد دریاچه به سمت غرب تا {area:144} بران."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Fly to {area:271} for {npc:1356}'s errand to {npc:2276}.",
+  "comment": "{area:271} Southshore · {npc:1356} Prospector Stormpike · {npc:2276} Magistrate Henry Maleb",
+  "fa": "برای کار {npc:1356} پیش {npc:2276} به {area:271} پرواز کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2276}, inside the town hall",
+  "comment": "Step 18: Southshore: Dark Council | {npc:2276} Magistrate Henry Maleb",
+  "fa": "{npc:2276}، داخل شهرداری"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{quest:537}: Argus Shadow Mages and {npc:2320} north of {area:280}",
+  "comment": "{quest:537} Dark Council · {npc:2320} Nagaz · {area:280} Strahnbrad | plural, as words: Argus Shadow Mages = {npc:2318} Argus Shadow Mage",
+  "fa": "{quest:537}: Argus Shadow Mageها و {npc:2320} شمال {area:280}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{area:271}: {quest:537} (catch-up)",
+  "comment": "Step 19: Southshore: Dark Council (catch-up) | {area:271} Southshore · {quest:537} Dark Council",
+  "fa": "{area:271}: {quest:537} (جبران)"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2276}: catch-up if 525 was handed in before this guide",
+  "comment": "{npc:2276} Magistrate Henry Maleb",
+  "fa": "{npc:2276}: جبران، اگر 525 قبل از این راهنما تحویل داده شده باشد"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride north from {area:271} past {area:280}: Argus Shadow Mages (35-36) hold the ridge north-east of the ruins, and {npc:2320} (40) waits at the Syndicate house further north-west. Loot the {object:1765} right beside him for the {item:3706} and right-click it.",
+  "comment": "{area:271} Southshore · {area:280} Strahnbrad · {npc:2320} Nagaz · {object:1765} Worn Wooden Chest · {item:3706} Ensorcelled Parchment | plural, as words: Argus Shadow Mages = {npc:2318} Argus Shadow Mage",
+  "fa": "از {area:271} به سمت شمال از کنار {area:280} بران: Argus Shadow Mageها (35-36) برآمدگی شمال‌شرق ویرانه‌ها را نگه می‌دارند و {npc:2320} (40) در خانهٔ Syndicate شمالی‌تر به سمت شمال‌غرب منتظر است. {object:1765} درست کنار او را برای {item:3706} لوت کن و رویش راست‌کلیک کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{object:1765} beside {npc:2320}: {item:3706}",
+  "comment": "{object:1765} Worn Wooden Chest · {npc:2320} Nagaz · {item:3706} Ensorcelled Parchment",
+  "fa": "{object:1765} کنار {npc:2320}: {item:3706}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{area:271} turn-ins",
+  "comment": "Step 21: Southshore turn-ins | {area:271} Southshore",
+  "fa": "تحویل‌های {area:271}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride back south to {area:271}: {npc:2276} and {npc:2277} both wait inside the town hall.",
+  "comment": "{area:271} Southshore · {npc:2276} Magistrate Henry Maleb · {npc:2277} Loremaster Dibbs",
+  "fa": "به سمت جنوب به {area:271} برگرد: {npc:2276} و {npc:2277} هر دو داخل شهرداری منتظرند."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2277}, inside",
+  "comment": "{npc:2277} Loremaster Dibbs",
+  "fa": "{npc:2277}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{quest:554}: for {npc:1356} in {zone:1455}",
+  "comment": "{quest:554} Stormpike's Deciphering · {npc:1356} Prospector Stormpike · {zone:1455} Ironforge",
+  "fa": "{quest:554}: برای {npc:1356} در {zone:1455}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2277} stands right here in {area:271}.",
+  "comment": "Step 22: Southshore: Loremaster Dibbs | {npc:2277} Loremaster Dibbs · {area:271} Southshore",
+  "fa": "{npc:2277} درست همین‌جا در {area:271} ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2277}: {area:301} report bundle",
+  "comment": "{npc:2277} Loremaster Dibbs · {area:301} Savage Coast",
+  "fa": "{npc:2277}: بستهٔ گزارش {area:301}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:3980} preaches upstairs in the inn, a few steps east of the town hall.",
+  "comment": "Step 23: Southshore: Raleigh the Devout | {npc:3980} Raleigh the Devout",
+  "fa": "{npc:3980} طبقهٔ بالای مسافرخانه موعظه می‌کند، چند قدم شرق شهرداری."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:3980}, upstairs",
+  "comment": "{npc:3980} Raleigh the Devout",
+  "fa": "{npc:3980}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Raleigh's next errand is in the {area:796}: skip it.",
+  "comment": "{area:796} Scarlet Monastery",
+  "fa": "کار بعدی Raleigh در {area:796} است: ردش کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Ride into the {object:32356} to hand the deciphered parchment to {npc:1356}.",
+  "comment": "Step 25: Prospector Stormpike | {object:32356} Hall of Explorers · {npc:1356} Prospector Stormpike",
+  "fa": "وارد {object:32356} شو تا طومار رمزگشایی‌شده را به {npc:1356} تحویل دهی."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "{npc:2786} stands in the {object:32383}.",
+  "comment": "Step 26: Gerrig Bonegrip | {npc:2786} Gerrig Bonegrip · {object:32383} Forlorn Cavern",
+  "fa": "{npc:2786} در {object:32383} ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Mudsprocket",
+  "comment": "Step 31: Mudsprocket",
+  "fa": "Mudsprocket"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Take the road south-west out of Theramore to Mudsprocket, the goblin camp at the edge of the {area:511}. {npc:270723} and {npc:270727} stand together in the camp.",
+  "comment": "{area:511} Wyrmbog · {npc:270723} Drazzit Dripvalve · {npc:270727} Gizzix Grimegurgle",
+  "fa": "جاده را به سمت جنوب‌غرب از Theramore بیرون تا Mudsprocket بگیر، کمپ goblin در لبهٔ {area:511}. {npc:270723} و {npc:270727} با هم در کمپ ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "The {area:511}",
+  "comment": "Step 32: The Wyrmbog | {area:511} Wyrmbog",
+  "fa": "{area:511}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "The {item:280092} grows in the bog east of the camp: gather it first. Then the Searing Hatchlings and Whelps (41-43) and the Firemane dragonkin nest in the bog north and west of Mudsprocket, on the way back; all of them drop the shed scales.\nCareful: the Firemane Scalebanes and Flamecallers are 43-44 and cast fire: pull them one at a time.",
+  "comment": "{item:280092} Wyrmtail | plural, as words: Searing Hatchlings = {npc:4323} Searing Hatchling · Firemane Scalebanes = {npc:4328} Firemane Scalebane",
+  "fa": "{item:280092} در باتلاق شرق کمپ می‌روید: اول آن را جمع کن. بعد Searing Hatchlingها و Whelpها (41-43) و dragonkinهای Firemane در باتلاق شمال و غرب Mudsprocket لانه دارند، در راه برگشت؛ همه‌شان فلس‌های ریخته را دراپ می‌کنند.\nمراقب باش: Firemane Scalebaneها و Flamecallerها 43-44 هستند و آتش کست می‌کنند: آن‌ها را یکی‌یکی پول کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Then ride back north-east to Theramore's flight master.",
+  "comment": "Step 33: Mudsprocket",
+  "fa": "بعد به سمت شمال‌شرق پیش مسئول پرواز Theramore برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "Warlock: {quest:3631}",
+  "comment": "Step 36: Warlock: Summon Felsteed | {quest:3631} Summon Felsteed",
+  "fa": "Warlock: {quest:3631}"
+ },
+ {
+  "guide": "forever/alliance/40-50/02-badlands",
+  "en": "From Theramore, ride north into the {zone:1413} to {area:392}, or fly if you know its flight path. {npc:6251} teaches in the house by the bank.",
+  "comment": "{zone:1413} Barrens · {area:392} Ratchet · {npc:6251} Strahad Farsan",
+  "fa": "از Theramore، به سمت شمال وارد {zone:1413} تا {area:392} بران، یا اگر مسیر پروازش را می‌دانی پرواز کن. {npc:6251} در خانهٔ کنار بانک آموزش می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Feathermoon's isle, ogres, yetis and the {area:1121}.",
+  "comment": "Guide | {area:1121} Isle of Dread",
+  "fa": "جزیرهٔ Feathermoon، ogreها، yetiها و {area:1121}."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Two new flight paths for later",
+  "comment": "",
+  "fa": "دو مسیر پرواز جدید برای بعد"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Then on to {zone:1446}",
+  "comment": "{zone:1446} Tanaris",
+  "fa": "بعد ادامه تا {zone:1446}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Boats to and from the island",
+  "comment": "",
+  "fa": "قایق‌ها به جزیره و از جزیره"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{area:489} flight master",
+  "comment": "Step 2: Thalanaar flight master | {area:489} Thalanaar",
+  "fa": "مسئول پرواز {area:489}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Boat to {area:1116}",
+  "comment": "Step 3: Boat to Feathermoon Stronghold | {area:1116} Feathermoon Stronghold",
+  "fa": "قایق به {area:1116}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{area:1116} stands on {area:1120}, off the {area:1108}: the boat from the coast's dock crosses to it. Sweep from the north courtyard ({npc:7852}, {npc:7941}, inn, flight master) south to {npc:3936} and {npc:7877}, then east to {npc:7880} (upstairs in his building: go up inside, the arrow cannot tell the floors apart), {npc:7764} and {npc:7900}.",
+  "comment": "Step 4: Feathermoon Stronghold | {area:1116} Feathermoon Stronghold · {area:1120} Sardor Isle · {area:1108} Forgotten Coast · {npc:7852} Pratt McGrubben · {npc:7941} Mardrack Greenwell · {npc:3936} Shandris Feathermoon · {npc:7877} Latronicus Moonspear · {npc:7880} Ginro Hearthkindle · {npc:7764} Troyas Moonbreeze · {npc:7900} Angelas Moonbreeze",
+  "fa": "{area:1116} روی {area:1120} ایستاده است، بیرون {area:1108}: قایق از اسکلهٔ ساحل به آنجا می‌رود. از حیاط شمالی ({npc:7852}، {npc:7941}، مسافرخانه، مسئول پرواز) به سمت جنوب تا {npc:3936} و {npc:7877} بگرد، بعد به سمت شرق تا {npc:7880} (طبقهٔ بالای ساختمانش: از داخل بالا برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد)، {npc:7764} و {npc:7900}."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7941}, by the vendor stall",
+  "comment": "{npc:7941} Mardrack Greenwell",
+  "fa": "{npc:7941}، کنار غرفهٔ فروشنده"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7877}, beside {npc:3936}",
+  "comment": "{npc:7877} Latronicus Moonspear · {npc:3936} Shandris Feathermoon",
+  "fa": "{npc:7877}، کنار {npc:3936}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7880}, upstairs",
+  "comment": "{npc:7880} Ginro Hearthkindle",
+  "fa": "{npc:7880}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7764}: his answer waits in {area:702}, later",
+  "comment": "{npc:7764} Troyas Moonbreeze · {area:702} Rut'theran Village",
+  "fa": "{npc:7764}: جوابش در {area:702} منتظر است، بعداً"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Walk south along the island to the naga ruins; the gazebo stands among them.",
+  "comment": "Step 5: Ruins of Solarsal",
+  "fa": "در امتداد جزیره به سمت جنوب تا ویرانه‌های naga پیاده برو؛ آلاچیق میان آن‌ها ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Hatecrest naga",
+  "comment": "Step 7: Hatecrest naga",
+  "fa": "nagaهای Hatecrest"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Back to the {area:1117}. Every Hatecrest naga there can drop scales.",
+  "comment": "{area:1117} Ruins of Solarsal",
+  "fa": "به {area:1117} برگرد. هر naga از Hatecrest آنجا می‌تواند فلس دراپ کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:8136} waits for the end of the mainland loop.",
+  "comment": "Step 8: Feathermoon Stronghold | {npc:8136} Lord Shalzaru",
+  "fa": "{npc:8136} منتظر پایان دور سرزمین اصلی است."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Boat to {area:1108}",
+  "comment": "Step 9: Boat to Forgotten Coast | {area:1108} Forgotten Coast",
+  "fa": "قایق به {area:1108}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "The courier's boat",
+  "comment": "Step 10: Feralas",
+  "fa": "قایق پیک"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Take the boat to the {area:1108} and follow the shore south to the wrecked row boat on the beach.",
+  "comment": "Step 11: The courier's boat | {area:1108} Forgotten Coast",
+  "fa": "قایق را به {area:1108} بگیر و ساحل را به سمت جنوب تا قایق پارویی خراب روی ساحل دنبال کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Hippogryph nests",
+  "comment": "Step 12: Hippogryph nests",
+  "fa": "لانه‌های hippogryph"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride south-east toward the {area:2522}: the hippogryph nests sit on the hills around 56.6,75.9. Pick up one {item:8564} for the Egg-O-Matic in {area:976}; leave the Frayfeather hippogryphs (44-46) alone once you have it.",
+  "comment": "{area:2522} Ruins of Isildien · {item:8564} Hippogryph Egg · {area:976} Gadgetzan",
+  "fa": "به سمت جنوب‌شرق به طرف {area:2522} بران: لانه‌های hippogryph روی تپه‌ها حدود 56.6,75.9 هستند. یک {item:8564} برای Egg-O-Matic در {area:976} بردار؛ وقتی گرفتی‌اش hippogryphهای Frayfeather (44-46) را رها کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{item:8564}, for the Egg-O-Matic in {area:976}",
+  "comment": "{item:8564} Hippogryph Egg · {area:976} Gadgetzan",
+  "fa": "{item:8564}، برای Egg-O-Matic در {area:976}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Gordunni ogres",
+  "comment": "Step 13: Gordunni ogres",
+  "fa": "ogreهای Gordunni"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride east to the Gordunni camp in the hills south-east of the yeti valley: Warlocks and Shaman hold the camp, Brutes wander the slopes around it and further north.\nCareful: the {npc:5236} are 44-45 and the Warlocks 43-44, casters a level or two over you here: pull them one at a time from the camp's edge, and take the Brutes (42-43) on the slopes first.",
+  "comment": "{npc:5236} Gordunni Shaman",
+  "fa": "به سمت شرق تا کمپ Gordunni در تپه‌های جنوب‌شرق درهٔ yeti بران: Warlockها و Shamanها کمپ را نگه می‌دارند، Bruteها در دامنه‌های اطراف آن و شمالی‌تر پرسه می‌زنند.\nمراقب باش: {npc:5236}ها 44-45 و Warlockها 43-44 هستند، کسترهایی یک یا دو لول بالاتر از تو اینجا: آن‌ها را یکی‌یکی از لبهٔ کمپ پول کن و اول Bruteها (42-43) را در دامنه‌ها بزن."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride north into the yeti valley. Every Feral Scar yeti can drop a thick hide; {npc:5346} (level 48) prowls the middle.",
+  "comment": "Step 14: Feral Scar Vale | {npc:5346} Bloodroar the Stalker",
+  "fa": "به سمت شمال وارد درهٔ yeti شو. هر yeti از Feral Scar می‌تواند پوست ضخیم دراپ کند؛ {npc:5346} (لول 48) در وسط پرسه می‌زند."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride back to the {area:1108} and take the boat to {area:1116}. {npc:7900} stands beside {npc:7880}'s building; {npc:7880} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. {npc:7852} is by the flight master, on the way out.",
+  "comment": "Step 15: Feathermoon Stronghold | {area:1108} Forgotten Coast · {area:1116} Feathermoon Stronghold · {npc:7900} Angelas Moonbreeze · {npc:7880} Ginro Hearthkindle · {npc:7852} Pratt McGrubben",
+  "fa": "به {area:1108} برگرد و قایق را به {area:1116} بگیر. {npc:7900} کنار ساختمان {npc:7880} ایستاده؛ {npc:7880} طبقهٔ بالای ساختمانش ایستاده است: از داخل بالا برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد. {npc:7852} کنار مسئول پرواز است، در راه خروج."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7879}, upstairs",
+  "comment": "{npc:7879} Quintis Jonespyre",
+  "fa": "{npc:7879}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Fly to {area:489}",
+  "comment": "Step 16: Fly to Thalanaar | {area:489} Thalanaar",
+  "fa": "به {area:489} پرواز کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Feathermoon flight master",
+  "comment": "",
+  "fa": "مسئول پرواز Feathermoon"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Back to the coast",
+  "comment": "Step 17: Back to the coast",
+  "fa": "برگشت به ساحل"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "You came into {zone:1444} from {zone:2652}, so {area:489}'s flight path is still to learn: take the boat back to the coast and ride east along the road; you pick up the flight path when this guide ends at {area:489}.",
+  "comment": "{zone:1444} Feralas · {zone:2652} Shen'dralas · {area:489} Thalanaar",
+  "fa": "از {zone:2652} وارد {zone:1444} شدی، پس مسیر پرواز {area:489} هنوز باید یاد گرفته شود: قایق را به ساحل برگردان و در امتداد جاده به سمت شرق بران؛ وقتی این راهنما در {area:489} تمام شود مسیر پرواز را می‌گیری."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Grimtotem camp",
+  "comment": "Step 18: Feralas",
+  "fa": "کمپ Grimtotem"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "From {area:489} ride west along the road to the Grimtotem camp north of it. {npc:7956} waits outside it; free the Sprite Darters from the pen in the middle and keep {npc:7956} and at least six of them alive.",
+  "comment": "{area:489} Thalanaar · {npc:7956} Kindal Moonweaver | plural, as words: Sprite Darters = {npc:5278} Sprite Darter",
+  "fa": "از {area:489} در امتداد جاده به سمت غرب تا کمپ Grimtotem شمال آن بران. {npc:7956} بیرون آن منتظر است؛ Sprite Darterها را از محوطهٔ وسط آزاد کن و {npc:7956} و دست‌کم شش‌تای آن‌ها را زنده نگه دار."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Grimtotem tauren",
+  "comment": "Step 20: Grimtotem tauren",
+  "fa": "taurenهای Grimtotem"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Careful: {npc:222286}, an elite of level 43, stands at the camp's north-east edge, around 67,39: pull the Naturalists, Raiders and Shamans away from her.",
+  "comment": "{npc:222286} Namida Grimtotem",
+  "fa": "مراقب باش: {npc:222286}، یک الیت لول 43، در لبهٔ شمال‌شرقی کمپ ایستاده است، حدود 67,39: Naturalistها، Raiderها و Shamanها را از او دور پول کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "for Tyrande in {zone:1457}: the route takes you there at 47",
+  "comment": "Step 21: Jer'kai Moonweaver | {zone:1457} Darnassus",
+  "fa": "برای Tyrande در {zone:1457}: مسیر در لول 47 تو را به آنجا می‌برد"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride south-east to the Woodpaw gnolls; the courier's backpacks lie in their southern camp, and a parcel inside them starts a delivery to {area:489}. The Zukk'ash hive is just south: fight down to the pod that holds Raschal, free him and keep him alive on the way out.",
+  "comment": "Step 22: The Writhing Deep | {area:489} Thalanaar",
+  "fa": "به سمت جنوب‌شرق تا gnollهای Woodpaw بران؛ کوله‌پشتی‌های پیک در کمپ جنوبی آن‌ها افتاده و بسته‌ای داخل آن‌ها تحویلی به {area:489} را شروع می‌کند. کندوی Zukk'ash درست جنوب است: با جنگ پایین برو تا غلافی که Raschal را نگه داشته، آزادش کن و در راه خروج زنده نگهش دار."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{item:11463}, from the backpacks",
+  "comment": "{item:11463} Undelivered Parcel",
+  "fa": "{item:11463}، از کوله‌پشتی‌ها"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{object:164954}, inside",
+  "comment": "{object:164954} Zukk'ash Pod",
+  "fa": "{object:164954}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride north-east to {area:489} on the {zone:1441} border to hand in the parcel and learn the flight path if you arrived from {zone:2652}.",
+  "comment": "Step 23: Thalanaar | {area:489} Thalanaar · {zone:1441} Thousand Needles · {zone:2652} Shen'dralas",
+  "fa": "به سمت شمال‌شرق تا {area:489} در مرز {zone:1441} بران تا بسته را تحویل دهی و اگر از {zone:2652} رسیده‌ای مسیر پرواز را یاد بگیری."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:4048} walks around {area:489}: look inside the circle on the map",
+  "comment": "{npc:4048} Falfindel Waywarder · {area:489} Thalanaar",
+  "fa": "{npc:4048} دور {area:489} راه می‌رود: داخل دایره روی نقشه بگرد"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Grind to 45",
+  "comment": "Step 25: Grind to 45",
+  "fa": "تا لول 45 گرایند کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Ride west into {area:1105}: its yetis are 43-45. The Rage Scar yetis in the hills to the north are 46-49: leave them. Or, with a group, run the {area:978} dungeon instead.",
+  "comment": "{area:1105} Feral Scar Vale · {area:978} Zul'Farrak",
+  "fa": "به سمت غرب وارد {area:1105} شو: yetiهایش 43-45 هستند. yetiهای Rage Scar در تپه‌های شمال 46-49 هستند: رهایشان کن. یا با یک پارتی، به‌جای آن ران دانجن {area:978} را برو."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "grind on {npc:5292} at {area:1105}, {zone:1444}",
+  "comment": "{npc:5292} Feral Scar Yeti · {area:1105} Feral Scar Vale · {zone:1444} Feralas",
+  "fa": "روی {npc:5292} در {area:1105}، {zone:1444} گرایند کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Only with the distress beacon, a rare drop in {zone:1444}: it starts a quest to find the robot it calls for.",
+  "comment": "Step 26: OOX-22/FE Distress Beacon | {zone:1444} Feralas",
+  "fa": "فقط با چراغ خطر، یک دراپ ریر در {zone:1444}: کوئستی را شروع می‌کند تا رباتی را که صدا می‌زند پیدا کنی."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "The robot sits in a small cave on the north side of {area:1105}, just north-west of the ruins. Escort it to the dock on the {area:1108}, where the boat to Feathermoon leaves; its reward waits with {npc:7406} in {area:35}, on the {zone:1425} guide's {area:35} stop.\nCareful: Three ambushes spawn during the escort, and the robot warns you before each one. The first is 3 yetis, just after the robot leaves the cave and climbs toward the road. The second is 3 gorillas, on the path that runs along the cliff. The third is about 4 gnolls, one of them a caster, where the route turns off toward the dock.",
+  "comment": "Step 27: Homing Robot OOX-22/FE | {area:1105} Feral Scar Vale · {area:1108} Forgotten Coast · {npc:7406} Oglethorpe Obnoticus · {area:35} Booty Bay · {zone:1425} Hinterlands",
+  "fa": "ربات در غار کوچکی در سمت شمالی {area:1105} نشسته است، درست شمال‌غرب ویرانه‌ها. آن را تا اسکله در {area:1108} اسکورت کن، جایی که قایق Feathermoon حرکت می‌کند؛ جایزه‌اش پیش {npc:7406} در {area:35} منتظر است، در توقف {area:35} راهنمای {zone:1425}.\nمراقب باش: سه کمین در طول اسکورت اسپاون می‌شوند و ربات قبل از هرکدام به تو هشدار می‌دهد. اولی 3 yeti است، درست بعد از اینکه ربات از غار بیرون می‌آید و به طرف جاده بالا می‌رود. دومی 3 گوریل است، در مسیری که در امتداد صخره می‌رود. سومی حدود 4 gnoll است، یکی از آن‌ها کستر، جایی که مسیر به طرف اسکله می‌پیچد."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Fly to Feathermoon",
+  "comment": "Step 28: Fly to Feathermoon",
+  "fa": "به Feathermoon پرواز کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7880} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 29: Feathermoon Stronghold | {npc:7880} Ginro Hearthkindle",
+  "fa": "{npc:7880} طبقهٔ بالای ساختمانش ایستاده است: از داخل بالا برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:3936}: {quest:4267}, for Tyrande in {zone:1457}",
+  "comment": "{npc:3936} Shandris Feathermoon · {quest:4267} Rise of the Silithid · {zone:1457} Darnassus",
+  "fa": "{npc:3936}: {quest:4267}، برای Tyrande در {zone:1457}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7900} in {area:1116} sends you to {npc:7771} at the {area:1938} in {zone:1446}, where the {zone:1446} guide stops for his dig.",
+  "comment": "Step 30: Angelas Moonbreeze | {npc:7900} Angelas Moonbreeze · {area:1116} Feathermoon Stronghold · {npc:7771} Marvon Rivetseeker · {area:1938} Broken Pillar · {zone:1446} Tanaris",
+  "fa": "{npc:7900} در {area:1116} تو را پیش {npc:7771} در {area:1938} در {zone:1446} می‌فرستد، جایی که راهنمای {zone:1446} برای حفاری او توقف می‌کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "for {npc:7771} at the {area:1938} in {zone:1446}: keep it",
+  "comment": "{npc:7771} Marvon Rivetseeker · {area:1938} Broken Pillar · {zone:1446} Tanaris",
+  "fa": "برای {npc:7771} در {area:1938} در {zone:1446}: نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Fly north to {area:702} and {zone:1457} for {npc:7764}' answer and Tyrande's hand-ins, then hearth straight back to {area:1116}.",
+  "comment": "{area:702} Rut'theran Village · {zone:1457} Darnassus · {npc:7764} Troyas Moonbreeze · {area:1116} Feathermoon Stronghold",
+  "fa": "به سمت شمال تا {area:702} و {zone:1457} پرواز کن برای جواب {npc:7764} و تحویل‌های Tyrande، بعد مستقیم با Hearthstone به {area:1116} برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Fly north to {area:442} for the boat to {area:702} and {zone:1457} ({npc:7764}' answer and Tyrande's hand-ins), then hearth straight back to {area:1116}.",
+  "comment": "{area:442} Auberdine · {area:702} Rut'theran Village · {zone:1457} Darnassus · {npc:7764} Troyas Moonbreeze · {area:1116} Feathermoon Stronghold",
+  "fa": "به سمت شمال تا {area:442} پرواز کن برای قایق به {area:702} و {zone:1457} (جواب {npc:7764} و تحویل‌های Tyrande)، بعد مستقیم با Hearthstone به {area:1116} برگرد."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Take the boat from {area:442}'s dock to {area:702}; {npc:3838}, the hippogryph master, stands on the rise just east of the landing: learn the flight path on the way up to the village.",
+  "comment": "Step 33: Teldrassil | {area:442} Auberdine · {area:702} Rut'theran Village · {npc:3838} Vesprystus",
+  "fa": "قایق را از اسکلهٔ {area:442} به {area:702} بگیر؛ {npc:3838}، مسئول hippogryph، روی بلندی درست شرق محل فرود ایستاده است: در راه بالا به روستا مسیر پرواز را یاد بگیر."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7907} stands upstairs, above {npc:7916}: go up inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 34: Rut'theran Village | {npc:7907} Daryn Lightwind · {npc:7916} Erelas Ambersky",
+  "fa": "{npc:7907} طبقهٔ بالا ایستاده است، بالای {npc:7916}: از داخل بالا برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7916}: the feathers lie in the {zone:1425}, later",
+  "comment": "{npc:7916} Erelas Ambersky · {zone:1425} Hinterlands",
+  "fa": "{npc:7916}: پرها در {zone:1425} افتاده‌اند، بعداً"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "the book on her table",
+  "comment": "",
+  "fa": "کتاب روی میز او"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:7763} in {area:976}: keep it",
+  "comment": "{npc:7763} Curgle Cranklehop · {area:976} Gadgetzan",
+  "fa": "{npc:7763} در {area:976}: نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Temple of the Moon",
+  "comment": "Step 36: Temple of the Moon",
+  "fa": "معبد ماه"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Step through the portal into {zone:1457}. The Temple of the Moon is in the south of the city.",
+  "comment": "{zone:1457} Darnassus",
+  "fa": "از پورتال وارد {zone:1457} شو. معبد ماه در جنوب شهر است."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:8396} stands in the Temple of the Moon: her delivery goes to {npc:239822} at {area:3137} in {zone:1447}, on the next guide.",
+  "comment": "Step 37: Sentinel Dalia Sunblade | {npc:8396} Sentinel Dalia Sunblade · {npc:239822} Commander Truesong · {area:3137} Talrendis Point · {zone:1447} Azshara",
+  "fa": "{npc:8396} در معبد ماه ایستاده است: تحویل او پیش {npc:239822} در {area:3137} در {zone:1447} می‌رود، در راهنمای بعدی."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{npc:3516}, at the top of the tree",
+  "comment": "Step 41: Cenarion Enclave | {npc:3516} Arch Druid Fandral Staghelm",
+  "fa": "{npc:3516}، در بالای درخت"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "the soil comes from {zone:1449}, later",
+  "comment": "Step 43: Cenarion Enclave | {zone:1449} Un'Goro Crater",
+  "fa": "خاک از {zone:1449} می‌آید، بعداً"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "To {area:1116}",
+  "comment": "Step 44: To Feathermoon Stronghold | {area:1116} Feathermoon Stronghold",
+  "fa": "به {area:1116}"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Your Hearthstone is set at {area:1116}: hearth back to the inn for the {area:1121}, then fly east to {area:489} and {zone:1446}.",
+  "comment": "{area:1116} Feathermoon Stronghold · {area:1121} Isle of Dread · {area:489} Thalanaar · {zone:1446} Tanaris",
+  "fa": "Hearthstone تو در {area:1116} تنظیم شده است: با آن به مسافرخانه برگرد برای {area:1121}، بعد به سمت شرق تا {area:489} و {zone:1446} پرواز کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Swim south from {area:1120} to the {area:1121}. Hatecrest Serpent Guards and Sorceresses hold it; {npc:8136} (level 47) waits in the cave at its south end. Pull his guards first.",
+  "comment": "{area:1120} Sardor Isle · {area:1121} Isle of Dread · {npc:8136} Lord Shalzaru | plural, as words: Hatecrest Serpent Guards = {npc:5333} Hatecrest Serpent Guard",
+  "fa": "از {area:1120} به سمت جنوب تا {area:1121} شنا کن. Hatecrest Serpent Guardها و Sorceressها آن را نگه می‌دارند؛ {npc:8136} (لول 47) در غار انتهای جنوبی آن منتظر است. اول نگهبان‌هایش را پول کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "{item:9248}; below ground",
+  "comment": "{item:9248} Mysterious Relic",
+  "fa": "{item:9248}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/40-50/03-feralas",
+  "en": "Swim back north to {area:1120}: {npc:7877} and {npc:7878} stand near the entrance.",
+  "comment": "Step 46: Feathermoon Stronghold | {area:1120} Sardor Isle · {npc:7877} Latronicus Moonspear · {npc:7878} Vestia Moonspear",
+  "fa": "به سمت شمال تا {area:1120} شنا کن و برگرد: {npc:7877} و {npc:7878} نزدیک ورودی ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{zone:1446} & South-west Azshara",
+  "comment": "Guide | {zone:1446} Tanaris",
+  "fa": "{zone:1446} و جنوب‌غرب Azshara"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The {area:2240} lies on the {area:439} in south-east {zone:1441}: {npc:4454} is in the gnomes' camp beside the track, {npc:4630} and {npc:4709} by the goblins' camp. With {quest:1137} handed in, {npc:4630} has work: {npc:4630} first, then {npc:4709}, who runs off to keep Rizzle busy; then take Rizzle's plans from the gnomes' camp and bring them back to {npc:4630}.",
+  "comment": "Step 2: Mirage Raceway | {area:2240} Mirage Raceway · {area:439} Shimmering Flats · {zone:1441} Thousand Needles · {npc:4454} Fizzle Brassbolts · {npc:4630} Pozzik · {npc:4709} Zamek · {quest:1137} News for Fizzle",
+  "fa": "{area:2240} روی {area:439} در جنوب‌شرق {zone:1441} قرار دارد: {npc:4454} در کمپ gnomeها کنار مسیر است، {npc:4630} و {npc:4709} کنار کمپ goblinها. با تحویل {quest:1137}، {npc:4630} کار دارد: اول {npc:4630}، بعد {npc:4709} که می‌دود تا Rizzle را مشغول نگه دارد؛ بعد نقشه‌های Rizzle را از کمپ gnomeها بردار و پیش {npc:4630} برگردان."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:4454}: {quest:1137}, from Martek in the {zone:1418}",
+  "comment": "{npc:4454} Fizzle Brassbolts · {quest:1137} News for Fizzle · {zone:1418} Badlands",
+  "fa": "{npc:4454}: {quest:1137}، از Martek در {zone:1418}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:4630}: {quest:1183}, from {npc:2496} in {area:35}",
+  "comment": "{npc:4630} Pozzik · {quest:1183} Goblin Sponsorship · {npc:2496} Baron Revilgaz · {area:35} Booty Bay",
+  "fa": "{npc:4630}: {quest:1183}، از {npc:2496} در {area:35}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:4706}, beside {npc:4630}",
+  "comment": "{npc:4706} Razzeric · {npc:4630} Pozzik",
+  "fa": "{npc:4706}، کنار {npc:4630}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:4706}: the shipping crate sits beside Goodsteel's crate outside Theramore, on the Un'Goro guide",
+  "comment": "{npc:4706} Razzeric",
+  "fa": "{npc:4706}: جعبهٔ حمل کنار جعبهٔ Goodsteel بیرون Theramore نشسته است، در راهنمای Un'Goro"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride south-east off the {area:439} into {zone:1446}. {area:976} is just inside the border.",
+  "comment": "Step 4: Gadgetzan | {area:439} Shimmering Flats · {zone:1446} Tanaris · {area:976} Gadgetzan",
+  "fa": "از {area:439} به سمت جنوب‌شرق وارد {zone:1446} شو. {area:976} درست داخل مرز است."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:2864}, north side of town",
+  "comment": "{quest:2864} Tran'rek",
+  "fa": "{quest:2864}، سمت شمالی شهر"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7564}: Dew Collectors (47-48) on the northern rim of {area:980} right beside {npc:5955}",
+  "comment": "{npc:7564} Marin Noggenfogger · {area:980} Thistleshrub Valley · {npc:5955} Tooga",
+  "fa": "{npc:7564}: Dew Collectorها (47-48) روی لبهٔ شمالی {area:980} درست کنار {npc:5955}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7407}, by the water tower",
+  "comment": "{npc:7407} Chief Engineer Bilgewhizzle",
+  "fa": "{npc:7407}، کنار برج آب"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7408}, next to him",
+  "comment": "{npc:7408} Spigot Operator Luglunket",
+  "fa": "{npc:7408}، کنار او"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:14743}: {quest:97536}, dump the crate five times across the desert",
+  "comment": "{npc:14743} Jhordy Lapforge · {quest:97536} Gnomish Garbage",
+  "fa": "{npc:14743}: {quest:97536}، جعبه را پنج بار در سراسر صحرا خالی کن"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7763}: {quest:2944}, take Gammerita's photo on the {zone:1425} coast",
+  "comment": "{npc:7763} Curgle Cranklehop · {quest:2944} The Super Snapper FX · {zone:1425} Hinterlands",
+  "fa": "{npc:7763}: {quest:2944}، عکس Gammerita را در ساحل {zone:1425} بگیر"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Drop the {item:8564} from {zone:1444} into the {object:142071} in the middle of {area:976}.",
+  "comment": "Step 5: The Super Egg-O-Matic | {item:8564} Hippogryph Egg · {zone:1444} Feralas · {object:142071} Egg-O-Matic · {area:976} Gadgetzan",
+  "fa": "{item:8564} از {zone:1444} را داخل {object:142071} در وسط {area:976} بینداز."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{object:142071}, in the middle of town",
+  "comment": "{object:142071} Egg-O-Matic",
+  "fa": "{object:142071}، در وسط شهر"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "For your {area:978} run, later in this guide: {quest:2864} wants scarab shells, {npc:7407}, by the water tower, his {quest:2768} back, and Trenton Lighthammer Troll Temper from the Sandfury trolls.",
+  "comment": "Step 6: Gadgetzan | {area:978} Zul'Farrak · {quest:2864} Tran'rek · {npc:7407} Chief Engineer Bilgewhizzle · {quest:2768} Divino-matic Rod",
+  "fa": "برای ران {area:978} تو، در ادامهٔ این راهنما: {quest:2864} پوسته‌های سوسک می‌خواهد، {npc:7407} کنار برج آب {quest:2768} خودش را پس می‌خواهد و Trenton Lighthammer از trollهای Sandfury Troll Temper می‌خواهد."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride east across the dunes to the goblin harbour on the north-east coast.",
+  "comment": "Step 7: Steamwheedle Port",
+  "fa": "از روی تپه‌های شنی به سمت شرق تا بندر goblinها در ساحل شمال‌شرقی بران."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:260405}, on the pier",
+  "comment": "{npc:260405} Wharfmaster Steamfizzle",
+  "fa": "{npc:260405}، روی اسکله"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:260857}: for {npc:220984} in {area:976}",
+  "comment": "{npc:260857} Tazzik · {npc:220984} Fizbuz Mithril · {area:976} Gadgetzan",
+  "fa": "{npc:260857}: برای {npc:220984} در {area:976}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The Wanted poster beside him",
+  "comment": "",
+  "fa": "پوستر Wanted کنار او"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The same poster: {npc:7847} comes much later, after {area:976}",
+  "comment": "{npc:7847} Caliph Scorpidsting · {area:976} Gadgetzan",
+  "fa": "همان پوستر: {npc:7847} خیلی بعدتر می‌آید، بعد از {area:976}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7882}, inside",
+  "comment": "{npc:7882} Security Chief Bilgewhizzle",
+  "fa": "{npc:7882}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7882}: {quest:97530}, the bangles come from the ogres on your way south",
+  "comment": "{npc:7882} Security Chief Bilgewhizzle · {quest:97530} Dunemaul Dues",
+  "fa": "{npc:7882}: {quest:97530}، النگوها از ogreها در راه جنوب تو می‌آیند"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7881}, in the port's tavern; inside",
+  "comment": "{npc:7881} Stoley",
+  "fa": "{npc:7881}، در میخانهٔ بندر؛ داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:8579}: the screechers live in {zone:1444}, on the {zone:1448} guide's {zone:1444} pass",
+  "comment": "{npc:8579} Yeh'kinya · {zone:1444} Feralas · {zone:1448} Felwood",
+  "fa": "{npc:8579}: screecherها در {zone:1444} زندگی می‌کنند، در عبور {zone:1444} راهنمای {zone:1448}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "On the ride west back toward {area:976}, stop five times out in the open desert, away from town and away from earlier dump sites.",
+  "comment": "Step 8: Gnomish Garbage | {area:976} Gadgetzan",
+  "fa": "در راه غرب برگشت به طرف {area:976}، پنج بار بیرون در صحرای باز توقف کن، دور از شهر و دور از محل‌های خالی‌کردن قبلی."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{area:1937}: kill these as you meet them",
+  "comment": "Step 9: Noonshade Ruins: kill these as you meet them | {area:1937} Noonshade Ruins",
+  "fa": "{area:1937}: این‌ها را همان‌طور که می‌بینی بکش"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride back west toward {area:976}. The Wastewander bandits and thieves hold the dunes on the way; any of them can carry a water pouch.\nCareful: Wastewander Rogues (level 43-44) move stealthed, so they can approach unseen.",
+  "comment": "{area:976} Gadgetzan | plural, as words: Wastewander Rogues = {npc:5615} Wastewander Rogue",
+  "fa": "به سمت غرب به طرف {area:976} برگرد. راهزن‌ها و دزدهای Wastewander تپه‌های شنی در راه را نگه می‌دارند؛ هرکدامشان می‌تواند کیسهٔ آب حمل کند.\nمراقب باش: Wastewander Rogueها (لول 43-44) مخفی حرکت می‌کنند، پس می‌توانند نادیده نزدیک شوند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:220984}: confront {npc:260857} back at {area:977}",
+  "comment": "Step 10: Gadgetzan | {npc:220984} Fizbuz Mithril · {npc:260857} Tazzik · {area:977} Steamwheedle Port",
+  "fa": "{npc:220984}: با {npc:260857} در {area:977} روبه‌رو شو"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The tougher Wastewander rogues, shadow mages and assassins camp south-east of {area:976}, south of the bandits. Leave {npc:7847} in the middle of the southern camp for later.\nCareful: Wastewander Rogues keep Sneak up while out of combat, so hidden rogues can join a fight you start at a camp.",
+  "comment": "{area:976} Gadgetzan · {npc:7847} Caliph Scorpidsting | plural, as words: Wastewander Rogues = {npc:5615} Wastewander Rogue",
+  "fa": "rogueها، shadow mageها و assassinهای سخت‌تر Wastewander جنوب‌شرق {area:976} کمپ زده‌اند، جنوب راهزن‌ها. {npc:7847} را در وسط کمپ جنوبی برای بعد رها کن.\nمراقب باش: Wastewander Rogueها بیرون مبارزه Sneak را نگه می‌دارند، پس rogueهای پنهان می‌توانند به مبارزه‌ای که در کمپ شروع می‌کنی بپیوندند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{area:1336}: kill these as you meet them",
+  "comment": "Step 12: Lost Rigger Cove: kill these as you meet them | {area:1336} Lost Rigger Cove",
+  "fa": "{area:1336}: این‌ها را همان‌طور که می‌بینی بکش"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Follow the coast south to the pirate cove. Southsea pirates crowd the beach and the boats: work along the edge and pull one at a time. {npc:7883} stands on the far side; {npc:7881}'s stolen cargo lies in the camp.\nCareful: Two or three pirates stand with {npc:7883}, and many more pirates from the town join the fight once it starts.",
+  "comment": "{npc:7883} Andre Firebeard · {npc:7881} Stoley",
+  "fa": "ساحل را به سمت جنوب تا خلیج دزدهای دریایی دنبال کن. دزدهای دریایی Southsea ساحل و قایق‌ها را پر کرده‌اند: در امتداد لبه کار کن و یکی‌یکی پول کن. {npc:7883} در سمت دور ایستاده؛ بار دزدیده‌شدهٔ {npc:7881} در کمپ افتاده است.\nمراقب باش: دو یا سه دزد دریایی با {npc:7883} ایستاده‌اند و دزدهای دریایی خیلی بیشتری از شهر وقتی مبارزه شروع شود به آن می‌پیوندند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:2873}; upstairs",
+  "comment": "{quest:2873} Stoley's Shipment",
+  "fa": "{quest:2873}؛ طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7881}, inside",
+  "comment": "Step 13: Steamwheedle Port | {npc:7881} Stoley",
+  "fa": "{npc:7881}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "\"Sea Wolf\" MacKinley in {area:35}: the route takes you there at the end of the {zone:1425} guide, keep it",
+  "comment": "{area:35} Booty Bay · {zone:1425} Hinterlands",
+  "fa": "«Sea Wolf» MacKinley در {area:35}: مسیر در پایان راهنمای {zone:1425} تو را به آنجا می‌برد، نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:260857}'s follow-up goes back to the {zone:2548}: skip it.",
+  "comment": "{npc:260857} Tazzik · {zone:2548} Riverglades",
+  "fa": "کوئست بعدی {npc:260857} به {zone:2548} برمی‌گردد: ردش کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Only if a Southsea pirate gave you a {item:9250}: it starts a quest for {npc:7882}, inside, where you stand.",
+  "comment": "Step 14: Ship Schedules | {item:9250} Ship Schedule · {npc:7882} Security Chief Bilgewhizzle",
+  "fa": "فقط اگر یک دزد دریایی Southsea به تو {item:9250} داد: کوئستی برای {npc:7882} شروع می‌کند، داخل، جایی که ایستاده‌ای."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Careful: Thieves cast Disarm. Rogues stay hidden with Sneak. Assassins use Execute when your health is at 20% or lower.",
+  "comment": "Step 16: Noonshade Ruins",
+  "fa": "مراقب باش: Thiefها Disarm کست می‌کنند. Rogueها با Sneak پنهان می‌مانند. Assassinها وقتی سلامتی تو 20% یا کمتر است Execute استفاده می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The pool by {area:979}",
+  "comment": "Step 19: The pool by Sandsorrow Watch | {area:979} Sandsorrow Watch",
+  "fa": "حوضچه کنار {area:979}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The pool is in the Sandfury troll camp at {area:979}, north-west of {area:976}; the trolls stand close, so pull the nearest first.\nCareful: tapping the pool brings Scarabs (level 44-47) out of the sand to attack you: tap it, then step away from the trolls and fight the Scarabs one by one.",
+  "comment": "{area:979} Sandsorrow Watch · {area:976} Gadgetzan",
+  "fa": "حوضچه در کمپ trollهای Sandfury در {area:979} است، شمال‌غرب {area:976}؛ trollها نزدیک هم ایستاده‌اند، پس اول نزدیک‌ترین را پول کن.\nمراقب باش: زدن حوضچه Scarabها (لول 44-47) را از شن بیرون می‌آورد تا به تو حمله کنند: آن را بزن، بعد از trollها دور شو و با Scarabها یکی‌یکی بجنگ."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Gives the {item:8585}",
+  "comment": "{item:8585} Tapped Dowsing Widget",
+  "fa": "{item:8585} را می‌دهد"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Pool by {area:979}",
+  "comment": "{area:979} Sandsorrow Watch",
+  "fa": "حوضچه کنار {area:979}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{area:978} is a dungeon for a group of five; its quests here are level 45 to 47. Its gate lies about 400 yards north of the pool.\nInside: the Scarabs drop the shells, every Sandfury troll can drop {quest:3042}, and {npc:7604} carries the {quest:2768}.",
+  "comment": "Step 20: Zul'Farrak | {area:978} Zul'Farrak · {quest:3042} Troll Temper · {npc:7604} Sergeant Bly · {quest:2768} Divino-matic Rod",
+  "fa": "{area:978} دانجنی برای پارتی پنج‌نفره است؛ کوئست‌هایش اینجا لول 45 تا 47 هستند. دروازه‌اش حدود 400 یارد شمال حوضچه است.\nداخل: Scarabها پوسته‌ها را دراپ می‌کنند، هر troll از Sandfury می‌تواند {quest:3042} را دراپ کند و {npc:7604} {quest:2768} را حمل می‌کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:2865}: the Scarabs, inside",
+  "comment": "{quest:2865} Scarab Shells",
+  "fa": "{quest:2865}: Scarabها، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:3042}: the Sandfury trolls, inside",
+  "comment": "{quest:3042} Troll Temper",
+  "fa": "{quest:3042}: trollهای Sandfury، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:2768}: {npc:7604}, inside",
+  "comment": "{quest:2768} Divino-matic Rod · {npc:7604} Sergeant Bly",
+  "fa": "{quest:2768}: {npc:7604}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Your {area:978} scarab shells: {npc:7876}, on the north side of town.",
+  "comment": "Step 22: Tran'rek | {area:978} Zul'Farrak · {npc:7876} Tran'rek",
+  "fa": "پوسته‌های سوسک {area:978} تو: {npc:7876}، در سمت شمالی شهر."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The {quest:2768}: {npc:7407}, by the water tower.",
+  "comment": "Step 23: Chief Engineer Bilgewhizzle | {quest:2768} Divino-matic Rod · {npc:7407} Chief Engineer Bilgewhizzle",
+  "fa": "{quest:2768}: {npc:7407}، کنار برج آب."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The {quest:3042}: {npc:7804}, in town.",
+  "comment": "Step 24: Trenton Lighthammer | {quest:3042} Troll Temper · {npc:7804} Trenton Lighthammer",
+  "fa": "{quest:3042}: {npc:7804}، در شهر."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The {area:1938}",
+  "comment": "Step 25: The Broken Pillar | {area:1938} Broken Pillar",
+  "fa": "{area:1938}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The dig camp is at the {area:1938}, to the south. {npc:7771}'s detector helm reveals the {quest:3161} mounds around the camp and south-west toward the ogres: when one mound is dug, the next appears nearby.",
+  "comment": "{area:1938} Broken Pillar · {npc:7771} Marvon Rivetseeker · {quest:3161} Gahz'ridian",
+  "fa": "کمپ حفاری در {area:1938} است، به سمت جنوب. کلاه آشکارساز {npc:7771} تپه‌های {quest:3161} را اطراف کمپ و به سمت جنوب‌غرب به طرف ogreها آشکار می‌کند: وقتی یک تپه حفر شود، بعدی نزدیک آن ظاهر می‌شود."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7771}: {quest:3380}, from Angelas in Feathermoon",
+  "comment": "{npc:7771} Marvon Rivetseeker · {quest:3380} The Sunken Temple",
+  "fa": "{npc:7771}: {quest:3380}، از Angelas در Feathermoon"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7771}: the {item:10556} is in {area:392}, on the {zone:1452} guide's pass, which hands it in here: keep it",
+  "comment": "{npc:7771} Marvon Rivetseeker · {item:10556} Stone Circle · {area:392} Ratchet · {zone:1452} Winterspring",
+  "fa": "{npc:7771}: {item:10556} در {area:392} است، در عبور راهنمای {zone:1452} که آن را اینجا تحویل می‌دهد: نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride south-west to the ogre compound and keep to its south end (Dunemaul Ogres, 45-46); the Brutes, Enforcers and Gor'marok inside wait for the Un'Goro guide.",
+  "comment": "Step 26: Dunemaul Compound | plural, as words: Dunemaul Ogres = {npc:5471} Dunemaul Ogre",
+  "fa": "به سمت جنوب‌غرب تا مجموعهٔ ogreها بران و در انتهای جنوبی آن بمان (Dunemaul Ogreها، 45-46)؛ Bruteها، Enforcerها و Gor'marok داخل منتظر راهنمای Un'Goro هستند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{item:278186}, from any Dunemaul ogre",
+  "comment": "{item:278186} Brilliantly Polished Bangle",
+  "fa": "{item:278186}، از هر ogre از Dunemaul"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Thistleshrub Dew Collectors",
+  "comment": "Step 27: Thistleshrub Dew Collectors | plural, as words: Thistleshrub Dew Collectors = {npc:5481} Thistleshrub Dew Collector",
+  "fa": "Thistleshrub Dew Collectorها"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride west to the northern rim of {area:980} around 28.2,62.9 and pull Thistleshrub Dew Collectors (47-48) singly from the outer edge until you get a {item:8428}; leave the Rootshapers (49-50) deeper in the valley for the Un'Goro guide.",
+  "comment": "{area:980} Thistleshrub Valley · {item:8428} Laden Dew Gland | plural, as words: Thistleshrub Dew Collectors = {npc:5481} Thistleshrub Dew Collector",
+  "fa": "به سمت غرب تا لبهٔ شمالی {area:980} حدود 28.2,62.9 بران و Thistleshrub Dew Collectorها (47-48) را تک‌تک از لبهٔ بیرونی پول کن تا یک {item:8428} بگیری؛ Rootshaperها (49-50) عمیق‌تر در دره را برای راهنمای Un'Goro رها کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The little turtle {npc:5955} wanders the west edge of the {area:980} between several spots: the arrow goes from one to the next until you find him. Take him from the edge and leave the Thistleshrubs (48-50) alone.",
+  "comment": "{npc:5955} Tooga · {area:980} Thistleshrub Valley | was: [\"The little turtle {npc:5955} wanders the west edge of the {quest:3362} between several spots: the arrow goes from one to the next until you find him. Take him from the edge and leave the Thistleshrubs (48-50) alone.\"] = \"Küçük kaplumbağa {npc:5955}, {quest:3362}'nin batı kenarında birkaç nokta arasında dolaşıyor: onu bulana kadar ok bir noktadan diğerine geçer. Onu kenardan al ve Thistleshrub'lara (48-50) bulaşma.\"",
+  "fa": "لاک‌پشت کوچک {npc:5955} در لبهٔ غربی {area:980} میان چند نقطه پرسه می‌زند: فلش از یکی به بعدی می‌رود تا پیدایش کنی. او را از لبه بردار و Thistleshrubها (48-50) را رها کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:5955}'s escort",
+  "comment": "Step 29: Tooga's escort | {npc:5955} Tooga",
+  "fa": "اسکورت {npc:5955}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Lead {npc:5955} home to his wife {npc:6015}, by the water just east of {area:977}: he walks slowly and the desert's beasts go for him, so keep him alive.",
+  "comment": "{npc:5955} Tooga · {npc:6015} Torta · {area:977} Steamwheedle Port",
+  "fa": "{npc:5955} را به خانه پیش همسرش {npc:6015} ببر، کنار آب درست شرق {area:977}: آرام راه می‌رود و جانورهای صحرا به سراغش می‌روند، پس زنده نگهش دار."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:5955}, beside her: Oasis",
+  "comment": "{npc:5955} Tooga",
+  "fa": "{npc:5955}، کنار او: Oasis"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "From {npc:6015}, {area:977} is just west along the shore.",
+  "comment": "Step 30: Steamwheedle Port | {npc:6015} Torta · {area:977} Steamwheedle Port",
+  "fa": "از {npc:6015}، {area:977} درست به سمت غرب در امتداد ساحل است."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride south-east to {area:985}. {npc:7847} stands in the middle of the southern Wastewander camp: clear around him first.\nCareful: Two stealthed Wastewander Rogues travel with him wherever he goes. At his spawn camp, two shadowmages and their minions are close enough to join a fight with him. Out by the towers you can fight him without them.",
+  "comment": "{area:985} Waterspring Field · {npc:7847} Caliph Scorpidsting | plural, as words: Wastewander Rogues = {npc:5615} Wastewander Rogue",
+  "fa": "به سمت جنوب‌شرق تا {area:985} بران. {npc:7847} در وسط کمپ جنوبی Wastewander ایستاده است: اول اطرافش را پاک کن.\nمراقب باش: دو Wastewander Rogue مخفی هرجا برود با او حرکت می‌کنند. در کمپ اسپاونش، دو shadowmage و minionهایشان آن‌قدر نزدیک‌اند که به مبارزه با او بپیوندند. بیرون کنار برج‌ها می‌توانی بدون آن‌ها با او بجنگی."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:2641}: {item:8526} in the {zone:1425} lake, next guide",
+  "comment": "Step 32: Gadgetzan | {quest:2641} Sprinkle's Secret Ingredient · {item:8526} Violet Tragan · {zone:1425} Hinterlands",
+  "fa": "{quest:2641}: {item:8526} در دریاچهٔ {zone:1425}، راهنمای بعدی"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Fly north directly to {area:3137} to clear south-west {zone:1447}'s level 45-48 quests before crossing to the Eastern Kingdoms.",
+  "comment": "{area:3137} Talrendis Point · {zone:1447} Azshara",
+  "fa": "مستقیم به سمت شمال تا {area:3137} پرواز کن تا کوئست‌های لول 45-48 جنوب‌غرب {zone:1447} را قبل از عبور به Eastern Kingdoms پاک کنی."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Fly north to {area:415} to clear south-west {zone:1447}'s level 45-48 quests before crossing to the Eastern Kingdoms.",
+  "comment": "{area:415} Astranaar · {zone:1447} Azshara",
+  "fa": "به سمت شمال تا {area:415} پرواز کن تا کوئست‌های لول 45-48 جنوب‌غرب {zone:1447} را قبل از عبور به Eastern Kingdoms پاک کنی."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Into {zone:1447}",
+  "comment": "Step 35: Into Azshara | {zone:1447} Azshara",
+  "fa": "به {zone:1447}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "From {area:415}, ride east along the road past {area:2358} into {zone:1447}: {npc:11548} stands at the border, and {area:3137} and {area:1235} lie just inside {zone:1447}'s south-west corner.",
+  "comment": "{area:415} Astranaar · {area:2358} Forest Song · {zone:1447} Azshara · {npc:11548} Loh'atu · {area:3137} Talrendis Point · {area:1235} Shadowsong Shrine",
+  "fa": "از {area:415}، در امتداد جاده به سمت شرق از کنار {area:2358} وارد {zone:1447} شو: {npc:11548} در مرز ایستاده و {area:3137} و {area:1235} درست داخل گوشهٔ جنوب‌غربی {zone:1447} قرار دارند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "East along the road to {area:1235}",
+  "comment": "{area:1235} Shadowsong Shrine",
+  "fa": "در امتداد جاده به سمت شرق تا {area:1235}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:11548} stands on the {zone:1440} border; {area:1235} lies just east, south of {area:3137}.",
+  "comment": "Step 36: Shadowsong Shrine | {npc:11548} Loh'atu · {zone:1440} Ashenvale · {area:1235} Shadowsong Shrine · {area:3137} Talrendis Point",
+  "fa": "{npc:11548} در مرز {zone:1440} ایستاده است؛ {area:1235} درست شرق، جنوب {area:3137} قرار دارد."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Highborne ghosts",
+  "comment": "Step 38: Highborne ghosts",
+  "fa": "ارواح Highborne"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The Highborne Apparitions (45-46) and Lichlings (46-47) haunt the ruins of {area:1235} just south-east of {area:3137}.",
+  "comment": "{area:1235} Shadowsong Shrine · {area:3137} Talrendis Point | plural, as words: Highborne Apparitions = {npc:6116} Highborne Apparition",
+  "fa": "Highborne Apparitionها (45-46) و Lichlingها (46-47) در ویرانه‌های {area:1235} درست جنوب‌شرق {area:3137} پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Mosshoof Runners",
+  "comment": "Step 39: Mosshoof Runners | plural, as words: Mosshoof Runners = {npc:8759} Mosshoof Runner",
+  "fa": "Mosshoof Runnerها"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The Mosshoof Runners (45-47) graze the hills north-east of {area:3137}, on the way to the satyrs; stay south-west of the Mosshoof Stags (49-51) further north.",
+  "comment": "{area:3137} Talrendis Point | plural, as words: Mosshoof Runners = {npc:8759} Mosshoof Runner · Mosshoof Stags = {npc:8760} Mosshoof Stag",
+  "fa": "Mosshoof Runnerها (45-47) در تپه‌های شمال‌شرق {area:3137} می‌چرند، در راه satyrها؛ جنوب‌غرب Mosshoof Stagها (49-51) شمالی‌تر بمان."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{zone:1447}: kill these as you meet them",
+  "comment": "Step 40: Azshara: kill these as you meet them | {zone:1447} Azshara",
+  "fa": "{zone:1447}: این‌ها را همان‌طور که می‌بینی بکش"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The Haldarr satyrs (45-47) hold the camp north-east of the shrine. {npc:222478} is held inside the satyrs' camp: free her and walk her out.",
+  "comment": "{npc:222478} Sentinel Keldara Sunblade",
+  "fa": "satyrهای Haldarr (45-47) کمپ شمال‌شرق زیارتگاه را نگه می‌دارند. {npc:222478} داخل کمپ satyrها نگه داشته شده است: آزادش کن و پیاده بیرونش بیاور."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:222478}, in the camp",
+  "comment": "{npc:222478} Sentinel Keldara Sunblade",
+  "fa": "{npc:222478}، در کمپ"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The western shore",
+  "comment": "Step 41: The western shore",
+  "fa": "ساحل غربی"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "The Spitelash Warriors (46-47) and Screamers (47-48) hold the south-western shore north-east of the satyrs, clear of the northern high-level camps.",
+  "comment": "plural, as words: Spitelash Warriors = {npc:6190} Spitelash Warrior",
+  "fa": "Spitelash Warriorها (46-47) و Screamerها (47-48) ساحل جنوب‌غربی شمال‌شرق satyrها را نگه می‌دارند، دور از کمپ‌های شمالی لول بالا."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride back south-west to {area:3137}. Leave the higher-level {zone:1447} follow-ups (88809, 88821, 89013) until the unified {zone:1447} pass on the {zone:1452} guide.",
+  "comment": "Step 42: Talrendis Point | {area:3137} Talrendis Point · {zone:1447} Azshara · {zone:1452} Winterspring",
+  "fa": "به سمت جنوب‌غرب به {area:3137} برگرد. کوئست‌های بعدی لول بالاتر {zone:1447} (88809، 88821، 89013) را تا عبور یکپارچهٔ {zone:1447} در راهنمای {zone:1452} رها کن."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:239822}: {quest:92345}, for {npc:4217} in {zone:1457} on the {zone:1448} guide: keep it",
+  "comment": "{npc:239822} Commander Truesong · {quest:92345} Beneath Nordrassil · {npc:4217} Mathrengyl Bearwalker · {zone:1457} Darnassus · {zone:1448} Felwood",
+  "fa": "{npc:239822}: {quest:92345}، برای {npc:4217} در {zone:1457} در راهنمای {zone:1448}: نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Fly west from {area:3137} to {area:442} for the boat to {area:150}, then on to {area:271} and {area:348}.",
+  "comment": "{area:3137} Talrendis Point · {area:442} Auberdine · {area:150} Menethil Harbor · {area:271} Southshore · {area:348} Aerie Peak",
+  "fa": "از {area:3137} به سمت غرب تا {area:442} پرواز کن برای قایق به {area:150}، بعد ادامه تا {area:271} و {area:348}."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{area:3137} flight master",
+  "comment": "{area:3137} Talrendis Point",
+  "fa": "مسئول پرواز {area:3137}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:3980} preaches by the inn.",
+  "comment": "Step 47: Southshore | {npc:3980} Raleigh the Devout",
+  "fa": "{npc:3980} کنار مسافرخانه موعظه می‌کند."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:2277} stands in {area:271}, by the inn.",
+  "comment": "Step 48: Loremaster Dibbs | {npc:2277} Loremaster Dibbs · {area:271} Southshore",
+  "fa": "{npc:2277} در {area:271} ایستاده است، کنار مسافرخانه."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride north-west from {area:271} past the border to {npc:34365} outside {area:279}: her message goes to {area:1438}, where the {zone:1427} guide lands. Grab {quest:96609} from {npc:29049} right beside the walls for the Blood Elves in {zone:1447}.",
+  "comment": "Step 49: Orphan Matron Aria | {area:271} Southshore · {npc:34365} Orphan Matron Aria · {area:279} Dalaran · {area:1438} Nethergarde Keep · {zone:1427} Searing Gorge · {quest:96609} A Taste of Home · {npc:29049} Arille Azuregaze · {zone:1447} Azshara",
+  "fa": "از {area:271} به سمت شمال‌غرب از کنار مرز تا {npc:34365} بیرون {area:279} بران: پیام او به {area:1438} می‌رود، جایی که راهنمای {zone:1427} فرود می‌آید. {quest:96609} را از {npc:29049} درست کنار دیوارها برای Blood Elfها در {zone:1447} بگیر."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:34365}: {quest:96797}, for {npc:266524} at {area:1438}",
+  "comment": "{npc:34365} Orphan Matron Aria · {quest:96797} The Orphan · {npc:266524} Lieutenant Connar · {area:1438} Nethergarde Keep",
+  "fa": "{npc:34365}: {quest:96797}، برای {npc:266524} در {area:1438}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:29049}: {quest:96609}, {item:274966} from {zone:1447}'s Blood Elves on 50-60/03-winterspring",
+  "comment": "{npc:29049} Arille Azuregaze · {quest:96609} A Taste of Home · {item:274966} Silvermoon Shimmerwine · {zone:1447} Azshara",
+  "fa": "{npc:29049}: {quest:96609}، {item:274966} از Blood Elfهای {zone:1447} در 50-60/03-winterspring"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "Ride north-east out of {area:271} on the road into the {zone:1425}; {area:348} sits just past the border.",
+  "comment": "{area:271} Southshore · {zone:1425} Hinterlands · {area:348} Aerie Peak | was: [\"No flight path to {area:348} yet: ride north-east out of {area:271} on the road into the {zone:1425}; {area:348} sits just past the border.\"] = \"Henüz {area:348} uçuş noktan yok: {area:271}'dan kuzeydoğuya çıkan yoldan {zone:1425} bölgesine git; {area:348} sınırın hemen ötesinde.\"",
+  "fa": "از {area:271} به سمت شمال‌شرق در جاده وارد {zone:1425} شو؛ {area:348} درست بعد از مرز نشسته است."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:5635} holds court at the top, {quest:1450} tends the aviary, {npc:7884} stands inside, and {npc:270054} waits in {area:349}.",
+  "comment": "Step 51: Aerie Peak | {npc:5635} Falstad Wildhammer · {quest:1450} Gryphon Master Talonaxe · {npc:7884} Fraggar Thundermantle · {npc:270054} Tove Redstone · {area:349} Wildhammer Keep",
+  "fa": "{npc:5635} در بالا دربار نگه می‌دارد، {quest:1450} از پرنده‌خانه مراقبت می‌کند، {npc:7884} داخل ایستاده و {npc:270054} در {area:349} منتظر است."
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:1450}, inside",
+  "comment": "{quest:1450} Gryphon Master Talonaxe",
+  "fa": "{quest:1450}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:1450}: {quest:2988}, opens {area:355}",
+  "comment": "{quest:1450} Gryphon Master Talonaxe · {quest:2988} Witherbark Cages · {area:355} The Altar of Zul",
+  "fa": "{quest:1450}: {quest:2988}، {area:355} را باز می‌کند"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:7884}, inside",
+  "comment": "{npc:7884} Fraggar Thundermantle",
+  "fa": "{npc:7884}، داخل"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{quest:1450}: {quest:86620}, the eggs in the hills just east of {area:348}",
+  "comment": "{quest:1450} Gryphon Master Talonaxe · {quest:86620} Fledgling Rescue · {area:348} Aerie Peak | was: [\"{npc:5636}: {quest:86620}, the eggs in the hills just east of {area:348}\"] = \"{npc:5636}: {quest:86620}; yumurtalar {area:348}'in hemen doğusundaki tepelerde\"",
+  "fa": "{quest:1450}: {quest:86620}، تخم‌ها در تپه‌های درست شرق {area:348}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:270263}, just east of the aviary: {quest:86616}, from the {area:355}'s Soothsayers",
+  "comment": "{npc:270263} Farseer Maret Firetend · {quest:86616} Repurposed Totems · {area:355} The Altar of Zul",
+  "fa": "{npc:270263}، درست شرق پرنده‌خانه: {quest:86616}، از Soothsayerهای {area:355}"
+ },
+ {
+  "guide": "forever/alliance/40-50/04-tanaris",
+  "en": "{npc:270054}, inside {area:349}: {quest:86615}",
+  "comment": "{npc:270054} Tove Redstone · {area:349} Wildhammer Keep · {quest:86615} Treaty Obligations",
+  "fa": "{npc:270054}، داخل {area:349}: {quest:86615}"
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "{npc:270054}'s missing diplomatic satchel lies inside {area:349}, right beside {area:348}.",
+  "comment": "Step 1: Wildhammer Keep | {npc:270054} Tove Redstone · {area:349} Wildhammer Keep · {area:348} Aerie Peak",
+  "fa": "کیف دیپلماتیک گمشدهٔ {npc:270054} داخل {area:349} افتاده است، درست کنار {area:348}."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Lost Gryphon Eggs",
+  "comment": "Step 2: Lost Gryphon Eggs | plural, as words: Lost Gryphon Eggs = {item:279229} Lost Gryphon Egg",
+  "fa": "Lost Gryphon Eggها"
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Ride just east of the aviary: the lost gryphon eggs lie in the hills around 16.5,50.0.",
+  "comment": "",
+  "fa": "درست شرق پرنده‌خانه بران: تخم‌های گمشدهٔ گریفون در تپه‌ها حدود 16.5,50.0 افتاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Continue east along the road to {quest:1451}'s camp.",
+  "comment": "Step 3: Rhapsody Shindigger | {quest:1451} Rhapsody Shindigger",
+  "fa": "در امتداد جاده به سمت شرق تا کمپ {quest:1451} ادامه بده."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Skip {npc:5634}'s Kalimdor Kocktail (it sends you back across Kalimdor).",
+  "comment": "{npc:5634} Rhapsody Shindigger",
+  "fa": "Kalimdor Kocktail از {npc:5634} را رد کن (تو را از میان Kalimdor برمی‌گرداند)."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Witherbark villages",
+  "comment": "Step 4: Witherbark villages",
+  "fa": "روستاهای Witherbark"
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "The first two cages stand together in {area:352} south of {npc:5634}; the third is in {area:1885} just east.\nCareful: {npc:270772} (49) and his Hexed Larvae (45) keep to the huts of the western village, around 25,64: stay clear of those huts.",
+  "comment": "{area:352} Zun'watha · {npc:5634} Rhapsody Shindigger · {area:1885} Hiri'watha · {npc:270772} Witch Doctor Ti'ik",
+  "fa": "دو قفس اول با هم در {area:352} جنوب {npc:5634} ایستاده‌اند؛ سومی در {area:1885} درست شرق است.\nمراقب باش: {npc:270772} (49) و Hexed Larvaهایش (45) در کلبه‌های روستای غربی می‌مانند، حدود 25,64: از آن کلبه‌ها دور بمان."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Witherbark villages: Troll Tribal Necklaces",
+  "comment": "Step 5: Witherbark villages: Troll Tribal Necklaces | plural, as words: Troll Tribal Necklaces = {item:9259} Troll Tribal Necklace",
+  "fa": "روستاهای Witherbark: Troll Tribal Necklaceها"
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Finish five Troll Tribal Necklaces from the outer Witherbark trolls around {area:352} along this loop (well clear of {npc:270772} to the south and the elite {area:355} to the east).",
+  "comment": "{area:352} Zun'watha · {npc:270772} Witch Doctor Ti'ik · {area:355} Altar of Zul | plural, as words: Troll Tribal Necklaces = {item:9259} Troll Tribal Necklace",
+  "fa": "پنج Troll Tribal Necklace را از trollهای بیرونی Witherbark اطراف {area:352} در این دور تمام کن (حسابی دور از {npc:270772} در جنوب و {area:355} الیت در شرق)."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "Return to {area:348} to turn in the west loop and pick up {quest:2989}.",
+  "comment": "Step 6: Aerie Peak | {area:348} Aerie Peak · {quest:2989} The Altar of Zul",
+  "fa": "به {area:348} برگرد تا دور غربی را تحویل دهی و {quest:2989} را بگیری."
+ },
+ {
+  "guide": "forever/alliance/40-50/05-the-hinterlands",
+  "en": "{npc:5636}, inside",
+  "comment": "{npc:5636} Gryphon Master Talonaxe",
+  "fa": "{npc:5636}، داخل"
+ }
+]

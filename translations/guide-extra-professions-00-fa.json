@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 10 Crystal Vials",
+    "fa": "10 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 10 Empty Vials",
+    "fa": "10 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 15 Crystal Vials",
+    "fa": "15 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 15 Empty Vials",
+    "fa": "15 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 20 Empty Vials",
+    "fa": "20 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 28 Empty Vials",
+    "fa": "28 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 30 Empty Vials",
+    "fa": "30 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 36 Leaded Vials",
+    "fa": "36 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 44 Crystal Vials",
+    "fa": "44 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 44 Leaded Vials",
+    "fa": "44 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 45 Empty Vials",
+    "fa": "45 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 47 Leaded Vials",
+    "fa": "47 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 54 Empty Vials",
+    "fa": "54 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 69 Crystal Vials",
+    "fa": "69 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 73 Leaded Vials",
+    "fa": "73 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 87 Leaded Vials",
+    "fa": "87 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy 98 Empty Vials",
+    "fa": "98 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy {item:13478} · {npc:3348}",
+    "fa": "{item:13478} را بخر · {npc:3348}"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy {item:13478} · {npc:5178}",
+    "fa": "{item:13478} را بخر · {npc:5178}"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy {item:6057} · {npc:5594}, {npc:2848} or {npc:8157}",
+    "fa": "{item:6057} را بخر · {npc:5594}، {npc:2848} یا {npc:8157}"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Buy {item:6057} · {npc:5594}, {npc:2848} or {npc:8158}",
+    "fa": "{item:6057} را بخر · {npc:5594}، {npc:2848} یا {npc:8158}"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 10 Elixirs of Greater Intellect until 265",
+    "fa": "10 تا Elixirs of Greater Intellect کرفت کن تا به 265 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 10 Lesser Mana Potions until 130",
+    "fa": "10 تا Lesser Mana Potions کرفت کن تا به 130 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 10 Minor Mana Potions until 65",
+    "fa": "10 تا Minor Mana Potions کرفت کن تا به 65 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 15 Elixirs of Fire Power until 165",
+    "fa": "15 تا Elixirs of Fire Power کرفت کن تا به 165 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 15 Elixirs of Greater Intellect until 250",
+    "fa": "15 تا Elixirs of Greater Intellect کرفت کن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 15 Fire Oils",
+    "fa": "15 تا Fire Oils کرفت کن"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 20 Fire Oils · keep 30 for the Elixirs of Fire Power",
+    "fa": "20 تا Fire Oils کرفت کن · 30 تا را برای Elixirs of Fire Power نگه دار"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 26 Nature Protection Potions until 235",
+    "fa": "26 تا Nature Protection Potions کرفت کن تا به 235 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 28 Elixirs of Minor Fortitude until 90",
+    "fa": "28 تا Elixirs of Minor Fortitude کرفت کن تا به 90 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 30 Elixirs of Wisdom until 120",
+    "fa": "30 تا Elixirs of Wisdom کرفت کن تا به 120 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 36 Mana Potions until 195",
+    "fa": "36 تا Mana Potions کرفت کن تا به 195 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 36 Nature Protection Potions until 225",
+    "fa": "36 تا Nature Protection Potions کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 44 Elixirs of Greater Defense until 300",
+    "fa": "44 تا Elixirs of Greater Defense کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 44 Stonescale Oils",
+    "fa": "44 تا Stonescale Oils کرفت کن"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 45 Elixirs of Minor Defense until 55",
+    "fa": "45 تا Elixirs of Minor Defense کرفت کن تا به 55 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 47 Stonescale Oils · keep them all for the elixirs at 265",
+    "fa": "47 تا Stonescale Oils کرفت کن · همه‌شان را برای اکسیرهای 265 نگه دار"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Craft 9 Elixirs of Minor Force until 10",
+    "fa": "9 تا Elixirs of Minor Force کرفت کن تا به 10 برسی"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Despite its name, it teaches Greater Defense.",
+    "fa": "با وجود اسمش، Greater Defense را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Each craft makes 2 oils.",
+    "fa": "هر کرفت 2 تا روغن می‌سازد."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 10 Elixirs of Greater Intellect.",
+    "fa": "برای 10 تا Elixirs of Greater Intellect."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 10 Lesser Mana Potions.",
+    "fa": "برای 10 تا Lesser Mana Potions."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 10 Minor Mana Potions.",
+    "fa": "برای 10 تا Minor Mana Potions."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 15 Elixirs of Fire Power.",
+    "fa": "برای 15 تا Elixirs of Fire Power."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 15 Elixirs of Greater Intellect.",
+    "fa": "برای 15 تا Elixirs of Greater Intellect."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 15 Fire Oils, if yours are gone.",
+    "fa": "برای 15 تا Fire Oils، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 20 Fire Oils.",
+    "fa": "برای 20 تا Fire Oils."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 26 Nature Protection Potions.",
+    "fa": "برای 26 تا Nature Protection Potions."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 28 Elixirs of Minor Fortitude.",
+    "fa": "برای 28 تا Elixirs of Minor Fortitude."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 30 Elixirs of Wisdom.",
+    "fa": "برای 30 تا Elixirs of Wisdom."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 36 Mana Potions.",
+    "fa": "برای 36 تا Mana Potions."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 36 Nature Protection Potions.",
+    "fa": "برای 36 تا Nature Protection Potions."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 44 Elixirs of Greater Defense.",
+    "fa": "برای 44 تا Elixirs of Greater Defense."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 44 Stonescale Oils, if yours are gone.",
+    "fa": "برای 44 تا Stonescale Oils، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 45 Elixirs of Minor Defense.",
+    "fa": "برای 45 تا Elixirs of Minor Defense."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 47 Stonescale Oils.",
+    "fa": "برای 47 تا Stonescale Oils."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 65-90: taught now, saving a trip.",
+    "fa": "برای 65-90: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For 9 Elixirs of Minor Force.",
+    "fa": "برای 9 تا Elixirs of Minor Force."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For the crafts to 150.",
+    "fa": "برای کرفت‌های تا 150."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For the crafts to 225.",
+    "fa": "برای کرفت‌های تا 225."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For the crafts to 300.",
+    "fa": "برای کرفت‌های تا 300."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "For the crafts to 55.",
+    "fa": "برای کرفت‌های تا 55."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 10 {item:2447}",
+    "fa": "10 تا {item:2447} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 10 {item:785}",
+    "fa": "10 تا {item:785} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 10 {item:8839}",
+    "fa": "10 تا {item:8839} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 10 {object:2043}",
+    "fa": "10 تا {object:2043} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 10 {object:2045}",
+    "fa": "10 تا {object:2045} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 15 {item:3356}",
+    "fa": "15 تا {item:3356} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 15 {item:8839}",
+    "fa": "15 تا {item:8839} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 15 {object:2043}",
+    "fa": "15 تا {object:2043} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 26 {item:3357}",
+    "fa": "26 تا {item:3357} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 26 {object:2045}",
+    "fa": "26 تا {object:2045} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 28 {item:2447}",
+    "fa": "28 تا {item:2447} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 30 {item:6359}",
+    "fa": "30 تا {item:6359} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 30 {item:785}",
+    "fa": "30 تا {item:785} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 36 {item:3356}",
+    "fa": "36 تا {item:3356} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 36 {item:3357}",
+    "fa": "36 تا {item:3357} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 36 {object:2045}",
+    "fa": "36 تا {object:2045} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 40 {item:6359}",
+    "fa": "40 تا {item:6359} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 44 {item:13422}",
+    "fa": "44 تا {item:13422} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 44 {item:8838}",
+    "fa": "44 تا {item:8838} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 45 {item:2447}",
+    "fa": "45 تا {item:2447} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 45 {item:765}",
+    "fa": "45 تا {item:765} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 47 {item:13422}",
+    "fa": "47 تا {item:13422} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 56 {item:2449}",
+    "fa": "56 تا {item:2449} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 60 {item:2450}",
+    "fa": "60 تا {item:2450} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Get 9 {item:765}",
+    "fa": "9 تا {item:765} بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Green for the last 5 points: a few extra may be needed.",
+    "fa": "برای 5 پوینت آخر سبز است: شاید چند تای اضافه لازم شود."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "It binds when picked up.",
+    "fa": "وقتی برداری بایند می‌شود."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "It teaches {item:13445}.",
+    "fa": "{item:13445} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "It teaches {item:6052}.",
+    "fa": "{item:6052} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {skill:171}",
+    "fa": "{skill:171} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:11465}",
+    "fa": "{spell:11465} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:17551}",
+    "fa": "{spell:17551} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:2331}",
+    "fa": "{spell:2331} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:2334}",
+    "fa": "{spell:2334} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:3171}",
+    "fa": "{spell:3171} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:3173}",
+    "fa": "{spell:3173} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:3452}",
+    "fa": "{spell:3452} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:7837}",
+    "fa": "{spell:7837} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Learn {spell:7845}",
+    "fa": "{spell:7845} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "No points past 75 until Journeyman is trained.",
+    "fa": "تا وقتی Journeyman را یاد نگیری، از 75 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Taught at 130, earlier in the guide.",
+    "fa": "در 130 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Taught at 195, earlier in the guide.",
+    "fa": "در 195 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Taught at 235, earlier in the guide.",
+    "fa": "در 235 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Taught at 250, earlier in the guide.",
+    "fa": "در 250 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Taught at 55, earlier in the guide.",
+    "fa": "در 55 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Train Artisan {skill:171}",
+    "fa": "{skill:171} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Train Expert {skill:171}",
+    "fa": "{skill:171} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Train Journeyman {skill:171}",
+    "fa": "{skill:171} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Use {item:13478}",
+    "fa": "از {item:13478} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Use {item:6057}",
+    "fa": "از {item:6057} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/alchemy",
+    "en": "Yellow from 280: short of 300? A few more do it.",
+    "fa": "از 280 زرد می‌شود: به 300 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "A boss in Lower Blackrock Spire; a group of five.",
+    "fa": "یک باس در Lower Blackrock Spire؛ یک گروه پنج‌نفره."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "A boss in {area:2279}; a group of five.",
+    "fa": "یک باس در {area:2279}؛ یک گروه پنج‌نفره."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "A tool: it stays in your bags; most recipes need it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ بیشتر دستورها به آن نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept Corruption",
+    "fa": "Corruption را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2756}",
+    "fa": "{quest:2756} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2757}",
+    "fa": "{quest:2757} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2758}",
+    "fa": "{quest:2758} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2759}",
+    "fa": "{quest:2759} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2760}",
+    "fa": "{quest:2760} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2761}",
+    "fa": "{quest:2761} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2762}",
+    "fa": "{quest:2762} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2763}",
+    "fa": "{quest:2763} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2764}",
+    "fa": "{quest:2764} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2771}",
+    "fa": "{quest:2771} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2772}",
+    "fa": "{quest:2772} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:2773}",
+    "fa": "{quest:2773} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:5283}",
+    "fa": "{quest:5283} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:5284}",
+    "fa": "{quest:5284} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:5301}",
+    "fa": "{quest:5301} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:5302}",
+    "fa": "{quest:5302} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:5305}",
+    "fa": "{quest:5305} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Accept {quest:5306}",
+    "fa": "{quest:5306} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Anvil",
+    "fa": "سندان"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Axes, after {area:1583}",
+    "fa": "تبرها، بعد از {area:1583}"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy 40 {item:2605}",
+    "fa": "40 تا {item:2605} بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy 75 Coal",
+    "fa": "75 تا Coal بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy a {item:5956}",
+    "fa": "یک {item:5956} بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:12163} · {npc:2482}",
+    "fa": "{item:12163} را بخر · {npc:2482}"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:12164} · {npc:1146} or {npc:2483}",
+    "fa": "{item:12164} را بخر · {npc:1146} یا {npc:2483}"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:12164} · {npc:2483}",
+    "fa": "{item:12164} را بخر · {npc:2483}"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:12697} at the Auction House",
+    "fa": "{item:12697} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:12704} at the Auction House",
+    "fa": "{item:12704} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:12713} at the Auction House",
+    "fa": "{item:12713} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Buy {item:7989} at the Auction House",
+    "fa": "{item:7989} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Choose your specialisation",
+    "fa": "تخصصت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Choose your weapon mastery",
+    "fa": "استادی سلاحت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Complete Corruption",
+    "fa": "Corruption را کامل کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Complete {quest:5305}",
+    "fa": "{quest:5305} را کامل کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Complete {quest:5306}",
+    "fa": "{quest:5306} را کامل کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 1 {item:7926}",
+    "fa": "1 تا {item:7926} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 1 {item:7927}",
+    "fa": "1 تا {item:7927} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 1 {item:7928}",
+    "fa": "1 تا {item:7928} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 1 {item:7935}",
+    "fa": "1 تا {item:7935} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 10 Coarse Grinding Stones",
+    "fa": "10 تا Coarse Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 10 Mithril Coifs until 225",
+    "fa": "10 تا Mithril Coifs کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 10 {item:12420} until 300",
+    "fa": "10 تا {item:12420} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 10 {item:12429} until 300",
+    "fa": "10 تا {item:12429} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 10 {spell:2672} until 125",
+    "fa": "10 تا {spell:2672} کرفت کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 11 {item:12425} until 275",
+    "fa": "11 تا {item:12425} کرفت کن تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 11 {item:7933} until 240",
+    "fa": "11 تا {item:7933} کرفت کن تا به 240 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 11 {spell:2668} until 95",
+    "fa": "11 تا {spell:2668} کرفت کن تا به 95 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 12 Heavy Grinding Stones",
+    "fa": "12 تا Heavy Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 15 {item:6040} until 195",
+    "fa": "15 تا {item:6040} کرفت کن تا به 195 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 15 {item:7969} until 225",
+    "fa": "15 تا {item:7969} کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 15 {spell:3333} until 140",
+    "fa": "15 تا {spell:3333} کرفت کن تا به 140 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 16 Dense Sharpening Stones until 235",
+    "fa": "16 تا Dense Sharpening Stones کرفت کن تا به 235 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 16 Heavy Grinding Stones",
+    "fa": "16 تا Heavy Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 17 {item:7920} until 210",
+    "fa": "17 تا {item:7920} کرفت کن تا به 210 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 Big Black Maces",
+    "fa": "2 تا Big Black Maces کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 Heavy Mithril Axes",
+    "fa": "2 تا Heavy Mithril Axes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 Heavy Mithril Breastplates",
+    "fa": "2 تا Heavy Mithril Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 Mithril Coifs",
+    "fa": "2 تا Mithril Coifs کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 Solid Grinding Stones",
+    "fa": "2 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 {item:7933}",
+    "fa": "2 تا {item:7933} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 2 {item:7936}",
+    "fa": "2 تا {item:7936} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 20 Coarse Grinding Stones",
+    "fa": "20 تا Coarse Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 20 {item:12426} until 290",
+    "fa": "20 تا {item:12426} کرفت کن تا به 290 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 22 {item:12419} until 290",
+    "fa": "22 تا {item:12419} کرفت کن تا به 290 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 27 {item:12414} until 300",
+    "fa": "27 تا {item:12414} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 27 {item:12425} until 270",
+    "fa": "27 تا {item:12425} کرفت کن تا به 270 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 28 Solid Sharpening Stones until 185",
+    "fa": "28 تا Solid Sharpening Stones کرفت کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 28 {item:7969} until 245",
+    "fa": "28 تا {item:7969} کرفت کن تا به 245 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 30 Coarse Grinding Stones",
+    "fa": "30 تا Coarse Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 30 Heavy Grinding Stones",
+    "fa": "30 تا Heavy Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 30 Heavy Grinding Stones · keep them for the bracers at 185",
+    "fa": "30 تا Heavy Grinding Stones کرفت کن · آن‌ها را برای مچ‌بندها در 185 نگه دار"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 30 Rough Sharpening Stones until 25",
+    "fa": "30 تا Rough Sharpening Stones کرفت کن تا به 25 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 37 Solid Grinding Stones",
+    "fa": "37 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 4 Massive Iron Axes",
+    "fa": "4 تا Massive Iron Axes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 4 Moonsteel Broadswords",
+    "fa": "4 تا Moonsteel Broadswords کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 4 Ornate Mithril Helms",
+    "fa": "4 تا Ornate Mithril Helms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 4 Solid Grinding Stones",
+    "fa": "4 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 4 Steel Breastplates",
+    "fa": "4 تا Steel Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 4 Steel Plate Helms",
+    "fa": "4 تا Steel Plate Helms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 40 {spell:3501} until 175",
+    "fa": "40 تا {spell:3501} کرفت کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 5 Imperial Plate Belts until 245",
+    "fa": "5 تا Imperial Plate Belts کرفت کن تا به 245 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 5 {spell:2672} until 100",
+    "fa": "5 تا {spell:2672} کرفت کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 6 Heavy Mithril Axes until 215",
+    "fa": "6 تا Heavy Mithril Axes کرفت کن تا به 215 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 6 Solid Grinding Stones",
+    "fa": "6 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 6 {item:6040}",
+    "fa": "6 تا {item:6040} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 60 Coarse Grinding Stones · keep them for the bracers and gauntlets",
+    "fa": "60 تا Coarse Grinding Stones کرفت کن · آن‌ها را برای مچ‌بندها و دستکش‌های زرهی نگه دار"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 7 Solid Grinding Stones",
+    "fa": "7 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 8 Solid Grinding Stones · keep them for 210",
+    "fa": "8 تا Solid Grinding Stones کرفت کن · آن‌ها را برای 210 نگه دار"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 84 Rough Grinding Stones until 75",
+    "fa": "84 تا Rough Grinding Stones کرفت کن تا به 75 برسی"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Craft 84 Solid Grinding Stones",
+    "fa": "84 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Final once you finish its dungeon quest.",
+    "fa": "وقتی کوئست دانجنش را تمام کنی نهایی می‌شود."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Final once you finish its quest. Unlearning {skill:164} resets it.",
+    "fa": "وقتی کوئستش را تمام کنی نهایی می‌شود. فراموش کردن {skill:164} آن را ریست می‌کند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 1 {item:7926}.",
+    "fa": "برای 1 تا {item:7926}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 1 {item:7928}.",
+    "fa": "برای 1 تا {item:7928}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 1 {item:7935}.",
+    "fa": "برای 1 تا {item:7935}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 Coarse Grinding Stones, if yours are gone.",
+    "fa": "برای 10 تا Coarse Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 Mithril Coifs.",
+    "fa": "برای 10 تا Mithril Coifs."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 Mithril Coifs. The bars, not the ore.",
+    "fa": "برای 10 تا Mithril Coifs. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 {item:12420}.",
+    "fa": "برای 10 تا {item:12420}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 {item:12420}. The bars, not the ore.",
+    "fa": "برای 10 تا {item:12420}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 {quest:7658} and the plans.",
+    "fa": "برای 10 تا {quest:7658} و the plans."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 {quest:7658}.",
+    "fa": "برای 10 تا {quest:7658}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 10 {spell:2672}. The bars, not the ore.",
+    "fa": "برای 10 تا {spell:2672}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 11 {item:12425}.",
+    "fa": "برای 11 تا {item:12425}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 11 {item:12425}. The bars, not the ore.",
+    "fa": "برای 11 تا {item:12425}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 11 {item:7933}.",
+    "fa": "برای 11 تا {item:7933}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 11 {item:7933}. The bars, not the ore.",
+    "fa": "برای 11 تا {item:7933}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 12 Heavy Grinding Stones.",
+    "fa": "برای 12 تا Heavy Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 15 {item:6040}. The bars, not the ore.",
+    "fa": "برای 15 تا {item:6040}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 15 {item:7969}. The bars, not the ore.",
+    "fa": "برای 15 تا {item:7969}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 15 {spell:3333}.",
+    "fa": "برای 15 تا {spell:3333}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 16 Dense Sharpening Stones.",
+    "fa": "برای 16 تا Dense Sharpening Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 16 Heavy Grinding Stones.",
+    "fa": "برای 16 تا Heavy Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 17 {item:7920}. The bars, not the ore.",
+    "fa": "برای 17 تا {item:7920}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 180-185: taught now, saving a trip.",
+    "fa": "برای 180-185: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 185-195: taught now, saving a trip.",
+    "fa": "برای 185-195: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 2 Big Black Maces.",
+    "fa": "برای 2 تا Big Black Maces."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 2 Heavy Mithril Axes.",
+    "fa": "برای 2 تا Heavy Mithril Axes."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 2 Mithril Coifs.",
+    "fa": "برای 2 تا Mithril Coifs."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 2 Solid Grinding Stones.",
+    "fa": "برای 2 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 2 {item:7933}.",
+    "fa": "برای 2 تا {item:7933}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 2 {item:7936}.",
+    "fa": "برای 2 تا {item:7936}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 20 Coarse Grinding Stones, if yours are gone.",
+    "fa": "برای 20 تا Coarse Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 20 {quest:7654} and the plans.",
+    "fa": "برای 20 تا {quest:7654} و the plans."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 20 {quest:7654}.",
+    "fa": "برای 20 تا {quest:7654}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 22 {item:12419}.",
+    "fa": "برای 22 تا {item:12419}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 22 {item:12419}. The bars, not the ore.",
+    "fa": "برای 22 تا {item:12419}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 27 {item:12414}.",
+    "fa": "برای 27 تا {item:12414}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 27 {item:12414}. The bars, not the ore.",
+    "fa": "برای 27 تا {item:12414}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 27 {item:12425} and the plans.",
+    "fa": "برای 27 تا {item:12425} و the plans."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 27 {item:12425}.",
+    "fa": "برای 27 تا {item:12425}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 28 {item:7969}. The bars, not the ore.",
+    "fa": "برای 28 تا {item:7969}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 30 Coarse Grinding Stones, if yours are gone.",
+    "fa": "برای 30 تا Coarse Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 30 Heavy Grinding Stones, if yours are gone.",
+    "fa": "برای 30 تا Heavy Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 30 Heavy Grinding Stones.",
+    "fa": "برای 30 تا Heavy Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 37 Solid Grinding Stones.",
+    "fa": "برای 37 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 4 Massive Iron Axes.",
+    "fa": "برای 4 تا Massive Iron Axes."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 4 Moonsteel Broadswords.",
+    "fa": "برای 4 تا Moonsteel Broadswords."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 4 Ornate Mithril Helms.",
+    "fa": "برای 4 تا Ornate Mithril Helms."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 4 Solid Grinding Stones.",
+    "fa": "برای 4 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 4 Steel Breastplates.",
+    "fa": "برای 4 تا Steel Breastplates."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 40 {spell:3501}.",
+    "fa": "برای 40 تا {spell:3501}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 40 {spell:3501}. The bars, not the ore.",
+    "fa": "برای 40 تا {spell:3501}. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 5 Imperial Plate Belts and the plans.",
+    "fa": "برای 5 تا Imperial Plate Belts و the plans."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 5 Imperial Plate Belts.",
+    "fa": "برای 5 تا Imperial Plate Belts."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 6 Heavy Mithril Axes.",
+    "fa": "برای 6 تا Heavy Mithril Axes."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 6 Heavy Mithril Axes. The bars, not the ore.",
+    "fa": "برای 6 تا Heavy Mithril Axes. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 6 Solid Grinding Stones, if yours are gone.",
+    "fa": "برای 6 تا Solid Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 6 {item:6040}.",
+    "fa": "برای 6 تا {item:6040}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 60 Coarse Grinding Stones.",
+    "fa": "برای 60 تا Coarse Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 7 Solid Grinding Stones.",
+    "fa": "برای 7 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For 84 Solid Grinding Stones.",
+    "fa": "برای 84 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For the crafts to 100. The bars, not the ore.",
+    "fa": "برای کرفت‌های تا 100. شمش‌ها، نه سنگ معدن."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For the crafts to 185.",
+    "fa": "برای کرفت‌های تا 185."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For the crafts to 75.",
+    "fa": "برای کرفت‌های تا 75."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For {quest:2761}.",
+    "fa": "برای {quest:2761}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For {quest:2762}.",
+    "fa": "برای {quest:2762}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "For {quest:2763}.",
+    "fa": "برای {quest:2763}."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 1 {item:7077}",
+    "fa": "1 تا {item:7077} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 1 {item:7909}",
+    "fa": "1 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 100 Mithril Bars",
+    "fa": "100 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 108 Mithril Bars",
+    "fa": "108 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 108 Red Power Crystals",
+    "fa": "108 تا Red Power Crystals بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 11 {item:7910}",
+    "fa": "11 تا {item:7910} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 112 Mithril Bars",
+    "fa": "112 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 114 Mithril Bars",
+    "fa": "114 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 12 {item:1705}",
+    "fa": "12 تا {item:1705} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 12 {item:3864}",
+    "fa": "12 تا {item:3864} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 120 Bronze Bars",
+    "fa": "120 تا Bronze Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 120 Coal",
+    "fa": "120 تا Coal بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 120 Mithril Bars",
+    "fa": "120 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 120 Steel Bars",
+    "fa": "120 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 120 {item:2836}",
+    "fa": "120 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 14 {item:4304}",
+    "fa": "14 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 148 {item:7912}",
+    "fa": "148 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 15 Silver Bars",
+    "fa": "15 تا Silver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 150 Thorium Bars",
+    "fa": "150 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 154 Mithril Bars",
+    "fa": "154 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 16 Gold Bars",
+    "fa": "16 تا Gold Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 16 {item:12365}",
+    "fa": "16 تا {item:12365} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 16 {item:3466}",
+    "fa": "16 تا {item:3466} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 16 {item:7912}",
+    "fa": "16 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 18 Truesilver Bars",
+    "fa": "18 تا Truesilver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 18 {item:4338}",
+    "fa": "18 تا {item:4338} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 198 {item:2835}",
+    "fa": "198 تا {item:2835} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 2 Black Pearls",
+    "fa": "2 تا Black Pearls بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 2 {item:7909}",
+    "fa": "2 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 20 {item:2836}",
+    "fa": "20 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 20 {item:7909}",
+    "fa": "20 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 20 {item:7910}",
+    "fa": "20 تا {item:7910} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 200 Thorium Bars",
+    "fa": "200 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 204 Mithril Bars",
+    "fa": "204 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 220 Thorium Bars",
+    "fa": "220 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 24 {item:4234}",
+    "fa": "24 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 24 {item:7912}",
+    "fa": "24 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 240 Iron Bars",
+    "fa": "240 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 27 {item:7910}",
+    "fa": "27 تا {item:7910} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 28 {item:4234}",
+    "fa": "28 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 28 {item:7912}",
+    "fa": "28 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 3 Truesilver Bars",
+    "fa": "3 تا Truesilver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 30 Coal",
+    "fa": "30 تا Coal بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 30 Steel Bars",
+    "fa": "30 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 30 {item:8170}",
+    "fa": "30 تا {item:8170} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 308 Thorium Bars",
+    "fa": "308 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 32 Coal",
+    "fa": "32 تا Coal بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 32 Steel Bars",
+    "fa": "32 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 336 {item:7912}",
+    "fa": "336 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 36 {item:2838}",
+    "fa": "36 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 4 Black Pearls",
+    "fa": "4 تا Black Pearls بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 4 {item:3864}",
+    "fa": "4 تا {item:3864} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 4 {item:4304}",
+    "fa": "4 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 40 Hearts of Fire",
+    "fa": "40 تا Hearts of Fire بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 40 Iron Bars",
+    "fa": "40 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 40 {item:2836}",
+    "fa": "40 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 44 {item:4304}",
+    "fa": "44 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 48 {item:2838}",
+    "fa": "48 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 5 Truesilver Bars",
+    "fa": "5 تا Truesilver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 5 {item:7909}",
+    "fa": "5 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 50 Bronze Bars",
+    "fa": "50 تا Bronze Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 500 Thorium Bars",
+    "fa": "500 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 56 Iron Bars",
+    "fa": "56 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 56 Mithril Bars",
+    "fa": "56 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 560 Thorium Bars",
+    "fa": "560 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 60 Mithril Bars",
+    "fa": "60 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 60 {item:2836}",
+    "fa": "60 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 60 {item:4338}",
+    "fa": "60 تا {item:4338} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 60 {item:7912}",
+    "fa": "60 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 702 Thorium Bars",
+    "fa": "702 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 72 Mithril Bars",
+    "fa": "72 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 720 Thorium Bars",
+    "fa": "720 تا Thorium Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 75 Steel Bars",
+    "fa": "75 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 8 {item:1210}",
+    "fa": "8 تا {item:1210} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 8 {item:4304}",
+    "fa": "8 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 8 {item:7912}",
+    "fa": "8 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 88 Hearts of Fire",
+    "fa": "88 تا Hearts of Fire بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 90 {item:2838}",
+    "fa": "90 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Get 91 Bronze Bars",
+    "fa": "91 تا Bronze Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Go to an anvil",
+    "fa": "به یک سندان برو"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Green from 180: short of 185? A few more do it.",
+    "fa": "از 180 سبز می‌شود: به 185 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hammers, after {area:2279}",
+    "fa": "چکش‌ها، بعد از {area:2279}"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in Corruption",
+    "fa": "Corruption را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2756}",
+    "fa": "{quest:2756} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2757}",
+    "fa": "{quest:2757} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2758}",
+    "fa": "{quest:2758} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2759}",
+    "fa": "{quest:2759} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2760}",
+    "fa": "{quest:2760} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2761}",
+    "fa": "{quest:2761} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2762}",
+    "fa": "{quest:2762} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2763}",
+    "fa": "{quest:2763} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2764}",
+    "fa": "{quest:2764} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2771}",
+    "fa": "{quest:2771} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2772}",
+    "fa": "{quest:2772} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:2773}",
+    "fa": "{quest:2773} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:5283}",
+    "fa": "{quest:5283} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:5284}",
+    "fa": "{quest:5284} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:5301}",
+    "fa": "{quest:5301} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:5302}",
+    "fa": "{quest:5302} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:5305}",
+    "fa": "{quest:5305} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:5306}",
+    "fa": "{quest:5306} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:7652}",
+    "fa": "{quest:7652} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:7653}",
+    "fa": "{quest:7653} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:7654}",
+    "fa": "{quest:7654} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:7655}",
+    "fa": "{quest:7655} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Hand in {quest:7658}",
+    "fa": "{quest:7658} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {item:12414}.",
+    "fa": "{item:12414} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {item:12419}.",
+    "fa": "{item:12419} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {item:12420}.",
+    "fa": "{item:12420} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {item:12425}.",
+    "fa": "{item:12425} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {item:7969}.",
+    "fa": "{item:7969} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {quest:7653}.",
+    "fa": "{quest:7653} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {quest:7654}.",
+    "fa": "{quest:7654} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "It teaches {quest:7658}.",
+    "fa": "{quest:7658} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {skill:164}",
+    "fa": "{skill:164} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:10001}",
+    "fa": "{spell:10001} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:16641}",
+    "fa": "{spell:16641} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:2668}",
+    "fa": "{spell:2668} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:2672}",
+    "fa": "{spell:2672} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:3320}",
+    "fa": "{spell:3320} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:3326}",
+    "fa": "{spell:3326} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:3333}",
+    "fa": "{spell:3333} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:3337}",
+    "fa": "{spell:3337} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:3501}",
+    "fa": "{spell:3501} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:7223}",
+    "fa": "{spell:7223} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9916}",
+    "fa": "{spell:9916} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9918}",
+    "fa": "{spell:9918} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9920}",
+    "fa": "{spell:9920} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9931}",
+    "fa": "{spell:9931} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9935}",
+    "fa": "{spell:9935} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9959}",
+    "fa": "{spell:9959} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9961}",
+    "fa": "{spell:9961} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9968}",
+    "fa": "{spell:9968} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Learn {spell:9993}",
+    "fa": "{spell:9993} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Next cheapest; the plans are learned at 275.",
+    "fa": "ارزان‌ترین بعدی؛ پلن‌ها در 275 یاد گرفته می‌شوند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "None listed, or too dear",
+    "fa": "هیچ‌کدام لیست نشده، یا خیلی گران است"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Not now",
+    "fa": "الان نه"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Parts for the spurs; no skill points from these.",
+    "fa": "قطعه‌های مهمیزها؛ از این‌ها پوینت اسکیل نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Plate armour, best for tanks",
+    "fa": "زره Plate، بهترین برای تانک‌ها"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Reach level 40",
+    "fa": "به لول 40 برس"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Reach level 50",
+    "fa": "به لول 50 برس"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Saves about 130 Thorium and 150 Mithril Bars.",
+    "fa": "حدود 130 Thorium و 150 Mithril Bars صرفه‌جویی می‌کند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Smelting {item:3859} takes 1 Coal a bar.",
+    "fa": "ذوب کردن {item:3859} برای هر شمش 1 Coal می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Swords, after {area:2279}",
+    "fa": "شمشیرها، بعد از {area:2279}"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Taught at 100, earlier in the guide.",
+    "fa": "در 100 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Taught at 175, earlier in the guide.",
+    "fa": "در 175 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Taught at 245, earlier in the guide.",
+    "fa": "در 245 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Taught at 75, earlier in the guide.",
+    "fa": "در 75 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Taught at 95, earlier in the guide.",
+    "fa": "در 95 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "The Alliance Armorsmithing quest asks for 6 of these.",
+    "fa": "کوئست Armorsmithing اتحاد 6 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "The Armorsmithing quest asks for 2 of these.",
+    "fa": "کوئست Armorsmithing ‏2 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "The Weaponsmithing quest asks for 2 of these.",
+    "fa": "کوئست Weaponsmithing ‏2 تا از این‌ها می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "The cheapest way to 300 when both plans are listed.",
+    "fa": "ارزان‌ترین راه تا 300 وقتی هر دو پلن لیست شده باشند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "The quests ask for level 40.",
+    "fa": "کوئست‌ها لول 40 می‌خواهند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "These carry on from wherever the stones left you.",
+    "fa": "این‌ها از هرجا سنگ‌ها رهایت کردند ادامه می‌دهند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "They take {skill:164} to about 115.",
+    "fa": "{skill:164} را تا حدود 115 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "They take {skill:164} to about 180.",
+    "fa": "{skill:164} را تا حدود 180 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "They take {skill:164} to about 84.",
+    "fa": "{skill:164} را تا حدود 84 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Train Artisan {skill:164}",
+    "fa": "{skill:164} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Train Expert {skill:164}",
+    "fa": "{skill:164} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Train Journeyman {skill:164}",
+    "fa": "{skill:164} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12163}",
+    "fa": "از {item:12163} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12164}",
+    "fa": "از {item:12164} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12688}",
+    "fa": "از {item:12688} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12690}",
+    "fa": "از {item:12690} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12697}",
+    "fa": "از {item:12697} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12700}",
+    "fa": "از {item:12700} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12704}",
+    "fa": "از {item:12704} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12713}",
+    "fa": "از {item:12713} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:12715}",
+    "fa": "از {item:12715} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/blacksmithing",
+    "en": "Use {item:7983}",
+    "fa": "از {item:7983} استفاده کن"
+  }
+]

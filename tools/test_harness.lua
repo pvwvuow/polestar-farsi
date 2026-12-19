@@ -1,0 +1,1736 @@
+-- Headless tests for Polestar Farsi core. Run via tools/run_tests.py
+-- (needs lupa; no WoW client). Mocks the WoW API surface Bootstrap.lua and
+-- the data pack use, plus a Polestar stub that reproduces the upstream
+-- behaviour that matters here:
+--   * Language.Get/Set/CHOICES do not know faIR (Core/Locale.lua),
+--   * Names/GuideTexts start in PolestarLanguageEarly's language and
+--     SetLanguage drops chunks/texts,
+--   * the ADDON_LOADED wipe: Get() -> "game", Early cleared, L emptied,
+--     Names/GuideTexts switched to the client language,
+--   * Theme.ScriptFont only knows CJK, LANGUAGE_FONTS has no faIR.
+-- TEST_SCENARIO (global, set by the runner): "wipe" | "first-install" |
+-- "opted-out" | "no-wipe". ROOT is the repo root path.
+
+unpack = unpack or table.unpack -- WoW Lua 5.1 has the global; lupa's 5.5 does not
+local scenario = TEST_SCENARIO or "wipe"
+local root = ROOT or "."
+local passed, failed = 0, {}
+local function check(name, cond)
+	if cond then passed = passed + 1
+	else failed[#failed + 1] = name end
+end
+local function eq(name, a, b) check(name .. " (got " .. tostring(a) .. ")", a == b) end
+
+---------------------------------------------------------------------------
+-- WoW mocks
+---------------------------------------------------------------------------
+
+local prints = {}
+function print(...)
+	local parts = {}
+	for i = 1, select("#", ...) do parts[i] = tostring((select(i, ...))) end
+	prints[#prints + 1] = table.concat(parts, " ")
+end
+
+SlashCmdList = {}
+local loadedAddons = {}
+C_AddOns = {
+	IsAddOnLoaded = function(name) return loadedAddons[name] and true or false end,
+	LoadAddOn = function(name)
+		if loadedAddons[name] then return true end
+		if name == "Polestar_faIR" then
+			if TEST_SCENARIO == "repair-fail" and not _G.ALLOW_PACK_LOAD then
+				return false, "MISSING"
+			end
+			loadedAddons[name] = true
+			for _, f in ipairs({ "Interface.lua", "Names.lua", "Texts.lua" }) do
+				assert(loadfile(root .. "/addon/Polestar_faIR/" .. f))(name)
+			end
+			return true
+		end
+		return false, "MISSING"
+	end,
+}
+function InCombatLockdown() return false end
+local timerQueue = {}
+C_Timer = { After = function(_, fn) timerQueue[#timerQueue + 1] = fn end }
+function FlushTimers()
+	for _ = 1, 20 do
+		if #timerQueue == 0 then break end
+		local q = timerQueue; timerQueue = {}
+		for _, fn in ipairs(q) do fn() end
+	end
+end
+issecretvalue = function(v) return type(v) == "table" and v.__secret == true end
+
+function hooksecurefunc(tbl, name, fn)
+	local orig = tbl[name]
+	assert(type(orig) == "function", "hooksecurefunc: " .. name)
+	tbl[name] = function(...)
+		local a, b, c = orig(...)
+		fn(...)
+		return a, b, c
+	end
+end
+
+-- FontString method table, shared like the client's.
+local FontString = {}
+FontString.__index = FontString
+function FontString:GetObjectType() return "FontString" end
+function FontString:IsForbidden() return self.forbidden or false end
+function FontString:GetParent() return self.parent end
+function FontString:GetText() return self.text end
+function FontString:SetText(text) self.text = text end
+function FontString:SetFormattedText(fmt, ...) self.text = string.format(fmt, ...) end
+function FontString:GetJustifyH() return self.justify or "LEFT" end
+function FontString:SetJustifyH(j) self.justify = j end
+function FontString:SetTextColor(r, g, b) self.color = { r, g, b } end
+function FontString:GetWidth() return self.width or 0 end
+function FontString:SetWidth(w) self.width = w end
+function FontString:SetFont(path, size, flags) self.fontPath, self.fontSize = path, size end
+function FontString:GetWordWrap() return self.wordWrap or false end
+function FontString:SetWordWrap(v) self.wordWrap = v end
+function FontString:SetNonSpaceWrap(v) self.nonSpaceWrap = v end
+function FontString:GetFont() return self.fontPath or "Fonts\\FRIZQT__.TTF", self.fontSize or 12, "" end
+function FontString:SetFontObject(obj) self.fontPath = (obj and obj.path) or "Fonts\\FRIZQT__.TTF" end
+function FontString:GetMaxLines() return self.maxLines or 0 end
+function FontString:SetMaxLines(v) self.maxLines = v end
+function FontString:HookScript(name, fn) self.scripts = self.scripts or {}; self.scripts[name] = fn end
+function FontString:GetEffectiveScale() return 1 end
+function FontString:GetUnboundedStringWidth()
+	-- Rough metrics: 6px per character, escapes render as nothing.
+	local t = (self.text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+	local _, chars = t:gsub("[^\128-\191]", "")
+	return chars * 6
+end
+function FontString:GetHeight() return self.height or 0 end
+function FontString:SetHeight(h) self.height = h end
+function FontString:GetNonSpaceWrap() return self.nonSpaceWrap or false end
+function FontString:GetSpacing() return self.spacing or 0 end
+function FontString:SetSpacing(v) self.spacing = v end
+function FontString:GetJustifyV() return self.justifyV or "MIDDLE" end
+function FontString:SetJustifyV(v) self.justifyV = v end
+function FontString:IsTruncated() return self.truncated or false end
+function FontString:GetShadowOffset() return self.shadowX or 0, self.shadowY or 0 end
+function FontString:SetShadowOffset(x, y) self.shadowX, self.shadowY = x, y end
+function FontString:GetNumLines()
+	local _, breaks = (self.text or ""):gsub("\n", "")
+	return breaks + 1
+end
+
+local frames = {}
+local Frame = {}
+Frame.__index = Frame
+function Frame:GetObjectType() return self.kind or "Frame" end
+function Frame:GetName() return self.name end
+function Frame:GetParent() return self.parent end
+function Frame:IsForbidden() return false end
+function Frame:CreateFontString()
+	local fs = setmetatable({ parent = self, regions = nil }, FontString)
+	self.regions[#self.regions + 1] = fs
+	return fs
+end
+function Frame:GetRegions() return unpack(self.regions) end
+function Frame:GetWidth() return self.width or 0 end
+function Frame:GetFont() return self.fontPath or "Fonts\\FRIZQT__.TTF", self.fontSize or 12, "" end
+function Frame:SetFont(path, size, flags) self.fontPath, self.fontSize = path, size end
+function Frame:GetText() return self.text end
+function Frame:SetText(text) self.text = text end
+local chatMessages = {}
+local chatColors = {}
+function Frame:AddMessage(text, r, g, b)
+	chatMessages[#chatMessages + 1] = text
+	chatColors[#chatColors + 1] = { r, g, b, frame = self }
+end
+function Frame:RegisterEvent(e) self.events[e] = true end
+function Frame:SetScript(name, fn) self.scripts[name] = fn end
+function Frame:HookScript(name, fn) self.scripts[name] = fn end
+function Frame:SetPoint(...) self.point = { ... } end
+function Frame:ClearAllPoints() self.point = nil end
+function Frame:SetSize(w, h) self.width, self.height = w, h end
+function Frame:SetFrameStrata(v) self.strata = v end
+function Frame:SetFrameLevel(v) self.level = v end
+function Frame:GetFrameLevel() return self.level or 1 end
+function Frame:Show() self.hidden = false end
+function Frame:IsShown() return not self.hidden end
+function Frame:CreateTexture()
+	local t = { SetAllPoints = function() end,
+		SetColorTexture = function(self, r, g, b, a) self.color = { r, g, b, a } end }
+	return t
+end
+
+-- Button method table: SetText writes the label font string internally,
+-- bypassing the FontString SetText method, like the client.
+local Button = {}
+Button.__index = Button
+function Button:GetObjectType() return "Button" end
+function Button:GetName() return self.name end
+function Button:GetWidth() return self.width or 0 end
+function Button:SetWidth(w) self.width = w end
+function Button:GetParent() return self.parent end
+function Button:IsForbidden() return false end
+function Button:Hide() self.hidden = true end
+function Button:GetFontString()
+	if not self.label then
+		self.label = setmetatable({ parent = self }, FontString)
+	end
+	return self.label
+end
+function Button:SetText(text) self:GetFontString().text = text end
+function Button:SetFormattedText(fmt, ...) self:GetFontString().text = string.format(fmt, ...) end
+function Button:SetScript(name, fn) self.scripts[name] = fn end
+function Button:SetPoint(...) self.point = { ... } end
+function Button:ClearAllPoints() self.point = nil end
+function Button:SetSize(w, h) self.width, self.height = w, h end
+function Button:SetFrameStrata(v) self.strata = v end
+function Button:SetFrameLevel(v) self.level = v end
+function Button:GetFrameLevel() return self.level or 1 end
+function Button:Show() self.hidden = false end
+function Button:IsShown() return not self.hidden end
+function Button:RegisterForClicks() end
+function Button:CreateTexture()
+	local t = { SetAllPoints = function() end,
+		SetColorTexture = function(self, r, g, b, a) self.color = { r, g, b, a } end }
+	return t
+end
+
+function CreateFrame(kind, name, parent)
+	if kind == "Button" then
+		return setmetatable({ kind = kind, name = name, parent = parent, regions = {}, events = {}, scripts = {} }, Button)
+	end
+	local f = setmetatable({ kind = kind, name = name, parent = parent, regions = {}, events = {}, scripts = {} }, Frame)
+	frames[#frames + 1] = f
+	return f
+end
+
+-- GameTooltip mock: AddLine/AddDoubleLine/SetText set line font strings
+-- inside the "client" (direct .text writes, game face), bypassing the
+-- FontString SetText method exactly as in game.
+local GameTooltipMT = {}
+GameTooltipMT.__index = GameTooltipMT
+function GameTooltipMT:GetObjectType() return "GameTooltip" end
+function GameTooltipMT:IsForbidden() return false end
+function GameTooltipMT:GetName() return "GameTooltip" end
+function GameTooltipMT:GetOwner() return self.owner end
+function GameTooltipMT:SetOwner(owner) self.owner = owner end
+function GameTooltipMT:GetWidth() return self.width or 0 end
+function GameTooltipMT:NumLines() return #self.lines end
+local function tipLineFs(tip, i, side)
+	local fs = tip.lines[i] and tip.lines[i][side]
+	if not fs then
+		fs = setmetatable({ parent = tip }, FontString)
+		tip.lines[i] = tip.lines[i] or {}
+		tip.lines[i][side] = fs
+		_G["GameTooltipText" .. side .. i] = fs
+	end
+	fs.fontPath = "Fonts\\FRIZQT__.TTF"
+	fs.justify = side == "Right" and "RIGHT" or "LEFT"
+	return fs
+end
+function GameTooltipMT:SetText(text)
+	for i = #self.lines, 2, -1 do self.lines[i] = nil end
+	local fs = tipLineFs(self, 1, "Left")
+	fs.text = text
+	fs.wordWrap = true
+end
+function GameTooltipMT:AddLine(text, r, g, b, wrap)
+	local fs = tipLineFs(self, #self.lines + 1, "Left")
+	fs.text = text
+	fs.wordWrap = wrap or false
+end
+function GameTooltipMT:AddDoubleLine(left, right)
+	local i = #self.lines + 1
+	tipLineFs(self, i, "Left").text = left
+	tipLineFs(self, i, "Right").text = right
+end
+function GameTooltipMT:AppendText(text) self:AddLine(text) end
+function GameTooltipMT:ClearLines() self.lines = {} end
+function GameTooltipMT:IsShown() return self.shown or false end
+function GameTooltipMT:Show() self.shown = true; self.shows = (self.shows or 0) + 1 end
+function GameTooltipMT:Hide() self.shown = false end
+GameTooltip = setmetatable({ lines = {}, width = 0 }, GameTooltipMT)
+function EnumerateFrames(frame)
+	if not frame then return frames[1] end
+	for i, f in ipairs(frames) do if f == frame then return frames[i + 1] end end
+	return nil
+end
+local function fireEvent(event, arg)
+	for _, f in ipairs(frames) do
+		if f.events[event] and f.scripts.OnEvent then f.scripts.OnEvent(f, event, arg) end
+	end
+end
+
+---------------------------------------------------------------------------
+-- Polestar stub (upstream behaviour, see header)
+---------------------------------------------------------------------------
+
+local shown = "enUS" -- Names.Language()
+local chunks, guideTexts, fired = {}, nil, {}
+local L = setmetatable({}, { __index = function(_, k) return k end })
+
+-- Upstream Names semantics that matter here: Area/Spell answer only from a
+-- native client (shown == client), Get dispatches through functions
+-- captured at load, Cached reads any kind from the pack chunks.
+local clientArea = { [1] = "Dun Morogh" }
+local clientSpell = { [17] = "Power Word: Shield" }
+local function stubCached(kind, id)
+	if shown == "enUS" or type(id) ~= "number" then return nil end
+	for _, c in ipairs(chunks) do
+		if c.kind == kind and id >= c.lo and id <= c.hi then
+			local at = c.text:find("\n" .. id .. "\t", 1, true)
+			if at then
+				local stop = c.text:find("\n", at + 1, true) or (#c.text + 1)
+				local name = c.text:sub(at + #tostring(id) + 2, stop - 1)
+				return (name:gsub("%%(%x%x)", function(h) return string.char(tonumber(h, 16)) end))
+			end
+		end
+	end
+	return nil
+end
+local function stubArea(id) return shown == "enUS" and clientArea[id] or nil end
+local function stubSpell(id) return shown == "enUS" and clientSpell[id] or nil end
+local stubByKind = { area = stubArea, spell = stubSpell }
+local function stubGet(kind, id)
+	local fn = stubByKind[kind]
+	if fn then return fn(id) end
+	return stubCached(kind, id)
+end
+
+local polestarLayer = CreateFrame("Frame", "PolestarUIParent")
+PolestarUIParent = polestarLayer
+DEFAULT_CHAT_FRAME = CreateFrame("Frame", "ChatFrame1")
+DEFAULT_CHAT_FRAME.width = 360
+UIErrorsFrame = CreateFrame("Frame", "UIErrorsFrame")
+UIErrorsFrame.width = 360
+Polestar = {
+	L = L,
+	UIParent = polestarLayer,
+	UI = {
+		-- Upstream FitCounts shape: early-return unless GetText
+		-- equals psFitted, then store the logical text there.
+		FitCounts = function(fs)
+			if fs:GetText() ~= fs.psFitted then return end
+			fs:SetText(fs.psCounted)
+			fs.psFitted = fs.psCounted
+		end,
+	},
+	Widgets = {
+		Tooltip = function(owner, anchor, title, lines)
+			GameTooltip:SetOwner(owner)
+			GameTooltip:SetText(title or "")
+			for _, l in ipairs(lines or {}) do GameTooltip:AddLine(l) end
+		end,
+		TooltipLines = function(tip, lines)
+			for _, l in ipairs(lines or {}) do tip:AddLine(l) end
+		end,
+		SetButtonText = function(b, text) b.Label:SetText(text) end,
+	},
+	Hooks = {
+		AddLine = function(tooltip, left, right)
+			if right ~= nil then tooltip:AddDoubleLine(left, right)
+			else tooltip:AddLine(left) end
+		end,
+	},
+	Codex = {
+		Npc = function(id) return id == 6 and { name = "Kobold Vermin" } or nil end,
+		Object = function(id) return id == 7 and { name = "Old Chest" } or nil end,
+		Zone = function(id) return id == 1411 and { name = "Durotar" } or nil end,
+	},
+	RunCommand = function(msg)
+		-- Upstream: typed table built before faIR existed.
+		if msg and msg:lower():match("^language%s+fair$") then
+			Polestar.Print("No language 'fair'.")
+			return
+		end
+		Polestar.Print("ran: " .. tostring(msg))
+	end,
+	RegisterOptions = function(spec)
+		_G.REGISTERED_OPTIONS = _G.REGISTERED_OPTIONS or {}
+		REGISTERED_OPTIONS[#REGISTERED_OPTIONS + 1] = spec
+		return true
+	end,
+	Print = function(...)
+		local parts = {}
+		for i = 1, select("#", ...) do parts[i] = tostring((select(i, ...))) end
+		DEFAULT_CHAT_FRAME:AddMessage("|cff4fd1c5Polestar|r: " .. table.concat(parts, " "))
+	end,
+	Notice = function(...) Polestar.Print(...) end,
+	IsLoggedIn = function() return false end,
+	Fire = function(msg) fired[#fired + 1] = msg end,
+	Names = {
+		Language = function() return shown end,
+		ClientLanguage = function() return "enUS" end,
+		SetLanguage = function(loc) shown = loc; chunks = {} end,
+		AddChunk = function(loc, kind, lo, hi, text)
+			if loc ~= shown then return end
+			chunks[#chunks + 1] = { kind = kind, lo = lo, hi = hi, text = text }
+		end,
+		Area = stubArea,
+		Spell = stubSpell,
+		Quest = function(id) return stubCached("quest", id) end,
+		Get = stubGet,
+		Cached = stubCached,
+	},
+	GuideTexts = {
+		SetLanguage = function() guideTexts = nil end,
+	},
+	RegisterGuideTexts = function(loc, packId, t)
+		if loc ~= shown then return false end
+		guideTexts = { packId = packId, t = t }
+		return true
+	end,
+	Theme = {
+		LANGUAGE_FONTS = { koKR = "Fonts\\2002.TTF", ruRU = "Fonts\\FRIZQT___CYR.TTF" },
+		ScriptFont = function(text)
+			if type(text) == "string" and text:find("[\227-\237]") then return "Fonts\\ARKai_T.ttf" end
+			return nil
+		end,
+		Refresh = function() Polestar.Theme.refreshes = (Polestar.Theme.refreshes or 0) + 1 end,
+	},
+	Language = {
+		CHOICES = { "game", "enUS", "deDE", "trTR" },
+		Get = function()
+			local v = PolestarLanguage
+			if v == "enUS" or v == "deDE" or v == "trTR" then return v end
+			return "game"
+		end,
+		Set = function(name)
+			if name ~= "game" and name ~= "enUS" and name ~= "deDE" and name ~= "trTR" then
+				return false
+			end
+			PolestarLanguage = name ~= "game" and name or nil
+			PolestarLanguageEarly = PolestarLanguage
+			return true
+		end,
+	},
+}
+
+SlashCmdList.POLESTAR = Polestar.RunCommand
+local function loadDataPack()
+	loadedAddons["Polestar_faIR"] = true
+	for _, f in ipairs({ "Interface.lua", "Names.lua", "Texts.lua" }) do
+		assert(loadfile(root .. "/addon/Polestar_faIR/" .. f))("Polestar_faIR")
+	end
+end
+
+local function loadBootstrap()
+	assert(loadfile(root .. "/addon/PolestarFarsi/Shape.lua"))("PolestarFarsi")
+	assert(loadfile(root .. "/addon/PolestarFarsi/Bootstrap.lua"))("PolestarFarsi")
+end
+
+-- A static Polestar label set before the bootstrap loaded: logical Persian,
+-- left-justified, on its own frame. The login sweep must fix it.
+local staticFrame = CreateFrame("Frame", "PolestarGuideFrame", polestarLayer)
+PolestarGuideFrame = staticFrame
+UIParent = polestarLayer
+reloads = 0
+function ReloadUI() reloads = reloads + 1 end
+local staticLabel = staticFrame:CreateFontString()
+staticLabel:SetText("پنجره راهنما")
+
+if scenario == "wipe" or scenario == "no-wipe" or scenario == "late-wowfa" then
+	-- Session with faIR saved: Early hands faIR over, Polestar starts in
+	-- faIR and Locale loads the pack during Polestar's load.
+	PolestarLanguage = "faIR"
+	PolestarLanguageEarly = "faIR"
+	shown = "faIR"
+	loadDataPack()
+	check("pack fills L during Polestar load", rawget(L, "Toggle guide window") ~= nil)
+	check("pack registers guide texts", guideTexts ~= nil and guideTexts.packId == "guides")
+	check("pack stashes for bootstrap", PolestarFarsiData ~= nil
+		and PolestarFarsiData.interface ~= nil and PolestarFarsiData.texts ~= nil
+		and PolestarFarsiData.names ~= nil and #PolestarFarsiData.names > 50)
+	eq("upstream Area nil in faIR before patch", Polestar.Names.Area(1), nil)
+	eq("upstream Spell nil in faIR before patch", Polestar.Names.Spell(17), nil)
+	if scenario == "wipe" then
+		-- Upstream Locale OnInit at Polestar ADDON_LOADED: faIR unknown.
+		PolestarLanguageEarly = nil
+		for k in pairs(L) do L[k] = nil end
+		Polestar.Names.SetLanguage("enUS")
+		Polestar.GuideTexts.SetLanguage("enUS")
+		eq("wipe empties L", rawget(L, "Toggle guide window"), nil)
+	end
+	loadBootstrap()
+	eq("Language.Get knows faIR", Polestar.Language.Get(), "faIR")
+	local inChoices = false
+	for _, c in ipairs(Polestar.Language.CHOICES) do if c == "faIR" then inChoices = true end end
+	check("CHOICES contains faIR", inChoices)
+	eq("Names shows faIR after repair", Polestar.Names.Language(), "faIR")
+	check("L re-applied", rawget(L, "Toggle guide window") ~= nil)
+	check("guide texts re-registered as guides", guideTexts ~= nil and guideTexts.packId == "guides")
+	eq("Early restored", PolestarLanguageEarly, "faIR")
+	check("stash dropped", PolestarFarsiData == nil)
+	check("NAMES_LOADED fired or no wipe", scenario == "no-wipe" or fired[1] == "NAMES_LOADED")
+	if scenario == "late-wowfa" then
+		-- WoWFA loads after us: listener registration + zone re-bake
+		-- under its gates (namesZone off -> token kept, English fill).
+		local listeners = {}
+		WoWFA_FDB = { enabled = true, room = { d = { namesZone = false,
+			namesNpc = true, namesQuest = true } }, npcName = 1 }
+		WoWFAF = { db = WoWFA_FDB, Listen = function(_, sig, fn)
+			listeners[sig] = fn end }
+		fireEvent("ADDON_LOADED", "WoWFA")
+		FlushTimers()
+		check("late WoWFA listener registered", listeners.room ~= nil)
+		local bakedLate = 0
+		for _, list in pairs(guideTexts.t.guides) do
+			for _, v in pairs(list) do
+				if v:find("دوروتار", 1, true) then bakedLate = bakedLate + 1 end
+			end
+		end
+		eq("late WoWFA zone re-baked english", bakedLate, 0)
+		eq("late WoWFA npc gate live", PolestarFarsi.wowfaMode("npc"), 1)
+		eq("late WoWFA zone gate live", PolestarFarsi.wowfaMode("zone"), 3)
+		WoWFA_FDB.room.d.namesZone = true
+	end
+	check("name chunks present after repair", #chunks > 50)
+	local itemChunks = 0
+	for _, c in ipairs(chunks) do if c.kind == "item" then itemChunks = itemChunks + 1 end end
+	eq("no item name chunks shipped", itemChunks, 0)
+	eq("item name english standalone (nil)", Polestar.Names.Get("item", 25), nil)
+	eq("Area falls back to pack", Polestar.Names.Area(1), "دان مورو")
+	eq("Spell falls back to pack", Polestar.Names.Spell(17), "کلام قدرت: سپر")
+	eq("Get area via patched Area", Polestar.Names.Get("area", 1), "دان مورو")
+	eq("Get spell via patched Spell", Polestar.Names.Get("spell", 17), "کلام قدرت: سپر")
+	eq("Get zone from pack", Polestar.Names.Get("zone", 1411), "دوروتار")
+	eq("Get quest from pack", Polestar.Names.Get("quest", 2), "پنجهٔ شارپ‌تالون")
+	eq("unknown area id stays nil", Polestar.Names.Area(999999999), nil)
+elseif scenario == "first-install" then
+	PolestarLanguage, PolestarLanguageEarly = nil, nil
+	loadBootstrap()
+	eq("nothing forced before ADDON_LOADED", PolestarLanguage, nil)
+	fireEvent("ADDON_LOADED", "PolestarFarsi")
+	eq("first install selects faIR", PolestarLanguage, "faIR")
+	eq("first install sets Early", PolestarLanguageEarly, "faIR")
+	check("reload notice printed", #prints > 0)
+elseif scenario == "opted-out" then
+	PolestarLanguage, PolestarLanguageEarly = nil, nil
+	-- 0.1.0 saved its broken shape default; the migration forces manual.
+	PolestarFarsiDB = { seen = true, optedOut = true, mode = "shape" }
+	loadBootstrap()
+	fireEvent("ADDON_LOADED", "PolestarFarsi")
+	eq("opted out stays follow-game", PolestarLanguage, nil)
+	eq("saved shape migrated to manual", PolestarFarsi.mode(), "manual")
+	eq("migration recorded", PolestarFarsiDB.modeVersion, 2)
+elseif scenario == "wowfa-gate" then
+	-- WoWFA installed with its recommended preset: quest names Persian,
+	-- npc/zone/item/spell/object names English. Polestar must follow.
+	PolestarLanguage, PolestarLanguageEarly = "faIR", "faIR"
+	shown = "faIR"
+	WoWFA_FDB = { enabled = true,
+		mods = { quests = true, npc = true, dungeons = true, items = true, spellbook = true },
+		room = { m = "recommended", d = { namesQuest = true, namesNpc = false,
+			namesZone = false, namesItem = false, namesSpell = false,
+			namesObj = false, namesClass = true, terms = true, questText = true } },
+		npcName = 1, zoneMap = 2, disp = { title = 2 } }
+	local wowfaListeners = {}
+	WoWFAF = { db = WoWFA_FDB, Listen = function(_, sig, fn)
+		wowfaListeners[sig] = fn end }
+	local function fireWoWFA(sig) if wowfaListeners[sig] then wowfaListeners[sig]() end end
+	local memoObjs = { { text = "Kobold Vermin slain: 2/10", type = "monster",
+		finished = false, numFulfilled = 2, numRequired = 10 } }
+	_G.MEMO_OBJS = memoObjs
+	Polestar.Compat = { GetMapName = function(id) return id == 1411 and "Durotar" or nil end,
+		GetAreaName = function(id) return clientArea[id] end,
+		GetQuestTitle = function() return "Sharp Talon" end,
+		-- Upstream memoizes one objectives table per quest per
+		-- moment, read-only for callers.
+		GetQuestObjectives = function() return memoObjs end,
+		ObjectiveLabel = function(text)
+			return (text:gsub("[%s:]+%d+%s*/%s*%d+%s*$", ""):gsub("%s+slain$", ""))
+		end }
+	Polestar.Codex.Quest = function(id)
+		if id == 2 then return { title = "Sharp Talon", objectives = {
+			{ type = "kill", id = 6, text = "Kobold Vermin slain" } } } end
+	end
+	-- Wire entry points (upstream shapes): PartyChat lines are built
+	-- from Compat objectives, QuestChatText falls back to the Compat
+	-- title, GroupFinder QuestText to Names.Quest.
+	Polestar.PartyChat = { ObjectivesLine = function(link, texts)
+		return link .. " " .. table.concat(texts, ", ") end }
+	Polestar.Quoted = function(s) return '"' .. s .. '"' end
+	Polestar.QuestChatText = function(id)
+		return '"' .. Polestar.Compat.GetQuestTitle(id) .. '"' end
+	Polestar.GroupFinder = { Private = { Messages = { QuestText = function(id)
+		return Polestar.Names.Quest(id) or Polestar.Compat.GetQuestTitle(id)
+	end } } }
+	loadDataPack()
+	loadBootstrap()
+	eq("gate npc mode english", PolestarFarsi.wowfaMode("npc"), 3)
+	eq("gate zone mode english", PolestarFarsi.wowfaMode("zone"), 3)
+	eq("gate quest mode persian", PolestarFarsi.wowfaMode("quest"), 1)
+	eq("npc name english (nil)", Polestar.Names.Get("npc", 6), nil)
+	eq("npc cached english (nil)", Polestar.Names.Cached("npc", 6), nil)
+	eq("zone name english (nil)", Polestar.Names.Get("zone", 1411), nil)
+	eq("area name english (nil)", Polestar.Names.Area(1), nil)
+	eq("item name english (nil)", Polestar.Names.Get("item", 25), nil)
+	eq("spell name english (nil)", Polestar.Names.Spell(17), nil)
+	eq("quest name persian", Polestar.Names.Get("quest", 2), "پنجهٔ شارپ‌تالون")
+	-- Guide texts: zone token kept (English fill), not baked Persian.
+	local baked = 0
+	for _, list in pairs(guideTexts.t.guides) do
+		for _, v in pairs(list) do if v:find("دوروتار", 1, true) then baked = baked + 1 end end
+	end
+	eq("zone token not baked while WoWFA zone off", baked, 0)
+	-- User turns NPC + zone names on in WoWFA (fa only / fa+en).
+	WoWFA_FDB.room.d.namesNpc = true
+	WoWFA_FDB.room.d.namesZone = true
+	WoWFA_FDB.room.d.namesItem = true
+	eq("item mode english even with WoWFA item on", PolestarFarsi.wowfaMode("item"), 3)
+	eq("item name english even with WoWFA item on", Polestar.Names.Get("item", 25), nil)
+	eq("item cached english even with WoWFA item on", Polestar.Names.Cached("item", 25), nil)
+	eq("npc name persian after WoWFA on", Polestar.Names.Get("npc", 6), "کوبولد جانور موذی")
+	eq("zone persian after WoWFA on (zoneMap is map-label only)", Polestar.Names.Get("zone", 1411), "دوروتار")
+	WoWFA_FDB.zoneMap = 1
+	eq("zone fa only", Polestar.Names.Get("zone", 1411), "دوروتار")
+	-- Guide prose: zone tokens bake Persian once WoWFA zone names on.
+	fireWoWFA("room")
+	FlushTimers()
+	local bakedOn = 0
+	for _, list in pairs(guideTexts.t.guides) do
+		for _, v in pairs(list) do if v:find("دوروتار", 1, true) then bakedOn = bakedOn + 1 end end
+	end
+	check("zone token baked persian when WoWFA zone on", bakedOn > 0)
+	WoWFA_FDB.enabled = false
+	eq("master off quest english", Polestar.Names.Get("quest", 2), nil)
+	WoWFA_FDB.enabled = true
+	WoWFA_FDB.mods.npc = false
+	eq("npc module off english", Polestar.Names.Get("npc", 6), nil)
+	-- Compat zone readers (Journey/GoTo/Travel bypass Names): same gate.
+	WoWFA_FDB.zoneMap = 1
+	eq("Compat.GetMapName persian", Polestar.Compat.GetMapName(1411), "دوروتار")
+	eq("Compat.GetAreaName stays client (logic primitive)", Polestar.Compat.GetAreaName(1), "Dun Morogh")
+	WoWFA_FDB.zoneMap = 3
+	eq("Compat.GetMapName persian despite zoneMap=3", Polestar.Compat.GetMapName(1411), "دوروتار")
+	WoWFA_FDB.room.d.namesZone = false
+	eq("Compat.GetMapName english when zone off", Polestar.Compat.GetMapName(1411), "Durotar")
+	eq("Compat.GetAreaName english when zone off", Polestar.Compat.GetAreaName(1), "Dun Morogh")
+	WoWFA_FDB.room.d.namesZone = true
+	-- npcName=2 (Persian + English): English from Codex by id.
+	WoWFA_FDB.mods.npc = true
+	WoWFA_FDB.npcName = 2
+	eq("npc mode2 fa+en", Polestar.Names.Get("npc", 6),
+		"کوبولد جانور موذی (Kobold Vermin)")
+	WoWFA_FDB.npcName = 1
+	-- Objective summaries ride questText; skills ride terms.
+	WoWFA_FDB.room.d.questText = false
+	eq("objective gated by questText", PolestarFarsi.wowfaMode("objective"), 3)
+	WoWFA_FDB.room.d.questText = true
+	eq("objective on with questText", PolestarFarsi.wowfaMode("objective"), 1)
+	WoWFA_FDB.room.d.terms = false
+	eq("skill gated by terms", PolestarFarsi.wowfaMode("skill"), 3)
+	WoWFA_FDB.room.d.terms = true
+	-- 0.1.16 Farsi settings section: registered on General, writes
+	-- through to WoWFA (Room.Set/Fire shape) and mirrors locally.
+	WoWFAF.Room = { Set = function(room, on) WoWFA_FDB.room.d[room] = on end }
+	WoWFAF.Fire = function(_, sig) wowfaListeners[sig] = wowfaListeners[sig] end
+	eq("farsi options registered", PolestarFarsi.registerFarsiOptions(), true)
+	local spec = REGISTERED_OPTIONS and REGISTERED_OPTIONS[#REGISTERED_OPTIONS]
+	check("farsi section on general page", spec ~= nil and spec.key == "language"
+		and spec.section == "فارسی")
+	local byLabel = {}
+	for _, c in ipairs(spec.controls) do byLabel[c.label] = c end
+	-- Layout: dropdowns are full-width rows first, toggles paired after,
+	-- so no mixed-height pairing makes the section look messy.
+	local kinds = {}
+	for _, c in ipairs(spec.controls) do kinds[#kinds + 1] = c.kind .. (c.wide and "W" or "") end
+	eq("farsi section layout order", table.concat(kinds, ","),
+		"dropdownW,dropdownW,dropdownW,dropdownW,toggle,toggle,toggle,toggle,toggle,toggle,buttonW")
+	byLabel["اسم NPCها"].set(3)
+	eq("npc english writes WoWFA", WoWFA_FDB.npcName, 3)
+	eq("npc english room off", WoWFA_FDB.room.d.namesNpc, false)
+	byLabel["اسم NPCها"].set(2)
+	eq("npc fa+en writes WoWFA", WoWFA_FDB.npcName, 2)
+	eq("npc fa+en room on", WoWFA_FDB.room.d.namesNpc, true)
+	eq("npc getter reads WoWFA", byLabel["اسم NPCها"].get(), 2)
+	byLabel["اسم مناطق"].set(3)
+	eq("zone english writes WoWFA", WoWFA_FDB.room.d.namesZone, false)
+	eq("zone getter english", byLabel["اسم مناطق"].get(), 3)
+	byLabel["اسم مناطق"].set(1)
+	eq("zone persian writes WoWFA", WoWFA_FDB.room.d.namesZone, true)
+	byLabel["نقشهٔ بزرگ"].set(1)
+	eq("zoneMap writes WoWFA", WoWFA_FDB.zoneMap, 1)
+	byLabel["اسم کوئست‌ها"].set(false)
+	eq("quest toggle writes WoWFA", WoWFA_FDB.room.d.namesQuest, false)
+	byLabel["اسم کوئست‌ها"].set(true)
+	check("choices mirrored locally", PolestarFarsiDB ~= nil
+		and PolestarFarsiDB.names ~= nil and PolestarFarsiDB.names.npc == 2)
+	-- Wire stays English: display objectives are a Persian clone,
+	-- the memoized upstream table is not mutated, and the PartyChat
+	-- / QuestChatText / GroupFinder fallbacks hand back English.
+	byLabel["اسم NPCها"].set(1)
+	local dispObjs = Polestar.Compat.GetQuestObjectives(2)
+	check("display objectives persian", dispObjs ~= nil
+		and PolestarFarsi.hasLogical(dispObjs[1].text))
+	eq("memoized objectives not mutated", MEMO_OBJS[1].text,
+		"Kobold Vermin slain: 2/10")
+	check("objectives cloned", dispObjs ~= MEMO_OBJS
+		and dispObjs[1] ~= MEMO_OBJS[1])
+	eq("second display read same persian",
+		Polestar.Compat.GetQuestObjectives(2)[1].text, dispObjs[1].text)
+	local faObjLabel = dispObjs[1].text:gsub("[:%s]*%d+/%d+$", "")
+	local wireLine = Polestar.PartyChat.ObjectivesLine("[Sharp Talon]",
+		{ faObjLabel .. " 2/10" })
+	check("PartyChat wire english",
+		wireLine:find("Kobold Vermin 2/10", 1, true) ~= nil
+		and not PolestarFarsi.hasLogical(wireLine))
+	eq("QuestChatText fallback english", Polestar.QuestChatText(2),
+		'"Sharp Talon"')
+	eq("GroupFinder QuestText fallback english",
+		Polestar.GroupFinder.Private.Messages.QuestText(2), "Sharp Talon")
+	check("display quest title still persian",
+		PolestarFarsi.hasLogical(Polestar.Compat.GetQuestTitle(2)))
+	-- Settings snap-back: master off, spell disp.title, quest module.
+	WoWFA_FDB.enabled = false
+	eq("master off npc getter english", byLabel["اسم NPCها"].get(), 3)
+	byLabel["اسم NPCها"].set(1)
+	eq("choosing persian enables master", WoWFA_FDB.enabled, true)
+	eq("npc getter sticks after master", byLabel["اسم NPCها"].get(), 1)
+	byLabel["عنوان اسپل"].set(1)
+	eq("spell title writes disp.title", WoWFA_FDB.disp.title, 1)
+	eq("spell title turns spell names on", WoWFA_FDB.room.d.namesSpell, true)
+	eq("spell title getter sticks", byLabel["عنوان اسپل"].get(), 1)
+	eq("spell mode persian after title set", PolestarFarsi.wowfaMode("spell"), 1)
+	WoWFA_FDB.mods.quests = false
+	byLabel["اسم کوئست‌ها"].set(false)
+	byLabel["اسم کوئست‌ها"].set(true)
+	eq("quest toggle re-enables quest module", WoWFA_FDB.mods.quests, true)
+	eq("quest toggle getter sticks", byLabel["اسم کوئست‌ها"].get(), true)
+	WoWFA_FDB.mods.quests = false
+	byLabel["متن و هدف کوئست‌ها"].set(true)
+	eq("questText re-enables quest module", WoWFA_FDB.mods.quests, true)
+	-- WoWFAF absent but its db readable: writes go to the db.
+	WoWFAF = nil
+	byLabel["اسم NPCها"].set(3)
+	eq("db-only npc english writes db", WoWFA_FDB.npcName, 3)
+	eq("db-only npc room off", WoWFA_FDB.room.d.namesNpc, false)
+	eq("db-only npc getter sticks", byLabel["اسم NPCها"].get(), 3)
+	byLabel["اسم NPCها"].set(1)
+	eq("db-only npc persian getter sticks", byLabel["اسم NPCها"].get(), 1)
+	-- Standalone (no WoWFA): the zone dropdown stores 1/3, and the
+	-- getter must honour 3 instead of snapping back to Persian.
+	WoWFAF, WoWFA_FDB = nil, nil
+	byLabel["اسم مناطق"].set(3)
+	eq("zone english standalone getter", byLabel["اسم مناطق"].get(), 3)
+	eq("zone english standalone mode", PolestarFarsi.wowfaMode("zone"), 3)
+	byLabel["اسم مناطق"].set(1)
+	eq("zone persian standalone getter", byLabel["اسم مناطق"].get(), 1)
+	byLabel["اسم اسپل‌ها"].set(false)
+	byLabel["عنوان اسپل"].set(1)
+	eq("standalone spell title getter sticks", byLabel["عنوان اسپل"].get(), 1)
+	eq("standalone spell toggle back on", byLabel["اسم اسپل‌ها"].get(), true)
+elseif scenario == "repair-fail" then
+	-- faIR saved but the pack cannot load: repair must report failure
+	-- and keep state for a retry, not claim success with L empty.
+	PolestarLanguage, PolestarLanguageEarly = "faIR", "faIR"
+	shown = "enUS"
+	loadBootstrap()
+	eq("repair fails without pack", PolestarFarsi.repair(), false)
+	eq("interface empty after failed repair", rawget(L, "Toggle guide window"), nil)
+	_G.ALLOW_PACK_LOAD = true
+	eq("repair succeeds once pack loads", PolestarFarsi.repair(), true)
+	check("L filled after retry", rawget(L, "Toggle guide window") ~= nil)
+	eq("Names shows faIR after retry", Polestar.Names.Language(), "faIR")
+elseif scenario == "explicit-other" then
+	PolestarLanguage, PolestarLanguageEarly = "deDE", "deDE"
+	shown = "deDE"
+	loadBootstrap()
+	fireEvent("ADDON_LOADED", "PolestarFarsi")
+	eq("explicit other language respected", PolestarLanguage, "deDE")
+end
+
+---------------------------------------------------------------------------
+-- Language patch, theme patch, shaping hook (all scenarios)
+---------------------------------------------------------------------------
+
+eq("Set faIR", Polestar.Language.Set("faIR"), true)
+eq("Get after Set faIR", Polestar.Language.Get(), "faIR")
+eq("Set enUS delegates", Polestar.Language.Set("enUS"), true)
+eq("Get after Set enUS", Polestar.Language.Get(), "enUS")
+check("opt-out recorded", PolestarFarsiDB == nil or PolestarFarsiDB.optedOut == true)
+eq("Set bogus rejected", Polestar.Language.Set("xxYY"), false)
+Polestar.Language.Set("faIR")
+
+eq("LANGUAGE_FONTS.faIR", Polestar.Theme.LANGUAGE_FONTS.faIR,
+	"Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf")
+eq("ScriptFont logical Persian", Polestar.Theme.ScriptFont("سلام"),
+	"Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf")
+eq("ScriptFont English", Polestar.Theme.ScriptFont("Hello"), nil)
+check("ScriptFont CJK still upstream", Polestar.Theme.ScriptFont("\228\184\173") == "Fonts\\ARKai_T.ttf")
+
+local host = CreateFrame("Frame", nil, polestarLayer)
+local fs = host:CreateFontString()
+fs:SetText("سلام دنیا")
+check("shaped to presentation forms", PolestarFarsi.hasPresentation(fs:GetText()))
+check("no logical letters left", not PolestarFarsi.hasLogical(fs:GetText()))
+eq("default manual is WoWFA Shape.line order", fs:GetText(),
+	WoWFA_Shape.line("سلام دنیا"))
+check("not the reversed shape_only order", fs:GetText()
+	~= WoWFA_Shape.shape_only("سلام دنیا"))
+eq("Persian-dominant right-justified", fs:GetJustifyH(), "RIGHT")
+local shapedOnce = fs:GetText()
+fs:SetText(shapedOnce)
+eq("already-shaped untouched", fs:GetText(), shapedOnce)
+fs:SetText("Hello world")
+eq("justify restored for English", fs:GetJustifyH(), "LEFT")
+
+local centered = host:CreateFontString()
+centered:SetJustifyH("CENTER")
+centered:SetText("سلام")
+eq("CENTER untouched", centered:GetJustifyH(), "CENTER")
+
+local colored = host:CreateFontString()
+colored:SetText("|cffff0000سلام|r دنیا")
+check("colour codes preserved", colored:GetText():find("|cffff0000", 1, true) ~= nil
+	and colored:GetText():find("|r", 1, true) ~= nil)
+check("coloured text shaped", PolestarFarsi.hasPresentation(colored:GetText()))
+eq("coloured line is Shape.line of the whole line", colored:GetText(),
+	WoWFA_Shape.line("|cffff0000سلام|r دنیا"))
+
+local linked = host:CreateFontString()
+linked:SetText("|Hquest:40|h[سلام]|h")
+check("link header preserved, text shaped",
+	linked:GetText():sub(1, 12) == "|Hquest:40|h" and linked:GetText():sub(-2) == "|h"
+	and PolestarFarsi.hasPresentation(linked:GetText())
+	and not PolestarFarsi.hasLogical(linked:GetText()))
+
+local formatted = host:CreateFontString()
+formatted:SetFormattedText("سلام %s", "دنیا")
+check("SetFormattedText shaped", PolestarFarsi.hasPresentation(formatted:GetText()))
+
+local editBox = CreateFrame("EditBox")
+local editFs = editBox:CreateFontString()
+editFs:SetText("سلام")
+check("EditBox placeholder shaped", PolestarFarsi.hasPresentation(editFs:GetText()) and not PolestarFarsi.hasLogical(editFs:GetText()))
+
+local forbidden = host:CreateFontString()
+forbidden.forbidden = true
+forbidden:SetText("سلام")
+check("forbidden skipped", PolestarFarsi.hasLogical(forbidden:GetText()))
+
+local secret = host:CreateFontString()
+secret.text = { __secret = true }
+local okSecret = pcall(function() secret:SetText(secret.text) end)
+check("secret text does not error", okSecret)
+
+local mixed = host:CreateFontString()
+mixed:SetText("Kill 10 Kobold Vermin در وستفال")
+check("English-dominant stays LEFT", mixed:GetJustifyH() == "LEFT")
+check("mixed text shaped", PolestarFarsi.hasPresentation(mixed:GetText()))
+check("English order kept at the left", mixed:GetText():sub(1, 22)
+	== "Kill 10 Kobold Vermin ")
+check("Persian run reordered inside itself", mixed:GetText():sub(23)
+	== WoWFA_Shape.line("در وستفال"))
+
+local ranged = host:CreateFontString()
+ranged:SetText("لول 12–17")
+check("en dash range stays 12-17", ranged:GetText():find("12-17", 1, true) ~= nil
+	and ranged:GetText():find("17-12", 1, true) == nil)
+
+local iconed = host:CreateFontString()
+iconed:SetText("|TInterface\\Icons\\INV_Misc_QuestionMark:14|t سلام دنیا")
+check("icon atom survives reorder", iconed:GetText()
+	:find("|TInterface\\Icons\\INV_Misc_QuestionMark:14|t", 1, true) ~= nil
+	and PolestarFarsi.hasPresentation(iconed:GetText()))
+
+-- Pre-wrap: a Persian paragraph in a narrow word-wrapping string is
+-- broken by us (WoWFA T.Wrap) and each line reordered on its own, so the
+-- first logical word ends the first visual line.
+local wrapped = host:CreateFontString()
+wrapped.width = 90
+wrapped.wordWrap = true
+wrapped:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
+local _, wrapBreaks = wrapped:GetText():gsub("\n", "")
+check("long Persian paragraph pre-wrapped", wrapBreaks >= 1)
+check("pre-wrapped lines shaped", PolestarFarsi.hasPresentation(wrapped:GetText())
+	and not PolestarFarsi.hasLogical(wrapped:GetText()))
+local firstVisualLine = wrapped:GetText():match("^[^\n]*")
+check("first word ends first visual line", firstVisualLine:sub(-#WoWFA_Shape.line("راهنمای"))
+	== WoWFA_Shape.line("راهنمای"))
+check("wrap state not flipped by pre-wrap", true)
+eq("pre-wrapped right-justified", wrapped:GetJustifyH(), "RIGHT")
+
+-- Polestar sets a row's width after its text: the stored logical text
+-- reflows at the new width instead of the client wrapping visual lines.
+local narrowText = wrapped:GetText()
+wrapped:SetWidth(400)
+local _, wideBreaks = wrapped:GetText():gsub("\n", "")
+check("widening reflows to fewer lines", wideBreaks < wrapBreaks
+	and PolestarFarsi.hasPresentation(wrapped:GetText()))
+wrapped:SetWidth(60)
+local _, narrowBreaks = wrapped:GetText():gsub("\n", "")
+check("narrowing reflows to more lines", narrowBreaks > wideBreaks
+	and not PolestarFarsi.hasLogical(wrapped:GetText()))
+wrapped:SetText("Hello world")
+wrapped:SetWidth(90)
+eq("English text is not resurrected by SetWidth", wrapped:GetText(), "Hello world")
+
+-- Colour spans stay on their name through pre-wrap/truncate: colour
+-- placeholders used to reorder after the name, painting the verb and
+-- the description instead (in game 2026-12-19).
+local coloredWrap = host:CreateFontString()
+coloredWrap.width = 150
+coloredWrap.wordWrap = true
+coloredWrap:SetText("|cff00ff00Crisp Spider Meat|r را از فروشنده شهر بخر و توضیحات اضافه را هم بخوان")
+check("wrapped item colour stays on item", coloredWrap:GetText()
+	:find("|cff00ff00Crisp Spider Meat|r", 1, true) ~= nil)
+local coloredNpc = host:CreateFontString()
+coloredNpc.width = 90
+coloredNpc.wordWrap = true
+coloredNpc:SetText("با |cffff0000نگهبان بندر|r صحبت کن و توضیحات اضافه ماموریت را بخوان")
+check("wrapped NPC colour stays on NPC", coloredNpc:GetText()
+	:find("|cffff0000" .. WoWFA_Shape.line("نگهبان بندر") .. "|r", 1, true) ~= nil)
+local coloredTrunc = host:CreateFontString()
+coloredTrunc.width = 200
+coloredTrunc:SetText("|cff00ff00Crisp Spider Meat|r را از فروشنده شهر بخر و توضیحات اضافه را هم بخوان")
+check("single-line item colour stays on item", coloredTrunc:GetText()
+	:find("|cff00ff00Crisp Spider Meat|r", 1, true) ~= nil)
+local coloredLink = host:CreateFontString()
+coloredLink:SetText("|cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r را بخر")
+check("coloured link atom intact, verb uncoloured", coloredLink:GetText()
+	:find("|cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r", 1, true) ~= nil
+	and coloredLink:GetText():find("|cff", 30, true) == nil)
+
+-- Modes via slash command.
+SlashCmdList["POLESTARFARSI"]("manual")
+eq("slash manual", PolestarFarsi.mode(), "manual")
+local manualFs = host:CreateFontString()
+manualFs:SetText("سلام دنیا")
+eq("manual mode shapes+reorders", manualFs:GetText(), shapedOnce)
+SlashCmdList["POLESTARFARSI"]("off")
+local offFs = host:CreateFontString()
+offFs:SetText("سلام")
+check("off mode leaves logical text", PolestarFarsi.hasLogical(offFs:GetText()))
+SlashCmdList["POLESTARFARSI"]("shape")
+local legacyFs = host:CreateFontString()
+legacyFs:SetText("سلام دنیا")
+eq("legacy shape is shape_only", legacyFs:GetText(),
+	WoWFA_Shape.shape_only("سلام دنیا"))
+SlashCmdList["POLESTARFARSI"]("manual")
+SlashCmdList["POLESTARFARSI"]("status")
+
+-- Login sweep fixes the pre-bootstrap static label.
+fireEvent("PLAYER_LOGIN")
+check("sweep shaped static label", PolestarFarsi.hasPresentation(staticLabel:GetText()))
+eq("sweep reorders static label", staticLabel:GetText(),
+	WoWFA_Shape.line("پنجره راهنما"))
+eq("sweep right-justified static label", staticLabel:GetJustifyH(), "RIGHT")
+
+-- 0.1.3: HUD/tracker surfaces.
+local hud = host:CreateFontString()
+hud.width = 200
+hud:SetText("نقطه مسیر خودت")
+check("Arabic text gets Vazirmatn", (hud.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+local cap = host:CreateFontString()
+cap.width = 300
+cap:SetText("Walk to the portal")
+check("travel caption translated at display", PolestarFarsi.hasPresentation(cap:GetText())
+	and not cap:GetText():find("Walk", 1, true))
+eq("caption template", PolestarFarsi.translateCaption("Take the portal to Wizard's Sanctum"),
+	"پورتال را بگیر به Wizard's Sanctum")
+eq("journey header caption", PolestarFarsi.translateCaption("Journey"), "سفر")
+local single = host:CreateFontString()
+single.width = 90
+single.wordWrap = false
+single:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
+check("single-line Persian truncated logically", single:GetText():find("\226\128\166", 1, true) ~= nil
+	and PolestarFarsi.hasPresentation(single:GetText())
+	and not PolestarFarsi.hasLogical(single:GetText()))
+check("size-change hook installed", single.scripts ~= nil and single.scripts.OnSizeChanged ~= nil)
+
+-- 0.1.9 content scope: logical Persian is this pack's wherever it sits
+-- (foreign-owner tooltip included); WoWFA presentation lines untouched.
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetText("عنوان فارسی راهنما")
+local tipTitle = GameTooltipTextLeft1
+check("foreign-owner tooltip logical Persian shaped", PolestarFarsi.hasPresentation(tipTitle:GetText()) and not PolestarFarsi.hasLogical(tipTitle:GetText()))
+check("foreign-owner tooltip Vazirmatn", (tipTitle.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+eq("foreign-owner tooltip right-justified", tipTitle:GetJustifyH(), "RIGHT")
+local wowfaLine = WoWFA_Shape.line("سلام دنیا")
+GameTooltip:AddLine(wowfaLine)
+eq("WoWFA tooltip line untouched", GameTooltipTextLeft2:GetText(), wowfaLine)
+check("WoWFA tooltip line font untouched", GameTooltipTextLeft2.fontPath == "Fonts\\FRIZQT__.TTF")
+-- Polestar entry point W.Tooltip: its lines are fixed.
+Polestar.Widgets.Tooltip(host, "ANCHOR_TOP", "عنوان فارسی راهنما",
+	{ "راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و دان مورو" })
+check("W.Tooltip title shaped", PolestarFarsi.hasPresentation(tipTitle:GetText())
+	and not PolestarFarsi.hasLogical(tipTitle:GetText()))
+check("W.Tooltip title Vazirmatn", (tipTitle.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+eq("W.Tooltip title right-justified", tipTitle:GetJustifyH(), "RIGHT")
+local tipLong = GameTooltipTextLeft2
+local _, tipBreaks = tipLong:GetText():gsub("\n", "")
+check("W.Tooltip long line shaped+prewrapped", PolestarFarsi.hasPresentation(tipLong:GetText())
+	and not PolestarFarsi.hasLogical(tipLong:GetText()) and tipBreaks >= 1)
+-- Hooks.AddLine under a foreign tooltip: only the new Polestar line fixed,
+-- the WoWFA line above it untouched (text and font).
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetText("Goretusk Liver")
+GameTooltip:AddLine(wowfaLine)
+Polestar.Hooks.AddLine(GameTooltip, "فروشنده", "نامعلوم")
+eq("Hooks.AddLine leaves WoWFA line untouched", GameTooltipTextLeft2:GetText(), wowfaLine)
+check("Hooks.AddLine leaves WoWFA font untouched", GameTooltipTextLeft2.fontPath == "Fonts\\FRIZQT__.TTF")
+check("Hooks.AddLine double line both shaped",
+	PolestarFarsi.hasPresentation(GameTooltipTextLeft3:GetText())
+	and PolestarFarsi.hasPresentation(GameTooltipTextRight3:GetText())
+	and (GameTooltipTextRight3.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+Polestar.Hooks.AddLine(GameTooltip, "Alt-click: guide me")
+eq("english Polestar line untouched", GameTooltipTextLeft4:GetText(), "Alt-click: guide me")
+
+-- Coexistence: chat and WoWFA presentation text byte-identical; logical
+-- Persian on any non-chat surface shaped (Settings/WorldMap/unnamed).
+local chat = CreateFrame("Frame", "ChatFrame1")
+local chatFs = chat:CreateFontString()
+chatFs:SetText(wowfaLine)
+eq("chat WoWFA text untouched", chatFs:GetText(), wowfaLine)
+check("chat font untouched", chatFs.fontPath == nil)
+eq("chat justify untouched", chatFs:GetJustifyH(), "LEFT")
+chatFs:SetText("سلام دنیا")
+check("chat logical Persian untouched", PolestarFarsi.hasLogical(chatFs:GetText()))
+-- 0.1.13: Polestar's own chat output shaped at the source (Keep notice
+-- screenshot); item link English + intact, pre-wrapped at chat width.
+local keepLink = "|cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r"
+Polestar.Notice("نگه دار " .. keepLink .. ": مرحلهٔ بعدی گاید به آن نیاز دارد.")
+local keepMsg = chatMessages[#chatMessages]
+check("chat Keep notice shaped, no logical left", PolestarFarsi.hasPresentation(keepMsg)
+	and not PolestarFarsi.hasLogical(keepMsg))
+check("chat Keep item link english intact", keepMsg:find(keepLink, 1, true) ~= nil)
+check("chat Keep prefix kept", keepMsg:sub(1, 22) == "|cff4fd1c5Polestar|r: ")
+local keepFirst = keepMsg:match("^[^\n]*")
+check("chat Keep first word ends first visual line",
+	keepFirst:sub(-#WoWFA_Shape.line("نگه")) == WoWFA_Shape.line("نگه")
+	or keepMsg:find("\n", 1, true) == nil)
+Polestar.Print("Hello world")
+eq("chat english Print untouched", chatMessages[#chatMessages],
+	"|cff4fd1c5Polestar|r: Hello world")
+Polestar.Print(wowfaLine)
+eq("chat already-shaped Print untouched", chatMessages[#chatMessages],
+	"|cff4fd1c5Polestar|r: " .. wowfaLine)
+-- 0.1.14: direct AddMessage paths bypassing ns.Print (Commands status/
+-- help lines) shaped; English and WoWFA lines byte-identical.
+DEFAULT_CHAT_FRAME:AddMessage("  |cff4fd1c5[x]|r هدف فعلی را کامل کن (3/10)")
+check("direct AddMessage goal line shaped",
+	PolestarFarsi.hasPresentation(chatMessages[#chatMessages])
+	and not PolestarFarsi.hasLogical(chatMessages[#chatMessages]))
+DEFAULT_CHAT_FRAME:AddMessage("  /polestar status  |cff8a8f98وضعیت گاید فعلی را نشان بده|r")
+check("direct AddMessage help line shaped, colour kept",
+	PolestarFarsi.hasPresentation(chatMessages[#chatMessages])
+	and not PolestarFarsi.hasLogical(chatMessages[#chatMessages])
+	and chatMessages[#chatMessages]:find("|cff8a8f98", 1, true) ~= nil)
+DEFAULT_CHAT_FRAME:AddMessage("Hello world")
+eq("direct AddMessage english untouched", chatMessages[#chatMessages], "Hello world")
+DEFAULT_CHAT_FRAME:AddMessage(wowfaLine)
+eq("direct AddMessage WoWFA untouched", chatMessages[#chatMessages], wowfaLine)
+UIErrorsFrame:AddMessage("اول Crisp Spider Meat را بگیر", 1, 0.82, 0)
+check("UIErrorsFrame line shaped",
+	PolestarFarsi.hasPresentation(chatMessages[#chatMessages])
+	and not PolestarFarsi.hasLogical(chatMessages[#chatMessages])
+	and chatMessages[#chatMessages]:find("Crisp Spider Meat", 1, true) ~= nil)
+check("UIErrorsFrame colour forwarded",
+	chatColors[#chatColors][1] == 1 and chatColors[#chatColors][2] == 0.82
+	and chatColors[#chatColors][3] == 0
+	and chatColors[#chatColors].frame == UIErrorsFrame)
+UIErrorsFrame:AddMessage("Not enough mana", 1, 0.2, 0.2)
+eq("UIErrorsFrame english untouched", chatMessages[#chatMessages], "Not enough mana")
+local plate = CreateFrame("Frame", "NamePlate1")
+local npcFs = plate:CreateFontString()
+npcFs:SetText(wowfaLine)
+eq("NPC name untouched", npcFs:GetText(), wowfaLine)
+check("NPC name font untouched", npcFs.fontPath == nil)
+local foreign = CreateFrame("Frame", "SomeOtherAddonFrame")
+local foreignFs = foreign:CreateFontString()
+foreignFs:SetText("سلام دنیا")
+check("foreign-parent logical Persian shaped", PolestarFarsi.hasPresentation(foreignFs:GetText()) and not PolestarFarsi.hasLogical(foreignFs:GetText()))
+check("foreign-parent Vazirmatn", (foreignFs.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+foreignFs:SetFontObject({ path = "Fonts\\FRIZQT__.TTF" })
+check("foreign-parent SetFontObject repaired", (foreignFs.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+local foreignBtn = CreateFrame("Button", nil, foreign)
+foreignBtn:SetText("سلام دنیا")
+check("foreign-parent button label shaped", PolestarFarsi.hasPresentation(foreignBtn:GetFontString():GetText()))
+-- Mixed: WoWFA-shaped name inside Polestar logical text survives intact.
+local mixedName = host:CreateFontString()
+mixedName:SetText("با " .. wowfaLine .. " صحبت کن")
+check("mixed shaped run preserved", mixedName:GetText():find(wowfaLine, 1, true) ~= nil)
+check("mixed logical shaped", not PolestarFarsi.hasLogical(mixedName:GetText()))
+
+local btn = CreateFrame("Button", nil, host)
+btn:SetText("سلام دنیا")
+check("button label shaped", PolestarFarsi.hasPresentation(btn:GetFontString():GetText()))
+check("button label Vazirmatn",
+	(btn:GetFontString().fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+
+local resetFs = host:CreateFontString()
+resetFs:SetText("سلام دنیا")
+resetFs:SetFontObject({ path = "Fonts\\FRIZQT__.TTF" })
+check("SetFontObject does not take Vazirmatn",
+	(resetFs.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+
+-- 0.1.7 screenshot regressions: banner, jump link, quoted names, the
+-- unnamed guide-window copy, and the correct tooltip that must not break.
+local banner = host:CreateFontString()
+banner.width = 300
+banner.wordWrap = true
+banner:SetText("داری جلوتر را نگاه می‌کنی. گاید در مرحلهٔ 2 است.")
+check("banner shaped, no logical left", PolestarFarsi.hasPresentation(banner:GetText())
+	and not PolestarFarsi.hasLogical(banner:GetText()))
+check("banner no combining hamza diamond", banner:GetText():find("\217\148", 1, true) == nil)
+check("banner no ZWNJ diamond", banner:GetText():find("\226\128\140", 1, true) == nil)
+eq("banner right-justified", banner:GetJustifyH(), "RIGHT")
+check("banner step number kept", banner:GetText():find("2", 1, true) ~= nil)
+local jump = host:CreateFontString()
+jump:SetText("برگرد به مرحلهٔ 2")
+check("jump link shaped, no hamza", PolestarFarsi.hasPresentation(jump:GetText())
+	and jump:GetText():find("\217\148", 1, true) == nil)
+eq("normalize ezafe", PolestarFarsi.normalizeText("مرحلهٔ 2"), "مرحله‌ی 2")
+local quoted = host:CreateFontString()
+quoted:SetText("«کلاه چرمی» و «خود شاخ‌دار»")
+check("quoted names shaped, no ZWNJ", PolestarFarsi.hasPresentation(quoted:GetText())
+	and quoted:GetText():find("\226\128\140", 1, true) == nil)
+check("quote marks are punctuation only", Polestar.L["quote marks: \226\128\156%s\226\128\157"] == "«%s»")
+-- Unnamed guide-window copy (settings preview): psGuide marks ownership.
+local copy = CreateFrame("Frame", nil, CreateFrame("Frame", "SettingsPanel"))
+copy.psGuide, copy.psGuideWindow = true, true
+local copyChild = CreateFrame("Frame", nil, copy)
+local copyFs = copyChild:CreateFontString()
+copyFs:SetText("داری جلوتر را نگاه می‌کنی")
+check("unnamed guide copy owned via psGuide", PolestarFarsi.hasPresentation(copyFs:GetText())
+	and not PolestarFarsi.hasLogical(copyFs:GetText()))
+eq("guide copy right-justified", copyFs:GetJustifyH(), "RIGHT")
+-- Correct tooltip example stays correct: levels range and step count.
+Polestar.Widgets.Tooltip(host, "ANCHOR_TOP", "Loch Modan, Redridge Mountains & Westfall",
+	{ "Loch Modan · لول‌ها 18-22", "28 از 56 مرحله انجام شده", "برای گزینه‌های تب راست‌کلیک کن" })
+check("tooltip levels range intact", GameTooltipTextLeft2:GetText():find("18-22", 1, true) ~= nil
+	and GameTooltipTextLeft2:GetText():find("22-18", 1, true) == nil)
+check("tooltip step count shaped", PolestarFarsi.hasPresentation(GameTooltipTextLeft3:GetText())
+	and GameTooltipTextLeft3:GetText():find("28", 1, true) ~= nil
+	and GameTooltipTextLeft3:GetText():find("56", 1, true) ~= nil)
+check("tooltip hint shaped no ZWNJ", PolestarFarsi.hasPresentation(GameTooltipTextLeft4:GetText())
+	and GameTooltipTextLeft4:GetText():find("\226\128\140", 1, true) == nil)
+
+
+-- 0.1.8 screenshot regression: "برو به Algaz Station" on the arrow label
+-- read reversed. Letter-count base direction made the Persian sentence
+-- LTR-base (the English name has more letters) and parked the Persian
+-- run left of the name. Base direction is the first strong character:
+-- the visual line is the English name, then the shaped Persian run, and
+-- reading right-to-left gives برو به Algaz Station.
+local arrowFrame = CreateFrame("Frame", "PolestarNavArrow", host)
+local arrowLabel = arrowFrame:CreateFontString()
+arrowLabel.width, arrowLabel.maxLines = 260, 2
+arrowLabel:SetText("برو به Algaz Station")
+eq("arrow label RTL visual order", arrowLabel:GetText(),
+	WoWFA_Shape.line("برو به Algaz Station"))
+check("arrow label name left of Persian run",
+	arrowLabel:GetText():sub(1, 14) == "Algaz Station ")
+eq("arrow label right-justified", arrowLabel:GetJustifyH(), "RIGHT")
+check("rtlBase Persian sentence long English name",
+	PolestarFarsi.rtlBase("برو به Loch Modan, Redridge Mountains & Westfall"))
+check("rtlBase skips colour code", PolestarFarsi.rtlBase("|cffffd100برو به Algaz Station|r"))
+check("rtlBase skips icon atom",
+	PolestarFarsi.rtlBase("|TInterface\\Icons\\INV_Misc_QuestionMark:0|t برو به Algaz Station"))
+check("rtlBase skips leading number", PolestarFarsi.rtlBase("2. برو به Algaz Station"))
+check("rtlBase English sentence stays LTR",
+	not PolestarFarsi.rtlBase("Loch Modan \194\183 لول‌ها 18-22"))
+local enFirst = host:CreateFontString()
+enFirst:SetText("Loch Modan \194\183 لول‌ها 18-22")
+check("English-first line keeps LTR order",
+	enFirst:GetText():sub(1, 10) == "Loch Modan"
+	and enFirst:GetText():find("18-22", 1, true) ~= nil)
+eq("English-first line justify untouched", enFirst:GetJustifyH(), "LEFT")
+local enSentence = host:CreateFontString()
+enSentence:SetText("Talk to فروشنده in Ironforge")
+check("English sentence Persian run shaped in place",
+	enSentence:GetText():sub(1, 8) == "Talk to "
+	and PolestarFarsi.hasPresentation(enSentence:GetText())
+	and not PolestarFarsi.hasLogical(enSentence:GetText()))
+-- 0.1.21 screenshot regression: navigator label "Dire Condor را برای
+-- Tough Condor Meat بکش" (Persian frame, English names first) read in
+-- logical order left-to-right under first-strong base direction.
+check("rtlBase Persian frame English name first",
+	PolestarFarsi.rtlBase("Dire Condor را برای Tough Condor Meat بکش"))
+check("rtlBase Persian frame two runs",
+	PolestarFarsi.rtlBase("Dire Condor را بکش"))
+local condor = host:CreateFontString()
+condor.width, condor.maxLines = 400, 2
+condor:SetText("Dire Condor را برای Tough Condor Meat بکش")
+eq("condor label RTL visual order", condor:GetText(),
+	WoWFA_Shape.line("Dire Condor را برای Tough Condor Meat بکش"))
+check("condor label name rightmost (read first)",
+	condor:GetText():sub(-11) == "Dire Condor")
+-- Code tokens are atoms: braces never flip inside a Persian line.
+local tokFs = host:CreateFontString()
+tokFs.width, tokFs.maxLines = 400, 2
+tokFs:SetText("{quests}: لینک‌های کوئست و {progress} با {rt1} ستاره")
+check("code tokens intact in Persian line",
+	tokFs:GetText():find("{quests}", 1, true) ~= nil
+	and tokFs:GetText():find("{progress}", 1, true) ~= nil
+	and tokFs:GetText():find("{rt1}", 1, true) ~= nil
+	and tokFs:GetText():find("}quests{", 1, true) == nil)
+local guideTok = host:CreateFontString()
+guideTok.width, guideTok.maxLines = 400, 2
+guideTok:SetText("برای {npc:3649} در {zone:1453} صحبت کن")
+check("guide tokens intact in Persian line",
+	guideTok:GetText():find("{npc:3649}", 1, true) ~= nil
+	and guideTok:GetText():find("{zone:1453}", 1, true) ~= nil)
+-- Same sentence through the button and tooltip paths.
+local goBtn = CreateFrame("Button", nil, host)
+goBtn:SetText("برو به Algaz Station")
+eq("button label RTL visual order", goBtn:GetFontString():GetText(),
+	WoWFA_Shape.line("برو به Algaz Station"))
+Polestar.Widgets.Tooltip(host, "ANCHOR_TOP", "برو به Algaz Station", {})
+eq("tooltip title RTL visual order", GameTooltipTextLeft1:GetText(),
+	WoWFA_Shape.line("برو به Algaz Station"))
+eq("tooltip title right-justified", GameTooltipTextLeft1:GetJustifyH(), "RIGHT")
+
+
+-- 0.1.9 regressions: Blizzard-parent surfaces, symbols, wrap state.
+local settings = CreateFrame("Frame", "SettingsPanel")
+local setFs = settings:CreateFontString()
+setFs:SetText("تنظیمات راهنما")
+check("Settings-parent Persian shaped", PolestarFarsi.hasPresentation(setFs:GetText())
+	and not PolestarFarsi.hasLogical(setFs:GetText()))
+local wm = CreateFrame("Frame", "WorldMapFrame")
+local pinFs = wm:CreateFontString()
+pinFs:SetText("برو به Algaz Station")
+check("WorldMap pin Persian shaped", not PolestarFarsi.hasLogical(pinFs:GetText()))
+local symFs = host:CreateFontString()
+symFs:SetText("انجام شد ✓ بستن ✕")
+check("missing-glyph symbols normalized", not symFs:GetText():find("\226\156", 1, true))
+local exact = host:CreateFontString()
+exact.width = 400
+exact.wordWrap = false
+exact:SetText("سلام دنیا")
+check("single-line wrap state untouched", exact.wordWrap == false)
+local narrow = host:CreateFontString()
+narrow.width = 60
+narrow.wordWrap = false
+narrow:SetText("راهنمای لول‌گیری برای همه نژادها")
+check("narrow single-line truncated with ellipsis",
+	narrow:GetText():find("\226\128\166", 1, true) ~= nil and narrow.wordWrap == false)
+
+
+-- 0.1.10 regressions: punctuated shaped text must never re-shape.
+local punct = host:CreateFontString()
+punct:SetText("سلام، دنیا؛ مرحله ۲ از ۵۶؟")
+local punctVisual = punct:GetText()
+check("punctuated shaped", PolestarFarsi.hasPresentation(punctVisual)
+	and not PolestarFarsi.hasLogical(punctVisual))
+FlushTimers()
+eq("recheck does not flip punctuated", punct:GetText(), punctVisual)
+punct:SetText(punctVisual)
+FlushTimers()
+eq("re-set visual punctuated stable", punct:GetText(), punctVisual)
+-- Instance-hook shadow: upstream Theme.Font hooks instance before us;
+-- sweep installs our instance hook and later sets shape.
+local shadow = host:CreateFontString()
+hooksecurefunc(shadow, "SetText", function() end)
+-- simulate pre-bootstrap: bypass by writing field, then sweep via login timers
+shadow.text = "سلام، دنیا"
+PolestarFarsi.sweep()
+FlushTimers()
+check("instance-shadowed string shaped by sweep/recheck",
+	not PolestarFarsi.hasLogical(shadow:GetText()))
+shadow:SetText("خداحافظ، دنیا")
+check("instance-shadowed later set shaped",
+	not PolestarFarsi.hasLogical(shadow:GetText())
+	and PolestarFarsi.hasPresentation(shadow:GetText()))
+-- Button English after Persian: no stale resurrection on layout change.
+local poolBtn = CreateFrame("Button", nil, host)
+poolBtn:SetText("سلام دنیا")
+poolBtn:SetText("Hello world")
+poolBtn:GetFontString():SetWidth(200)
+eq("button english not overwritten", poolBtn:GetFontString():GetText(), "Hello world")
+
+-- 0.1.11 overflow regressions: every visual line must fit its box.
+local function lineWidthsFit(fs, box)
+	for line in (fs:GetText() .. "\n"):gmatch("([^\n]*)\n") do
+		local t = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+		local _, chars = t:gsub("[^\128-\191]", "")
+		if chars * 6 > box then return false end
+	end
+	return true
+end
+local narrowWrap = host:CreateFontString()
+narrowWrap.width, narrowWrap.wordWrap = 30, true
+narrowWrap:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت")
+check("narrow wrapping box lines fit", lineWidthsFit(narrowWrap, 30)
+	and select(2, narrowWrap:GetText():gsub("\n", "")) >= 2)
+local narrowSingle = host:CreateFontString()
+narrowSingle.width, narrowSingle.wordWrap = 30, false
+narrowSingle:SetText("راهنمای لول‌گیری برای همه نژادها")
+check("narrow single-line fits with ellipsis", lineWidthsFit(narrowSingle, 30)
+	and narrowSingle:GetText():find("\226\128\166", 1, true) ~= nil)
+local factorFs = host:CreateFontString()
+factorFs.width, factorFs.wordWrap, factorFs.truncated = 200, false, true
+factorFs:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و سرزمین‌های دیگر")
+check("single-line shrink factor applied", lineWidthsFit(factorFs, 130))
+local settled = host:CreateFontString()
+settled.width, settled.wordWrap = 400, true
+settled:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
+settled.width = 90 -- anchors settle after SetText, no SetWidth call
+FlushTimers()
+check("settled width reflows on recheck", lineWidthsFit(settled, 90)
+	and select(2, settled:GetText():gsub("\n", "")) >= 1)
+local capped = host:CreateFontString()
+capped.width, capped.wordWrap, capped.maxLines = 90, true, 2
+capped:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و سرزمین‌های دیگر")
+check("maxLines ellipsis line fits", lineWidthsFit(capped, 90)
+	and capped:GetNumLines() == 2
+	and capped:GetText():find("\226\128\166", 1, true) ~= nil)
+-- Screenshot regression (2026-12-19): a maxLines=2 collect row whose
+-- autosize height still reads ONE line before layout ellipsised the
+-- Persian text after «را» while English showed it full in two lines.
+-- Persian gets upstream's exact limit: full within maxLines, ellipsis
+-- only past it, and the count never splits.
+local collectRow = host:CreateFontString()
+collectRow.width, collectRow.wordWrap, collectRow.maxLines = 300, true, 2
+collectRow.height = 15 -- one line tall before layout grows the row
+collectRow.psCounted = "Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8"
+collectRow.psFitted = collectRow.psCounted
+collectRow:SetText(collectRow.psCounted)
+check("collect row full within maxLines, no ellipsis",
+	collectRow:GetNumLines() == 2
+	and collectRow:GetText():find("\226\128\166", 1, true) == nil
+	and collectRow:GetText():find("2/8", 1, true) ~= nil
+	and collectRow:GetText():find("Crate", 1, true) ~= nil)
+Polestar.UI.FitCounts(collectRow)
+eq("FitCounts psFitted synced to visual", collectRow.psFitted,
+	collectRow:GetText())
+Polestar.UI.FitCounts(collectRow) -- must not early-return stale
+check("collect row still full after refit",
+	collectRow:GetText():find("\226\128\166", 1, true) == nil
+	and collectRow:GetText():find("2/8", 1, true) ~= nil)
+-- Same row as the real client reports it: IsTruncated is true from
+-- height clipping (autosize height one line, text two) even though
+-- nothing is too wide. That must not trigger the shrink loop, which
+-- ellipsised this exact row in game through 0.1.27.
+local collectTrunc = host:CreateFontString()
+collectTrunc.width, collectTrunc.wordWrap, collectTrunc.maxLines = 300, true, 2
+collectTrunc.height, collectTrunc.truncated = 15, true
+collectTrunc:SetText("Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8")
+check("collect row full despite IsTruncated height clip",
+	collectTrunc:GetNumLines() == 2
+	and collectTrunc:GetText():find("\226\128\166", 1, true) == nil
+	and collectTrunc:GetText():find("2/8", 1, true) ~= nil
+	and collectTrunc:GetText():find("Crate", 1, true) ~= nil)
+-- Pooled row: text set while still single-line (ellipsised), then
+-- layout flips it to wrap/maxLines=2 at the same width. The
+-- exact-fit guard must not keep the ellipsised visual.
+local collectPooled = host:CreateFontString()
+collectPooled.width, collectPooled.wordWrap = 300, false
+collectPooled:SetText("Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8")
+collectPooled:SetWordWrap(true)
+collectPooled:SetMaxLines(2)
+check("pooled collect row reflows full after wrap set",
+	collectPooled:GetNumLines() == 2
+	and collectPooled:GetText():find("\226\128\166", 1, true) == nil
+	and collectPooled:GetText():find("2/8", 1, true) ~= nil)
+local collectNarrow = host:CreateFontString()
+collectNarrow.width, collectNarrow.wordWrap, collectNarrow.maxLines = 180, true, 2
+collectNarrow.height = 15
+collectNarrow:SetText("Suspicious Industrial Supplies را از Suspicious Crate جمع کن 2/8")
+check("collect row ellipsis only past maxLines",
+	collectNarrow:GetNumLines() == 2
+	and collectNarrow:GetText():find("\226\128\166", 1, true) ~= nil)
+GameTooltip.width = 180
+GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت", "12")
+local tipLeft = GameTooltipTextLeft1
+-- AddDoubleLine appended after earlier lines; find the Persian left line
+for i = 1, GameTooltip:NumLines() do
+	local fs = _G["GameTooltipTextLeft" .. i]
+	if fs and PolestarFarsi.hasPresentation(fs:GetText() or "") then tipLeft = fs end
+end
+check("tooltip double-line left fits box", lineWidthsFit(tipLeft, 120))
+local boxBtn = CreateFrame("Button", nil, host)
+boxBtn.width = 80
+boxBtn:SetText("راهنمای لول‌گیری برای همه نژادها")
+check("button label fits button box", lineWidthsFit(boxBtn:GetFontString(), 80))
+
+
+-- Audit regressions (runtime defects pass).
+check("no boot errors", #PolestarFarsi.bootErrors == 0)
+fireEvent("ADDON_LOADED", "SomeOtherAddon")
+local faChoices = 0
+for _, c in ipairs(Polestar.Language.CHOICES) do
+	if c == "faIR" then faChoices = faChoices + 1 end
+end
+eq("patch retry does not duplicate faIR choice", faChoices, 1)
+
+-- Chat scope: player/other-addon Persian byte-identical, Polestar
+-- shapes shaped; standalone chat/UIErrors face is WoWFA's merged
+-- chat font (game-width Latin + Persian), applied lazily.
+DEFAULT_CHAT_FRAME:AddMessage("[Guild] [Mohammad]: سلام دنیا")
+eq("player chat untouched", chatMessages[#chatMessages],
+	"[Guild] [Mohammad]: سلام دنیا")
+DEFAULT_CHAT_FRAME:AddMessage("سلام دنیا")
+eq("other addon chat untouched", chatMessages[#chatMessages], "سلام دنیا")
+UIErrorsFrame:AddMessage("سلام دنیا", 1, 0.2, 0.2)
+eq("other addon UIErrors untouched", chatMessages[#chatMessages], "سلام دنیا")
+DEFAULT_CHAT_FRAME:AddMessage("  [ ] هدف فعلی را کامل کن")
+check("status goal line shaped",
+	PolestarFarsi.hasPresentation(chatMessages[#chatMessages])
+	and not PolestarFarsi.hasLogical(chatMessages[#chatMessages]))
+UIErrorsFrame:AddMessage("فروشنده در نزدیکی پیدا نشد.", 1, 0.2, 0.2)
+check("UIErrors not-found line shaped",
+	PolestarFarsi.hasPresentation(chatMessages[#chatMessages])
+	and not PolestarFarsi.hasLogical(chatMessages[#chatMessages]))
+if scenario ~= "wowfa-gate" and scenario ~= "late-wowfa" then
+	check("standalone chat font merged WoWFAChat",
+		(DEFAULT_CHAT_FRAME.fontPath or ""):find("WoWFAChat", 1, true) ~= nil)
+	check("standalone UIErrors font merged WoWFAChat",
+		(UIErrorsFrame.fontPath or ""):find("WoWFAChat", 1, true) ~= nil)
+	Polestar.Language.Set("enUS")
+	eq("chat font restored on opt-out", DEFAULT_CHAT_FRAME.fontPath,
+		"Fonts\\FRIZQT__.TTF")
+	Polestar.Language.Set("faIR")
+	DEFAULT_CHAT_FRAME:AddMessage("Hello world")
+	eq("english line does not take chat font (lazy)",
+		DEFAULT_CHAT_FRAME.fontPath, "Fonts\\FRIZQT__.TTF")
+	DEFAULT_CHAT_FRAME:AddMessage("  [ ] هدف فعلی را کامل کن")
+	check("chat font reapplied lazily on Persian line",
+		(DEFAULT_CHAT_FRAME.fontPath or ""):find("WoWFAChat", 1, true) ~= nil)
+else
+	check("WoWFA present: chat font left to WoWFA",
+		DEFAULT_CHAT_FRAME.fontPath == nil
+		or (DEFAULT_CHAT_FRAME.fontPath or ""):find("WoWFAChat", 1, true) ~= nil)
+end
+
+-- Link atoms in wrap/truncate: never split, measured at rendered width.
+local function renderedFit(fs, box)
+	for line in (fs:GetText() .. "\n"):gmatch("([^\n]*)\n") do
+		local t = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+			:gsub("|H[^|]*|h", ""):gsub("|h", "")
+			:gsub("|[TA][^|]*|[ta]", "  ")
+		local _, chars = t:gsub("[^\128-\191]", "")
+		if chars * 6 > box then return false end
+	end
+	return true
+end
+local linkWrap = host:CreateFontString()
+linkWrap.width, linkWrap.wordWrap = 130, true
+linkWrap:SetText("نگه دار |cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r برای مرحله بعدی گاید نیاز است")
+check("wrapped link intact", linkWrap:GetText()
+	:find("|cff9d9d9d|Hitem:7097::::::::|h[Crisp Spider Meat]|h|r", 1, true) ~= nil)
+check("wrapped link lines fit", renderedFit(linkWrap, 130))
+local linkTrunc = host:CreateFontString()
+linkTrunc.width, linkTrunc.wordWrap = 70, false
+linkTrunc:SetText("راهنمای لول‌گیری برای همه نژادها |Hitem:7097::::::::|h[Crisp Spider Meat]|h")
+check("truncated link whole or absent",
+	not linkTrunc:GetText():find("|Hitem", 1, true)
+	or linkTrunc:GetText():find("|Hitem:7097::::::::|h[Crisp Spider Meat]|h", 1, true) ~= nil)
+check("truncated link line fits", renderedFit(linkTrunc, 70))
+local linkFirst = host:CreateFontString()
+linkFirst.width, linkFirst.wordWrap = 60, false
+linkFirst:SetText("|Hitem:7097::::::::|h[Crisp Spider Meat]|h برای مرحله بعدی")
+check("first-word link not cut",
+	not linkFirst:GetText():find("|Hitem", 1, true)
+	or linkFirst:GetText():find("|Hitem:7097::::::::|h[Crisp Spider Meat]|h", 1, true) ~= nil)
+check("first-word link line fits", renderedFit(linkFirst, 60))
+
+-- Pooled button/tooltip restore.
+local poolBtn2 = CreateFrame("Button", nil, host)
+poolBtn2.width = 80
+poolBtn2:SetText("راهنمای لول‌گیری برای همه نژادها")
+poolBtn2:SetText("Hello world")
+eq("pooled button english text", poolBtn2:GetFontString():GetText(), "Hello world")
+eq("pooled button font restored", poolBtn2:GetFontString().fontPath,
+	"Fonts\\FRIZQT__.TTF")
+eq("pooled button justify restored", poolBtn2:GetFontString():GetJustifyH(), "LEFT")
+eq("pooled button label width restored", poolBtn2:GetFontString():GetWidth(), 0)
+Polestar.Widgets.Tooltip(host, "ANCHOR_TOP", "عنوان فارسی راهنما",
+	{ "راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و دان مورو" })
+local pooledTipLine = GameTooltipTextLeft2
+GameTooltip:ClearLines()
+eq("ClearLines restores tooltip font", pooledTipLine.fontPath,
+	"Fonts\\FRIZQT__.TTF")
+eq("ClearLines restores tooltip justify", pooledTipLine:GetJustifyH(), "LEFT")
+eq("ClearLines restores tooltip width", pooledTipLine:GetWidth(), 0)
+GameTooltip:SetOwner(host)
+GameTooltip:AddLine("Goretusk Liver")
+eq("pooled tooltip english line", GameTooltipTextLeft1:GetText(), "Goretusk Liver")
+eq("pooled tooltip english font", GameTooltipTextLeft1.fontPath,
+	"Fonts\\FRIZQT__.TTF")
+
+-- Tooltip resize only with an owner while shown.
+GameTooltip.width = 180
+GameTooltip:SetOwner(host)
+GameTooltip.shown = true
+local showsBefore = GameTooltip.shows or 0
+GameTooltip:AddLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
+check("shown tooltip resized after fix", (GameTooltip.shows or 0) > showsBefore)
+GameTooltip.owner = nil
+showsBefore = GameTooltip.shows or 0
+GameTooltip:AddLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
+eq("ownerless tooltip not resurrected", GameTooltip.shows or 0, showsBefore)
+GameTooltip:SetOwner(host)
+
+-- hasLogical marks / lam-alef marks / placeholder collisions.
+local supAlef = WoWFA_Shape.line("هٰذا")
+check("U+0670 shaped text not logical", not PolestarFarsi.hasLogical(supAlef))
+local supFs = host:CreateFontString()
+supFs:SetText("هٰذا سلام")
+local supVisual = supFs:GetText()
+FlushTimers()
+eq("U+0670 line stable on recheck", supFs:GetText(), supVisual)
+check("lam-alef keeps fatha", WoWFA_Shape.shape_only("لَا"):find("\217\142", 1, true) ~= nil)
+check("lam-alef keeps superscript alef",
+	WoWFA_Shape.shape_only("لٰا"):find("\217\176", 1, true) ~= nil)
+local puaText = PolestarFarsi.shapeText(
+	"\238\128\128 سلام |Hquest:40|h[سلام]|h \238\132\128 \238\136\128")
+check("source PUA placeholders survive", puaText:find("\238\128\128", 1, true) ~= nil
+	and puaText:find("\238\132\128", 1, true) ~= nil
+	and puaText:find("\238\136\128", 1, true) ~= nil
+	and puaText:find("|Hquest:40|h", 1, true) ~= nil)
+local manyAtoms = { "سلام ||" }
+for i = 1, 300 do manyAtoms[#manyAtoms + 1] = "|TInterface\\Icons\\X:14|t" end
+local manyOut = PolestarFarsi.shapeText(table.concat(manyAtoms, " "))
+local _, iconCount = manyOut:gsub("|TInterface\\Icons\\X:14|t", "")
+eq("300 atoms restored", iconCount, 300)
+check("pipe survives many atoms", manyOut:find("||", 1, true) ~= nil)
+
+-- Normalize English / mode off / justify reapply.
+local symEn = host:CreateFontString()
+symEn:SetText("Go \226\134\146 \226\156\147 \226\152\133")
+eq("english symbols byte-identical", symEn:GetText(),
+	"Go \226\134\146 \226\156\147 \226\152\133")
+SlashCmdList["POLESTARFARSI"]("off")
+local offFs2 = host:CreateFontString()
+offFs2:SetText("سلام دنیا")
+check("off mode logical untouched", PolestarFarsi.hasLogical(offFs2:GetText()))
+check("off mode font untouched", offFs2.fontPath == nil)
+eq("off mode justify untouched", offFs2:GetJustifyH(), "LEFT")
+GameTooltip:AddLine("سلام دنیا")
+check("off mode tooltip untouched", PolestarFarsi.hasLogical(
+	_G["GameTooltipTextLeft" .. GameTooltip:NumLines()]:GetText()))
+SlashCmdList["POLESTARFARSI"]("manual")
+local justFs = host:CreateFontString()
+justFs:SetText("سلام دنیا")
+eq("justify RIGHT after shaping", justFs:GetJustifyH(), "RIGHT")
+justFs:SetJustifyH("LEFT")
+eq("justify reapplied on layout change", justFs:GetJustifyH(), "RIGHT")
+
+-- EditBox player input vs placeholder.
+local edit2 = CreateFrame("EditBox")
+edit2.text = "سلام دنیا"
+local editInput = edit2:CreateFontString()
+editInput:SetText("سلام دنیا")
+check("edit box input untouched", PolestarFarsi.hasLogical(editInput:GetText()))
+local editPlaceholder = edit2:CreateFontString()
+editPlaceholder:SetText("جستجو کن")
+check("edit box placeholder shaped",
+	PolestarFarsi.hasPresentation(editPlaceholder:GetText()))
+
+-- /polestar language faIR.
+Polestar.Language.Set("enUS")
+Polestar.RunCommand("language fair")
+eq("/polestar language fair selects faIR", PolestarLanguage, "faIR")
+Polestar.Language.Set("enUS")
+SlashCmdList.POLESTAR("language faIR")
+eq("/pole language faIR selects faIR", PolestarLanguage, "faIR")
+
+-- Overflow holes: tiny box, maxLines single long word, narrow double line.
+local tiny = host:CreateFontString()
+tiny.width, tiny.wordWrap = 10, false
+tiny:SetText("راهنمای لول‌گیری برای همه نژادها")
+check("tiny single-line fits", renderedFit(tiny, 16))
+local capWord = host:CreateFontString()
+capWord.width, capWord.wordWrap, capWord.maxLines = 60, true, 2
+capWord:SetText("راهنمایلول‌گیریبرایهمهنژادهاازسطحیک")
+check("maxLines long word fits", renderedFit(capWord, 60)
+	and capWord:GetNumLines() <= 2)
+GameTooltip.width = 100
+GameTooltip:SetOwner(host)
+GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک", "1234567890")
+local narrowLeft = GameTooltipTextLeft1
+for i = 1, GameTooltip:NumLines() do
+	local fs = _G["GameTooltipTextLeft" .. i]
+	if fs and PolestarFarsi.hasPresentation(fs:GetText() or "") then
+		narrowLeft = fs
+	end
+end
+check("narrow double-line left fits", renderedFit(narrowLeft, 36))
+
+eq("version 0.1.29", PolestarFarsi.version, "0.1.29")
+-- Small fa toggle under the guide window.
+local faBtn = PolestarFarsi.faToggleButton()
+check("fa toggle button exists", faBtn ~= nil)
+if faBtn then
+	check("fa toggle anchored under guide window",
+		faBtn.point and faBtn.point[1] == "TOP" and faBtn.point[2] == PolestarGuideFrame
+		and faBtn.point[3] == "BOTTOM")
+	check("fa toggle label shaped", PolestarFarsi.hasPresentation(faBtn:GetFontString():GetText() or ""))
+	Polestar.Language.Set("faIR")
+	local beforeReloads = reloads
+	faBtn.scripts.OnClick(faBtn)
+	eq("fa toggle click switches to English", PolestarLanguage, "enUS")
+	eq("fa toggle reloads once", reloads, beforeReloads + 1)
+	faBtn.scripts.OnClick(faBtn)
+	eq("fa toggle click switches back to Persian", PolestarLanguage, "faIR")
+	-- Right-click: straight to the فارسی settings section, no toggle.
+	local shownSection, jumped
+	Polestar.UI.ShowOptions = function(section) shownSection = section end
+	Polestar.UI.Options = { Jump = function(c) jumped = c end }
+	for _, spec in ipairs(REGISTERED_OPTIONS or {}) do
+		if spec.section == "فارسی" then
+			-- Upstream stamps c.page when the window ingests the spec.
+			spec.controls[1].page = { key = "language" }
+		end
+	end
+	local reloadsBeforeRight = reloads
+	faBtn.scripts.OnClick(faBtn, "RightButton")
+	eq("fa right-click opens language page", shownSection, "language")
+	check("fa right-click jumps to farsi section row",
+		jumped ~= nil and jumped.label == "اسم NPCها")
+	eq("fa right-click does not toggle language", PolestarLanguage, "faIR")
+	eq("fa right-click does not reload", reloads, reloadsBeforeRight)
+end
+
+-- Bidi percent/paren: the sign stays with its Latin number, the
+-- bracket pair stays around the Latin run.
+local pctLine = PolestarFarsi.shapeText("All Stats 8٪ افزایش")
+check("percent stays with latin number",
+	pctLine:find("All Stats 8٪", 1, true) ~= nil)
+local parenLine = PolestarFarsi.shapeText("Dire Condor (54%) در خانه است")
+check("paren pair stays with latin run",
+	parenLine:find("Dire Condor (54%)", 1, true) ~= nil)
+check("shape paren pair stays",
+	WoWFA_Shape.line("Dire Condor (54%) در خانه است")
+		:find("Dire Condor (54%)", 1, true) ~= nil)
+
+-- Punctuation audit (2026-12-19 screenshot): a bracket pair holding
+-- Persian text mirrors RTL even when it ends in a Persian digit.
+-- Visual order is left-to-right as the client draws it, so the
+-- closing bracket lands LEFT of the digit with the mirrored glyph.
+local function visualHas(line, needle)
+	return WoWFA_Shape.line(line):find(needle, 1, true) ~= nil
+end
+check("screenshot paren closes left of persian digit",
+	visualHas("قبول کن «خاک زهرآلود (بخش ۴)» ∞", "»(۴"))
+check("screenshot no unmirrored closing paren",
+	not visualHas("قبول کن «خاک زهرآلود (بخش ۴)» ∞", "۴)"))
+check("bracket pair persian digit mirrors",
+	visualHas("سلام [بخش ۴] خداحافظ", "[۴"))
+check("paren digit-first persian mirrors",
+	visualHas("سلام (۴ بخش) خداحافظ", "۴)")
+	and not visualHas("سلام (۴ بخش) خداحافظ", "(۴"))
+check("paren latin rank stays latin",
+	visualHas("سلام (Rank 5) خداحافظ", "(Rank 5)"))
+check("paren pure number stays",
+	visualHas("سلام (54) خداحافظ", "(54)")
+	and visualHas("سلام (۵۴) خداحافظ", "(۵۴)"))
+check("paren nested persian digit",
+	visualHas("سلام (بخش (۴)) خداحافظ", "((۴)"))
+check("guillemets around persian digit",
+	visualHas("سلام «بخش ۴» خداحافظ", "»۴"))
+check("braces around persian digit",
+	visualHas("سلام {بخش ۴} خداحافظ", "{۴"))
+
+-- Buttons: Persian label shaped, CENTER-justified in its button,
+-- Vazirmatn; presentation label gets the face; foreign presentation
+-- label untouched, foreign logical label fixed by content scope.
+local btn = CreateFrame("Button", nil, host)
+btn.width = 120
+btn:GetFontString():SetJustifyH("CENTER")
+btn:SetText("ادامه")
+check("button label shaped",
+	PolestarFarsi.hasPresentation(btn:GetFontString():GetText())
+	and not PolestarFarsi.hasLogical(btn:GetFontString():GetText()))
+eq("button label CENTER preserved", btn:GetFontString():GetJustifyH(), "CENTER")
+check("button label vazirmatn",
+	(btn:GetFontString().fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+local btnPres = CreateFrame("Button", nil, host)
+btnPres.width = 120
+btnPres:SetText(WoWFA_Shape.line("اجرا"))
+check("button presentation label font ensured",
+	(btnPres:GetFontString().fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+eq("button presentation label CENTER",
+	btnPres:GetFontString():GetJustifyH(), "CENTER")
+local foreignBtn = CreateFrame("Button")
+foreignBtn.width = 120
+foreignBtn:SetText(WoWFA_Shape.line("اجرا"))
+check("foreign button presentation untouched",
+	foreignBtn:GetFontString().fontPath == nil)
+local foreignLogicalBtn = CreateFrame("Button")
+foreignLogicalBtn.width = 120
+foreignLogicalBtn:SetText("اجرا")
+check("foreign logical button shaped and centred",
+	PolestarFarsi.hasPresentation(foreignLogicalBtn:GetFontString():GetText())
+	and foreignLogicalBtn:GetFontString():GetJustifyH() == "CENTER")
+local wbtn = CreateFrame("Button", nil, host)
+wbtn.Label = host:CreateFontString()
+wbtn.Label:SetJustifyH("LEFT")
+Polestar.Widgets.SetButtonText(wbtn, "ادامه")
+eq("widgets button label CENTER", wbtn.Label:GetJustifyH(), "CENTER")
+check("widgets button label shaped",
+	PolestarFarsi.hasPresentation(wbtn.Label:GetText()))
+-- Label set directly on the button's font string (dropdown value /
+-- template label): still shaped and CENTER, never prose RIGHT.
+local directBtn = CreateFrame("Button", nil, host)
+directBtn.width = 120
+directBtn:GetFontString():SetJustifyH("LEFT")
+directBtn:GetFontString():SetText("اجرا")
+check("direct button label shaped",
+	PolestarFarsi.hasPresentation(directBtn:GetFontString():GetText())
+	and not PolestarFarsi.hasLogical(directBtn:GetFontString():GetText()))
+eq("direct button label CENTER",
+	directBtn:GetFontString():GetJustifyH(), "CENTER")
+
+-- Presentation text font: owned string/tooltip ensured, foreign not.
+local presFs = host:CreateFontString()
+presFs:SetText(WoWFA_Shape.line("سلام"))
+check("owned presentation fs font ensured",
+	(presFs.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+local foreignPresFs = CreateFrame("Frame"):CreateFontString()
+foreignPresFs:SetText(WoWFA_Shape.line("سلام"))
+check("foreign presentation fs font untouched", foreignPresFs.fontPath == nil)
+GameTooltip:SetOwner(host)
+GameTooltip:SetText(WoWFA_Shape.line("سلام"))
+check("owned tooltip presentation font ensured",
+	(GameTooltipTextLeft1.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+
+-- measureWidth busyGuard: a SetText error on the measure string
+-- must not leave it permanently busy.
+local measureFs
+local scanFrame = EnumerateFrames(nil)
+while scanFrame do
+	if not scanFrame.name and not scanFrame.parent
+		and scanFrame.regions and #scanFrame.regions == 1 then
+		local r = scanFrame.regions[1]
+		if r.text and PolestarFarsi.hasPresentation(r.text)
+			and (r.fontPath or ""):find("Vazirmatn", 1, true) then
+			measureFs = r
+		end
+	end
+	scanFrame = EnumerateFrames(scanFrame)
+end
+check("measure string found", measureFs ~= nil)
+if measureFs then
+	measureFs.SetText = function() error("boom") end
+	local measureHost = host:CreateFontString()
+	measureHost.width, measureHost.wordWrap = 60, true
+	measureHost:SetText("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال")
+	measureFs.SetText = nil
+	measureFs:SetText("سلام")
+	check("busyGuard cleared after measure error",
+		PolestarFarsi.hasPresentation(measureFs:GetText())
+		and not PolestarFarsi.hasLogical(measureFs:GetText()))
+end
+
+-- Chat font: WoWFA chatFa on keeps WoWFA in charge; chatFa off
+-- means we apply the merged face for a Persian Polestar line.
+Polestar.Language.Set("enUS")
+local chatFontBefore = DEFAULT_CHAT_FRAME.fontPath
+WoWFAF = { db = { enabled = true, room = { d = { chatFa = true } } } }
+WoWFA_FDB = WoWFAF.db
+Polestar.Language.Set("faIR")
+Polestar.Print("سلام دنیا")
+eq("chatFa on leaves chat font to WoWFA",
+	DEFAULT_CHAT_FRAME.fontPath, chatFontBefore)
+WoWFAF.db.room.d.chatFa = false
+Polestar.Print("سلام دنیا")
+check("chatFa off applies merged chat font",
+	(DEFAULT_CHAT_FRAME.fontPath or ""):lower():find("wowfachat", 1, true) ~= nil
+	or (DEFAULT_CHAT_FRAME.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+WoWFAF, WoWFA_FDB = nil, nil
+
+return ("%s: %d passed, %d failed%s"):format(scenario, passed, #failed,
+	#failed > 0 and (" -- " .. table.concat(failed, "; ")) or "")

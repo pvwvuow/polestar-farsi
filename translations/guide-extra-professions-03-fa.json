@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {item:3357}, {item:3818}, {item:3821}, {object:2043}, {item:8831} and {item:8838} until 260",
+    "fa": "{item:3357}، {item:3818}، {item:3821}، {object:2043}، {item:8831} و {item:8838} جمع کن تا به 260 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {item:3820}, {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818} and {item:3821} until 185",
+    "fa": "{item:3820}، {item:2453}، {object:1623}، {item:3356}، {item:3357}، {item:3818} و {item:3821} جمع کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {item:765}, {item:2449}, {item:785}, {item:2450}, {item:3820} and {item:2453} until 115",
+    "fa": "{item:765}، {item:2449}، {item:785}، {item:2450}، {item:3820} و {item:2453} جمع کن تا به 115 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {item:785}, {item:2450}, {item:3820}, {item:2453} and Wild Steelbloom until 125",
+    "fa": "{item:785}، {item:2450}، {item:3820}، {item:2453} و Wild Steelbloom جمع کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {item:785}, {item:2450}, {item:3820}, {item:2453}, Wild Steelbloom and {item:3356} until 150",
+    "fa": "{item:785}، {item:2450}، {item:3820}، {item:2453}، Wild Steelbloom و {item:3356} جمع کن تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463}, {item:13465} and {item:13466} until 300",
+    "fa": "{item:8831}، {item:8838}، {item:8846}، {item:13464}، {item:13463}، {item:13465} و {item:13466} جمع کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} and Khadgar's Whisker until 210",
+    "fa": "{object:1623}، {item:3356}، {item:3357}، {item:3818}، {item:3821} و Khadgar's Whisker جمع کن تا به 210 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821}, Khadgar's Whisker and {item:8831} until 230",
+    "fa": "{object:1623}، {item:3356}، {item:3357}، {item:3818}، {item:3821}، Khadgar's Whisker و {item:8831} جمع کن تا به 230 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Gather {object:2043}, {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463} and {item:13465} until 285",
+    "fa": "{object:2043}، {item:8831}، {item:8838}، {item:8846}، {item:13464}، {item:13463} و {item:13465} جمع کن تا به 285 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Herbs come back fast here.",
+    "fa": "گیاه‌ها اینجا سریع برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Herbs show on the minimap; dying turns it off.",
+    "fa": "گیاه‌ها روی مینی‌مپ دیده می‌شوند؛ مردن آن را خاموش می‌کند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Learn {skill:182}",
+    "fa": "{skill:182} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Many herbs here grow in caves.",
+    "fa": "گیاه‌های زیادی اینجا در غارها رشد می‌کنند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Needs 200; {zone:1446} and {zone:1427} have no trainer.",
+    "fa": "200 لازم است؛ {zone:1446} و {zone:1427} مربی ندارند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Needs skill 125; no points past 150 without it.",
+    "fa": "اسکیل 125 لازم است؛ بدون آن از 150 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Needs skill 50; starting-area trainers stop at 75.",
+    "fa": "اسکیل 50 لازم است؛ مربی‌های منطقهٔ شروع در 75 متوقف می‌شوند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "No level needed; a {zone:2521} book teaches it too.",
+    "fa": "لول لازم نیست؛ یک کتاب {zone:2521} هم آن را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Starting-area herbs are everywhere and come back fast.",
+    "fa": "گیاه‌های منطقهٔ شروع همه‌جا هستند و سریع برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "The areas get busier with herbs as the skill rises.",
+    "fa": "هرچه اسکیل بالاتر می‌رود منطقه‌ها پرگیاه‌تر می‌شوند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Train Artisan {skill:182}",
+    "fa": "{skill:182} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Train Expert {skill:182}",
+    "fa": "{skill:182} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Train Journeyman {skill:182}",
+    "fa": "{skill:182} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "Turn on {spell:2383} · Professions tab (K by default)",
+    "fa": "{spell:2383} را روشن کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "{item:3820} grows underwater along the shore.",
+    "fa": "{item:3820} زیر آب در امتداد ساحل رشد می‌کند."
+  },
+  {
+    "guide": "forever/professions/herbalism",
+    "en": "{zone:1446} comes at 210, once its areas suit your level.",
+    "fa": "{zone:1446} در 210 می‌آید، وقتی منطقه‌هایش به لولت بخورند."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 10 Crystal Vials",
+    "fa": "10 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 10 Empty Vials",
+    "fa": "10 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 15 Crystal Vials",
+    "fa": "15 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 15 Empty Vials",
+    "fa": "15 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 20 Empty Vials",
+    "fa": "20 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 28 Empty Vials",
+    "fa": "28 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 30 Empty Vials",
+    "fa": "30 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 36 Leaded Vials",
+    "fa": "36 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 44 Crystal Vials",
+    "fa": "44 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 44 Leaded Vials",
+    "fa": "44 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 45 Empty Vials",
+    "fa": "45 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 47 Leaded Vials",
+    "fa": "47 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 54 Empty Vials",
+    "fa": "54 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 69 Crystal Vials",
+    "fa": "69 تا Crystal Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 73 Leaded Vials",
+    "fa": "73 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 87 Leaded Vials",
+    "fa": "87 تا Leaded Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy 98 Empty Vials",
+    "fa": "98 تا Empty Vials بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy {item:13478} · {npc:3348}",
+    "fa": "{item:13478} را بخر · {npc:3348}"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy {item:13478} · {npc:5178}",
+    "fa": "{item:13478} را بخر · {npc:5178}"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy {item:6057} · {npc:5594}, {npc:2848} or {npc:8157}",
+    "fa": "{item:6057} را بخر · {npc:5594}، {npc:2848} یا {npc:8157}"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Buy {item:6057} · {npc:5594}, {npc:2848} or {npc:8158}",
+    "fa": "{item:6057} را بخر · {npc:5594}، {npc:2848} یا {npc:8158}"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 10 Elixirs of Greater Intellect until 265",
+    "fa": "10 تا Elixirs of Greater Intellect کرفت کن تا به 265 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 10 Lesser Mana Potions until 130",
+    "fa": "10 تا Lesser Mana Potions کرفت کن تا به 130 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 10 Minor Mana Potions until 65",
+    "fa": "10 تا Minor Mana Potions کرفت کن تا به 65 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 15 Elixirs of Fire Power until 165",
+    "fa": "15 تا Elixirs of Fire Power کرفت کن تا به 165 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 15 Elixirs of Greater Intellect until 250",
+    "fa": "15 تا Elixirs of Greater Intellect کرفت کن تا به 250 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 15 Fire Oils",
+    "fa": "15 تا Fire Oils کرفت کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 20 Fire Oils · keep 30 for the Elixirs of Fire Power",
+    "fa": "20 تا Fire Oils کرفت کن · 30 تا را برای Elixirs of Fire Power نگه دار"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 26 Nature Protection Potions until 235",
+    "fa": "26 تا Nature Protection Potions کرفت کن تا به 235 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 28 Elixirs of Minor Fortitude until 90",
+    "fa": "28 تا Elixirs of Minor Fortitude کرفت کن تا به 90 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 30 Elixirs of Wisdom until 120",
+    "fa": "30 تا Elixirs of Wisdom کرفت کن تا به 120 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 36 Mana Potions until 195",
+    "fa": "36 تا Mana Potions کرفت کن تا به 195 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 36 Nature Protection Potions until 225",
+    "fa": "36 تا Nature Protection Potions کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 44 Elixirs of Greater Defense until 300",
+    "fa": "44 تا Elixirs of Greater Defense کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 44 Stonescale Oils",
+    "fa": "44 تا Stonescale Oils کرفت کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 45 Elixirs of Minor Defense until 55",
+    "fa": "45 تا Elixirs of Minor Defense کرفت کن تا به 55 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 47 Stonescale Oils · keep them all for the elixirs at 265",
+    "fa": "47 تا Stonescale Oils کرفت کن · همه‌شان را برای اکسیرهای 265 نگه دار"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Craft 9 Elixirs of Minor Force until 10",
+    "fa": "9 تا Elixirs of Minor Force کرفت کن تا به 10 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Despite its name, it teaches Greater Defense.",
+    "fa": "با وجود اسمش، Greater Defense را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Each craft makes 2 oils.",
+    "fa": "هر کرفت 2 تا روغن می‌سازد."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 10 Elixirs of Greater Intellect.",
+    "fa": "برای 10 تا Elixirs of Greater Intellect."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 10 Lesser Mana Potions.",
+    "fa": "برای 10 تا Lesser Mana Potions."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 10 Minor Mana Potions.",
+    "fa": "برای 10 تا Minor Mana Potions."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 15 Elixirs of Fire Power.",
+    "fa": "برای 15 تا Elixirs of Fire Power."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 15 Elixirs of Greater Intellect.",
+    "fa": "برای 15 تا Elixirs of Greater Intellect."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 15 Fire Oils, if yours are gone.",
+    "fa": "برای 15 تا Fire Oils، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 20 Fire Oils.",
+    "fa": "برای 20 تا Fire Oils."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 26 Nature Protection Potions.",
+    "fa": "برای 26 تا Nature Protection Potions."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 28 Elixirs of Minor Fortitude.",
+    "fa": "برای 28 تا Elixirs of Minor Fortitude."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 30 Elixirs of Wisdom.",
+    "fa": "برای 30 تا Elixirs of Wisdom."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 36 Mana Potions.",
+    "fa": "برای 36 تا Mana Potions."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 36 Mana Potions. {skill:182} 170 to 176 on the way.",
+    "fa": "برای 36 تا Mana Potions. در راه {skill:182} از 170 به 176 می‌رسد."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 36 Nature Protection Potions.",
+    "fa": "برای 36 تا Nature Protection Potions."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 44 Elixirs of Greater Defense.",
+    "fa": "برای 44 تا Elixirs of Greater Defense."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 44 Stonescale Oils, if yours are gone.",
+    "fa": "برای 44 تا Stonescale Oils، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 45 Elixirs of Minor Defense.",
+    "fa": "برای 45 تا Elixirs of Minor Defense."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 47 Stonescale Oils.",
+    "fa": "برای 47 تا Stonescale Oils."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 65-90: taught now, saving a trip.",
+    "fa": "برای 65-90: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For 9 Elixirs of Minor Force.",
+    "fa": "برای 9 تا Elixirs of Minor Force."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For the crafts to 150.",
+    "fa": "برای کرفت‌های تا 150."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For the crafts to 225.",
+    "fa": "برای کرفت‌های تا 225."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For the crafts to 300.",
+    "fa": "برای کرفت‌های تا 300."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "For the crafts to 55.",
+    "fa": "برای کرفت‌های تا 55."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 10 {item:2447}",
+    "fa": "10 تا {item:2447} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 10 {item:785}",
+    "fa": "10 تا {item:785} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 10 {item:8839}",
+    "fa": "10 تا {item:8839} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 10 {object:2043}",
+    "fa": "10 تا {object:2043} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 10 {object:2045}",
+    "fa": "10 تا {object:2045} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 15 {item:3356}",
+    "fa": "15 تا {item:3356} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 15 {item:8839}",
+    "fa": "15 تا {item:8839} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 15 {object:2043}",
+    "fa": "15 تا {object:2043} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 26 {item:3357}",
+    "fa": "26 تا {item:3357} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 26 {object:2045}",
+    "fa": "26 تا {object:2045} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 28 {item:2447}",
+    "fa": "28 تا {item:2447} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 30 {item:785}",
+    "fa": "30 تا {item:785} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 36 {item:3356}",
+    "fa": "36 تا {item:3356} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 36 {item:3357}",
+    "fa": "36 تا {item:3357} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 36 {object:2045}",
+    "fa": "36 تا {object:2045} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 44 {item:8838}",
+    "fa": "44 تا {item:8838} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 45 {item:2447}",
+    "fa": "45 تا {item:2447} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 45 {item:765}",
+    "fa": "45 تا {item:765} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 56 {item:2449}",
+    "fa": "56 تا {item:2449} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 60 {item:2450}",
+    "fa": "60 تا {item:2450} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather 9 {item:765}",
+    "fa": "9 تا {item:765} جمع کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2447} and {item:765} until {skill:182} 15",
+    "fa": "{item:2447} و {item:765} جمع کن تا {skill:182} به 15 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2447}, {item:765} and {item:2449} until {skill:182} 50",
+    "fa": "{item:2447}، {item:765} و {item:2449} جمع کن تا {skill:182} به 50 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2447}, {item:765}, {item:2449} and {item:785} until {skill:182} 100",
+    "fa": "{item:2447}، {item:765}، {item:2449} و {item:785} جمع کن تا {skill:182} به 100 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2447}, {item:765}, {item:2449} and {item:785} until {skill:182} 70",
+    "fa": "{item:2447}، {item:765}، {item:2449} و {item:785} جمع کن تا {skill:182} به 70 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2450}, {item:2453}, {object:1623}, {item:3356} and {item:3357} until {skill:182} 160",
+    "fa": "{item:2450}، {item:2453}، {object:1623}، {item:3356} و {item:3357} جمع کن تا {skill:182} به 160 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2450}, {object:2045}, {item:2453}, {object:1623}, {item:3356}, {item:3357} and {item:3818} until {skill:182} 170",
+    "fa": "{item:2450}، {object:2045}، {item:2453}، {object:1623}، {item:3356}، {item:3357} و {item:3818} جمع کن تا {skill:182} به 170 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} and Khadgar's Whisker until {skill:182} 200",
+    "fa": "{item:2453}، {object:1623}، {item:3356}، {item:3357}، {item:3818}، {item:3821} و Khadgar's Whisker جمع کن تا {skill:182} به 200 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:3357}, {item:3818}, {item:3821}, {object:2043}, {item:8831} and {item:8838} until {skill:182} 260",
+    "fa": "{item:3357}، {item:3818}، {item:3821}، {object:2043}، {item:8831} و {item:8838} جمع کن تا {skill:182} به 260 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:3821}, {object:2043}, {item:8831}, {item:8838} and {item:13464} until {skill:182} 270",
+    "fa": "{item:3821}، {object:2043}، {item:8831}، {item:8838} و {item:13464} جمع کن تا {skill:182} به 270 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:765}, {item:2449}, {item:785}, {item:2450}, Stranglekelp and {item:2453} until {skill:182} 115",
+    "fa": "{item:765}، {item:2449}، {item:785}، {item:2450}، Stranglekelp و {item:2453} جمع کن تا {skill:182} به 115 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:785}, {item:2450}, {object:2045}, {item:2453} and Wild Steelbloom until {skill:182} 125",
+    "fa": "{item:785}، {item:2450}، {object:2045}، {item:2453} و Wild Steelbloom جمع کن تا {skill:182} به 125 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:785}, {item:2450}, {object:2045}, {item:2453}, Wild Steelbloom and {item:3356} until {skill:182} 150",
+    "fa": "{item:785}، {item:2450}، {object:2045}، {item:2453}، Wild Steelbloom و {item:3356} جمع کن تا {skill:182} به 150 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463}, {item:13465} and {item:13466} until {skill:182} 300",
+    "fa": "{item:8831}، {item:8838}، {item:8846}، {item:13464}، {item:13463}، {item:13465} و {item:13466} جمع کن تا {skill:182} به 300 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} and Khadgar's Whisker until {skill:182} 210",
+    "fa": "{object:1623}، {item:3356}، {item:3357}، {item:3818}، {item:3821} و Khadgar's Whisker جمع کن تا {skill:182} به 210 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821}, Khadgar's Whisker and {item:8831} until {skill:182} 230",
+    "fa": "{object:1623}، {item:3356}، {item:3357}، {item:3818}، {item:3821}، Khadgar's Whisker و {item:8831} جمع کن تا {skill:182} به 230 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {object:2043}, {item:8831}, {item:8838}, {item:13464} and {item:13463} until {skill:182} 280",
+    "fa": "{object:2043}، {item:8831}، {item:8838}، {item:13464} و {item:13463} جمع کن تا {skill:182} به 280 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {object:2043}, {item:8831}, {item:8838}, {item:13464}, {item:13463} and {item:13465} until {skill:182} 285",
+    "fa": "{object:2043}، {item:8831}، {item:8838}، {item:13464}، {item:13463} و {item:13465} جمع کن تا {skill:182} به 285 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Gather {object:2045}, {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818} and {item:3821} until {skill:182} 185",
+    "fa": "{object:2045}، {item:2453}، {object:1623}، {item:3356}، {item:3357}، {item:3818} و {item:3821} جمع کن تا {skill:182} به 185 برسد"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Get 30 {item:6359}",
+    "fa": "30 تا {item:6359} بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Get 40 {item:6359}",
+    "fa": "40 تا {item:6359} بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Get 44 {item:13422}",
+    "fa": "44 تا {item:13422} بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Get 47 {item:13422}",
+    "fa": "47 تا {item:13422} بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Green for the last 5 points: a few extra may be needed.",
+    "fa": "برای 5 پوینت آخر سبز است: شاید چند تای اضافه لازم شود."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "It binds when picked up.",
+    "fa": "وقتی برداری بایند می‌شود."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "It teaches {item:13445}.",
+    "fa": "{item:13445} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "It teaches {item:6052}.",
+    "fa": "{item:6052} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {skill:171}",
+    "fa": "{skill:171} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {skill:182}",
+    "fa": "{skill:182} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:11465}",
+    "fa": "{spell:11465} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:17551}",
+    "fa": "{spell:17551} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:2331}",
+    "fa": "{spell:2331} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:2334}",
+    "fa": "{spell:2334} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:3171}",
+    "fa": "{spell:3171} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:3173}",
+    "fa": "{spell:3173} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:3452}",
+    "fa": "{spell:3452} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:7837}",
+    "fa": "{spell:7837} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Learn {spell:7845}",
+    "fa": "{spell:7845} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "No points past 75 until Journeyman is trained.",
+    "fa": "تا وقتی Journeyman را یاد نگیری، از 75 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Part of what the next crafts need; the rest after.",
+    "fa": "بخشی از چیزی که کرفت‌های بعدی لازم دارند؛ بقیه بعداً."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Taught at 130, earlier in the guide.",
+    "fa": "در 130 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Taught at 195, earlier in the guide.",
+    "fa": "در 195 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Taught at 235, earlier in the guide.",
+    "fa": "در 235 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Taught at 250, earlier in the guide.",
+    "fa": "در 250 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Taught at 55, earlier in the guide.",
+    "fa": "در 55 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "The next crafts need {skill:182} 260.",
+    "fa": "کرفت‌های بعدی {skill:182} 260 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Train Artisan {skill:171}",
+    "fa": "{skill:171} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Train Artisan {skill:182}",
+    "fa": "{skill:182} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Train Expert {skill:171}",
+    "fa": "{skill:171} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Train Expert {skill:182}",
+    "fa": "{skill:182} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Train Journeyman {skill:171}",
+    "fa": "{skill:171} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Train Journeyman {skill:182}",
+    "fa": "{skill:182} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Use {item:13478}",
+    "fa": "از {item:13478} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Use {item:6057}",
+    "fa": "از {item:6057} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "Yellow from 280: short of 300? A few more do it.",
+    "fa": "از 280 زرد می‌شود: به 300 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/herbalism-alchemy",
+    "en": "{skill:182} 300 first: the guide ends with {skill:171}.",
+    "fa": "اول {skill:182} 300: راهنما با {skill:171} تمام می‌شود."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "A tool: it stays in your bags, and every vein needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند و هر رگه به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Buy a {item:2901}",
+    "fa": "یک {item:2901} بخر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather Wild Steelbloom and {item:3356} and mine Iron until 150",
+    "fa": "Wild Steelbloom و {item:3356} جمع کن و Iron معدن‌کاری کن تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:13463}, {item:13465} and {item:13466} and mine Small Thorium and Rich Thorium until 300",
+    "fa": "{item:13463}، {item:13465} و {item:13466} جمع کن و Small Thorium و Rich Thorium معدن‌کاری کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:2447} and {item:765} and mine Copper until 15",
+    "fa": "{item:2447} و {item:765} جمع کن و Copper معدن‌کاری کن تا به 15 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:2447}, {item:765} and {item:2449} and mine Copper until 50",
+    "fa": "{item:2447}، {item:765} و {item:2449} جمع کن و Copper معدن‌کاری کن تا به 50 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:2447}, {item:765} and {item:2449} and mine Copper until 70",
+    "fa": "{item:2447}، {item:765} و {item:2449} جمع کن و Copper معدن‌کاری کن تا به 70 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:2447}, {item:765} and {item:2450} and mine Copper and Tin until 100",
+    "fa": "{item:2447}، {item:765} و {item:2450} جمع کن و Copper و Tin معدن‌کاری کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:2447}, {item:765} and {item:2450} and mine Copper and Tin until 85",
+    "fa": "{item:2447}، {item:765} و {item:2450} جمع کن و Copper و Tin معدن‌کاری کن تا به 85 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:2450} and {item:2453} and mine Tin until 125",
+    "fa": "{item:2450} و {item:2453} جمع کن و Tin معدن‌کاری کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:3357}, {item:3818} and {item:3821} and mine Mithril until 185",
+    "fa": "{item:3357}، {item:3818} و {item:3821} جمع کن و Mithril معدن‌کاری کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:3357}, {item:3821} and Khadgar's Whisker and mine Iron and Mithril until 200",
+    "fa": "{item:3357}، {item:3821} و Khadgar's Whisker جمع کن و Iron و Mithril معدن‌کاری کن تا به 200 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:3818}, {item:3821} and Khadgar's Whisker and mine Iron and Mithril until 210",
+    "fa": "{item:3818}، {item:3821} و Khadgar's Whisker جمع کن و Iron و Mithril معدن‌کاری کن تا به 210 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:3821} and Khadgar's Whisker and mine Iron and Mithril until 230",
+    "fa": "{item:3821} و Khadgar's Whisker جمع کن و Iron و Mithril معدن‌کاری کن تا به 230 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:8831} and {item:8838} and mine Mithril and Small Thorium until 260",
+    "fa": "{item:8831} و {item:8838} جمع کن و Mithril و Small Thorium معدن‌کاری کن تا به 260 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:8838} and mine Mithril and Truesilver until 245",
+    "fa": "{item:8838} جمع کن و Mithril و Truesilver معدن‌کاری کن تا به 245 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:8838} and {item:13464} and mine Mithril and Small Thorium until 275",
+    "fa": "{item:8838} و {item:13464} جمع کن و Mithril و Small Thorium معدن‌کاری کن تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {item:8846}, {item:13464} and {item:13463} and mine Small Thorium and Rich Thorium until 285",
+    "fa": "{item:8846}، {item:13464} و {item:13463} جمع کن و Small Thorium و Rich Thorium معدن‌کاری کن تا به 285 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Gather {object:1623}, {item:3356} and {item:3357} and mine Iron until 175",
+    "fa": "{object:1623}، {item:3356} و {item:3357} جمع کن و Iron معدن‌کاری کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Herbs outnumber veins: the veins set the pace.",
+    "fa": "گیاه‌ها از رگه‌ها بیشترند: رگه‌ها سرعت را تعیین می‌کنند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Higher zones: their creatures ask your level.",
+    "fa": "زون‌های بالاتر: موجوداتشان لول تو را می‌خواهند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Learn {skill:182}",
+    "fa": "{skill:182} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Learn {skill:186}",
+    "fa": "{skill:186} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Mithril opens at 175.",
+    "fa": "Mithril در 175 باز می‌شود."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Needs skill 125, as {skill:182} did.",
+    "fa": "اسکیل 125 لازم است، همان‌طور که {skill:182} لازم داشت."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Needs skill 125; no points past 150 without it.",
+    "fa": "اسکیل 125 لازم است؛ بدون آن از 150 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Needs skill 200, as {skill:182} did.",
+    "fa": "اسکیل 200 لازم است، همان‌طور که {skill:182} لازم داشت."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Needs skill 200; no points past 225 without it.",
+    "fa": "اسکیل 200 لازم است؛ بدون آن از 225 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Needs skill 50, as {skill:182} did.",
+    "fa": "اسکیل 50 لازم است، همان‌طور که {skill:182} لازم داشت."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Needs skill 50; starting-area trainers stop at 75.",
+    "fa": "اسکیل 50 لازم است؛ مربی‌های منطقهٔ شروع در 75 متوقف می‌شوند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "No level needed; a {zone:2521} book teaches it too.",
+    "fa": "لول لازم نیست؛ یک کتاب {zone:2521} هم آن را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "One kind at a time; the map marks both.",
+    "fa": "هر بار یک نوع؛ نقشه هر دو را علامت می‌زند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Rich Thorium opens at 275.",
+    "fa": "Rich Thorium در 275 باز می‌شود."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Small Thorium opens at 245.",
+    "fa": "Small Thorium در 245 باز می‌شود."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Starting-area herbs and veins come back fast.",
+    "fa": "گیاه‌ها و رگه‌های منطقهٔ شروع سریع برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "The areas get busier as both skills rise.",
+    "fa": "هرچه هر دو اسکیل بالاتر می‌روند منطقه‌ها شلوغ‌تر می‌شوند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "The next zones hold more herbs and veins.",
+    "fa": "زون‌های بعدی گیاه و رگهٔ بیشتری دارند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "The next zones hold {item:2450} and Tin.",
+    "fa": "زون‌های بعدی {item:2450} و Tin دارند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Train Artisan {skill:182}",
+    "fa": "{skill:182} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Train Artisan {skill:186}",
+    "fa": "{skill:186} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Train Expert {skill:182}",
+    "fa": "{skill:182} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Train Expert {skill:186}",
+    "fa": "{skill:186} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Train Journeyman {skill:182}",
+    "fa": "{skill:182} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Train Journeyman {skill:186}",
+    "fa": "{skill:186} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "Turn on {spell:2580} · Professions tab (K by default)",
+    "fa": "{spell:2580} را روشن کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "{item:2449} opens at 15, more points a sweep.",
+    "fa": "{item:2449} در 15 باز می‌شود و در هر دور پوینت بیشتری می‌دهد."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "{item:3356} and Iron open at 125.",
+    "fa": "{item:3356} و Iron در 125 باز می‌شوند."
+  },
+  {
+    "guide": "forever/professions/herbalism-mining",
+    "en": "{item:8838} opens at 230.",
+    "fa": "{item:8838} در 230 باز می‌شود."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2847}",
+    "fa": "{quest:2847} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2848}",
+    "fa": "{quest:2848} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2849}",
+    "fa": "{quest:2849} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2850}",
+    "fa": "{quest:2850} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2851}",
+    "fa": "{quest:2851} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2852}",
+    "fa": "{quest:2852} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2853}",
+    "fa": "{quest:2853} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2854}",
+    "fa": "{quest:2854} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2855}",
+    "fa": "{quest:2855} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2856}",
+    "fa": "{quest:2856} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2857}",
+    "fa": "{quest:2857} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2858}",
+    "fa": "{quest:2858} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2859}",
+    "fa": "{quest:2859} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:2860}",
+    "fa": "{quest:2860} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:5141}",
+    "fa": "{quest:5141} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:5143}",
+    "fa": "{quest:5143} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:5144}",
+    "fa": "{quest:5144} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:5145}",
+    "fa": "{quest:5145} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:5146}",
+    "fa": "{quest:5146} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Accept {quest:5148}",
+    "fa": "{quest:5148} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "At {area:2268}. It binds when picked up.",
+    "fa": "در {area:2268}. وقتی برداری بایند می‌شود."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 10 Salt",
+    "fa": "10 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 144 {item:4291}",
+    "fa": "144 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 20 Salt",
+    "fa": "20 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 20 {item:2321}",
+    "fa": "20 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 20 {item:4340}",
+    "fa": "20 تا {item:4340} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 30 Salt",
+    "fa": "30 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 32 {item:2321}",
+    "fa": "32 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 36 {item:14341}",
+    "fa": "36 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 36 {item:2325}",
+    "fa": "36 تا {item:2325} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 40 {item:2320}",
+    "fa": "40 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 40 {item:2321}",
+    "fa": "40 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 44 {item:2320}",
+    "fa": "44 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 44 {item:4291}",
+    "fa": "44 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 45 Salt",
+    "fa": "45 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 49 {item:14341}",
+    "fa": "49 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 50 {item:2321}",
+    "fa": "50 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 54 {item:4291}",
+    "fa": "54 تا {item:4291} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 72 {item:2321}",
+    "fa": "72 تا {item:2321} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 75 Salt",
+    "fa": "75 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 84 {item:2320}",
+    "fa": "84 تا {item:2320} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 85 {item:14341}",
+    "fa": "85 تا {item:14341} بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy 95 Salt",
+    "fa": "95 تا Salt بخر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy {item:15725} · {npc:12942}",
+    "fa": "{item:15725} را بخر · {npc:12942}"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy {item:15725} · {npc:12943}",
+    "fa": "{item:15725} را بخر · {npc:12943}"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy {item:15756} · {npc:12941}",
+    "fa": "{item:15756} را بخر · {npc:12941}"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy {item:8385} · {npc:7852}",
+    "fa": "{item:8385} را بخر · {npc:7852}"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Buy {item:8385} · {npc:7854}",
+    "fa": "{item:8385} را بخر · {npc:7854}"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Choose your specialisation",
+    "fa": "تخصصت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 1 {item:8211}",
+    "fa": "1 تا {item:8211} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 1 {item:8214}",
+    "fa": "1 تا {item:8214} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 Cured Heavy Hides",
+    "fa": "10 تا Cured Heavy Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 Cured Light Hides",
+    "fa": "10 تا Cured Light Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 Cured Light Hides · keep them for the pants at 70",
+    "fa": "10 تا Cured Light Hides کرفت کن · آن‌ها را برای شلوارها در 70 نگه دار"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 {item:5739} until 185",
+    "fa": "10 تا {item:5739} کرفت کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 {item:5966} until 175",
+    "fa": "10 تا {item:5966} کرفت کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 {spell:3756} until 70",
+    "fa": "10 تا {spell:3756} کرفت کن تا به 70 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 10 {spell:3759} until 80",
+    "fa": "10 تا {spell:3759} کرفت کن تا به 80 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 15 Cured Heavy Hides",
+    "fa": "15 تا Cured Heavy Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 15 {item:5964} until 165",
+    "fa": "15 تا {item:5964} کرفت کن تا به 165 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 Cured Thick Hides",
+    "fa": "2 تا Cured Thick Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 Nightscape Headbands",
+    "fa": "2 تا Nightscape Headbands کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 Nightscape Tunics",
+    "fa": "2 تا Nightscape Tunics کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 Tough Scorpid Breastplates",
+    "fa": "2 تا Tough Scorpid Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 Turtle Scale Breastplates",
+    "fa": "2 تا Turtle Scale Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 Turtle Scale Helms",
+    "fa": "2 تا Turtle Scale Helms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 {item:8187}",
+    "fa": "2 تا {item:8187} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 {item:8193}",
+    "fa": "2 تا {item:8193} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 {item:8197}",
+    "fa": "2 تا {item:8197} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 {item:8198}",
+    "fa": "2 تا {item:8198} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 2 {item:8204}",
+    "fa": "2 تا {item:8204} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 20 Cured Medium Hides",
+    "fa": "20 تا Cured Medium Hides کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 20 Cured Medium Hides · keep them for the belts at 105",
+    "fa": "20 تا Cured Medium Hides کرفت کن · آن‌ها را برای کمربندها در 105 نگه دار"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 20 Dark Leather Belts until 125",
+    "fa": "20 تا Dark Leather Belts کرفت کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 20 Fine Leather Belts",
+    "fa": "20 تا Fine Leather Belts کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 20 {spell:3756} until 60",
+    "fa": "20 تا {spell:3756} کرفت کن تا به 60 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 22 Fine Leather Belts · keep 20 for the Dark Leather Belts",
+    "fa": "22 تا Fine Leather Belts کرفت کن · 20 تا را برای Dark Leather Belts نگه دار"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 22 Nightscape Headbands until 205",
+    "fa": "22 تا Nightscape Headbands کرفت کن تا به 205 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 25 Cured Heavy Hides · keep them for the shoulders and gloves",
+    "fa": "25 تا Cured Heavy Hides کرفت کن · آن‌ها را برای شانه‌ها و دستکش‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 35 {item:2318} · keep it for the gloves",
+    "fa": "35 تا {item:2318} کرفت کن · آن را برای دستکش‌ها نگه دار"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 36 {item:15083} until 265",
+    "fa": "36 تا {item:15083} کرفت کن تا به 265 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 36 {item:8193} until 235",
+    "fa": "36 تا {item:8193} کرفت کن تا به 235 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 49 Runic Leather Headbands until 300",
+    "fa": "49 تا Runic Leather Headbands کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 6 Thick Armor Kits",
+    "fa": "6 تا Thick Armor Kits کرفت کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 8 {item:4234} · keep it for the shoulders at 150",
+    "fa": "8 تا {item:4234} کرفت کن · آن را برای شانه‌ها در 150 نگه دار"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Craft 8 {spell:3764} until 150",
+    "fa": "8 تا {spell:3764} کرفت کن تا به 150 برسی"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Druid leather, {item:8345}",
+    "fa": "چرم دروید، {item:8345}"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Final once you finish its quest. Unlearning {skill:165} resets it.",
+    "fa": "وقتی کوئستش را تمام کنی نهایی می‌شود. فراموش کردن {skill:165} آن را ریست می‌کند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Fire and nature resistance",
+    "fa": "مقاومت آتش و طبیعت"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 1 {quest:2849}.",
+    "fa": "برای 1 تا {quest:2849}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 10 Cured Heavy Hides, if yours are gone.",
+    "fa": "برای 10 تا Cured Heavy Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 10 Cured Light Hides, if yours are gone.",
+    "fa": "برای 10 تا Cured Light Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 10 Cured Light Hides.",
+    "fa": "برای 10 تا Cured Light Hides."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 10 {item:5739}.",
+    "fa": "برای 10 تا {item:5739}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 10 {item:5966} and 22 Nightscape Headbands.",
+    "fa": "برای 10 تا {item:5966} و 22 Nightscape Headbands."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 130-143: taught now, saving a trip.",
+    "fa": "برای 130-143: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 143-150: taught now, saving a trip.",
+    "fa": "برای 143-150: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 15 Cured Heavy Hides, if yours are gone.",
+    "fa": "برای 15 تا Cured Heavy Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 15 {item:5964} and 10 {item:5739}.",
+    "fa": "برای 15 تا {item:5964} و 10 {item:5739}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 15 {item:5964} and 10 {item:5966}.",
+    "fa": "برای 15 تا {item:5964} و 10 {item:5966}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 175-185: taught now, saving a trip.",
+    "fa": "برای 175-185: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 2 Cured Thick Hides.",
+    "fa": "برای 2 تا Cured Thick Hides."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 2 Tough Scorpid Breastplates.",
+    "fa": "برای 2 تا Tough Scorpid Breastplates."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 2 Turtle Scale Breastplates.",
+    "fa": "برای 2 تا Turtle Scale Breastplates."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 2 Turtle Scale Helms.",
+    "fa": "برای 2 تا Turtle Scale Helms."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 2 {item:8193}.",
+    "fa": "برای 2 تا {item:8193}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 2 {item:8197}.",
+    "fa": "برای 2 تا {item:8197}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 Cured Medium Hides and 25 Cured Heavy Hides.",
+    "fa": "برای 20 تا Cured Medium Hides و 25 Cured Heavy Hides."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 Cured Medium Hides, if yours are gone.",
+    "fa": "برای 20 تا Cured Medium Hides، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 Cured Medium Hides.",
+    "fa": "برای 20 تا Cured Medium Hides."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 Dark Leather Belts.",
+    "fa": "برای 20 تا Dark Leather Belts."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 Fine Leather Belts, if yours are gone.",
+    "fa": "برای 20 تا Fine Leather Belts، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 {spell:3756}.",
+    "fa": "برای 20 تا {spell:3756}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 20 {spell:3756}; your 35 count too.",
+    "fa": "برای 20 تا {spell:3756}؛ 35 تای خودت هم حساب می‌شوند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 22 Fine Leather Belts.",
+    "fa": "برای 22 تا Fine Leather Belts."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 22 Nightscape Headbands.",
+    "fa": "برای 22 تا Nightscape Headbands."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 25 Cured Heavy Hides.",
+    "fa": "برای 25 تا Cured Heavy Hides."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 35 {item:2318}.",
+    "fa": "برای 35 تا {item:2318}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 36 {item:15083}.",
+    "fa": "برای 36 تا {item:15083}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 36 {item:8193}.",
+    "fa": "برای 36 تا {item:8193}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 49 Runic Leather Headbands.",
+    "fa": "برای 49 تا Runic Leather Headbands."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 6 Thick Armor Kits.",
+    "fa": "برای 6 تا Thick Armor Kits."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 70-80: taught now, saving a trip.",
+    "fa": "برای 70-80: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 8 {item:4234}.",
+    "fa": "برای 8 تا {item:4234}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 8 {spell:3764}.",
+    "fa": "برای 8 تا {spell:3764}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For 95-105: taught now, saving a trip.",
+    "fa": "برای 95-105: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For the crafts to 150.",
+    "fa": "برای کرفت‌های تا 150."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For the crafts to 300.",
+    "fa": "برای کرفت‌های تا 300."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For the crafts to 80.",
+    "fa": "برای کرفت‌های تا 80."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For {quest:2847}.",
+    "fa": "برای {quest:2847}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For {quest:2848}.",
+    "fa": "برای {quest:2848}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For {quest:2851}.",
+    "fa": "برای {quest:2851}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For {quest:5141}.",
+    "fa": "برای {quest:5141}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "For {quest:5144}.",
+    "fa": "برای {quest:5144}."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 1 {item:8395}",
+    "fa": "1 تا {item:8395} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 1 {item:8398}",
+    "fa": "1 تا {item:8398} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 10 Heavy Hides",
+    "fa": "10 تا Heavy Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 10 Iron Buckles",
+    "fa": "10 تا Iron Buckles بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 10 Light Hides",
+    "fa": "10 تا Light Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 10 Worn Dragonscales",
+    "fa": "10 تا Worn Dragonscales بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 10 {item:4304}",
+    "fa": "10 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 104 {item:4304}",
+    "fa": "104 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 105 {item:2934}",
+    "fa": "105 تا {item:2934} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 110 {item:4304}",
+    "fa": "110 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 112 {item:2319}",
+    "fa": "112 تا {item:2319} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 12 {item:4291}",
+    "fa": "12 تا {item:4291} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 120 {item:2318}",
+    "fa": "120 تا {item:2318} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 132 {item:2318}",
+    "fa": "132 تا {item:2318} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 14 {item:4291}",
+    "fa": "14 تا {item:4291} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 140 {item:4234}",
+    "fa": "140 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 15 Heavy Hides",
+    "fa": "15 تا Heavy Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 152 {item:4234}",
+    "fa": "152 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 2 Breaths of Wind",
+    "fa": "2 تا Breaths of Wind بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 2 Cores of Earth",
+    "fa": "2 تا Cores of Earth بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 2 Globes of Water",
+    "fa": "2 تا Globes of Water بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 2 Hearts of Fire",
+    "fa": "2 تا Hearts of Fire بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 2 Thick Hides",
+    "fa": "2 تا Thick Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 2 {item:8150}",
+    "fa": "2 تا {item:8150} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 20 Medium Hides",
+    "fa": "20 تا Medium Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 22 {item:4304}",
+    "fa": "22 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 25 Heavy Hides",
+    "fa": "25 تا Heavy Hides بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 25 {item:2318}",
+    "fa": "25 تا {item:2318} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 288 {item:8170}",
+    "fa": "288 تا {item:8170} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 3 {item:8153}",
+    "fa": "3 تا {item:8153} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 36 {item:4304}",
+    "fa": "36 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 4 {item:8153}",
+    "fa": "4 تا {item:8153} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 4 {item:8343}",
+    "fa": "4 تا {item:8343} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 40 Scorpid Scales",
+    "fa": "40 تا Scorpid Scales بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 40 Turtle Scales",
+    "fa": "40 تا Turtle Scales بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 40 {item:2319}",
+    "fa": "40 تا {item:2319} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 490 Runecloths",
+    "fa": "490 تا Runecloths بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 504 {item:4304}",
+    "fa": "504 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 686 {item:8170}",
+    "fa": "686 تا {item:8170} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 72 Turtle Scales",
+    "fa": "72 تا Turtle Scales بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 78 {item:4304}",
+    "fa": "78 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 8 {item:4291}",
+    "fa": "8 تا {item:4291} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 8 {item:8343}",
+    "fa": "8 تا {item:8343} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Get 90 {item:2318}",
+    "fa": "90 تا {item:2318} بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2847}",
+    "fa": "{quest:2847} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2848}",
+    "fa": "{quest:2848} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2849}",
+    "fa": "{quest:2849} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2850}",
+    "fa": "{quest:2850} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2851}",
+    "fa": "{quest:2851} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2852}",
+    "fa": "{quest:2852} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2853}",
+    "fa": "{quest:2853} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2854}",
+    "fa": "{quest:2854} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2855}",
+    "fa": "{quest:2855} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2856}",
+    "fa": "{quest:2856} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2857}",
+    "fa": "{quest:2857} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2858}",
+    "fa": "{quest:2858} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2859}",
+    "fa": "{quest:2859} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:2860}",
+    "fa": "{quest:2860} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:5141}",
+    "fa": "{quest:5141} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:5143}",
+    "fa": "{quest:5143} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:5144}",
+    "fa": "{quest:5144} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:5145}",
+    "fa": "{quest:5145} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:5146}",
+    "fa": "{quest:5146} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Hand in {quest:5148}",
+    "fa": "{quest:5148} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "It binds when picked up.",
+    "fa": "وقتی برداری بایند می‌شود."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "It teaches {item:15083}.",
+    "fa": "{item:15083} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "It teaches {item:15094}.",
+    "fa": "{item:15094} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {skill:165}",
+    "fa": "{skill:165} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10482}",
+    "fa": "{spell:10482} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10487}",
+    "fa": "{spell:10487} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10499}",
+    "fa": "{spell:10499} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10507}",
+    "fa": "{spell:10507} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10511}",
+    "fa": "{spell:10511} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10518}",
+    "fa": "{spell:10518} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10548}",
+    "fa": "{spell:10548} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10552}",
+    "fa": "{spell:10552} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:10558}",
+    "fa": "{spell:10558} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:20649}",
+    "fa": "{spell:20649} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3756}",
+    "fa": "{spell:3756} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3759}",
+    "fa": "{spell:3759} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3763}",
+    "fa": "{spell:3763} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3764}",
+    "fa": "{spell:3764} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3766}",
+    "fa": "{spell:3766} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3816}",
+    "fa": "{spell:3816} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3817}",
+    "fa": "{spell:3817} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:3818}",
+    "fa": "{spell:3818} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:6661}",
+    "fa": "{spell:6661} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:7151}",
+    "fa": "{spell:7151} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Learn {spell:7156}",
+    "fa": "{spell:7156} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Mail for hunters and shamans",
+    "fa": "Mail برای هانترها و شمن‌ها"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "No points past 225 until Artisan is trained.",
+    "fa": "تا وقتی Artisan را یاد نگیری، از 225 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "No points past 75 until Journeyman is trained.",
+    "fa": "تا وقتی Journeyman را یاد نگیری، از 75 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Not now",
+    "fa": "الان نه"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Orange to 185: they can stand in for the harness.",
+    "fa": "تا 185 نارنجی است: می‌توانند جای harness را بگیرند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Reach level 40",
+    "fa": "به لول 40 برس"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Taught at 125, earlier in the guide.",
+    "fa": "در 125 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Taught at 165, earlier in the guide.",
+    "fa": "در 165 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Taught at 30, earlier in the guide.",
+    "fa": "در 30 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Taught at 40, earlier in the guide.",
+    "fa": "در 40 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Taught at 60, earlier in the guide.",
+    "fa": "در 60 یاد داده شده، زودتر در راهنما."
+  }
+]

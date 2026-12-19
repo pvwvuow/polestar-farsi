@@ -1,0 +1,2252 @@
+[
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Taught at 80, earlier in the guide.",
+    "fa": "در 80 یاد داده شده، زودتر در راهنما."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "The quests ask for level 40.",
+    "fa": "کوئست‌ها لول 40 می‌خواهند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "They take {skill:165} to about 105.",
+    "fa": "{skill:165} را تا حدود 105 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "They take {skill:165} to about 130.",
+    "fa": "{skill:165} را تا حدود 130 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "They take {skill:165} to about 143.",
+    "fa": "{skill:165} را تا حدود 143 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "They take {skill:165} to about 30.",
+    "fa": "{skill:165} را تا حدود 30 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "They take {skill:165} to about 40.",
+    "fa": "{skill:165} را تا حدود 40 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "They take {skill:165} to about 95.",
+    "fa": "{skill:165} را تا حدود 95 می‌رسانند."
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Train Artisan {skill:165}",
+    "fa": "{skill:165} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Train Expert {skill:165}",
+    "fa": "{skill:165} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Train Journeyman {skill:165}",
+    "fa": "{skill:165} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:15725}",
+    "fa": "از {item:15725} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:15756}",
+    "fa": "از {item:15756} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:8385}",
+    "fa": "از {item:8385} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:8395}",
+    "fa": "از {item:8395} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:8398}",
+    "fa": "از {item:8398} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:8404}",
+    "fa": "از {item:8404} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Use {item:8405}",
+    "fa": "از {item:8405} استفاده کن"
+  },
+  {
+    "guide": "forever/professions/leatherworking",
+    "en": "Yellow from 285, green from 295.",
+    "fa": "از 285 زرد، از 295 سبز می‌شود."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "A tool: {spell:1804} needs it in your bags.",
+    "fa": "یک ابزار: {spell:1804} به آن در کیف‌هایت نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Any Rogue trainer teaches it; it starts {skill:633}.",
+    "fa": "هر مربی Rogue آن را یاد می‌دهد؛ {skill:633} را شروع می‌کند."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Back in seconds; the hold's Jewel spawns a deadly mob.",
+    "fa": "در چند ثانیه برمی‌گردد؛ Jewel انبار یک ماب مرگبار اسپاون می‌کند."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Buy {item:5060}",
+    "fa": "{item:5060} را بخر"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "From 110 the ones in the water work too.",
+    "fa": "از 110 آن‌هایی که در آب‌اند هم کار می‌کنند."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "From 175 Dented ones count too, a point each to 215.",
+    "fa": "از 175 Dentedها هم حساب می‌شوند، هرکدام یک پوینت تا 215."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Learn {spell:1804}",
+    "fa": "{spell:1804} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Needs level 17 to pass 80; 100 at level 20.",
+    "fa": "برای رد شدن از 80 لول 17 لازم است؛ 100 در لول 20."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Needs level 21 to pass 100; 150 at level 30.",
+    "fa": "برای رد شدن از 100 لول 21 لازم است؛ 150 در لول 30."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Needs level 31 to pass 150; 225 at level 45.",
+    "fa": "برای رد شدن از 150 لول 31 لازم است؛ 225 در لول 45."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Needs level 46 to pass 225; 300 at level 60.",
+    "fa": "برای رد شدن از 225 لول 46 لازم است؛ 300 در لول 60."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Battered Footlockers until 225 · {area:338}, {zone:1418} · {spell:1804}: Spellbook (P by default)",
+    "fa": "Battered Footlockers را قفل‌بازکنی کن تا به 225 برسی · {area:338}، {zone:1418} · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Buccaneer's Strongboxes until 100 · the pirate ship near {area:392} · {spell:1804}: Spellbook (P by default)",
+    "fa": "Buccaneer's Strongboxes را قفل‌بازکنی کن تا به 100 برسی · کشتی دزدان دریایی نزدیک {area:392} · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Buccaneer's Strongboxes until 80 · the pirate ship near {area:392} · {spell:1804}: Spellbook (P by default)",
+    "fa": "Buccaneer's Strongboxes را قفل‌بازکنی کن تا به 80 برسی · کشتی دزدان دریایی نزدیک {area:392} · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Dented Footlockers until 300 · {area:1443}, {zone:1427} or {area:1336}, {zone:1446} · {spell:1804}: Spellbook (P by default)",
+    "fa": "Dented Footlockers را قفل‌بازکنی کن تا به 300 برسی · {area:1443}، {zone:1427} یا {area:1336}، {zone:1446} · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Practice Lockboxes until 100 · north of {area:68}, Redridge · {spell:1804}: Spellbook (P by default)",
+    "fa": "Practice Lockboxes را قفل‌بازکنی کن تا به 100 برسی · شمال {area:68}، در Redridge · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Practice Lockboxes until 80 · north of {area:68}, Redridge · {spell:1804}: Spellbook (P by default)",
+    "fa": "Practice Lockboxes را قفل‌بازکنی کن تا به 80 برسی · شمال {area:68}، در Redridge · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Waterlogged Footlockers until 150 · {area:414} shore, {zone:1440} · {spell:1804}: Spellbook (P by default)",
+    "fa": "Waterlogged Footlockers را قفل‌بازکنی کن تا به 150 برسی · ساحل {area:414}، در {zone:1440} · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Pick the Waterlogged Footlockers until 150 · {area:68}, Redridge · {spell:1804}: Spellbook (P by default)",
+    "fa": "Waterlogged Footlockers را قفل‌بازکنی کن تا به 150 برسی · {area:68}، در Redridge · {spell:1804}: Spellbook (به‌صورت پیش‌فرض P)"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Points to 300; past 290 they come less often.",
+    "fa": "پوینت تا 300 می‌دهد؛ بعد از 290 کمتر می‌آیند."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Reach level 16",
+    "fa": "به لول 16 برس"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Reach level 17",
+    "fa": "به لول 17 برس"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Reach level 21",
+    "fa": "به لول 21 برس"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Reach level 31",
+    "fa": "به لول 31 برس"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Reach level 46",
+    "fa": "به لول 46 برس"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "They come back within seconds.",
+    "fa": "در چند ثانیه برمی‌گردند."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "Underwater in the lake; deeper ones work from 110.",
+    "fa": "زیر آب در دریاچه؛ عمیق‌ترها از 110 کار می‌کنند."
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "north of {area:68}, Redridge",
+    "fa": "شمال {area:68}، در Redridge"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "the pirate ship near {area:392}",
+    "fa": "کشتی دزدان دریایی نزدیک {area:392}"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "{area:414} shore, {zone:1440}",
+    "fa": "ساحل {area:414}، در {zone:1440}"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "{area:68}, Redridge",
+    "fa": "{area:68}، در Redridge"
+  },
+  {
+    "guide": "forever/professions/lockpicking",
+    "en": "{spell:1804} needs level 16.",
+    "fa": "{spell:1804} لول 16 لازم دارد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "A point a bar to 25; Bronze takes a {item:2840} each.",
+    "fa": "هر شمش یک پوینت تا 25؛ Bronze برای هرکدام یک {item:2840} می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "A point every time up to 130; you end near 138.",
+    "fa": "هر بار یک پوینت تا 130؛ نزدیک 138 تمام می‌کنی."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "A tool: it stays in your bags, and every vein needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند و هر رگه به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "A {item:2840} and a {item:3576} each. You end up near 105.",
+    "fa": "برای هرکدام یک {item:2840} و یک {item:3576}. نزدیک 105 تمام می‌کنی."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Buy a {item:2901}",
+    "fa": "یک {item:2901} بخر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Cave mobs respawn fast: best well above their level.",
+    "fa": "ماب‌های غار سریع ریسپاون می‌شوند: بهترین حالت وقتی است که خیلی بالاتر از لولشان باشی."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Forge",
+    "fa": "کوره"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Go to a forge",
+    "fa": "به یک کوره برو"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Iron Deposits need {skill:186} skill 125.",
+    "fa": "Iron Deposits اسکیل {skill:186} 125 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Iron still gives points all the way to 175.",
+    "fa": "Iron هنوز تا 175 پوینت می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Learn {skill:186}",
+    "fa": "{skill:186} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Learn {spell:2659}",
+    "fa": "{spell:2659} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Learn {spell:3304}",
+    "fa": "{spell:3304} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Learn {spell:3307}",
+    "fa": "{spell:3307} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine 140 {item:2770}",
+    "fa": "140 تا {item:2770} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine 20 {item:2772}",
+    "fa": "20 تا {item:2772} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine 70 {item:2771}",
+    "fa": "70 تا {item:2771} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Chunk of Amber and Copper until 65",
+    "fa": "Chunk of Amber و Copper معدن‌کاری کن تا به 65 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Copper and Tin until 125",
+    "fa": "Copper و Tin معدن‌کاری کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Gold, Mithril and Truesilver until 245",
+    "fa": "Gold، Mithril و Truesilver معدن‌کاری کن تا به 245 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Iron, Gold and Mithril until 200",
+    "fa": "Iron، Gold و Mithril معدن‌کاری کن تا به 200 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Iron, Gold and Mithril until 230",
+    "fa": "Iron، Gold و Mithril معدن‌کاری کن تا به 230 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Mithril, Truesilver and Small Thorium until 275",
+    "fa": "Mithril، Truesilver و Small Thorium معدن‌کاری کن تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Tin, Silver and Iron until 155",
+    "fa": "Tin، Silver و Iron معدن‌کاری کن تا به 155 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine Tin, Silver and Iron until 175",
+    "fa": "Tin، Silver و Iron معدن‌کاری کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mine {object:147516}, Truesilver, Small Thorium and Rich Thorium until 300",
+    "fa": "{object:147516}، Truesilver، Small Thorium و Rich Thorium معدن‌کاری کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Mithril Deposits need {skill:186} skill 175.",
+    "fa": "Mithril Deposits اسکیل {skill:186} 175 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Needs skill 200; no points past 225 without it.",
+    "fa": "اسکیل 200 لازم است؛ بدون آن از 225 بالاتر پوینت نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Needs skill 50; starting-area trainers stop at 75.",
+    "fa": "اسکیل 50 لازم است؛ مربی‌های منطقهٔ شروع در 75 متوقف می‌شوند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Needs {skill:186} skill 125.",
+    "fa": "اسکیل {skill:186} 125 لازم است."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "No level needed; a {zone:2521} book teaches it too.",
+    "fa": "لول لازم نیست؛ یک کتاب {zone:2521} هم آن را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "No smelt gives points from 140 to 155.",
+    "fa": "هیچ ذوبی از 140 تا 155 پوینت نمی‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Only if the smelting left you short of 65.",
+    "fa": "فقط اگر ذوب کردن تو را به 65 نرساند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Rich Thorium Veins need {skill:186} skill 275.",
+    "fa": "Rich Thorium Veins اسکیل {skill:186} 275 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Small Thorium Veins need {skill:186} skill 245.",
+    "fa": "Small Thorium Veins اسکیل {skill:186} 245 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Smelt 140 Copper Bars · keep 70 for Bronze · Professions tab (K by default)",
+    "fa": "140 تا Copper Bars ذوب کن · 70 تا را برای Bronze نگه دار · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Smelt 20 Iron Bars · Professions tab (K by default)",
+    "fa": "20 تا Iron Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Smelt 70 Bronze Bars · Professions tab (K by default)",
+    "fa": "70 تا Bronze Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Smelt 70 Tin Bars · Professions tab (K by default)",
+    "fa": "70 تا Tin Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Tin Veins need {skill:186} skill 65.",
+    "fa": "Tin Veins اسکیل {skill:186} 65 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Tin stops giving points at 75; Bronze needs all 70.",
+    "fa": "Tin در 75 پوینت دادن را متوقف می‌کند؛ Bronze به هر 70 تا نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Train Artisan {skill:186}",
+    "fa": "{skill:186} سطح Artisan را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Train Expert {skill:186}",
+    "fa": "{skill:186} سطح Expert را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Train Journeyman {skill:186}",
+    "fa": "{skill:186} سطح Journeyman را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Truesilver Deposits need {skill:186} skill 230.",
+    "fa": "Truesilver Deposits اسکیل {skill:186} 230 لازم دارند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Turn on {spell:2580} · Professions tab (K by default)",
+    "fa": "{spell:2580} را روشن کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "Veins show on the minimap; dying turns it off.",
+    "fa": "رگه‌ها روی مینی‌مپ دیده می‌شوند؛ مردن آن را خاموش می‌کند."
+  },
+  {
+    "guide": "forever/professions/mining",
+    "en": "{skill:186} it raises your skill; smelting takes you to 65.",
+    "fa": "{skill:186} اسکیلت را بالا می‌برد؛ ذوب کردن تو را به 65 می‌رساند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "A boss in Lower Blackrock Spire; a group of five.",
+    "fa": "یک باس در Lower Blackrock Spire؛ یک گروه پنج‌نفره."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "A boss in {area:2279}; a group of five.",
+    "fa": "یک باس در {area:2279}؛ یک گروه پنج‌نفره."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "A tool: it stays in your bags, and mining needs it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند و معدن‌کاری به آن نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "A tool: it stays in your bags; most recipes need it.",
+    "fa": "یک ابزار: در کیف‌هایت می‌ماند؛ بیشتر دستورها به آن نیاز دارند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept Corruption",
+    "fa": "Corruption را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2756}",
+    "fa": "{quest:2756} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2757}",
+    "fa": "{quest:2757} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2758}",
+    "fa": "{quest:2758} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2759}",
+    "fa": "{quest:2759} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2760}",
+    "fa": "{quest:2760} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2761}",
+    "fa": "{quest:2761} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2762}",
+    "fa": "{quest:2762} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2763}",
+    "fa": "{quest:2763} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2764}",
+    "fa": "{quest:2764} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2771}",
+    "fa": "{quest:2771} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2772}",
+    "fa": "{quest:2772} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:2773}",
+    "fa": "{quest:2773} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:5283}",
+    "fa": "{quest:5283} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:5284}",
+    "fa": "{quest:5284} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:5301}",
+    "fa": "{quest:5301} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:5302}",
+    "fa": "{quest:5302} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:5305}",
+    "fa": "{quest:5305} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Accept {quest:5306}",
+    "fa": "{quest:5306} را قبول کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Anvil",
+    "fa": "سندان"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Axes, after {area:1583}",
+    "fa": "تبرها، بعد از {area:1583}"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy 40 {item:2605}",
+    "fa": "40 تا {item:2605} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy 75 Coal",
+    "fa": "75 تا Coal بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy a {item:2901}",
+    "fa": "یک {item:2901} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy a {item:5956}",
+    "fa": "یک {item:5956} بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:12163} · {npc:2482}",
+    "fa": "{item:12163} را بخر · {npc:2482}"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:12164} · {npc:1146} or {npc:2483}",
+    "fa": "{item:12164} را بخر · {npc:1146} یا {npc:2483}"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:12164} · {npc:2483}",
+    "fa": "{item:12164} را بخر · {npc:2483}"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:12697} at the Auction House",
+    "fa": "{item:12697} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:12704} at the Auction House",
+    "fa": "{item:12704} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:12713} at the Auction House",
+    "fa": "{item:12713} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Buy {item:7989} at the Auction House",
+    "fa": "{item:7989} را از Auction House بخر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Choose your specialisation",
+    "fa": "تخصصت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Choose your weapon mastery",
+    "fa": "استادی سلاحت را انتخاب کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Complete Corruption",
+    "fa": "Corruption را کامل کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Complete {quest:5305}",
+    "fa": "{quest:5305} را کامل کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Complete {quest:5306}",
+    "fa": "{quest:5306} را کامل کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 1 {item:7926}",
+    "fa": "1 تا {item:7926} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 1 {item:7927}",
+    "fa": "1 تا {item:7927} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 1 {item:7928}",
+    "fa": "1 تا {item:7928} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 1 {item:7935}",
+    "fa": "1 تا {item:7935} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 10 Coarse Grinding Stones",
+    "fa": "10 تا Coarse Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 10 Mithril Coifs until 225",
+    "fa": "10 تا Mithril Coifs کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 10 {item:12420} until 300",
+    "fa": "10 تا {item:12420} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 10 {item:12429} until 300",
+    "fa": "10 تا {item:12429} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 10 {spell:2672} until 125",
+    "fa": "10 تا {spell:2672} کرفت کن تا به 125 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 11 {item:12425} until 275",
+    "fa": "11 تا {item:12425} کرفت کن تا به 275 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 11 {item:7933} until 240",
+    "fa": "11 تا {item:7933} کرفت کن تا به 240 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 11 {spell:2668} until 95",
+    "fa": "11 تا {spell:2668} کرفت کن تا به 95 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 12 Heavy Grinding Stones",
+    "fa": "12 تا Heavy Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 15 {item:6040} until 195",
+    "fa": "15 تا {item:6040} کرفت کن تا به 195 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 15 {item:7969} until 225",
+    "fa": "15 تا {item:7969} کرفت کن تا به 225 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 15 {spell:3333} until 140",
+    "fa": "15 تا {spell:3333} کرفت کن تا به 140 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 16 Dense Sharpening Stones until 235",
+    "fa": "16 تا Dense Sharpening Stones کرفت کن تا به 235 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 16 Heavy Grinding Stones",
+    "fa": "16 تا Heavy Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 17 {item:7920} until 210",
+    "fa": "17 تا {item:7920} کرفت کن تا به 210 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 Big Black Maces",
+    "fa": "2 تا Big Black Maces کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 Heavy Mithril Axes",
+    "fa": "2 تا Heavy Mithril Axes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 Heavy Mithril Breastplates",
+    "fa": "2 تا Heavy Mithril Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 Mithril Coifs",
+    "fa": "2 تا Mithril Coifs کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 Solid Grinding Stones",
+    "fa": "2 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 {item:7933}",
+    "fa": "2 تا {item:7933} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 2 {item:7936}",
+    "fa": "2 تا {item:7936} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 20 Coarse Grinding Stones",
+    "fa": "20 تا Coarse Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 20 {item:12426} until 290",
+    "fa": "20 تا {item:12426} کرفت کن تا به 290 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 22 {item:12419} until 290",
+    "fa": "22 تا {item:12419} کرفت کن تا به 290 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 27 {item:12414} until 300",
+    "fa": "27 تا {item:12414} کرفت کن تا به 300 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 27 {item:12425} until 270",
+    "fa": "27 تا {item:12425} کرفت کن تا به 270 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 28 Solid Sharpening Stones until 185",
+    "fa": "28 تا Solid Sharpening Stones کرفت کن تا به 185 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 28 {item:7969} until 245",
+    "fa": "28 تا {item:7969} کرفت کن تا به 245 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 30 Coarse Grinding Stones",
+    "fa": "30 تا Coarse Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 30 Heavy Grinding Stones",
+    "fa": "30 تا Heavy Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 30 Heavy Grinding Stones · keep them for the bracers at 185",
+    "fa": "30 تا Heavy Grinding Stones کرفت کن · آن‌ها را برای مچ‌بندها در 185 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 30 Rough Sharpening Stones until 25",
+    "fa": "30 تا Rough Sharpening Stones کرفت کن تا به 25 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 37 Solid Grinding Stones",
+    "fa": "37 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 4 Massive Iron Axes",
+    "fa": "4 تا Massive Iron Axes کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 4 Moonsteel Broadswords",
+    "fa": "4 تا Moonsteel Broadswords کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 4 Ornate Mithril Helms",
+    "fa": "4 تا Ornate Mithril Helms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 4 Solid Grinding Stones",
+    "fa": "4 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 4 Steel Breastplates",
+    "fa": "4 تا Steel Breastplates کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 4 Steel Plate Helms",
+    "fa": "4 تا Steel Plate Helms کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 40 {spell:3501} until 175",
+    "fa": "40 تا {spell:3501} کرفت کن تا به 175 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 5 Imperial Plate Belts until 245",
+    "fa": "5 تا Imperial Plate Belts کرفت کن تا به 245 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 5 {spell:2672} until 100",
+    "fa": "5 تا {spell:2672} کرفت کن تا به 100 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 6 Heavy Mithril Axes until 215",
+    "fa": "6 تا Heavy Mithril Axes کرفت کن تا به 215 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 6 Solid Grinding Stones",
+    "fa": "6 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 6 {item:6040}",
+    "fa": "6 تا {item:6040} کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 60 Coarse Grinding Stones · keep them for the bracers and gauntlets",
+    "fa": "60 تا Coarse Grinding Stones کرفت کن · آن‌ها را برای مچ‌بندها و دستکش‌های زرهی نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 7 Solid Grinding Stones",
+    "fa": "7 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 8 Solid Grinding Stones · keep them for 210",
+    "fa": "8 تا Solid Grinding Stones کرفت کن · آن‌ها را برای 210 نگه دار"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 84 Rough Grinding Stones until 75",
+    "fa": "84 تا Rough Grinding Stones کرفت کن تا به 75 برسی"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Craft 84 Solid Grinding Stones",
+    "fa": "84 تا Solid Grinding Stones کرفت کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Final once you finish its dungeon quest.",
+    "fa": "وقتی کوئست دانجنش را تمام کنی نهایی می‌شود."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Final once you finish its quest. Unlearning {skill:164} resets it.",
+    "fa": "وقتی کوئستش را تمام کنی نهایی می‌شود. فراموش کردن {skill:164} آن را ریست می‌کند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 1 {item:7926}.",
+    "fa": "برای 1 تا {item:7926}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 1 {item:7928}.",
+    "fa": "برای 1 تا {item:7928}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 1 {item:7935}.",
+    "fa": "برای 1 تا {item:7935}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 10 Coarse Grinding Stones, if yours are gone.",
+    "fa": "برای 10 تا Coarse Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 10 Mithril Coifs.",
+    "fa": "برای 10 تا Mithril Coifs."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 10 {item:12420}.",
+    "fa": "برای 10 تا {item:12420}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 10 {quest:7658} and the plans.",
+    "fa": "برای 10 تا {quest:7658} و the plans."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 10 {quest:7658}.",
+    "fa": "برای 10 تا {quest:7658}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 10 {spell:2672}.",
+    "fa": "برای 10 تا {spell:2672}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 11 {item:12425}.",
+    "fa": "برای 11 تا {item:12425}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 11 {item:7933}.",
+    "fa": "برای 11 تا {item:7933}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 12 Heavy Grinding Stones.",
+    "fa": "برای 12 تا Heavy Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 15 {item:6040}.",
+    "fa": "برای 15 تا {item:6040}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 15 {item:7969}.",
+    "fa": "برای 15 تا {item:7969}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 15 {spell:3333}.",
+    "fa": "برای 15 تا {spell:3333}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 16 Dense Sharpening Stones.",
+    "fa": "برای 16 تا Dense Sharpening Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 16 Heavy Grinding Stones.",
+    "fa": "برای 16 تا Heavy Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 17 {item:7920}.",
+    "fa": "برای 17 تا {item:7920}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 180-185: taught now, saving a trip.",
+    "fa": "برای 180-185: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 185-195: taught now, saving a trip.",
+    "fa": "برای 185-195: الان یاد داده می‌شود تا یک سفر اضافه نروی."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 2 Big Black Maces.",
+    "fa": "برای 2 تا Big Black Maces."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 2 Heavy Mithril Axes.",
+    "fa": "برای 2 تا Heavy Mithril Axes."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 2 Mithril Coifs.",
+    "fa": "برای 2 تا Mithril Coifs."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 2 Solid Grinding Stones.",
+    "fa": "برای 2 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 2 {item:7933}.",
+    "fa": "برای 2 تا {item:7933}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 2 {item:7936}.",
+    "fa": "برای 2 تا {item:7936}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 20 Coarse Grinding Stones, if yours are gone.",
+    "fa": "برای 20 تا Coarse Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 20 {quest:7654} and the plans.",
+    "fa": "برای 20 تا {quest:7654} و the plans."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 20 {quest:7654}.",
+    "fa": "برای 20 تا {quest:7654}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 22 {item:12419}.",
+    "fa": "برای 22 تا {item:12419}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 27 {item:12414}.",
+    "fa": "برای 27 تا {item:12414}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 27 {item:12425} and the plans.",
+    "fa": "برای 27 تا {item:12425} و the plans."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 27 {item:12425}.",
+    "fa": "برای 27 تا {item:12425}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 28 {item:7969}.",
+    "fa": "برای 28 تا {item:7969}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 30 Coarse Grinding Stones, if yours are gone.",
+    "fa": "برای 30 تا Coarse Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 30 Heavy Grinding Stones, if yours are gone.",
+    "fa": "برای 30 تا Heavy Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 30 Heavy Grinding Stones.",
+    "fa": "برای 30 تا Heavy Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 37 Solid Grinding Stones.",
+    "fa": "برای 37 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 4 Massive Iron Axes.",
+    "fa": "برای 4 تا Massive Iron Axes."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 4 Moonsteel Broadswords.",
+    "fa": "برای 4 تا Moonsteel Broadswords."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 4 Ornate Mithril Helms.",
+    "fa": "برای 4 تا Ornate Mithril Helms."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 4 Solid Grinding Stones.",
+    "fa": "برای 4 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 4 Steel Breastplates.",
+    "fa": "برای 4 تا Steel Breastplates."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 40 {spell:3501}.",
+    "fa": "برای 40 تا {spell:3501}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 5 Imperial Plate Belts and the plans.",
+    "fa": "برای 5 تا Imperial Plate Belts و the plans."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 5 Imperial Plate Belts.",
+    "fa": "برای 5 تا Imperial Plate Belts."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 6 Heavy Mithril Axes.",
+    "fa": "برای 6 تا Heavy Mithril Axes."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 6 Solid Grinding Stones, if yours are gone.",
+    "fa": "برای 6 تا Solid Grinding Stones، اگر مال خودت تمام شده."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 6 {item:6040}.",
+    "fa": "برای 6 تا {item:6040}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 60 Coarse Grinding Stones.",
+    "fa": "برای 60 تا Coarse Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 7 Solid Grinding Stones.",
+    "fa": "برای 7 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For 84 Solid Grinding Stones.",
+    "fa": "برای 84 تا Solid Grinding Stones."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For the crafts to 100.",
+    "fa": "برای کرفت‌های تا 100."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For the crafts to 185.",
+    "fa": "برای کرفت‌های تا 185."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For the crafts to 75.",
+    "fa": "برای کرفت‌های تا 75."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For {quest:2761}.",
+    "fa": "برای {quest:2761}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For {quest:2762}.",
+    "fa": "برای {quest:2762}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "For {quest:2763}.",
+    "fa": "برای {quest:2763}."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Forge",
+    "fa": "کوره"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 1 {item:7077}",
+    "fa": "1 تا {item:7077} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 1 {item:7909}",
+    "fa": "1 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 108 Mithril Bars",
+    "fa": "108 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 108 Red Power Crystals",
+    "fa": "108 تا Red Power Crystals بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 11 {item:7910}",
+    "fa": "11 تا {item:7910} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 114 Mithril Bars",
+    "fa": "114 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 12 {item:1705}",
+    "fa": "12 تا {item:1705} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 12 {item:3864}",
+    "fa": "12 تا {item:3864} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 120 Coal",
+    "fa": "120 تا Coal بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 120 Mithril Bars",
+    "fa": "120 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 120 Steel Bars",
+    "fa": "120 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 14 {item:4304}",
+    "fa": "14 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 15 Silver Bars",
+    "fa": "15 تا Silver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 16 Gold Bars",
+    "fa": "16 تا Gold Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 16 {item:3466}",
+    "fa": "16 تا {item:3466} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 16 {item:7912}",
+    "fa": "16 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 18 Truesilver Bars",
+    "fa": "18 تا Truesilver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 18 {item:4338}",
+    "fa": "18 تا {item:4338} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 2 Black Pearls",
+    "fa": "2 تا Black Pearls بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 2 {item:7909}",
+    "fa": "2 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 20 {item:2836}",
+    "fa": "20 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 20 {item:7909}",
+    "fa": "20 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 20 {item:7910}",
+    "fa": "20 تا {item:7910} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 24 {item:4234}",
+    "fa": "24 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 24 {item:7912}",
+    "fa": "24 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 27 {item:7910}",
+    "fa": "27 تا {item:7910} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 28 {item:4234}",
+    "fa": "28 تا {item:4234} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 28 {item:7912}",
+    "fa": "28 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 3 Truesilver Bars",
+    "fa": "3 تا Truesilver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 30 Coal",
+    "fa": "30 تا Coal بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 30 Steel Bars",
+    "fa": "30 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 30 {item:8170}",
+    "fa": "30 تا {item:8170} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 32 Coal",
+    "fa": "32 تا Coal بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 32 Steel Bars",
+    "fa": "32 تا Steel Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 36 {item:2838}",
+    "fa": "36 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 4 Black Pearls",
+    "fa": "4 تا Black Pearls بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 4 {item:3864}",
+    "fa": "4 تا {item:3864} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 4 {item:4304}",
+    "fa": "4 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 40 Hearts of Fire",
+    "fa": "40 تا Hearts of Fire بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 40 Iron Bars",
+    "fa": "40 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 40 {item:2836}",
+    "fa": "40 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 44 {item:4304}",
+    "fa": "44 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 48 {item:2838}",
+    "fa": "48 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 5 Truesilver Bars",
+    "fa": "5 تا Truesilver Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 5 {item:7909}",
+    "fa": "5 تا {item:7909} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 56 Iron Bars",
+    "fa": "56 تا Iron Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 56 Mithril Bars",
+    "fa": "56 تا Mithril Bars بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 60 {item:2836}",
+    "fa": "60 تا {item:2836} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 60 {item:4338}",
+    "fa": "60 تا {item:4338} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 8 {item:1210}",
+    "fa": "8 تا {item:1210} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 8 {item:4304}",
+    "fa": "8 تا {item:4304} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 8 {item:7912}",
+    "fa": "8 تا {item:7912} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 88 Hearts of Fire",
+    "fa": "88 تا Hearts of Fire بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Get 90 {item:2838}",
+    "fa": "90 تا {item:2838} بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Go to a forge",
+    "fa": "به یک کوره برو"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Go to an anvil",
+    "fa": "به یک سندان برو"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Green from 180: short of 185? A few more do it.",
+    "fa": "از 180 سبز می‌شود: به 185 نرسیدی؟ چند تای دیگر کارت را راه می‌اندازد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hammers, after {area:2279}",
+    "fa": "چکش‌ها، بعد از {area:2279}"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in Corruption",
+    "fa": "Corruption را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2756}",
+    "fa": "{quest:2756} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2757}",
+    "fa": "{quest:2757} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2758}",
+    "fa": "{quest:2758} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2759}",
+    "fa": "{quest:2759} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2760}",
+    "fa": "{quest:2760} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2761}",
+    "fa": "{quest:2761} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2762}",
+    "fa": "{quest:2762} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2763}",
+    "fa": "{quest:2763} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2764}",
+    "fa": "{quest:2764} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2771}",
+    "fa": "{quest:2771} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2772}",
+    "fa": "{quest:2772} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:2773}",
+    "fa": "{quest:2773} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:5283}",
+    "fa": "{quest:5283} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:5284}",
+    "fa": "{quest:5284} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:5301}",
+    "fa": "{quest:5301} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:5302}",
+    "fa": "{quest:5302} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:5305}",
+    "fa": "{quest:5305} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:5306}",
+    "fa": "{quest:5306} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:7652}",
+    "fa": "{quest:7652} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:7653}",
+    "fa": "{quest:7653} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:7654}",
+    "fa": "{quest:7654} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:7655}",
+    "fa": "{quest:7655} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Hand in {quest:7658}",
+    "fa": "{quest:7658} را تحویل بده"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {item:12414}.",
+    "fa": "{item:12414} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {item:12419}.",
+    "fa": "{item:12419} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {item:12420}.",
+    "fa": "{item:12420} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {item:12425}.",
+    "fa": "{item:12425} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {item:7969}.",
+    "fa": "{item:7969} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {quest:7653}.",
+    "fa": "{quest:7653} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {quest:7654}.",
+    "fa": "{quest:7654} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "It teaches {quest:7658}.",
+    "fa": "{quest:7658} را یاد می‌دهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {skill:164}",
+    "fa": "{skill:164} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {skill:186}",
+    "fa": "{skill:186} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:10001}",
+    "fa": "{spell:10001} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:10097}",
+    "fa": "{spell:10097} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:16153}",
+    "fa": "{spell:16153} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:16641}",
+    "fa": "{spell:16641} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:2659}",
+    "fa": "{spell:2659} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:2668}",
+    "fa": "{spell:2668} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:2672}",
+    "fa": "{spell:2672} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3304}",
+    "fa": "{spell:3304} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3307}",
+    "fa": "{spell:3307} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3308}",
+    "fa": "{spell:3308} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3320}",
+    "fa": "{spell:3320} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3326}",
+    "fa": "{spell:3326} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3333}",
+    "fa": "{spell:3333} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3337}",
+    "fa": "{spell:3337} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3501}",
+    "fa": "{spell:3501} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:3569}",
+    "fa": "{spell:3569} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:7223}",
+    "fa": "{spell:7223} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9916}",
+    "fa": "{spell:9916} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9918}",
+    "fa": "{spell:9918} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9920}",
+    "fa": "{spell:9920} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9931}",
+    "fa": "{spell:9931} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9935}",
+    "fa": "{spell:9935} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9959}",
+    "fa": "{spell:9959} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9961}",
+    "fa": "{spell:9961} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9968}",
+    "fa": "{spell:9968} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Learn {spell:9993}",
+    "fa": "{spell:9993} را یاد بگیر"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 100 {item:3858}",
+    "fa": "100 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 112 {item:3858}",
+    "fa": "112 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 120 {item:2836}",
+    "fa": "120 تا {item:2836} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 1280 {item:10620}",
+    "fa": "1280 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 148 {item:7912}",
+    "fa": "148 تا {item:7912} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 150 {item:10620}",
+    "fa": "150 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 154 {item:3858}",
+    "fa": "154 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 16 {item:12365}",
+    "fa": "16 تا {item:12365} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 198 {item:2835}",
+    "fa": "198 تا {item:2835} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 200 {item:10620}",
+    "fa": "200 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 204 {item:3858}",
+    "fa": "204 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 240 {item:2772}",
+    "fa": "240 تا {item:2772} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 25 {item:2770} and 25 {item:2771}",
+    "fa": "25 تا {item:2770} و 25 تا {item:2771} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 264 {item:3858}",
+    "fa": "264 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 276 {item:3858}",
+    "fa": "276 تا {item:3858} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 336 {item:7912}",
+    "fa": "336 تا {item:7912} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 46 {item:2770} and 46 {item:2771}",
+    "fa": "46 تا {item:2770} و 46 تا {item:2771} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 500 {item:10620}",
+    "fa": "500 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 560 {item:10620}",
+    "fa": "560 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 60 {item:2770} and 60 {item:2771}",
+    "fa": "60 تا {item:2770} و 60 تا {item:2771} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 60 {item:7912}",
+    "fa": "60 تا {item:7912} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 702 {item:10620}",
+    "fa": "702 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 75 {item:2772}",
+    "fa": "75 تا {item:2772} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 780 {item:10620}",
+    "fa": "780 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 868 {item:10620}",
+    "fa": "868 تا {item:10620} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine 90 {item:2838}",
+    "fa": "90 تا {item:2838} معدن‌کاری کن"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Chunk of Amber and Copper until {skill:186} 50",
+    "fa": "Chunk of Amber و Copper معدن‌کاری کن تا {skill:186} به 50 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Chunk of Amber and Copper until {skill:186} 65",
+    "fa": "Chunk of Amber و Copper معدن‌کاری کن تا {skill:186} به 65 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Copper and Tin until {skill:186} 125",
+    "fa": "Copper و Tin معدن‌کاری کن تا {skill:186} به 125 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Gold, Mithril and Truesilver until {skill:186} 245",
+    "fa": "Gold، Mithril و Truesilver معدن‌کاری کن تا {skill:186} به 245 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Iron, Gold and Mithril until {skill:186} 200",
+    "fa": "Iron، Gold و Mithril معدن‌کاری کن تا {skill:186} به 200 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Iron, Gold and Mithril until {skill:186} 230",
+    "fa": "Iron، Gold و Mithril معدن‌کاری کن تا {skill:186} به 230 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Mithril, Truesilver and Small Thorium until {skill:186} 275",
+    "fa": "Mithril، Truesilver و Small Thorium معدن‌کاری کن تا {skill:186} به 275 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Tin, Silver and Iron until {skill:186} 155",
+    "fa": "Tin، Silver و Iron معدن‌کاری کن تا {skill:186} به 155 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Tin, Silver and Iron until {skill:186} 175",
+    "fa": "Tin، Silver و Iron معدن‌کاری کن تا {skill:186} به 175 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Mine Truesilver, Small Thorium and Rich Thorium until {skill:186} 300",
+    "fa": "Truesilver، Small Thorium و Rich Thorium معدن‌کاری کن تا {skill:186} به 300 برسد"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Next cheapest; the plans are learned at 275.",
+    "fa": "ارزان‌ترین بعدی؛ پلن‌ها در 275 یاد گرفته می‌شوند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "No character level needed.",
+    "fa": "لول کاراکتر لازم نیست."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "None listed, or too dear",
+    "fa": "هیچ‌کدام لیست نشده، یا خیلی گران است"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Not now",
+    "fa": "الان نه"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Only if the ones made earlier are gone.",
+    "fa": "فقط اگر آن‌هایی که زودتر ساختی تمام شده‌اند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Part of what the next crafts need; the rest after.",
+    "fa": "بخشی از چیزی که کرفت‌های بعدی لازم دارند؛ بقیه بعداً."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Parts for the spurs; no skill points from these.",
+    "fa": "قطعه‌های مهمیزها؛ از این‌ها پوینت اسکیل نمی‌گیری."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Plate armour, best for tanks",
+    "fa": "زره Plate، بهترین برای تانک‌ها"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Reach level 40",
+    "fa": "به لول 40 برس"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Reach level 50",
+    "fa": "به لول 50 برس"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Saves about 130 Thorium and 150 Mithril Bars.",
+    "fa": "حدود 130 Thorium و 150 Mithril Bars صرفه‌جویی می‌کند."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 100 Mithril Bars · Professions tab (K by default)",
+    "fa": "100 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 112 Mithril Bars · Professions tab (K by default)",
+    "fa": "112 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 150 Thorium Bars · Professions tab (K by default)",
+    "fa": "150 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 154 Mithril Bars · Professions tab (K by default)",
+    "fa": "154 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 200 Thorium Bars · Professions tab (K by default)",
+    "fa": "200 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 204 Mithril Bars · Professions tab (K by default)",
+    "fa": "204 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 220 Thorium Bars · Professions tab (K by default)",
+    "fa": "220 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 240 Iron Bars · Professions tab (K by default)",
+    "fa": "240 تا Iron Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 25 Bronze Bars · Professions tab (K by default)",
+    "fa": "25 تا Bronze Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 25 Copper Bars · Professions tab (K by default)",
+    "fa": "25 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 25 Tin Bars · Professions tab (K by default)",
+    "fa": "25 تا Tin Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 308 Thorium Bars · Professions tab (K by default)",
+    "fa": "308 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 46 Bronze Bars · Professions tab (K by default)",
+    "fa": "46 تا Bronze Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 46 Copper Bars · Professions tab (K by default)",
+    "fa": "46 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 46 Tin Bars · Professions tab (K by default)",
+    "fa": "46 تا Tin Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 500 Thorium Bars · Professions tab (K by default)",
+    "fa": "500 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 560 Thorium Bars · Professions tab (K by default)",
+    "fa": "560 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 60 Bronze Bars · Professions tab (K by default)",
+    "fa": "60 تا Bronze Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 60 Copper Bars · Professions tab (K by default)",
+    "fa": "60 تا Copper Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 60 Mithril Bars · Professions tab (K by default)",
+    "fa": "60 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 60 Tin Bars · Professions tab (K by default)",
+    "fa": "60 تا Tin Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 702 Thorium Bars · Professions tab (K by default)",
+    "fa": "702 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 72 Mithril Bars · Professions tab (K by default)",
+    "fa": "72 تا Mithril Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 720 Thorium Bars · Professions tab (K by default)",
+    "fa": "720 تا Thorium Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 75 Iron Bars · Professions tab (K by default)",
+    "fa": "75 تا Iron Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelt 75 Steel Bars · Professions tab (K by default)",
+    "fa": "75 تا Steel Bars ذوب کن · تب Professions (به‌صورت پیش‌فرض K)"
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelting needs a forge.",
+    "fa": "ذوب کردن به کوره نیاز دارد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Smelting {item:3859} takes 1 Coal a bar.",
+    "fa": "ذوب کردن {item:3859} برای هر شمش 1 Coal می‌خواهد."
+  },
+  {
+    "guide": "forever/professions/mining-blacksmithing",
+    "en": "Swords, after {area:2279}",
+    "fa": "شمشیرها، بعد از {area:2279}"
+  }
+]

@@ -1,0 +1,857 @@
+[
+  {
+    "guide": "forever/collectibles/mounts/alliance/black-war-mounts",
+    "en": "{item:18243}, {spell:10907}, 100g",
+    "fa": "{item:18243}، {spell:10907}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/black-war-mounts",
+    "en": "{item:18244}, {spell:826}, 100g",
+    "fa": "{item:18244}، {spell:826}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/black-war-mounts",
+    "en": "{npc:14332}, {spell:824}, 100g",
+    "fa": "{npc:14332}، {spell:824}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/black-war-mounts",
+    "en": "{spell:22723}, {spell:828}, 100g",
+    "fa": "{spell:22723}، {spell:828}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "Your free horse",
+    "fa": "اسب رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "pick your horse",
+    "fa": "اسبت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{item:2414}, 20g",
+    "fa": "{item:2414}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{item:5655}, 20g",
+    "fa": "{item:5655}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{item:5656}, 20g",
+    "fa": "{item:5656}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{npc:268313} in {area:150}",
+    "fa": "{npc:268313} در {area:150}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{npc:4732}, riding trainer",
+    "fa": "{npc:4732}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{quest:97170} to {npc:384}",
+    "fa": "{quest:97170} به {npc:384}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/horse",
+    "en": "{spell:824} for other races",
+    "fa": "{spell:824} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "Your free mechanostrider",
+    "fa": "mechanostrider رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "pick your mechanostrider",
+    "fa": "mechanostrider خودت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "{item:13321}, 20g",
+    "fa": "{item:13321}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "{item:13322}, 20g",
+    "fa": "{item:13322}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "{item:8563}, 20g",
+    "fa": "{item:8563}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "{item:8595}, 20g",
+    "fa": "{item:8595}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "{npc:7954}, riding trainer",
+    "fa": "{npc:7954}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/mechanostrider",
+    "en": "{spell:10907} for other races",
+    "fa": "{spell:10907} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/paladin-charger",
+    "en": "Back to Lord Grayson",
+    "fa": "برگرد به Lord Grayson"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/paladin-charger",
+    "en": "{npc:11406}: 150 gold",
+    "fa": "{npc:11406}: 150 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/paladin-charger",
+    "en": "{npc:1416}: 150 gold",
+    "fa": "{npc:1416}: 150 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/paladin-charger",
+    "en": "{npc:928}: the {item:18753}",
+    "fa": "{npc:928}: {item:18753}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "Your free ram",
+    "fa": "قوچ رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "pick your ram",
+    "fa": "قوچت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "{item:5864}, 20g",
+    "fa": "{item:5864}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "{item:5872}, 20g",
+    "fa": "{item:5872}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "{item:5873}, 20g",
+    "fa": "{item:5873}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "{npc:4772}, riding trainer",
+    "fa": "{npc:4772}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/ram",
+    "en": "{spell:826} for other races",
+    "fa": "{spell:826} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "Your free saber",
+    "fa": "سیبر رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "pick your saber",
+    "fa": "سیبرت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "{item:8629}, 20g",
+    "fa": "{item:8629}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "{item:8631}, 20g",
+    "fa": "{item:8631}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "{item:8632}, 20g",
+    "fa": "{item:8632}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "{npc:4753}, riding trainer",
+    "fa": "{npc:4753}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/saber",
+    "en": "{spell:828} for other races",
+    "fa": "{spell:828} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/stormpike-battle-charger",
+    "en": "{npc:13217}, 200g",
+    "fa": "{npc:13217}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-horse",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-horse",
+    "en": "{item:18776}, 200g",
+    "fa": "{item:18776}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-horse",
+    "en": "{item:18777}, 200g",
+    "fa": "{item:18777}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-horse",
+    "en": "{item:18778}, 200g",
+    "fa": "{item:18778}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-horse",
+    "en": "{npc:4732}, riding trainer",
+    "fa": "{npc:4732}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-horse",
+    "en": "{spell:824} for other races",
+    "fa": "{spell:824} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-mechanostrider",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-mechanostrider",
+    "en": "{item:18772}, 200g",
+    "fa": "{item:18772}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-mechanostrider",
+    "en": "{item:18773}, 200g",
+    "fa": "{item:18773}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-mechanostrider",
+    "en": "{item:18774}, 200g",
+    "fa": "{item:18774}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-mechanostrider",
+    "en": "{npc:7954}, riding trainer",
+    "fa": "{npc:7954}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-mechanostrider",
+    "en": "{spell:10907} for other races",
+    "fa": "{spell:10907} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-ram",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-ram",
+    "en": "{item:18785}, 200g",
+    "fa": "{item:18785}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-ram",
+    "en": "{item:18786}, 200g",
+    "fa": "{item:18786}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-ram",
+    "en": "{item:18787}, 200g",
+    "fa": "{item:18787}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-ram",
+    "en": "{npc:4772}, riding trainer",
+    "fa": "{npc:4772}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-ram",
+    "en": "{spell:826} for other races",
+    "fa": "{spell:826} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-saber",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-saber",
+    "en": "{item:18766}, 200g",
+    "fa": "{item:18766}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-saber",
+    "en": "{item:18767}, 200g",
+    "fa": "{item:18767}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-saber",
+    "en": "{item:18902}, 200g",
+    "fa": "{item:18902}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-saber",
+    "en": "{npc:4753}, riding trainer",
+    "fa": "{npc:4753}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/swift-saber",
+    "en": "{spell:828} for other races",
+    "fa": "{spell:828} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/alliance/winterspring-frostsaber",
+    "en": "{npc:10618}, 200g",
+    "fa": "{npc:10618}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/black-war-mounts",
+    "en": "{item:18247}, {spell:18995}, 100g",
+    "fa": "{item:18247}، {spell:18995}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/black-war-mounts",
+    "en": "{item:18248}, {spell:10906}, 100g",
+    "fa": "{item:18248}، {spell:10906}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/black-war-mounts",
+    "en": "{npc:14329}, {spell:825}, 100g",
+    "fa": "{npc:14329}، {spell:825}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/black-war-mounts",
+    "en": "{npc:14330}, {spell:10861}, 100g",
+    "fa": "{npc:14330}، {spell:10861}، 100g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/frostwolf-howler",
+    "en": "{npc:13219}, 200g",
+    "fa": "{npc:13219}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/great-kodo",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/great-kodo",
+    "en": "{item:18793}, 200g",
+    "fa": "{item:18793}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/great-kodo",
+    "en": "{item:18794}, 200g",
+    "fa": "{item:18794}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/great-kodo",
+    "en": "{item:18795}, 200g",
+    "fa": "{item:18795}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/great-kodo",
+    "en": "{npc:3690}, riding trainer",
+    "fa": "{npc:3690}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/great-kodo",
+    "en": "{spell:18995} for other races",
+    "fa": "{spell:18995} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "Your free kodo",
+    "fa": "kodo رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "pick your kodo",
+    "fa": "kodoت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "{item:15277}, 20g",
+    "fa": "{item:15277}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "{item:15290}, 20g",
+    "fa": "{item:15290}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "{npc:3690}, riding trainer",
+    "fa": "{npc:3690}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "{quest:97204} to {npc:3685}",
+    "fa": "{quest:97204} به {npc:3685}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/kodo",
+    "en": "{spell:18995} for other races",
+    "fa": "{spell:18995} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/paladin-charger",
+    "en": "Back to {npc:246378}",
+    "fa": "برگرد پیش {npc:246378}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/paladin-charger",
+    "en": "{npc:3539}: 150 gold",
+    "fa": "{npc:3539}: 150 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/paladin-charger",
+    "en": "{npc:5994}: 150 gold",
+    "fa": "{npc:5994}: 150 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "Your free raptor",
+    "fa": "raptor رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "pick your raptor",
+    "fa": "raptorت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "{item:8588}, 20g",
+    "fa": "{item:8588}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "{item:8591}, 20g",
+    "fa": "{item:8591}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "{item:8592}, 20g",
+    "fa": "{item:8592}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "{npc:7953}, riding trainer",
+    "fa": "{npc:7953}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/raptor",
+    "en": "{spell:10861} for other races",
+    "fa": "{spell:10861} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "Your free skeletal horse",
+    "fa": "اسب اسکلتی رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "pick your skeletal horse",
+    "fa": "اسب اسکلتی‌ات را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "{item:13331}, 20g",
+    "fa": "{item:13331}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "{item:13332}, 20g",
+    "fa": "{item:13332}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "{item:13333}, 20g",
+    "fa": "{item:13333}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "{npc:4773}, riding trainer",
+    "fa": "{npc:4773}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-horse",
+    "en": "{spell:10906} for other races",
+    "fa": "{spell:10906} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-warhorse",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-warhorse",
+    "en": "{item:13334}, 200g",
+    "fa": "{item:13334}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-warhorse",
+    "en": "{item:18791}, 200g",
+    "fa": "{item:18791}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-warhorse",
+    "en": "{npc:4773}, riding trainer",
+    "fa": "{npc:4773}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/skeletal-warhorse",
+    "en": "{spell:10906} for other races",
+    "fa": "{spell:10906} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-raptor",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-raptor",
+    "en": "{item:18788}, 200g",
+    "fa": "{item:18788}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-raptor",
+    "en": "{item:18789}, 200g",
+    "fa": "{item:18789}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-raptor",
+    "en": "{item:18790}, 200g",
+    "fa": "{item:18790}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-raptor",
+    "en": "{npc:7953}, riding trainer",
+    "fa": "{npc:7953}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-raptor",
+    "en": "{spell:10861} for other races",
+    "fa": "{spell:10861} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-wolf",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-wolf",
+    "en": "{item:18796}, 200g",
+    "fa": "{item:18796}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-wolf",
+    "en": "{item:18797}, 200g",
+    "fa": "{item:18797}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-wolf",
+    "en": "{item:18798}, 200g",
+    "fa": "{item:18798}، 200g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-wolf",
+    "en": "{npc:4752}, riding trainer",
+    "fa": "{npc:4752}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/swift-wolf",
+    "en": "{spell:825} for other races",
+    "fa": "{spell:825} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "Your free wolf",
+    "fa": "گرگ رایگان تو"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "pick your wolf",
+    "fa": "گرگت را انتخاب کن"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "{item:1132}, 20g",
+    "fa": "{item:1132}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "{item:5665}, 20g",
+    "fa": "{item:5665}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "{item:5668}, 20g",
+    "fa": "{item:5668}، 20g"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "{npc:4752}, riding trainer",
+    "fa": "{npc:4752}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/horde/wolf",
+    "en": "{spell:825} for other races",
+    "fa": "{spell:825} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/deathcharger",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/galestrider",
+    "en": "{npc:265756}, riding trainer",
+    "fa": "{npc:265756}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/galestrider",
+    "en": "{spell:1285849} for other races",
+    "fa": "{spell:1285849} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/spectral-bear",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/swift-galestrider",
+    "en": "Journeyman {skill:762}",
+    "fa": "Journeyman {skill:762}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/swift-galestrider",
+    "en": "{npc:265756}, riding trainer",
+    "fa": "{npc:265756}، مربی سوارکاری"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/swift-galestrider",
+    "en": "{spell:1285849} for other races",
+    "fa": "{spell:1285849} برای نژادهای دیگر"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "The {area:2057}",
+    "fa": "{area:2057}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:12360}: the Auction House",
+    "fa": "{item:12360}: Auction House"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:14344}: the Auction House",
+    "fa": "{item:14344}: Auction House"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:18629}, 50 gold",
+    "fa": "{item:18629}، 50 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:18663}, 150 gold",
+    "fa": "{item:18663}، 150 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:18670}, 50 gold",
+    "fa": "{item:18670}، 50 طلا"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:18687}, from {npc:14522}",
+    "fa": "{item:18687}، از {npc:14522}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:18802}, from {npc:14437}",
+    "fa": "{item:18802}، از {npc:14437}"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-dreadsteed",
+    "en": "{item:9264}: the Auction House",
+    "fa": "{item:9264}: Auction House"
+  },
+  {
+    "guide": "forever/collectibles/mounts/neutral/warlock-felsteed",
+    "en": "{npc:6251} in {area:392}",
+    "fa": "{npc:6251} در {area:392}"
+  },
+  {
+    "guide": "forever/collectibles/pets/bitter-baitling",
+    "en": "Back to {npc:15077}",
+    "fa": "برگرد پیش {npc:15077}"
+  },
+  {
+    "guide": "forever/collectibles/pets/dark-whelpling",
+    "en": "The {area:511}",
+    "fa": "{area:511}"
+  },
+  {
+    "guide": "forever/collectibles/pets/donni-anthania",
+    "en": "{item:8485}, 40s",
+    "fa": "{item:8485}، 40s"
+  },
+  {
+    "guide": "forever/collectibles/pets/donni-anthania",
+    "en": "{item:8486}, 40s",
+    "fa": "{item:8486}، 40s"
+  },
+  {
+    "guide": "forever/collectibles/pets/donni-anthania",
+    "en": "{item:8487}, 40s",
+    "fa": "{item:8487}، 40s"
+  },
+  {
+    "guide": "forever/collectibles/pets/donni-anthania",
+    "en": "{item:8488}, 40s",
+    "fa": "{item:8488}، 40s"
+  },
+  {
+    "guide": "forever/collectibles/pets/flik",
+    "en": "{item:11026}, 1g",
+    "fa": "{item:11026}، 1g"
+  },
+  {
+    "guide": "forever/collectibles/pets/flik",
+    "en": "{item:11027}, 1g",
+    "fa": "{item:11027}، 1g"
+  },
+  {
+    "guide": "forever/collectibles/pets/halpa",
+    "en": "{item:10394}, 50s",
+    "fa": "{item:10394}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/jeremiah-payson",
+    "en": "{item:10393}, 50s",
+    "fa": "{item:10393}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/lil-timmy",
+    "en": "{item:8489}, 60s",
+    "fa": "{item:8489}، 60s"
+  },
+  {
+    "guide": "forever/collectibles/pets/magus-tirth",
+    "en": "{item:11023}, 1g",
+    "fa": "{item:11023}، 1g"
+  },
+  {
+    "guide": "forever/collectibles/pets/mechanical-chicken",
+    "en": "{item:8623} in {zone:1446}",
+    "fa": "{item:8623} در {zone:1446}"
+  },
+  {
+    "guide": "forever/collectibles/pets/mechanical-chicken",
+    "en": "{item:8705} in {zone:1444}",
+    "fa": "{item:8705} در {zone:1444}"
+  },
+  {
+    "guide": "forever/collectibles/pets/mechanical-chicken",
+    "en": "{npc:7406} in {area:35}",
+    "fa": "{npc:7406} در {area:35}"
+  },
+  {
+    "guide": "forever/collectibles/pets/narkk",
+    "en": "{item:8495}, 40s",
+    "fa": "{item:8495}، 40s"
+  },
+  {
+    "guide": "forever/collectibles/pets/narkk",
+    "en": "{item:8496}, 40s",
+    "fa": "{item:8496}، 40s"
+  },
+  {
+    "guide": "forever/collectibles/pets/shylenai",
+    "en": "{item:8500}, 50s",
+    "fa": "{item:8500}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/shylenai",
+    "en": "{item:8501}, 50s",
+    "fa": "{item:8501}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/smolderweb-carrier",
+    "en": "Back to {npc:10260}",
+    "fa": "برگرد پیش {npc:10260}"
+  },
+  {
+    "guide": "forever/collectibles/pets/spectral-bear-cub",
+    "en": "{npc:6791} in {area:392}",
+    "fa": "{npc:6791} در {area:392}"
+  },
+  {
+    "guide": "forever/collectibles/pets/weevil-k-neevil",
+    "en": "Back to {npc:217412}",
+    "fa": "برگرد پیش {npc:217412}"
+  },
+  {
+    "guide": "forever/collectibles/pets/weevil-k-neevil",
+    "en": "{npc:217588} in {zone:1434}",
+    "fa": "{npc:217588} در {zone:1434}"
+  },
+  {
+    "guide": "forever/collectibles/pets/weevil-k-neevil",
+    "en": "{npc:217589} in {zone:1417}",
+    "fa": "{npc:217589} در {zone:1417}"
+  },
+  {
+    "guide": "forever/collectibles/pets/weevil-k-neevil",
+    "en": "{npc:217590} in {zone:1443}",
+    "fa": "{npc:217590} در {zone:1443}"
+  },
+  {
+    "guide": "forever/collectibles/pets/worg-carrier",
+    "en": "Back to {npc:10260}",
+    "fa": "برگرد پیش {npc:10260}"
+  },
+  {
+    "guide": "forever/collectibles/pets/xantish",
+    "en": "{item:10360}, 50s",
+    "fa": "{item:10360}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/xantish",
+    "en": "{item:10361}, 50s",
+    "fa": "{item:10361}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/xantish",
+    "en": "{item:10392}, 50s",
+    "fa": "{item:10392}، 50s"
+  },
+  {
+    "guide": "forever/collectibles/pets/yarlyn-amberstill",
+    "en": "{item:8497}, 20s",
+    "fa": "{item:8497}، 20s"
+  }
+]
