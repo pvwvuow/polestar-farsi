@@ -1,0 +1,2702 @@
+[
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back west to {area:186} before heading into {area:262}: hand {npc:3567} the jewel on the way.",
+  "comment": "Step 43: Dolanaar | {area:186} Dolanaar · {area:262} Ban'ethil Barrow Den · {npc:3567} Tallonkai Swiftroot",
+  "fa": "قبل از رفتن به {area:262}، به سمت غرب برگرد به {area:186}: در راه جواهر را به {npc:3567} تحویل بده."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{area:258}'s mouth",
+  "comment": "Step 44: Fel Rock's mouth | {area:258} Fel Rock",
+  "fa": "دهانهٔ {area:258}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2038} waits inside the cave, at the bottom or up on the ledge; keep to the right.",
+  "comment": "Step 45: Fel Rock | {npc:2038} Lord Melenas",
+  "fa": "{npc:2038} داخل غار منتظر است، پایین یا بالا روی لبه؛ سمت راست بمان."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2038}; below ground",
+  "comment": "{npc:2038} Lord Melenas",
+  "fa": "{npc:2038}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The road to {zone:1457}",
+  "comment": "Step 46: The road to Darnassus | {zone:1457} Darnassus",
+  "fa": "جاده به سمت {zone:1457}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Gnarlpine Ambushers hide along the road west of {area:258}.",
+  "comment": "{area:258} Fel Rock | plural, as words: Gnarlpine Ambushers = {npc:2152} Gnarlpine Ambusher",
+  "fa": "Gnarlpine Ambusherها در امتداد جادهٔ غرب {area:258} پنهان شده‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6287}, camped beside the road before Shayla",
+  "comment": "Step 47: Radnaal Maneweaver | {npc:6287} Radnaal Maneweaver",
+  "fa": "{npc:6287}، کنار جاده قبل از Shayla کمپ زده است"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3605}, beside {npc:6287}",
+  "comment": "Step 48: Nadyia Maneweaver | {npc:3605} Nadyia Maneweaver · {npc:6287} Radnaal Maneweaver",
+  "fa": "{npc:3605}، کنار {npc:6287}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "West along the road toward the city. Shayla walks this stretch of road, from the arrow south-west to the bend at about 38,54 and back: if she isn't at the arrow, follow the road south-west. Every Gnarlpine furbolg drops fangs: the ambushers on this road, the barrow's and {area:261}'s all count.",
+  "comment": "Step 49: Sentinel Shayla Nightbreeze | {area:261} Gnarlpine Hold",
+  "fa": "در جاده به سمت غرب، به طرف شهر برو. Shayla این تکهٔ جاده را می‌رود، از پیکان به سمت جنوب‌غرب تا پیچِ حدود 38,54 و برمی‌گردد: اگر کنار پیکان نبود، جاده را به سمت جنوب‌غرب دنبال کن. هر فوربولگ Gnarlpine دندان دراپ می‌کند: کمین‌گرهای این جاده، فوربولگ‌های بارو و {area:261} همه حساب‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Into the city through the gate. {quest:922} is just south of the {area:1658} at the north end, {npc:7316} in the west, {npc:7313} and {npc:8396} in the Temple of the Moon at the south end. On the way back out, use Dalia's {item:279378} at the bank and at the city gate; the other two owls wait for your last visit.",
+  "comment": "Step 50: Darnassus | {quest:922} Rellian Greenspyre · {area:1658} Cenarion Enclave · {npc:7316} Sister Aquinne · {npc:7313} Priestess A'moora · {npc:8396} Sentinel Dalia Sunblade · {item:279378} Lunar Pendant",
+  "fa": "از دروازه وارد شهر شو. {quest:922} درست جنوب {area:1658} در انتهای شمالی است، {npc:7316} در غرب، {npc:7313} و {npc:8396} در Temple of the Moon در انتهای جنوبی‌اند. در راه برگشت به بیرون، {item:279378} مربوط به Dalia را در بانک و کنار دروازهٔ شهر استفاده کن؛ دو جغد دیگر برای آخرین سر زدنت می‌مانند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:7313}, in the Temple of the Moon",
+  "comment": "{npc:7313} Priestess A'moora",
+  "fa": "{npc:7313}، در Temple of the Moon"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:8396}, beside her",
+  "comment": "{npc:8396} Sentinel Dalia Sunblade",
+  "fa": "{npc:8396}، کنار او"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:279378}: the bank, on the way out",
+  "comment": "{item:279378} Lunar Pendant",
+  "fa": "{item:279378}: بانک، در راه بیرون رفتن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "the city gate",
+  "comment": "",
+  "fa": "دروازهٔ شهر"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{area:262}'s entrance",
+  "comment": "Step 51: Ban'ethil Barrow Den's entrance | {area:262} Ban'ethil Barrow Den",
+  "fa": "ورودی {area:262}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The barrow is south of the road. {npc:275744} is held inside, {npc:7317} sleeps in its depths, and the four relic chests sit in the lower rooms. Its furbolgs drop Shayla's fangs.\nCareful: the barrow's Gnarlpine Defenders, Augurs and Shamans (7-9) stand in threes in the narrow tunnels: pull each group back toward the entrance before you go deeper.",
+  "comment": "{npc:275744} Sentinel Lynessa Duskblossom · {npc:7317} Oben Rageclaw | plural, as words: Gnarlpine Defenders = {npc:2010} Gnarlpine Defender",
+  "fa": "بارو جنوب جاده است. {npc:275744} داخلش نگه داشته شده، {npc:7317} در اعماقش خوابیده و چهار صندوق عتیقه در اتاق‌های پایینی‌اند. فوربولگ‌هایش دندان‌های Shayla را دراپ می‌کنند.\nمواظب باش: Gnarlpine Defenderها، Augurها و Shamanهای بارو (7-9) سه‌تایی در تونل‌های باریک ایستاده‌اند: قبل از عمیق‌تر رفتن، هر گروه را به سمت ورودی پول کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:5220}: any Gnarlpine furbolg",
+  "comment": "{item:5220} Gnarlpine Fang",
+  "fa": "{item:5220}: هر فوربولگ Gnarlpine"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:7317}, below ground",
+  "comment": "{npc:7317} Oben Rageclaw",
+  "fa": "{npc:7317}، زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Gnarlpine Shamans",
+  "comment": "plural, as words: Gnarlpine Shamans = {npc:2009} Gnarlpine Shaman",
+  "fa": "Gnarlpine Shamanها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:7318} (level 10), {npc:7317}'s soulless body, walks around {area:736} in the den: kill him, then use {npc:7317}'s {item:8149}.",
+  "comment": "Step 53: Rageclaw | {npc:7318} Rageclaw · {npc:7317} Oben Rageclaw · {area:736} Ban'ethil Hollow · {item:8149} Voodoo Charm",
+  "fa": "{npc:7318} (لول 10)، بدن بی‌روح {npc:7317}، دور {area:736} در لانه می‌چرخد: او را بکش، بعد {item:8149} مربوط به {npc:7317} را استفاده کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:7318}, in the den; walks around {area:736}: look inside the circle on the map",
+  "comment": "{npc:7318} Rageclaw · {area:736} Ban'ethil Hollow",
+  "fa": "{npc:7318}، در لانه؛ دور {area:736} می‌چرخد: داخل دایره روی نقشه را نگاه کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Escort {npc:275744} out of the barrow; {npc:2081} in {area:186} takes the report.",
+  "comment": "Step 54: Escaping Ban'ethil | {npc:275744} Sentinel Lynessa Duskblossom · {npc:2081} Sentinel Kyra Starsong · {area:186} Dolanaar",
+  "fa": "{npc:275744} را از بارو اسکورت کن بیرون؛ {npc:2081} در {area:186} گزارش را می‌گیرد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Walk Lynessa out and keep her alive",
+  "comment": "",
+  "fa": "Lynessa را بیرون ببر و زنده نگهش دار"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{area:736}, outside the barrow",
+  "comment": "{area:736} Ban'ethil Hollow",
+  "fa": "{area:736}، بیرون بارو"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The {area:478}",
+  "comment": "Step 55: The Pools of Arlithrien | {area:478} Pools of Arlithrien",
+  "fa": "{area:478}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South-west of the barrow. The moonwell sits by the pools.",
+  "comment": "",
+  "fa": "جنوب‌غربی بارو. ماه‌چاه کنار برکه‌هاست."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Use the {item:5621} at the moonwell",
+  "comment": "{item:5621} Tourmaline Phial",
+  "fa": "{item:5621} را در ماه‌چاه استفاده کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South of the pools. The {object:6751} grows by the Hold; the furbolgs around it drop the rest of the fangs.\nCareful: the Gnarlpine Avengers (9-10) and Augurs here stand close together and many players died at the Hold: pull them one at a time.",
+  "comment": "{object:6751} Strange Fruited Plant | plural, as words: Gnarlpine Avengers = {npc:2013} Gnarlpine Avenger",
+  "fa": "جنوب برکه‌ها. {object:6751} کنار Hold رشد می‌کند؛ فوربولگ‌های دورش بقیهٔ دندان‌ها را دراپ می‌کنند.\nمواظب باش: Gnarlpine Avengerها (9-10) و Augurهای اینجا نزدیک هم ایستاده‌اند و بازیکن‌های زیادی در Hold مرده‌اند: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2151} patrols the road west of the village: if she isn't at the arrow, follow the road until you meet her. Train your level 10 spells before heading north-west to the {area:264}.",
+  "comment": "Step 57: Dolanaar | {npc:2151} Moon Priestess Amara · {area:264} Oracle Glade",
+  "fa": "{npc:2151} در جادهٔ غرب روستا گشت می‌زند: اگر کنار پیکان نبود، جاده را دنبال کن تا به او برسی. قبل از رفتن به سمت شمال‌غرب به {area:264}، اسپل‌های لول 10 خودت را یاد بگیر."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3567}: {quest:932}'s Befouled Webwoods and the elite {npc:272116}'s moss, on the walk to the {area:264}",
+  "comment": "{npc:3567} Tallonkai Swiftroot · {quest:932} Twisted Hatred · {npc:272116} Xethorr the Wicked · {area:264} Oracle Glade | plural, as words: Befouled Webwoods = {npc:272096} Befouled Webwood",
+  "fa": "{npc:3567}: Befouled Webwoodهای {quest:932} و خزهٔ الیت {npc:272116}، در راه پیاده به {area:264}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Befouled Webwoods",
+  "comment": "Step 59: Befouled Webwoods | plural, as words: Befouled Webwoods = {npc:272096} Befouled Webwood",
+  "fa": "Befouled Webwoodها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "North-west of Dolanaar, on the way to the {area:264}, Befouled Webwoods creep through the woods; {npc:272116} prowls at their east edge and carries the {item:281023}.\n{npc:272116} is elite (level 12): grouping up is advised. Clear the webwoods around him first and pull him on his own.",
+  "comment": "{area:264} Oracle Glade · {npc:272116} Xethorr the Wicked · {item:281023} Mature Fel Moss | plural, as words: Befouled Webwoods = {npc:272096} Befouled Webwood",
+  "fa": "شمال‌غربی Dolanaar، در راه {area:264}، Befouled Webwoodها در جنگل می‌خزند؛ {npc:272116} در لبهٔ شرقی‌شان می‌چرخد و {item:281023} را دارد.\n{npc:272116} الیت است (لول 12): پارتی گرفتن توصیه می‌شود. اول Webwoodهای دورش را پاک کن و او را تنها پول کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The {area:265}",
+  "comment": "Step 60: The Wellspring River | {area:265} Wellspring River",
+  "fa": "{area:265}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "West from the webwoods to the {area:265}, then north along it to the glade: the timberlings along its banks drop the Mossy Tumors.\nCareful: {npc:272116}, a level 12 elite, prowls the east edge of the Befouled Webwoods north-west of {area:186}: if you are alone, keep clear of the webwoods and go round him.",
+  "comment": "{area:265} Wellspring River · {npc:272116} Xethorr the Wicked · {area:186} Dolanaar | plural, as words: Mossy Tumors = {item:5170} Mossy Tumor · Befouled Webwoods = {npc:272096} Befouled Webwood",
+  "fa": "از Webwoodها به سمت غرب تا {area:265} برو، بعد در امتدادش به سمت شمال تا بیشه: Timberlingهای کنار ساحل‌هایش Mossy Tumorها را دراپ می‌کنند.\nمواظب باش: {npc:272116}، یک الیت لول 12، در لبهٔ شرقی Befouled Webwoodها در شمال‌غربی {area:186} می‌چرخد: اگر تنهایی، از Webwoodها دور بمان و دورش بزن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:5170}: timberlings",
+  "comment": "{item:5170} Mossy Tumor",
+  "fa": "{item:5170}: Timberlingها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The moonwell is in the middle of the glade. The {object:6752} grows at its north end.",
+  "comment": "Step 61: Oracle Glade | {object:6752} Strange Fronded Plant",
+  "fa": "ماه‌چاه وسط بیشه است. {object:6752} در انتهای شمالی‌اش رشد می‌کند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3519}, by the moonwell",
+  "comment": "{npc:3519} Sentinel Arynia Cloudsbreak",
+  "fa": "{npc:3519}، کنار ماه‌چاه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Use the {item:18152} at the moonwell",
+  "comment": "{item:18152} Amethyst Phial",
+  "fa": "{item:18152} را در ماه‌چاه استفاده کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Bloodfeather harpies",
+  "comment": "Step 62: Bloodfeather harpies",
+  "fa": "هارپی‌های Bloodfeather"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The Bloodfeather harpies nest on the slopes west and north of the glade. {quest:938}, an injured sabercat, lies by the glade's west wall among them: lead her back to Sentinel Arynia at the moonwell before her time runs out.\nCareful: The harpies stand packed together, so extra ones often join a fight. Casters are mixed in among them.",
+  "comment": "{quest:938} Mist",
+  "fa": "هارپی‌های Bloodfeather روی دامنه‌های غرب و شمال بیشه لانه دارند. {quest:938}، یک Sabercat زخمی، کنار دیوار غربی بیشه میان آن‌ها خوابیده است: قبل از تمام شدن وقتش او را برگردان پیش Sentinel Arynia در ماه‌چاه.\nمواظب باش: هارپی‌ها فشرده کنار هم ایستاده‌اند، پس اغلب چندتای اضافه وارد دعوا می‌شوند. کسترها میانشان پخش‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:938}, by the west wall",
+  "comment": "{quest:938} Mist",
+  "fa": "{quest:938}، کنار دیوار غربی"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Lead {quest:938} to the moonwell",
+  "comment": "{quest:938} Mist",
+  "fa": "{quest:938} را به ماه‌چاه ببر"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back to the moonwell.",
+  "comment": "Step 63: Sentinel Arynia Cloudsbreak",
+  "fa": "برگرد به ماه‌چاه."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:272034} and {npc:272044}",
+  "comment": "Step 64: Hatescreech and Windmistress Gaedress | {npc:272034} Hatescreech · {npc:272044} Windmistress Gaedress",
+  "fa": "{npc:272034} و {npc:272044}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:272034} and {npc:272044} (level 10) fly just west of the moonwell, and the {object:6752} grows at the glade's north end. {npc:7319} and {npc:272046} (level 12) wait until you are level 11, after {area:186} and Ursal.",
+  "comment": "{npc:272034} Hatescreech · {npc:272044} Windmistress Gaedress · {object:6752} Strange Fronded Plant · {npc:7319} Lady Sathrah · {npc:272046} Witchmother Arysa · {area:186} Dolanaar",
+  "fa": "{npc:272034} و {npc:272044} (لول 10) درست غرب ماه‌چاه پرواز می‌کنند و {object:6752} در انتهای شمالی بیشه رشد می‌کند. {npc:7319} و {npc:272046} (لول 12) را بگذار برای وقتی لول 11 شدی، بعد از {area:186} و Ursal."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South from the glade to the road: Shayla walks the road west of {area:186}, from where the path down from the glade meets it south-west to the bend at about 38,54 and back.",
+  "comment": "Step 65: Sentinel Shayla Nightbreeze | {area:186} Dolanaar",
+  "fa": "از بیشه به سمت جنوب تا جاده برو: Shayla در جادهٔ غرب {area:186} راه می‌رود، از جایی که مسیر پایین‌آمده از بیشه به آن می‌رسد به سمت جنوب‌غرب تا پیچِ حدود 38,54 و برمی‌گردد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South from the glade to the road, then east to {area:186}.",
+  "comment": "Step 66: Dolanaar | {area:186} Dolanaar",
+  "fa": "از بیشه به سمت جنوب تا جاده برو، بعد به سمت شرق تا {area:186}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:6094}, inside",
+  "comment": "{npc:6094} Byancie",
+  "fa": "{npc:6094}، داخل"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:3371} from {npc:3614}, beside {npc:6094}",
+  "comment": "{item:3371} Empty Vial · {npc:3614} Narret Shadowgrove · {npc:6094} Byancie",
+  "fa": "{item:3371} از {npc:3614}، کنار {npc:6094}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3600}: {npc:11401} in {zone:1457} takes it",
+  "comment": "{npc:3600} Laurna Morninglight · {npc:11401} Priestess Alathea · {zone:1457} Darnassus",
+  "fa": "{npc:3600}: {npc:11401} در {zone:1457} آن را می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:159} from {npc:6736}, for {npc:6094}",
+  "comment": "{item:159} Refreshing Spring Water · {npc:6736} Innkeeper Keldamyr · {npc:6094} Byancie",
+  "fa": "{item:159} از {npc:6736}، برای {npc:6094}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Fandral in {zone:1457} takes it",
+  "comment": "{zone:1457} Darnassus",
+  "fa": "Fandral در {zone:1457} آن را می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3602}: {npc:4217} in {zone:1457} takes it",
+  "comment": "{npc:3602} Kal · {npc:4217} Mathrengyl Bearwalker · {zone:1457} Darnassus",
+  "fa": "{npc:3602}: {npc:4217} در {zone:1457} آن را می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3598}, the warrior trainer: {quest:1684} in {zone:1457} takes it",
+  "comment": "{npc:3598} Kyra Windblade · {quest:1684} Elanaria · {zone:1457} Darnassus",
+  "fa": "{npc:3598}، مربی Warrior: {quest:1684} در {zone:1457} آن را می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back upstairs to {npc:3567} with the webwoods done and {npc:272116}'s moss.",
+  "comment": "Step 67: Tallonkai Swiftroot | {npc:3567} Tallonkai Swiftroot · {npc:272116} Xethorr the Wicked",
+  "fa": "برگرد بالا پیش {npc:3567} با Webwoodهای تمام‌شده و خزهٔ {npc:272116}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South-east of Dolanaar, to {npc:2080}: hand in both plants and take the Sprouted Fronds beside him. Lasher Sproutlings wander around him on the shore.",
+  "comment": "{npc:2080} Denalan | plural, as words: Sprouted Fronds = {object:7510} Sprouted Frond · Lasher Sproutlings = {npc:275703} Lasher Sproutling",
+  "fa": "جنوب‌شرقی Dolanaar، پیش {npc:2080} برو: هر دو گیاه را تحویل بده و Sprouted Frondهای کنارش را بردار. Lasher Sproutlingها دورش در ساحل می‌چرخند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{area:186} again",
+  "comment": "Step 69: Dolanaar again | {area:186} Dolanaar",
+  "fa": "دوباره {area:186}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "North-west from {area:259}, back to {area:186}. {npc:6094} takes a {item:159} with the fronds and the vial: if you drank yours, buy another from {npc:6736} in this inn before you hand in.",
+  "comment": "{area:259} Lake Al'Ameth · {area:186} Dolanaar · {npc:6094} Byancie · {item:159} Refreshing Spring Water · {npc:6736} Innkeeper Keldamyr | was: [\"North-east from Ursal's den, back to {area:186}. {npc:6094} takes a {item:159} with the fronds and the vial: if you drank yours, buy another from {npc:6736} in this inn before you hand in.\"] = \"Ursal'ın ininden kuzeydoğuya, {area:186}'a dön. {npc:6094} yapraklar ve şişeyle birlikte bir {item:159} ister: seninkini içtiysen teslim etmeden önce bu handaki {npc:6736}'den bir tane daha satın al.\"",
+  "fa": "از {area:259} به سمت شمال‌غرب برگرد به {area:186}. {npc:6094} با برگ‌ها و شیشه یک {item:159} می‌گیرد: اگر مال خودت را خوردی، قبل از تحویل دادن یکی دیگر از {npc:6736} در همین مسافرخانه بخر."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Each of Dazalar's quests comes with a {item:15921} for the beast he names, and the rod goes back to him in {area:186}. Webwood Lurkers creep around the village, Nightsaber Stalkers and Strigid Screechers roam the woods south of it.",
+  "comment": "{item:15921} Taming Rod · {area:186} Dolanaar | plural, as words: Webwood Lurkers = {npc:1998} Webwood Lurker · Nightsaber Stalkers = {npc:2043} Nightsaber Stalker · Strigid Screechers = {npc:1996} Strigid Screecher",
+  "fa": "هر کوئست Dazalar با یک {item:15921} برای جانوری که اسم می‌برد می‌آید و چوب به خودش در {area:186} برمی‌گردد. Webwood Lurkerها دور روستا می‌خزند، Nightsaber Stalkerها و Strigid Screecherها در جنگل جنوبش می‌چرخند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:1998}: tame it with the {item:15921}",
+  "comment": "{npc:1998} Webwood Lurker · {item:15921} Taming Rod",
+  "fa": "{npc:1998}: با {item:15921} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:2043}: tame it with the {item:15921}",
+  "comment": "{npc:2043} Nightsaber Stalker · {item:15921} Taming Rod",
+  "fa": "{npc:2043}: با {item:15921} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:1996}: tame it with the {item:15921}",
+  "comment": "{npc:1996} Strigid Screecher · {item:15921} Taming Rod",
+  "fa": "{npc:1996}: با {item:15921} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4146} in {zone:1457} takes it",
+  "comment": "{npc:4146} Jocaste · {zone:1457} Darnassus",
+  "fa": "{npc:4146} در {zone:1457} آن را می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "South-west from {area:186}, past the {area:478}: Ursal prowls the far south of the island.\nCareful: Gnarlpine of roughly level 9-11 crowd the camp and sit close together, so it is easy to pull several at once. Take them on singly before you engage Ursal.",
+  "comment": "{area:186} Dolanaar · {area:478} Pools of Arlithrien | was: [\"South-west from {area:259}, past the {area:478}: Ursal prowls the far south of the island.\\nCareful: Gnarlpine of roughly level 9-11 crowd the camp and sit close together, so it is easy to pull several at once. Take them on singly before you engage Ursal.\"] = \"{area:259}'ten güneybatıya, {area:478}'i geçerek git: Ursal adanın en güneyinde dolaşır.\\nDikkat: kampta 9-11. seviye civarında kalabalık bir Gnarlpine grubu birbirine yakın durur, bu yüzden birkaçını birden çekmek kolaydır. Ursal ile dövüşmeden önce onları teker teker hallet.\"",
+  "fa": "از {area:186} به سمت جنوب‌غرب برو، از کنار {area:478} رد شو: Ursal در دورترین جنوب جزیره می‌چرخد.\nمواظب باش: Gnarlpineهای تقریباً لول 9-11 کمپ را پر کرده‌اند و نزدیک هم نشسته‌اند، پس راحت چندتا را با هم پول می‌کنی. قبل از درگیر شدن با Ursal، تکی باهاشان بجنگ."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "North-east from Ursal's den back to {area:186}: hand in Ursal before heading west toward {zone:1457}.",
+  "comment": "Step 72: Dolanaar | {area:186} Dolanaar · {zone:1457} Darnassus",
+  "fa": "از لانهٔ Ursal به سمت شمال‌شرق برگرد به {area:186}: قبل از رفتن به سمت غرب به طرف {zone:1457}، Ursal را تحویل بده."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Take the road north-west from {area:186}; she still lies beside it, where the path turns north to the {area:264}.",
+  "comment": "Step 73: Sentinel Eralya Leafshadow | {area:186} Dolanaar · {area:264} Oracle Glade",
+  "fa": "جاده را از {area:186} به سمت شمال‌غرب بگیر؛ او هنوز کنارش خوابیده، جایی که مسیر به سمت شمال به {area:264} می‌پیچد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "North from Eralya back past the {area:264} along the island's northern edge by {area:266}, where {npc:7319}, a level 12 spider, lurks.",
+  "comment": "Step 74: Lady Sathrah | {area:264} Oracle Glade · {area:266} Wellspring Lake · {npc:7319} Lady Sathrah",
+  "fa": "از Eralya به سمت شمال برگرد، از کنار {area:264} رد شو و در امتداد لبهٔ شمالی جزیره کنار {area:266} برو، جایی که {npc:7319}، یک عنکبوت لول 12، کمین کرده است."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "On the way back south to the glade: {npc:272046} (level 12) flies on the slopes north-west of the moonwell, among Bloodfeather Matriarchs (11). Pull the harpies around her first.",
+  "comment": "{npc:272046} Witchmother Arysa | plural, as words: Bloodfeather Matriarchs = {npc:2021} Bloodfeather Matriarch",
+  "fa": "در راه برگشت به سمت جنوب به بیشه: {npc:272046} (لول 12) روی دامنه‌های شمال‌غربی ماه‌چاه پرواز می‌کند، میان Bloodfeather Matriarchها (11). اول هارپی‌های دورش را پول کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Sentinel Arynia again",
+  "comment": "Step 76: Sentinel Arynia again",
+  "fa": "دوباره Sentinel Arynia"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{object:673378}, just west of the moonwell",
+  "comment": "{object:673378} Oracle Tree Bark",
+  "fa": "{object:673378}، درست غرب ماه‌چاه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "the same {object:673378}: Fandral in {zone:1457} takes it",
+  "comment": "{object:673378} Oracle Tree Bark · {zone:1457} Darnassus",
+  "fa": "همان {object:673378}: Fandral در {zone:1457} آن را می‌گیرد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Into {area:1657}",
+  "comment": "Step 77: Into Darnassus | {area:1657} Darnassus",
+  "fa": "داخل {area:1657}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4241}, on the {area:1659} just inside the city",
+  "comment": "{npc:4241} Mydrannul · {area:1659} Craftsmen's Terrace",
+  "fa": "{npc:4241}، روی {area:1659} درست داخل شهر"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:1684} stands on the {area:1660}, just inside the city.",
+  "comment": "Step 79: Elanaria | {quest:1684} Elanaria · {area:1660} Warrior's Terrace",
+  "fa": "{quest:1684} روی {area:1660} ایستاده، درست داخل شهر."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back out of the city gate and east along the road: {quest:1683} stands south of it, by {area:736}. Bring his horn back to {quest:1684}.",
+  "comment": "Step 80: Vorlus Vilehoof | {quest:1683} Vorlus Vilehoof · {area:736} Ban'ethil Hollow · {quest:1684} Elanaria",
+  "fa": "از دروازهٔ شهر برگرد بیرون و در جاده به سمت شرق برو: {quest:1683} جنوب آن، کنار {area:736} ایستاده است. شاخش را برگردان پیش {quest:1684}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "East from the city gate to {area:736}",
+  "comment": "{area:736} Ban'ethil Hollow",
+  "fa": "از دروازهٔ شهر به سمت شرق تا {area:736}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Follow the road west into {area:1657} and use the {item:279378} at the inn on the {area:1659} and at the tunnel mouth below {area:3425} for the last two owls. {npc:4241} stands on the {area:1659} just inside the city. {npc:3516} is in the {area:1658} at the north end of the city, {quest:922} just south of it; {npc:4092}, {npc:7999}, {npc:7313} and {npc:8396} are in the Temple of the Moon at the south end.",
+  "comment": "Step 82: Darnassus | {area:1657} Darnassus · {item:279378} Lunar Pendant · {area:1659} Craftsmen's Terrace · {area:3425} Cenarion Hold · {npc:4241} Mydrannul · {npc:3516} Arch Druid Fandral Staghelm · {area:1658} Cenarion Enclave · {quest:922} Rellian Greenspyre · {npc:4092} Lariia · {npc:7999} Tyrande Whisperwind · {npc:7313} Priestess A'moora · {npc:8396} Sentinel Dalia Sunblade",
+  "fa": "جاده را به سمت غرب دنبال کن داخل {area:1657} و {item:279378} را در مسافرخانهٔ روی {area:1659} و کنار دهانهٔ تونل زیر {area:3425} برای دو جغد آخر استفاده کن. {npc:4241} روی {area:1659} درست داخل شهر ایستاده است. {npc:3516} در {area:1658} در انتهای شمالی شهر است، {quest:922} درست جنوب آن؛ {npc:4092}، {npc:7999}، {npc:7313} و {npc:8396} در Temple of the Moon در انتهای جنوبی‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4088}, on the {area:1660}: {spell:71}",
+  "comment": "{npc:4088} Elanaria · {area:1660} Warrior's Terrace · {spell:71} Defensive Stance",
+  "fa": "{npc:4088}، روی {area:1660}: {spell:71}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{item:279378}: the inn on the {area:1659}",
+  "comment": "{item:279378} Lunar Pendant · {area:1659} Craftsmen's Terrace",
+  "fa": "{item:279378}: مسافرخانهٔ روی {area:1659}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Warrior trainer",
+  "comment": "Step 83: Warrior trainer",
+  "fa": "مربی Warrior"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Level 12 spells while you're on the {area:1660}: the warrior trainers stand beside {quest:1684}.",
+  "comment": "{area:1660} Warrior's Terrace · {quest:1684} Elanaria",
+  "fa": "وقتی روی {area:1660} هستی اسپل‌های لول 12 را بگیر: مربی‌های Warrior کنار {quest:1684} ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3516}, in the {area:1658}",
+  "comment": "Step 85: Darnassus | {npc:3516} Arch Druid Fandral Staghelm · {area:1658} Cenarion Enclave",
+  "fa": "{npc:3516}، در {area:1658}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4146}, in the {area:1658}: {spell:5149}",
+  "comment": "Step 86: Cenarion Enclave | {npc:4146} Jocaste · {area:1658} Cenarion Enclave · {spell:5149} Beast Training",
+  "fa": "{npc:4146}، در {area:1658}: {spell:5149}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{area:1658} trainers",
+  "comment": "Step 87: Cenarion Enclave trainers | {area:1658} Cenarion Enclave",
+  "fa": "مربی‌های {area:1658}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Level 12 spells while you're in the {area:1658}: the hunter, rogue and druid trainers all stand in it.",
+  "comment": "{area:1658} Cenarion Enclave",
+  "fa": "وقتی در {area:1658} هستی اسپل‌های لول 12 را بگیر: مربی‌های Hunter، Rogue و Druid همه در آن ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4217}, in the {area:1658}",
+  "comment": "Step 89: Cenarion Enclave | {npc:4217} Mathrengyl Bearwalker · {area:1658} Cenarion Enclave",
+  "fa": "{npc:4217}، در {area:1658}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "the tunnel mouth below {area:3425}, on the way south",
+  "comment": "{area:3425} Cenarion Hold",
+  "fa": "دهانهٔ تونل زیر {area:3425}، در راه جنوب"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:4092}, in the Temple of the Moon",
+  "comment": "{npc:4092} Lariia",
+  "fa": "{npc:4092}، در Temple of the Moon"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:7999}, above {npc:4092}",
+  "comment": "{npc:7999} Tyrande Whisperwind · {npc:4092} Lariia",
+  "fa": "{npc:7999}، بالای {npc:4092}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:2520}, standing in the temple's central fountain",
+  "comment": "{quest:2520} Sathrah's Sacrifice",
+  "fa": "{quest:2520}، ایستاده در فوارهٔ مرکزی معبد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:11401}, in the Temple of the Moon: Starshards",
+  "comment": "{npc:11401} Priestess Alathea",
+  "fa": "{npc:11401}، در Temple of the Moon: Starshards"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Priest trainer",
+  "comment": "Step 90: Priest trainer",
+  "fa": "مربی Priest"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Level 12 spells while you're in the Temple of the Moon: the priest trainers stand beside {npc:11401}.",
+  "comment": "{npc:11401} Priestess Alathea",
+  "fa": "وقتی در Temple of the Moon هستی اسپل‌های لول 12 را بگیر: مربی‌های Priest کنار {npc:11401} ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "While you're here: learn Staves from {npc:11866} ({area:1660}, 10 silver); a Hunter's melee weapon is mostly its stats, and two-handers carry the most.",
+  "comment": "Step 91: Ilyenia Moonfire | {npc:11866} Ilyenia Moonfire · {area:1660} Warrior's Terrace",
+  "fa": "حالا که اینجایی: Staves را از {npc:11866} یاد بگیر ({area:1660}، 10 سیلور)؛ سلاح میلی Hunter بیشتر استت‌هایش است و دو دستی‌ها بیشترین را دارند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "While you're here: learn Staves from {npc:11866} ({area:1660}, 10 silver); a staff carries more spell stats than a one-hander while you level.",
+  "comment": "Step 92: Ilyenia Moonfire | {npc:11866} Ilyenia Moonfire · {area:1660} Warrior's Terrace",
+  "fa": "حالا که اینجایی: Staves را از {npc:11866} یاد بگیر ({area:1660}، 10 سیلور)؛ وقتی لول می‌گیری یک عصا استت اسپل بیشتری از یک‌دستی دارد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3606}, north of the city: {quest:97940}",
+  "comment": "Step 95: Alanna Raveneye | {npc:3606} Alanna Raveneye · {quest:97940} Camping 101: Enchanting",
+  "fa": "{npc:3606}، شمال شهر: {quest:97940}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Portal to {quest:940}",
+  "comment": "Step 96: Portal to Teldrassil | {quest:940} Teldrassil",
+  "fa": "پورتال به {quest:940}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Take the portal down to {area:702}. {npc:10118} stands on the dock, {npc:3838} by the hippogryphs. Once you have {quest:6342}, talk to {npc:3838} again and choose the flight to {area:442}: it is free and lands beside {npc:4200}. If the flight map opens instead, close it and talk to him again holding Shift.",
+  "comment": "Step 97: Rut'theran Village | {area:702} Rut'theran Village · {npc:10118} Nessa Shadowsong · {npc:3838} Vesprystus · {quest:6342} Flight to Auberdine · {area:442} Auberdine · {npc:4200} Laird",
+  "fa": "پورتال را بگیر پایین به {area:702}. {npc:10118} روی اسکله ایستاده، {npc:3838} کنار هیپوگریف‌ها. وقتی {quest:6342} را گرفتی، دوباره با {npc:3838} حرف بزن و پرواز به {area:442} را انتخاب کن: رایگان است و کنار {npc:4200} فرود می‌آید. اگر به‌جایش نقشهٔ پرواز باز شد، ببندش و با نگه داشتن Shift دوباره با او حرف بزن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "talk to {npc:3838} again: free with {quest:6342}",
+  "comment": "{npc:3838} Vesprystus · {quest:6342} Flight to Auberdine",
+  "fa": "دوباره با {npc:3838} حرف بزن: با {quest:6342} رایگان است"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Learn the flight path from {npc:3841} where you land. {npc:4200}'s fish stall is just north of her, by the docks.\nThe boat docks west of the village. The flight master stands on the hill south of the inn; the quest givers are spread along the main street.",
+  "comment": "Step 98: Auberdine | {npc:3841} Caylais Moonfeather · {npc:4200} Laird",
+  "fa": "مسیر پرواز را از {npc:3841} جایی که فرود می‌آیی یاد بگیر. دکهٔ ماهی {npc:4200} درست شمال اوست، کنار اسکله‌ها.\nقایق غرب روستا پهلو می‌گیرد. مسئول پرواز روی تپهٔ جنوب مسافرخانه ایستاده است؛ کوئست‌دهنده‌ها در امتداد خیابان اصلی پخش‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:3666}, upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart",
+  "comment": "{npc:3666} Wizbang Cranktoggle",
+  "fa": "{npc:3666}، طبقهٔ بالای مسافرخانه: از پله‌های داخل برو بالا، پیکان طبقه‌ها را از هم تشخیص نمی‌دهد"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Fly back to {area:702} from {npc:3841}, hand {item:16263} to {npc:10118} on the dock, then fly back to {area:442}.",
+  "comment": "Step 99: Return to Nessa | {area:702} Rut'theran Village · {npc:3841} Caylais Moonfeather · {item:16263} Laird's Response · {npc:10118} Nessa Shadowsong · {area:442} Auberdine",
+  "fa": "از {npc:3841} برگرد به {area:702}، {item:16263} را به {npc:10118} روی اسکله تحویل بده، بعد برگرد به {area:442}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Crawler Legs: the Tide Crawlers",
+  "comment": "plural, as words: Crawler Legs = {item:5385} Crawler Leg · Tide Crawlers = {npc:2232} Tide Crawler",
+  "fa": "Crawler Legها: Tide Crawlerها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{quest:983}: Thresher Eyes, on the {zone:1439} guide's first beach stop",
+  "comment": "{quest:983} Buzzbox 827 · {zone:1439} Darkshore | plural, as words: Thresher Eyes = {item:5412} Thresher Eye",
+  "fa": "{quest:983}: Thresher Eyeها، در اولین توقف ساحلی راهنمای {zone:1439}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Cast {spell:18960}. {npc:11802} is in {area:2361}; the {quest:5929} sits in the woods to the north-west. Learn {area:493}'s flight path from {npc:10897}, south of the lake, for later trips. Then {npc:11800} in {area:2361} flies Druids straight to {area:702} from her gossip: hers is no flight path to learn. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 103: Moonglade | {spell:18960} Teleport: Moonglade · {npc:11802} Dendrite Starblaze · {area:2361} Nighthaven · {quest:5929} Great Bear Spirit · {area:493} Moonglade · {npc:10897} Sindrayl · {npc:11800} Silva Fil'naveth · {area:702} Rut'theran Village",
+  "fa": "{spell:18960} را کست کن. {npc:11802} در {area:2361} است؛ {quest:5929} در جنگل شمال‌غرب نشسته است. مسیر پرواز {area:493} را از {npc:10897}، جنوب دریاچه، برای سفرهای بعدی یاد بگیر. بعد {npc:11800} در {area:2361} از گفتگویش Druidها را مستقیم به {area:702} پرواز می‌دهد: مال او مسیر پروازی برای یاد گرفتن نیست. {npc:11802} طبقهٔ بالای ساختمانش ایستاده است: از داخل برو بالا، پیکان طبقه‌ها را از هم تشخیص نمی‌دهد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Speak with the {quest:5929}",
+  "comment": "{quest:5929} Great Bear Spirit",
+  "fa": "با {quest:5929} حرف بزن"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "{npc:10118} stands on the Rut'theran dock where you land. Then take the portal up to {npc:4217} in the {area:1658}.",
+  "comment": "Step 104: Back to Darnassus | {npc:10118} Nessa Shadowsong · {npc:4217} Mathrengyl Bearwalker · {area:1658} Cenarion Enclave",
+  "fa": "{npc:10118} روی اسکلهٔ Rut'theran جایی که فرود می‌آیی ایستاده است. بعد پورتال را بگیر بالا پیش {npc:4217} در {area:1658}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Take the portal down from {zone:1457} to the hippogryphs.",
+  "comment": "{zone:1457} Darnassus",
+  "fa": "پورتال را از {zone:1457} بگیر پایین پیش هیپوگریف‌ها."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The {object:177525}",
+  "comment": "Step 108: The Moonkin Stone | {object:177525} Moonkin Stone",
+  "fa": "{object:177525}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "The {object:177525} stands in the hills just east of {area:442}. The {item:15208} calls Lunaclaw there, and her spirit appears once she is defeated.",
+  "comment": "{object:177525} Moonkin Stone · {area:442} Auberdine · {item:15208} Cenarion Moondust",
+  "fa": "{object:177525} در تپه‌های درست شرق {area:442} ایستاده است. {item:15208} آنجا Lunaclaw را صدا می‌زند و وقتی شکست خورد روحش ظاهر می‌شود."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Fly to {area:702} once more and take the portal up to {npc:4217}, then fly back to {area:442}.",
+  "comment": "Step 110: Body and Heart | {area:702} Rut'theran Village · {npc:4217} Mathrengyl Bearwalker · {area:442} Auberdine",
+  "fa": "یک بار دیگر به {area:702} پرواز کن و پورتال را بگیر بالا پیش {npc:4217}، بعد برگرد به {area:442}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Back to {area:442}",
+  "comment": "Step 111: Back to Auberdine | {area:442} Auberdine",
+  "fa": "برگرد به {area:442}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/01-teldrassil",
+  "en": "Take the portal down to the hippogryphs at {area:702}.",
+  "comment": "{area:702} Rut'theran Village",
+  "fa": "پورتال را بگیر پایین پیش هیپوگریف‌ها در {area:702}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "You missed this on the route's earlier visit here: it comes first now. It is quick and opens the quests after it.\nThe boat docks west of the village. The flight master stands on the hill south of the inn; the quest givers are spread along the main street.",
+  "comment": "The comments are rewritten by sync. | Step 1: Auberdine",
+  "fa": "این را در سر زدن قبلی مسیر اینجا جا انداختی: حالا اول می‌آید. سریع است و کوئست‌های بعدش را باز می‌کند.\nقایق غرب روستا پهلو می‌گیرد. مسئول پرواز روی تپهٔ جنوب مسافرخانه ایستاده است؛ کوئست‌دهنده‌ها در امتداد خیابان اصلی پخش‌اند."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "The boat docks west of the village. The flight master stands on the hill south of the inn; the quest givers are spread along the main street. {npc:3666} stands upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 4: Auberdine | {npc:3666} Wizbang Cranktoggle",
+  "fa": "قایق غرب روستا پهلو می‌گیرد. مسئول پرواز روی تپهٔ جنوب مسافرخانه ایستاده است؛ کوئست‌دهنده‌ها در امتداد خیابان اصلی پخش‌اند. {npc:3666} طبقهٔ بالای مسافرخانه ایستاده است: از پله‌های داخل برو بالا، پیکان طبقه‌ها را از هم تشخیص نمی‌دهد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:6737}, in the same inn",
+  "comment": "{npc:6737} Innkeeper Shaussiy",
+  "fa": "{npc:6737}، در همان مسافرخانه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Only if you still carry {quest:983}'s quest: the Tide Crawlers scuttle along the shore below the village, and {quest:983} stands on the beach just south of the docks.",
+  "comment": "{quest:983} Buzzbox 827 | plural, as words: Tide Crawlers = {npc:2232} Tide Crawler",
+  "fa": "فقط اگر هنوز کوئست {quest:983} را داری: Tide Crawlerها در امتداد ساحل زیر روستا می‌خزند و {quest:983} در ساحل درست جنوب اسکله‌ها ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Darkshore Threshers",
+  "comment": "Step 8: Darkshore Threshers | plural, as words: Darkshore Threshers = {npc:2185} Darkshore Thresher",
+  "fa": "Darkshore Thresherها"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{quest:983} stands on the beach just south of the docks: once his crawler legs are in, he asks for Thresher Eyes. The Darkshore Threshers (12-14) swim in the shallows off the docks and up the shore to {area:452}; {quest:1001}, who takes the eyes, stands north of {quest:954} at the end of the first loop.",
+  "comment": "{quest:983} Buzzbox 827 · {area:452} Mist's Edge · {quest:1001} Buzzbox 411 · {quest:954} Bashal'Aran | plural, as words: Thresher Eyes = {item:5412} Thresher Eye · Darkshore Threshers = {npc:2185} Darkshore Thresher",
+  "fa": "{quest:983} در ساحل درست جنوب اسکله‌ها ایستاده است: وقتی پاهای خزنده‌اش رسید، Thresher Eye می‌خواهد. Darkshore Thresherها (12-14) در آب کم‌عمق کنار اسکله‌ها و در امتداد ساحل تا {area:452} شنا می‌کنند؛ {quest:1001}، که چشم‌ها را می‌گیرد، شمال {quest:954} در پایان دور اول ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Rabid Thistle Bears roam the hills south of {area:442}. Nothing at the furbolg camp needs killing yet.",
+  "comment": "{area:442} Auberdine | plural, as words: Rabid Thistle Bears = {npc:2164} Rabid Thistle Bear",
+  "fa": "Rabid Thistle Bearها در تپه‌های جنوب {area:442} می‌چرخند. در کمپ فوربولگ‌ها هنوز چیزی نیاز به کشتن ندارد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "North-north-west of Asterion by the road, past the {quest:4723}: {quest:1001} wants Moonstalker Fangs next, from the second loop's hills. Then south-west down to {area:442}.",
+  "comment": "{quest:4723} Beached Sea Creature · {quest:1001} Buzzbox 411 · {area:442} Auberdine | plural, as words: Moonstalker Fangs = {item:5413} Moonstalker Fang",
+  "fa": "شمال‌شمال‌غرب Asterion کنار جاده، از کنار {quest:4723} رد شو: {quest:1001} بعد Moonstalker Fang می‌خواهد، از تپه‌های دور دوم. بعد به سمت جنوب‌غرب پایین برو به {area:442}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3693}: for {npc:3649}, at the north end of the village",
+  "comment": "Step 14: Auberdine | {npc:3693} Terenthis · {npc:3649} Thundris Windweaver",
+  "fa": "{npc:3693}: برای {npc:3649}، در انتهای شمالی روستا"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3701}: the bears are on the loop ahead",
+  "comment": "{npc:3701} Tharnariun Treetender",
+  "fa": "{npc:3701}: خرس‌ها در دور پیش رو هستند"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:6301}, on the way north: the bay wrecks, on your next {zone:1439} visit",
+  "comment": "{npc:6301} Gorbold Steelhand · {zone:1439} Darkshore",
+  "fa": "{npc:6301}، در راه شمال: لاشه‌های خلیج، در سر زدن بعدی‌ات به {zone:1439}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3649}: his sample comes from the {area:445}, at the end of the next loop",
+  "comment": "{npc:3649} Thundris Windweaver · {area:445} Cliffspring Falls",
+  "fa": "{npc:3649}: نمونه‌اش از {area:445} می‌آید، در پایان دور بعدی"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3644} waits where the pier meets the shore. {npc:3667} (16), whose pendant he wants, walks {area:447}: from level 15 you take it after the second loop, else on your next {zone:1439} visit.",
+  "comment": "Step 16: Cerellean Whiteclaw | {npc:3644} Cerellean Whiteclaw · {npc:3667} Anaya Dawnrunner · {area:447} Ameth'Aran · {zone:1439} Darkshore",
+  "fa": "{npc:3644} جایی که اسکله به ساحل می‌رسد منتظر است. {npc:3667} (16)، که آویزش را می‌خواهد، در {area:447} راه می‌رود: از لول 15 آن را بعد از دور دوم می‌گیری، وگرنه در سر زدن بعدی‌ات به {zone:1439}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "The Moonstalkers (14-15) roam the hills of the loop ahead, south of {area:442} and around the {area:456} at its end: any of them drops the fangs. Leave the Moonstalker Sires (17-18) and Matriarchs (19-20) south of the Grove.",
+  "comment": "{area:442} Auberdine · {area:456} Cliffspring River | plural, as words: Moonstalker Sires = {npc:2237} Moonstalker Sire",
+  "fa": "Moonstalkerها (14-15) در تپه‌های دور پیش رو می‌چرخند، جنوب {area:442} و دور {area:456} در پایانش: هر کدامشان دندان‌ها را دراپ می‌کنند. Moonstalker Sireها (17-18) و Matriarchها (19-20) را جنوب Grove رها کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Blackwood Pathfinders and Windtalkers hold the camp south-east of {area:442}; Rabid Thistle Bears roam the hills around it.\nCareful: the Windtalkers (13-14) cast from range and the furbolgs stand in pairs: pull them one at a time.",
+  "comment": "{area:442} Auberdine | plural, as words: Blackwood Pathfinders = {npc:2167} Blackwood Pathfinder · Rabid Thistle Bears = {npc:2164} Rabid Thistle Bear",
+  "fa": "Blackwood Pathfinderها و Windtalkerها کمپ جنوب‌شرقی {area:442} را گرفته‌اند؛ Rabid Thistle Bearها در تپه‌های دورش می‌چرخند.\nمواظب باش: Windtalkerها (13-14) از راه دور کست می‌کنند و فوربولگ‌ها جفتی ایستاده‌اند: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "The southern beaches",
+  "comment": "Step 20: The southern beaches",
+  "fa": "ساحل‌های جنوبی"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Follow the coast south past {area:447}: one {quest:4728} lies on the shore west of the Grove, another further south near {area:450}. Three more remains lie further south-west among Greymist Oracles and Tidehunters (18-20): the guide leaves them for the last loop, when you are closer to their level.",
+  "comment": "{area:447} Ameth'Aran · {quest:4728} Beached Sea Creature · {area:450} Remtravel's Excavation | plural, as words: Greymist Oracles = {npc:2207} Greymist Oracle",
+  "fa": "ساحل را به سمت جنوب دنبال کن و از {area:447} رد شو: یک {quest:4728} در ساحل غرب Grove خوابیده، یکی دیگر جنوب‌تر نزدیک {area:450}. سه بقایای دیگر جنوب‌غربی‌تر میان Greymist Oracleها و Tidehunterها (18-20) خوابیده‌اند: راهنما آن‌ها را برای دور آخر می‌گذارد، وقتی به لولشان نزدیک‌تری."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "From the beached creature, head east to the {quest:952}. Watch for level 16 bears and level 17 Moonstalker Sires between the beach and the grove; go around them. {npc:3616} stands beside Arbal and the sleeping {npc:11218}.",
+  "comment": "{quest:952} Grove of the Ancients · {npc:3616} Onu · {npc:11218} Kerlonian Evershade | plural, as words: Moonstalker Sires = {npc:2237} Moonstalker Sire",
+  "fa": "از موجود به‌گل‌نشسته، به سمت شرق برو به {quest:952}. مواظب خرس‌های لول 16 و Moonstalker Sireهای لول 17 بین ساحل و بیشه باش؛ دورشان بزن. {npc:3616} کنار Arbal و {npc:11218} خوابیده ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "The flame burns in the south of the {area:447} ruins, to the north.",
+  "comment": "Step 22: Ameth'Aran | {area:447} Ameth'Aran",
+  "fa": "شعله در جنوب خرابه‌های {area:447} می‌سوزد، به سمت شمال."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "North along the hills to {npc:3650}, then on north-east to the {area:456}.",
+  "comment": "Step 25: Bashal'Aran | {npc:3650} Asterion · {area:456} Cliffspring River",
+  "fa": "در امتداد تپه‌ها به سمت شمال پیش {npc:3650} برو، بعد ادامه بده به سمت شمال‌شرق به {area:456}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "North-east up the {area:456} to the falls: fill the sampler at the water there. Moonstalkers (14-15) roam the hills around the river.\nCareful: Encrusted Tide Crawlers (17-20) line the shore below the falls and the {npc:6788}'s bears (18-19) lair in the hills south of them: keep to the river.",
+  "comment": "{area:456} Cliffspring River · {npc:6788} Den Mother | plural, as words: Encrusted Tide Crawlers = {npc:2233} Encrusted Tide Crawler",
+  "fa": "در امتداد {area:456} به سمت شمال‌شرق بالا برو تا آبشار: نمونه‌گیر را در آب آنجا پر کن. Moonstalkerها (14-15) در تپه‌های دور رودخانه می‌چرخند.\nمواظب باش: Encrusted Tide Crawlerها (17-20) ساحل زیر آبشار را پوشانده‌اند و خرس‌های {npc:6788} (18-19) در تپه‌های جنوب آن‌ها لانه دارند: کنار رودخانه بمان."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{quest:1002} stands on the hill above the falls. He offers {object:17185} next: its bears are far south, for your next {zone:1439} visit.",
+  "comment": "Step 27: Buzzbox 323 | {quest:1002} Buzzbox 323 · {object:17185} Buzzbox 525 · {zone:1439} Darkshore",
+  "fa": "{quest:1002} روی تپهٔ بالای آبشار ایستاده است. بعد {object:17185} را پیشنهاد می‌دهد: خرس‌هایش خیلی جنوب‌اند، برای سر زدن بعدی‌ات به {zone:1439}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Moonstalker Fangs: the Moonstalkers around the river",
+  "comment": "plural, as words: Moonstalker Fangs = {item:5413} Moonstalker Fang",
+  "fa": "Moonstalker Fangها: Moonstalkerهای دور رودخانه"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "West along the north shore: the {quest:4725} lies on the beach north of {quest:954}, among Reef Crawlers and Greymist Warriors (15). Then south-west down to {area:442}.",
+  "comment": "{quest:4725} Beached Sea Turtle · {quest:954} Bashal'Aran · {area:442} Auberdine | plural, as words: Reef Crawlers = {npc:2235} Reef Crawler · Greymist Warriors = {npc:2205} Greymist Warrior",
+  "fa": "در امتداد ساحل شمالی به سمت غرب برو: {quest:4725} در ساحل شمال {quest:954} خوابیده، میان Reef Crawlerها و Greymist Warriorها (15). بعد به سمت جنوب‌غرب پایین برو به {area:442}."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3649}: for {npc:1646} in {zone:1453}, on the walk from the boat",
+  "comment": "Step 29: Auberdine | {npc:3649} Thundris Windweaver · {npc:1646} Baros Alexston · {zone:1453} Stormwind",
+  "fa": "{npc:3649}: برای {npc:1646} در {zone:1453}، در راه پیاده از قایق"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "From level 15 {npc:3649} also has {quest:4763}: its samples come from the northern Blackwood camp on your next {zone:1439} visit. Fill its bowl at the moonwell as you walk south through the village.",
+  "comment": "{npc:3649} Thundris Windweaver · {quest:4763} The Blackwood Corrupted · {zone:1439} Darkshore | was: [\"From level 15 {npc:3649} also has {quest:4763}: its samples come from the northern Blackwood camp on your next {zone:1439} visit. Fill its bowl at the moonwell in the middle of the village now.\"] = \"15. seviyeden itibaren {npc:3649} sana {quest:4763} görevini de verir: numuneleri bir sonraki {zone:1439} ziyaretinde kuzeydeki Blackwood kampından gelir. Kâsesini şimdi köyün ortasındaki ay kuyusunda doldur.\"",
+  "fa": "از لول 15 {npc:3649} همچنین {quest:4763} را دارد: نمونه‌هایش از کمپ شمالی Blackwood در سر زدن بعدی‌ات به {zone:1439} می‌آیند. وقتی از میان روستا به سمت جنوب می‌روی کاسه‌اش را در ماه‌چاه پر کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:6297}, beside {npc:6300}: {quest:97948}",
+  "comment": "Step 32: Kurdram Stonehammer | {npc:6297} Kurdram Stonehammer · {npc:6300} Elisa Steelhand · {quest:97948} Camping 101: Mining",
+  "fa": "{npc:6297}، کنار {npc:6300}: {quest:97948}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:11037}, beside {npc:6300}: {quest:97941}",
+  "comment": "Step 33: Jenna Lemkenilli | {npc:11037} Jenna Lemkenilli · {npc:6300} Elisa Steelhand · {quest:97941} Camping 101: Engineering",
+  "fa": "{npc:11037}، کنار {npc:6300}: {quest:97941}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3657}, beside {npc:3693}: for Balthule at the {area:444}, on your next {zone:1439} visit",
+  "comment": "Step 34: Auberdine | {npc:3657} Sentinel Elissa Starbreeze · {npc:3693} Terenthis · {area:444} Tower of Althalaxx · {zone:1439} Darkshore",
+  "fa": "{npc:3657}، کنار {npc:3693}: برای Balthule در {area:444}، در سر زدن بعدی‌ات به {zone:1439}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3701}: the {npc:6788}, on your next {zone:1439} visit",
+  "comment": "{npc:3701} Tharnariun Treetender · {npc:6788} Den Mother · {zone:1439} Darkshore",
+  "fa": "{npc:3701}: {npc:6788}، در سر زدن بعدی‌ات به {zone:1439}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3583}: the cave by the {area:445}, on your next {zone:1439} visit",
+  "comment": "{npc:3583} Barithras Moonshade · {area:445} Cliffspring Falls · {zone:1439} Darkshore",
+  "fa": "{npc:3583}: غار کنار {area:445}، در سر زدن بعدی‌ات به {zone:1439}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Fill the {item:12346} at the moonwell in the middle of the village before heading south to {npc:10219}.",
+  "comment": "Step 35: Auberdine Moonwell | {item:12346} Empty Cleansing Bowl · {npc:10219} Gwennyth Bly'Leggonde",
+  "fa": "قبل از رفتن به سمت جنوب پیش {npc:10219}، {item:12346} را در ماه‌چاه وسط روستا پر کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "From level 15: south-east to the {area:447} ruins for {item:5382} before the boat.\nCareful: {npc:3667} (16) walks the ruins: pull her on her own at full health. {npc:2184}, a rare (17), also walks the ruins: leave her be.",
+  "comment": "Step 37: Anaya's Pendant | {area:447} Ameth'Aran · {item:5382} Anaya's Pendant · {npc:3667} Anaya Dawnrunner · {npc:2184} Lady Moongazer",
+  "fa": "از لول 15: به سمت جنوب‌شرق به خرابه‌های {area:447} برو برای {item:5382} قبل از قایق.\nمواظب باش: {npc:3667} (16) در خرابه‌ها راه می‌رود: با سلامتی کامل تنها پولش کن. {npc:2184}، یک ریر (17)، هم در خرابه‌ها راه می‌رود: رهایش کن."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{item:5382}: {npc:3667}'s ghost walks the ruins",
+  "comment": "{item:5382} Anaya's Pendant · {npc:3667} Anaya Dawnrunner",
+  "fa": "{item:5382}: روح {npc:3667} در خرابه‌ها راه می‌رود"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:3644} waits where the pier meets the shore, on the way to the boat.",
+  "comment": "Step 38: Cerellean Whiteclaw | {npc:3644} Cerellean Whiteclaw",
+  "fa": "{npc:3644} جایی که اسکله به ساحل می‌رسد منتظر است، در راه قایق."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Off the boat, {npc:268511} stands on the harbor: his shipment goes to {npc:483}' cheese shop in the {object:2096}, beside the flight master.",
+  "comment": "Step 40: Manifest Clerk Philmor | {npc:268511} Manifest Clerk Philmor · {npc:483} Elaine Trias · {object:2096} Trade District",
+  "fa": "از قایق پیاده شو، {npc:268511} روی بندر ایستاده است: محموله‌اش به مغازهٔ پنیر {npc:483} در {object:2096} می‌رود، کنار مسئول پرواز."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:483}, in her cheese shop",
+  "comment": "{npc:483} Elaine Trias",
+  "fa": "{npc:483}، در مغازهٔ پنیرش"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "Up the stairs in her shop: leave the shipment at the {object:460004}",
+  "comment": "{object:460004} Gatehouse Door",
+  "fa": "از پله‌های مغازه‌اش برو بالا: محموله را کنار {object:460004} بگذار"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:1646} stands in {object:2098}, west of the {object:2096}: his compass is in his old house in {zone:1436}, on the way. His reply to {npc:3649} goes back to {area:442} with you.",
+  "comment": "Step 42: Baros Alexston | {npc:1646} Baros Alexston · {object:2098} Cathedral Square · {object:2096} Trade District · {zone:1436} Westfall · {npc:3649} Thundris Windweaver · {area:442} Auberdine",
+  "fa": "{npc:1646} در {object:2098} ایستاده، غرب {object:2096}: قطب‌نماش در خانهٔ قدیمی‌اش در {zone:1436} است، در راه. جوابش به {npc:3649} با تو به {area:442} برمی‌گردد."
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:1646}: {npc:3649}'s letter",
+  "comment": "{npc:1646} Baros Alexston · {npc:3649} Thundris Windweaver",
+  "fa": "{npc:1646}: نامهٔ {npc:3649}"
+ },
+ {
+  "guide": "forever/alliance/nightelf/02-darkshore",
+  "en": "{npc:1646}: {quest:97926}, for {npc:3649} on your next {zone:1439} visit",
+  "comment": "{npc:1646} Baros Alexston · {quest:97926} Making Do · {npc:3649} Thundris Windweaver · {zone:1439} Darkshore",
+  "fa": "{npc:1646}: {quest:97926}، برای {npc:3649} در سر زدن بعدی‌ات به {zone:1439}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "You wake in {area:16622}. {npc:251362} stands beside you; {npc:251361} is a few steps west, {npc:251368} by the south edge of the grove.",
+  "comment": "Step 1: Thendal Grove | {area:16622} Thendal Grove · {npc:251362} Ailee Farheart · {npc:251361} Rorian the Dayseeker · {npc:251368} Elatrell Featherlight",
+  "fa": "در {area:16622} بیدار می‌شوی. {npc:251362} کنارت ایستاده است؛ {npc:251361} چند قدم غرب است، {npc:251368} کنار لبهٔ جنوبی بیشه."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16622}: kill these as you meet them",
+  "comment": "Step 2: Thendal Grove: kill these as you meet them | {area:16622} Thendal Grove",
+  "fa": "{area:16622}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:250873} and Pesky Cirrusflies roam the meadow just south-east of the grove.",
+  "comment": "{npc:250873} Juvenile Vuldren",
+  "fa": "{npc:250873} و Pesky Cirrusflyها در چمنزار درست جنوب‌شرقی بیشه می‌چرخند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Back to {area:16622}",
+  "comment": "Step 3: Back to Thendal Grove | {area:16622} Thendal Grove",
+  "fa": "برگرد به {area:16622}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257554} and {npc:263113} stand at the top of the watchtower, a few steps north-east of {npc:251368}.",
+  "comment": "{npc:257554} Halaan Hawk-Eye · {npc:263113} Myriaal Mistwake · {npc:251368} Elatrell Featherlight",
+  "fa": "{npc:257554} و {npc:263113} بالای برج دیده‌بانی ایستاده‌اند، چند قدم شمال‌شرقی {npc:251368}."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Listen to {npc:257554}",
+  "comment": "{npc:257554} Halaan Hawk-Eye",
+  "fa": "به {npc:257554} گوش بده"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{spell:1259416} floats down from the top of the watchtower to {npc:251361}, west of the tower.",
+  "comment": "Step 4: Rorian the Dayseeker | {spell:1259416} Walk on Air · {npc:251361} Rorian the Dayseeker",
+  "fa": "{spell:1259416} از بالای برج دیده‌بانی پایین شناور می‌شود پیش {npc:251361}، غرب برج."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251361}: the {item:4100}",
+  "comment": "{npc:251361} Rorian the Dayseeker · {item:4100} Crumpled Note",
+  "fa": "{npc:251361}: {item:4100}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251361}: a note from your trainer",
+  "comment": "{npc:251361} Rorian the Dayseeker",
+  "fa": "{npc:251361}: یادداشتی از مربی‌ات"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251361}: read the {item:9547}",
+  "comment": "{npc:251361} Rorian the Dayseeker · {item:9547} Simple Note",
+  "fa": "{npc:251361}: {item:9547} را بخوان"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251964}, in the watchtower",
+  "comment": "{npc:251964} Blademaster Ren",
+  "fa": "{npc:251964}، در برج دیده‌بانی"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251389}, in the watchtower",
+  "comment": "{npc:251389} Akeri Duskblade",
+  "fa": "{npc:251389}، در برج دیده‌بانی"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251379}, the mage trainer: read the {item:282416} first",
+  "comment": "{npc:251379} Dorii Brightwhisper · {item:282416} Glowing Recall Crystal",
+  "fa": "{npc:251379}، مربی Mage: اول {item:282416} را بخوان"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251373}, the druid trainer, on the ground floor of the tree behind {npc:251361}",
+  "comment": "{npc:251373} Xyton Silverwind · {npc:251361} Rorian the Dayseeker",
+  "fa": "{npc:251373}، مربی Druid، در طبقهٔ همکف درخت پشت {npc:251361}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The class trainers stand together in the grove",
+  "comment": "",
+  "fa": "مربی‌های کلاس با هم در بیشه ایستاده‌اند"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Raw Windstones and the {npc:251404}",
+  "comment": "{npc:251404} Cirrusfly Queen | plural, as words: Raw Windstones = {object:613286} Raw Windstone",
+  "fa": "Raw Windstoneها و {npc:251404}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The Raw Windstones glitter on the ground just south of the grove. {quest:92463} hovers over the meadow further east, on the way to {npc:249363}.",
+  "comment": "{quest:92463} The Cirrusfly Queen · {npc:249363} Yala Windwatcher | plural, as words: Raw Windstones = {object:613286} Raw Windstone",
+  "fa": "Raw Windstoneها روی زمین درست جنوب بیشه برق می‌زنند. {quest:92463} روی چمنزار شرق‌تر شناور است، در راه {npc:249363}."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16622} turn-ins",
+  "comment": "Step 6: Thendal Grove turn-ins | {area:16622} Thendal Grove",
+  "fa": "تحویل‌های {area:16622}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:249363} keeps watch east of the grove. The {npc:251143} and Al'Aketh Converts gather just north of her; the {object:460002} rises further north: cast your {spell:1259705} racial ability at it.",
+  "comment": "{npc:249363} Yala Windwatcher · {npc:251143} Roiling Winds · {object:460002} Ley Line · {spell:1259705} Read Leyline | plural, as words: Al'Aketh Converts = {npc:251160} Al'Aketh Convert",
+  "fa": "{npc:249363} شرق بیشه نگهبانی می‌دهد. {npc:251143} و Al'Aketh Convertها درست شمال او جمع شده‌اند؛ {object:460002} شمال‌تر بالا می‌رود: توانایی نژادی {spell:1259705} خودت را رویش کست کن."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Cast {spell:1259705} at the {object:460002}",
+  "comment": "{spell:1259705} Read Leyline · {object:460002} Ley Line",
+  "fa": "{spell:1259705} را روی {object:460002} کست کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The Ursera Scavengers den west of the grove, with {npc:251115}, the matriarch, at the back of the den; {npc:250926} prowl the woods between the den and the grove.",
+  "comment": "{npc:251115} Urs'anah · {npc:250926} Scrawny Ursera | plural, as words: Ursera Scavengers = {npc:250937} Ursera Scavenger",
+  "fa": "Ursera Scavengerها غرب بیشه لانه دارند، با {npc:251115}، مادرسالار، در انتهای لانه؛ {npc:250926} در جنگل بین لانه و بیشه می‌چرخند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{item:252665}; below ground",
+  "comment": "{item:252665} Head of Urs'anah",
+  "fa": "{item:252665}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Back east out of the den to the grove.",
+  "comment": "Step 11: Aetheen of the Gales",
+  "fa": "به سمت شرق برگرد بیرون از لانه به بیشه."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252095} camps south-west of the grove, south of the Ursera den, on the way south to Shen'dar. The Al'Aketh thugs hold the camp south-west of her; {npc:256935} stands in its middle.\nCareful: {npc:256935} casts shocks; drag him clear of the other cultists before fighting so they don't join in.",
+  "comment": "Step 12: Hanaa Nightwind | {npc:252095} Hanaa Nightwind · {npc:256935} Malduko Cloudcrush",
+  "fa": "{npc:252095} جنوب‌غربی بیشه کمپ زده، جنوب لانهٔ Ursera، در راه جنوب به Shen'dar. اوباش Al'Aketh کمپ جنوب‌غربی او را گرفته‌اند؛ {npc:256935} وسطش ایستاده است.\nمواظب باش: {npc:256935} شوک کست می‌کند؛ قبل از جنگیدن او را از بقیهٔ فرقه‌گراها دور بکش تا وارد نشوند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Follow the road south to {area:16624}. {npc:263664} camps by the fire west of the village; {npc:251523} and {npc:251903} stand in its middle.",
+  "comment": "Step 13: Shen'dar Village | {area:16624} Shen'dar Village · {npc:263664} Raan Wildwind · {npc:251523} Constable Aonda · {npc:251903} Rathiril Sunlance",
+  "fa": "جاده را به سمت جنوب دنبال کن تا {area:16624}. {npc:263664} کنار آتش غرب روستا کمپ زده است؛ {npc:251523} و {npc:251903} وسطش ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "With a profession learned, {npc:263664} also offers its Camping 101, which its trainer in {area:16624} takes on the village round. {quest:93159} has his own for engineers.",
+  "comment": "Step 14: Raan Wildwind | {npc:263664} Raan Wildwind · {area:16624} Shen'dar Village · {quest:93159} The Strange Hermit",
+  "fa": "با یک حرفهٔ یادگرفته‌شده، {npc:263664} Camping 101 آن را هم پیشنهاد می‌دهد، که مربی‌اش در {area:16624} در دور روستا آن را می‌گیرد. {quest:93159} مال خودش را برای مهندس‌ها دارد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "/sit by {npc:263664}'s campfire until you get {spell:1229451}",
+  "comment": "{npc:263664} Raan Wildwind · {spell:1229451} Boosted Rest",
+  "fa": "کنار آتش کمپ {npc:263664} /sit بزن تا {spell:1229451} را بگیری"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257019} takes it once your {skill:171} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 15: Camping 101: Alchemy | {npc:257019} Nyassa Swiftdraught · {skill:171} Alchemy",
+  "fa": "{npc:257019} وقتی مهارت {skill:171} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:257019}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:257019} Nyassa Swiftdraught",
+  "fa": "{npc:263664}: برای {npc:257019}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251913} takes it once your {skill:164} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 16: Camping 101: Blacksmithing | {npc:251913} Aedi Thriceforged · {skill:164} Blacksmithing",
+  "fa": "{npc:251913} وقتی مهارت {skill:164} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:251913}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:251913} Aedi Thriceforged",
+  "fa": "{npc:263664}: برای {npc:251913}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257018} takes it once your {skill:129} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 17: Camping 101: First Aid | {npc:257018} Naleeia Tattermend · {skill:129} First Aid",
+  "fa": "{npc:257018} وقتی مهارت {skill:129} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:257018}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:257018} Naleeia Tattermend",
+  "fa": "{npc:263664}: برای {npc:257018}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251992} takes it once your {skill:356} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 18: Camping 101: Fishing | {npc:251992} Fenn Fairweather · {skill:356} Fishing",
+  "fa": "{npc:251992} وقتی مهارت {skill:356} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:251992}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:251992} Fenn Fairweather",
+  "fa": "{npc:263664}: برای {npc:251992}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251993} takes it once your {skill:165} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 19: Camping 101: Leatherworking | {npc:251993} Indari Sunseam · {skill:165} Leatherworking",
+  "fa": "{npc:251993} وقتی مهارت {skill:165} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:251993}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:251993} Indari Sunseam",
+  "fa": "{npc:263664}: برای {npc:251993}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257022} takes it once your {skill:186} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 20: Camping 101: Mining | {npc:257022} Messana Crestwind · {skill:186} Mining",
+  "fa": "{npc:257022} وقتی مهارت {skill:186} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:257022}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:257022} Messana Crestwind",
+  "fa": "{npc:263664}: برای {npc:257022}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257024} takes it once your {skill:393} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 21: Camping 101: Skinning | {npc:257024} Mendalass Tattermend · {skill:393} Skinning",
+  "fa": "{npc:257024} وقتی مهارت {skill:393} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:257024}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:257024} Mendalass Tattermend",
+  "fa": "{npc:263664}: برای {npc:257024}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251991} takes it once your {skill:197} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 22: Camping 101: Tailoring | {npc:251991} Taleen Shimmerthread · {skill:197} Tailoring",
+  "fa": "{npc:251991} وقتی مهارت {skill:197} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:251991}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:251991} Taleen Shimmerthread",
+  "fa": "{npc:263664}: برای {npc:251991}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257020} takes it once your {skill:333} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 23: Camping 101: Enchanting | {npc:257020} Nasalanna Windsinger · {skill:333} Enchanting",
+  "fa": "{npc:257020} وقتی مهارت {skill:333} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:257020}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:257020} Nasalanna Windsinger",
+  "fa": "{npc:263664}: برای {npc:257020}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257021} takes it once your {skill:182} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 24: Camping 101: Herbalism | {npc:257021} Halassa Fernbreeze · {skill:182} Herbalism",
+  "fa": "{npc:257021} وقتی مهارت {skill:182} تو 20 شد آن را می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:263664}: for {npc:257021}",
+  "comment": "{npc:263664} Raan Wildwind · {npc:257021} Halassa Fernbreeze",
+  "fa": "{npc:263664}: برای {npc:257021}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251905}: Camping 101 asks you to learn it",
+  "comment": "Step 25: Zerril Softbreeze | {npc:251905} Zerril Softbreeze",
+  "fa": "{npc:251905}: Camping 101 از تو می‌خواهد آن را یاد بگیری"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Village quests",
+  "comment": "Step 26: Village quests",
+  "fa": "کوئست‌های روستا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257022}, beside {npc:251993}",
+  "comment": "Step 28: Messana Crestwind | {npc:257022} Messana Crestwind · {npc:251993} Indari Sunseam",
+  "fa": "{npc:257022}، کنار {npc:251993}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251913}, beside {npc:251991}",
+  "comment": "Step 31: Aedi Thriceforged | {npc:251913} Aedi Thriceforged · {npc:251991} Taleen Shimmerthread",
+  "fa": "{npc:251913}، کنار {npc:251991}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257019}, west of {npc:251905}",
+  "comment": "Step 33: Nyassa Swiftdraught | {npc:257019} Nyassa Swiftdraught · {npc:251905} Zerril Softbreeze",
+  "fa": "{npc:257019}، غرب {npc:251905}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257018}, at the south side of the village",
+  "comment": "Step 36: Naleeia Tattermend | {npc:257018} Naleeia Tattermend",
+  "fa": "{npc:257018}، در سمت جنوبی روستا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:251992}, on the south edge of the village",
+  "comment": "Step 37: Fenn Fairweather | {npc:251992} Fenn Fairweather",
+  "fa": "{npc:251992}، در لبهٔ جنوبی روستا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257021}, in the village",
+  "comment": "Step 38: Halassa Fernbreeze | {npc:257021} Halassa Fernbreeze",
+  "fa": "{npc:257021}، در روستا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Prideclaws and Galestriders",
+  "comment": "Step 39: Prideclaws and Galestriders | plural, as words: Prideclaws = {npc:251245} Prideclaw",
+  "fa": "Prideclawها و Galestriderها"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Prideclaws and Galestriders roam the grasslands around the village. Galestriders drop both the eggs and the meat: most players get the eggs from the ones just west of the village.",
+  "comment": "plural, as words: Prideclaws = {npc:251245} Prideclaw",
+  "fa": "Prideclawها و Galestriderها در علفزارهای دور روستا می‌چرخند. Galestriderها هم تخم‌ها و هم گوشت را دراپ می‌کنند: بیشتر بازیکن‌ها تخم‌ها را از آن‌هایی که درست غرب روستا هستند می‌گیرند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The bounty board",
+  "comment": "Step 40: Village quests",
+  "fa": "تابلوی جایزه"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16623}: kill these as you meet them",
+  "comment": "Step 42: Shen'dar Highlands: kill these as you meet them | {area:16623} Shen'dar Highlands",
+  "fa": "{area:16623}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The Highlands Bandits camp north-east of the village. \"Badwind\" Bennic waits at the far north end of their camp.\nCareful: the bandits stand in close groups and players often died in this camp: pull them one at a time from the edge.",
+  "comment": "plural, as words: Highlands Bandits = {npc:251918} Highlands Bandit",
+  "fa": "Highlands Banditها شمال‌شرقی روستا کمپ زده‌اند. \"Badwind\" Bennic در دورترین انتهای شمالی کمپشان منتظر است.\nمواظب باش: راهزن‌ها در گروه‌های نزدیک ایستاده‌اند و بازیکن‌ها اغلب در این کمپ مرده‌اند: از لبه یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Highlands Bandits",
+  "comment": "plural, as words: Highlands Bandits = {npc:251918} Highlands Bandit",
+  "fa": "Highlands Banditها"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "\"Badwind\" Bennic, below ground",
+  "comment": "",
+  "fa": "\"Badwind\" Bennic، زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Shen'dar turn-ins",
+  "comment": "Step 43: Shen'dar turn-ins",
+  "fa": "تحویل‌های Shen'dar"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Paladin trainer",
+  "comment": "Step 45: Paladin trainer",
+  "fa": "مربی Paladin"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:5148} in {zone:1455}; {area:16624} has no paladin trainer",
+  "comment": "{npc:5148} Beldruk Doombrow · {zone:1455} Ironforge · {area:16624} Shen'dar Village",
+  "fa": "{npc:5148} در {zone:1455}؛ {area:16624} مربی Paladin ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Lariia in {zone:1438}; {area:16624} has no priest trainer",
+  "comment": "{zone:1438} Teldrassil · {area:16624} Shen'dar Village",
+  "fa": "Lariia در {zone:1438}؛ {area:16624} مربی Priest ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:258098} in {zone:1455}; {area:16624} has no shaman trainer",
+  "comment": "{npc:258098} Eldrun Stormbreaker · {zone:1455} Ironforge · {area:16624} Shen'dar Village",
+  "fa": "{npc:258098} در {zone:1455}؛ {area:16624} مربی Shaman ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Warlock trainer",
+  "comment": "Step 48: Warlock trainer",
+  "fa": "مربی Warlock"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:5172} in {zone:1455}; {area:16624} has no warlock trainer",
+  "comment": "{npc:5172} Briarthorn · {zone:1455} Ironforge · {area:16624} Shen'dar Village",
+  "fa": "{npc:5172} در {zone:1455}؛ {area:16624} مربی Warlock ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257065} waits at the entrance to {quest:92529}, south of Shen'dar. The {spell:1254832} lets you walk in among the faithful.",
+  "comment": "Step 49: Falaath Village | {npc:257065} Missionary Jasaan · {quest:92529} Falaath Village · {spell:1254832} Mark of Akir",
+  "fa": "{npc:257065} در ورودی {quest:92529} منتظر است، جنوب Shen'dar. {spell:1254832} می‌گذارد میان مؤمن‌ها راه بروی."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Search the wardrobe",
+  "comment": "",
+  "fa": "کمد لباس را بگرد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:254589} lurks in the hills south-west of the village, on the way back. {npc:254589} is elite: grouping up is advised.",
+  "comment": "Step 50: Vulgara the Insatiable | {npc:254589} Vulgara the Insatiable",
+  "fa": "{npc:254589} در تپه‌های جنوب‌غربی روستا کمین کرده، در راه برگشت. {npc:254589} الیت است: پارتی گرفتن توصیه می‌شود."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Back in {quest:92529}: Stormcallers and {npc:251662} fill the village, the Stormcallers carry the stolen supplies, and {npc:251966} stands at its south end.",
+  "comment": "Step 52: Shen'dar Highlands: kill these as you meet them | {quest:92529} Falaath Village · {npc:251662} Living Lightning · {npc:251966} Commander Cyclas",
+  "fa": "برگرد در {quest:92529}: Stormcallerها و {npc:251662} روستا را پر کرده‌اند، Stormcallerها تدارکات دزدیده‌شده را دارند و {npc:251966} در انتهای جنوبی‌اش ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252155} holds the western watch, south-west of Falaath. {npc:256966} and the fallen guards lie just south of her.",
+  "comment": "Step 53: The Western Watch | {npc:252155} Peacekeeper Vaaniel · {npc:256966} Skypriest Aanders",
+  "fa": "{npc:252155} نگهبانی غربی را گرفته، جنوب‌غربی Falaath. {npc:256966} و نگهبان‌های افتاده درست جنوب او خوابیده‌اند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The {item:254871}",
+  "comment": "{item:254871} Bloody Note",
+  "fa": "{item:254871}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Head north-west to the hippogryph nests on the western cliffs. {item:263493} lies around the nests; the Matriarch patrols among them.\nThe Novice Seers practise in the clearing west of Shen'dar, on the way back to the village.",
+  "comment": "Step 54: Shen'dar Highlands: kill these as you meet them | {item:263493} Hippogryph Down",
+  "fa": "به سمت شمال‌غرب برو به لانه‌های هیپوگریف روی صخره‌های غربی. {item:263493} دور لانه‌ها خوابیده است؛ Matriarch میانشان گشت می‌زند.\nNovice Seerها در فضای باز غرب Shen'dar تمرین می‌کنند، در راه برگشت به روستا."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16624} again",
+  "comment": "Step 55: Shen'dar Village again | {area:16624} Shen'dar Village",
+  "fa": "دوباره {area:16624}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "On the road south-east to {area:16638}, {npc:273017} watches the {quest:98512} just north of him.\nCareful: the {quest:98512} (9-10) stand close together: pull them one at a time.",
+  "comment": "Step 57: Fendaal Windstone | {area:16638} Valanaar · {npc:273017} Fendaal Windstone · {quest:98512} Al'Aketh Assassins",
+  "fa": "در جادهٔ جنوب‌شرقی به {area:16638}، {npc:273017} مواظب {quest:98512} درست شمال خودش است.\nمواظب باش: {quest:98512} (9-10) نزدیک هم ایستاده‌اند: یکی‌یکی پولشان کن."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16638}, the turncoat",
+  "comment": "Step 58: Valanaar, the turncoat | {area:16638} Valanaar",
+  "fa": "{area:16638}، خائن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Speak to {npc:252448} by the inn on the west side, then cross town to {npc:252359} and {npc:259012}.",
+  "comment": "{npc:252448} Alvarion Windfield · {npc:252359} Lotheluum Starbreeze · {npc:259012} Ealaane Nimbuswalker",
+  "fa": "با {npc:252448} کنار مسافرخانه در سمت غربی حرف بزن، بعد از شهر رد شو پیش {npc:252359} و {npc:259012}."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Listen to {npc:252448}'s story",
+  "comment": "{npc:252448} Alvarion Windfield",
+  "fa": "به داستان {npc:252448} گوش بده"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252383} and {npc:252476} stand at the north end of {area:16638}, {npc:252475} and {npc:253204} at the south end.",
+  "comment": "Step 59: Valanaar | {npc:252383} Valennia Stormfist · {npc:252476} Talaanis Shadowsong · {area:16638} Valanaar · {npc:252475} Elaadrin Evengale · {npc:253204} Dondallion Whisperwind",
+  "fa": "{npc:252383} و {npc:252476} در انتهای شمالی {area:16638} ایستاده‌اند، {npc:252475} و {npc:253204} در انتهای جنوبی."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252476}, upstairs",
+  "comment": "{npc:252476} Talaanis Shadowsong",
+  "fa": "{npc:252476}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252383}, upstairs",
+  "comment": "{npc:252383} Valennia Stormfist",
+  "fa": "{npc:252383}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Skyhoppers",
+  "comment": "Step 61: Skyhoppers | plural, as words: Skyhoppers = {npc:251727} Skyhopper",
+  "fa": "Skyhopperها"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Skyhoppers swarm the fields west of {area:16638}.",
+  "comment": "{area:16638} Valanaar | plural, as words: Skyhoppers = {npc:251727} Skyhopper",
+  "fa": "Skyhopperها مزرعه‌های غرب {area:16638} را پر کرده‌اند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The road to {area:16638}",
+  "comment": "Step 62: The road to Valanaar | {area:16638} Valanaar",
+  "fa": "جاده به سمت {area:16638}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257006} and {npc:252448} stand on {area:16638}'s west side, beside the inn; {npc:252377} and {npc:252389} train just west of {npc:257006}. Windsong Crawlers line the shore further west, around 51,70.",
+  "comment": "{npc:257006} Nyalah Brightfire · {npc:252448} Alvarion Windfield · {area:16638} Valanaar · {npc:252377} Seena Skybreaker · {npc:252389} Quel'ana Quickgale | plural, as words: Windsong Crawlers = {npc:254588} Windsong Crawler",
+  "fa": "{npc:257006} و {npc:252448} در سمت غربی {area:16638} ایستاده‌اند، کنار مسافرخانه؛ {npc:252377} و {npc:252389} درست غرب {npc:257006} تمرین می‌دهند. Windsong Crawlerها ساحل غرب‌تر را پوشانده‌اند، دور 51,70."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252377}, beside {npc:257006}: {npc:257196} holds the Bulwark at the {area:16629}",
+  "comment": "{npc:252377} Seena Skybreaker · {npc:257006} Nyalah Brightfire · {npc:257196} Zaal Stormshield · {area:16629} Shrine of Akir",
+  "fa": "{npc:252377}، کنار {npc:257006}: {npc:257196} سنگر را در {area:16629} گرفته است"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252389}, beside {npc:257006}: the first {item:15908}",
+  "comment": "{npc:252389} Quel'ana Quickgale · {npc:257006} Nyalah Brightfire · {item:15908} Taming Rod",
+  "fa": "{npc:252389}، کنار {npc:257006}: اولین {item:15908}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Innkeeper {npc:255940}, by the west gate",
+  "comment": "{npc:255940} Donaal Downbreeze",
+  "fa": "مسافرخانه‌دار {npc:255940}، کنار دروازهٔ غربی"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257006}, inside",
+  "comment": "{npc:257006} Nyalah Brightfire",
+  "fa": "{npc:257006}، داخل"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The missing scholar",
+  "comment": "Step 64: The missing scholar",
+  "fa": "دانشمند گمشده"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The {object:581822} lies by the path west of {area:16638}.",
+  "comment": "{object:581822} Bloodstained Satchel · {area:16638} Valanaar",
+  "fa": "{object:581822} کنار مسیر غرب {area:16638} خوابیده است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The {object:581822}",
+  "comment": "{object:581822} Bloodstained Satchel",
+  "fa": "{object:581822}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:254588}, among the crabs: tame one with {npc:252389}'s first {item:15908} while you are there",
+  "comment": "Step 65: Gustberry Lowlands | {npc:254588} Windsong Crawler · {npc:252389} Quel'ana Quickgale · {item:15908} Taming Rod",
+  "fa": "{npc:254588}، میان خرچنگ‌ها: وقتی آنجایی یکی را با اولین {item:15908} مربوط به {npc:252389} رام کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Tame {npc:254588}",
+  "comment": "{npc:254588} Windsong Crawler",
+  "fa": "{npc:254588} را رام کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Fillion's camp is north-west of it, and the Shriekling Matriarchs nest just west of the camp.",
+  "comment": "Step 66: The missing scholar | plural, as words: Shriekling Matriarchs = {npc:253283} Shriekling Matriarch",
+  "fa": "کمپ Fillion شمال‌غربی آن است و Shriekling Matriarchها درست غرب کمپ لانه دارند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{item:257107}; below ground",
+  "comment": "{item:257107} Shriekling Matriarch's Head",
+  "fa": "{item:257107}؛ زیر زمین"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252800} runs the farm in the south-west lowlands.",
+  "comment": "Step 67: Aamelia Windfield | {npc:252800} Aamelia Windfield",
+  "fa": "{npc:252800} مزرعهٔ پست‌بوم‌های جنوب‌غربی را می‌چرخاند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16626}: kill these as you meet them",
+  "comment": "Step 68: Gustberry Lowlands: kill these as you meet them | {area:16626} Gustberry Lowlands",
+  "fa": "{area:16626}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Ripe Stormapples and Hungry Bandits are in the orchard by the farm, {quest:92683} in the fields north-east of it, Ornery Galestriders all around. The {npc:250929} stands in the field north-east of the farm.",
+  "comment": "{quest:92683} Flutterfly Dust · {npc:250929} Malfunctioning Cyclone Construct | plural, as words: Ripe Stormapples = {item:253591} Ripe Stormapple · Hungry Bandits = {npc:252802} Hungry Bandit · Ornery Galestriders = {npc:251707} Ornery Galestrider",
+  "fa": "Ripe Stormappleها و Hungry Banditها در باغ کنار مزرعه‌اند، {quest:92683} در مزرعه‌های شمال‌شرقی آن، Ornery Galestriderها همه‌جا دورند. {npc:250929} در مزرعهٔ شمال‌شرقی مزرعه ایستاده است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252800} again",
+  "comment": "Step 69: Aamelia Windfield again | {npc:252800} Aamelia Windfield",
+  "fa": "دوباره {npc:252800}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Back to {npc:252800} at the farmhouse.",
+  "comment": "{npc:252800} Aamelia Windfield",
+  "fa": "برگرد پیش {npc:252800} در خانهٔ مزرعه."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Bandit Highwaymen",
+  "comment": "Step 70: Bandit Highwaymen",
+  "fa": "Bandit Highwaymanها"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The Bandit Highwaymen hold the hills north of the farm.",
+  "comment": "",
+  "fa": "Bandit Highwaymanها تپه‌های شمال مزرعه را گرفته‌اند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Standing our ground",
+  "comment": "Step 71: Standing our ground",
+  "fa": "سر جایمان ایستادن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252800}, at the farmhouse",
+  "comment": "{npc:252800} Aamelia Windfield",
+  "fa": "{npc:252800}، در خانهٔ مزرعه"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Tell {npc:252800} you're ready",
+  "comment": "{npc:252800} Aamelia Windfield",
+  "fa": "به {npc:252800} بگو آماده‌ای"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16638} turn-ins",
+  "comment": "Step 72: Valanaar turn-ins | {area:16638} Valanaar",
+  "fa": "تحویل‌های {area:16638}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252359}, between the west gate and Valennia's house: {quest:94006}",
+  "comment": "{npc:252359} Lotheluum Starbreeze · {quest:94006} The Great Ursera Spirit",
+  "fa": "{npc:252359}، بین دروازهٔ غربی و خانهٔ Valennia: {quest:94006}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252373}, the mage trainer",
+  "comment": "Step 73: Valanaar turn-ins | {npc:252373} Anathamaas Aetherwind",
+  "fa": "{npc:252373}، مربی Mage"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252389} takes back the first {item:15908} and hands you two more, one at a time: Ornery Galestriders and Vuldren Alphas roam the fields just north of her. Tame each with its rod and bring the rod back to her. {npc:254411}, beside her, teaches {spell:5149}.",
+  "comment": "{npc:252389} Quel'ana Quickgale · {item:15908} Taming Rod · {npc:254411} Quel'dora Quickgale · {spell:5149} Beast Training | plural, as words: Ornery Galestriders = {npc:251707} Ornery Galestrider · Vuldren Alphas = {npc:250874} Vuldren Alpha",
+  "fa": "{npc:252389} اولین {item:15908} را پس می‌گیرد و دو تای دیگر به تو می‌دهد، یکی‌یکی: Ornery Galestriderها و Vuldren Alphaها در مزرعه‌های درست شمال او می‌چرخند. هر کدام را با چوب خودش رام کن و چوب را برگردان پیشش. {npc:254411}، کنار او، {spell:5149} را یاد می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Tame it with the {item:15908}",
+  "comment": "{item:15908} Taming Rod",
+  "fa": "با {item:15908} رامش کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Tame {npc:251707}",
+  "comment": "{npc:251707} Ornery Galestrider",
+  "fa": "{npc:251707} را رام کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Tame {npc:250874}",
+  "comment": "{npc:250874} Vuldren Alpha",
+  "fa": "{npc:250874} را رام کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The Windstone Formations",
+  "comment": "Step 75: The Windstone Formations | plural, as words: Windstone Formations = {object:697118} Windstone Formation",
+  "fa": "Windstone Formationها"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The Windstone Formations stand on the rise west of Fillion's camp.",
+  "comment": "plural, as words: Windstone Formations = {object:697118} Windstone Formation",
+  "fa": "Windstone Formationها روی بلندی غرب کمپ Fillion ایستاده‌اند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{item:262668}: by the formations",
+  "comment": "{item:262668} Wind-Infused Bough",
+  "fa": "{item:262668}: کنار سازندها"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The eastern watchtower",
+  "comment": "Step 77: The eastern watchtower",
+  "fa": "برج دیده‌بانی شرقی"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252378} holds the watchtower north of {area:16638}. The Al'Aketh camp is just west of the tower, its healers around 65,68 and 65,65; {npc:252666} stands at its north end. The Al'Aketh there drop Windstone Charms.",
+  "comment": "{npc:252378} Yorana Windyreed · {area:16638} Valanaar · {npc:252666} Commander Belguilos",
+  "fa": "{npc:252378} برج دیده‌بانی شمال {area:16638} را گرفته است. کمپ Al'Aketh درست غرب برج است، درمانگرهایش دور 65,68 و 65,65؛ {npc:252666} در انتهای شمالی‌اش ایستاده است. Al'Akethهای آنجا Windstone Charm دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:255853} waits by the falls just north of the watchtower. {npc:258443} prowls the {area:16623} south-west of the dead cultist, where you go after {area:16638}.",
+  "comment": "Step 78: Urs'endris | {npc:255853} Urs'endris · {npc:258443} Ur'endra · {area:16623} Shen'dar Highlands · {area:16638} Valanaar",
+  "fa": "{npc:255853} کنار آبشار درست شمال برج دیده‌بانی منتظر است. {npc:258443} در {area:16623} جنوب‌غربی فرقه‌گرای مرده می‌چرخد، جایی که بعد از {area:16638} می‌روی."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The dead cultist",
+  "comment": "Step 80: The dead cultist",
+  "fa": "فرقه‌گرای مرده"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "North-west of Valanaar along the road, past {npc:273017}: the dead cultist lies just north of him.",
+  "comment": "{npc:273017} Fendaal Windstone",
+  "fa": "شمال‌غربی Valanaar در امتداد جاده، از کنار {npc:273017} رد شو: فرقه‌گرای مرده درست شمال او خوابیده است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Search the dead cultist",
+  "comment": "",
+  "fa": "فرقه‌گرای مرده را بگرد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:258443}, in the highlands south-west of the cultist",
+  "comment": "{npc:258443} Ur'endra",
+  "fa": "{npc:258443}، در ارتفاعات جنوب‌غربی فرقه‌گرا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Desperate times",
+  "comment": "Step 81: Desperate times",
+  "fa": "زمان‌های ناامیدانه"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Valennia asks you to hear out both leaders: {npc:252475} of the Alliance and {npc:251968} of the Horde. {npc:251968}'s name shows red to you, but she talks to you all the same, and the quest needs both.",
+  "comment": "Step 82: Desperate Times | {npc:252475} Elaadrin Evengale · {npc:251968} Ayessa Dawnsinger",
+  "fa": "Valennia از تو می‌خواهد به حرف هر دو رهبر گوش بدهی: {npc:252475} از Alliance و {npc:251968} از Horde. اسم {npc:251968} برای تو قرمز نشان داده می‌شود، اما با این حال با تو حرف می‌زند و کوئست هر دو را لازم دارد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:5148} in {zone:1455}; {area:16638} has no paladin trainer",
+  "comment": "Step 84: Paladin trainer | {npc:5148} Beldruk Doombrow · {zone:1455} Ironforge · {area:16638} Valanaar",
+  "fa": "{npc:5148} در {zone:1455}؛ {area:16638} مربی Paladin ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:5141} in {zone:1455}; {area:16638} has no priest trainer",
+  "comment": "Step 85: Priest trainer | {npc:5141} Theodrus Frostbeard · {zone:1455} Ironforge · {area:16638} Valanaar",
+  "fa": "{npc:5141} در {zone:1455}؛ {area:16638} مربی Priest ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:258098} in {zone:1455}; {area:16638} has no shaman trainer",
+  "comment": "Step 86: Shaman trainer | {npc:258098} Eldrun Stormbreaker · {zone:1455} Ironforge · {area:16638} Valanaar",
+  "fa": "{npc:258098} در {zone:1455}؛ {area:16638} مربی Shaman ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:5172} in {zone:1455}; {area:16638} has no warlock trainer",
+  "comment": "Step 87: Warlock trainer | {npc:5172} Briarthorn · {zone:1455} Ironforge · {area:16638} Valanaar",
+  "fa": "{npc:5172} در {zone:1455}؛ {area:16638} مربی Warlock ندارد"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Meet {npc:253844} at the gate",
+  "comment": "Step 88: Desperate times | {npc:253844} Valennia Stormfist",
+  "fa": "کنار دروازه {npc:253844} را ببین"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:255853}, by the falls north-east of {area:16638}, on the way north: {spell:5487}",
+  "comment": "{npc:255853} Urs'endris · {area:16638} Valanaar · {spell:5487} Bear Form",
+  "fa": "{npc:255853}، کنار آبشار شمال‌شرقی {area:16638}، در راه شمال: {spell:5487}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Head north into {area:16631}. {npc:257944} camps in its east.",
+  "comment": "Step 89: Elegael Thornpaw | {area:16631} Shadowgale Forest · {npc:257944} Elegael Thornpaw",
+  "fa": "به سمت شمال برو داخل {area:16631}. {npc:257944} در شرقش کمپ زده است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16631}: kill these as you meet them",
+  "comment": "Step 90: Shadowgale Forest: kill these as you meet them | {area:16631} Shadowgale Forest",
+  "fa": "{area:16631}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Al'Aketh Stormchasers and Footsoldiers camp just north of {npc:257944} and drop the heirloom; the Shrieklings west of her drop the feathers and talons; the {item:265105} grows along the stream west of her.",
+  "comment": "{npc:257944} Elegael Thornpaw · {item:265105} Lady's Tear Moss | plural, as words: Al'Aketh Stormchasers = {npc:252664} Al'Aketh Stormchaser",
+  "fa": "Al'Aketh Stormchaserها و Footsoldierها درست شمال {npc:257944} کمپ زده‌اند و یادگار خانوادگی را دراپ می‌کنند؛ Shrieklingهای غرب او پرها و چنگال‌ها را دراپ می‌کنند؛ {item:265105} در امتداد جوی غرب او رشد می‌کند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257944} again",
+  "comment": "Step 91: Elegael Thornpaw again | {npc:257944} Elegael Thornpaw",
+  "fa": "دوباره {npc:257944}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:254151}, {npc:258130} and {npc:258134} are north-east of {npc:257944}; {npc:253622} stands east of them. Haalien also drops a {quest:94490}. For {quest:94489}, enter the Nightfang Den, heal 7 injured druids and find {npc:258130}.",
+  "comment": "Step 92: Vayn Moongaze | {npc:254151} Vayn Moongaze · {npc:258130} Jorel Windsinger · {npc:258134} Naaleos Leafwhisper · {npc:257944} Elegael Thornpaw · {npc:253622} Commander Haalien · {quest:94490} Ripped Missive · {quest:94489} The Wounds of Betrayal",
+  "fa": "{npc:254151}، {npc:258130} و {npc:258134} شمال‌شرقی {npc:257944} هستند؛ {npc:253622} شرق آن‌ها ایستاده است. Haalien همچنین یک {quest:94490} دراپ می‌کند. برای {quest:94489}، وارد Nightfang Den شو، 7 Druid زخمی را درمان کن و {npc:258130} را پیدا کن."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Heal the injured druids in the Nightfang Den",
+  "comment": "",
+  "fa": "Druidهای زخمی در Nightfang Den را درمان کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Find {npc:258130}",
+  "comment": "{npc:258130} Jorel Windsinger",
+  "fa": "{npc:258130} را پیدا کن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{item:258771}: the Stormchasers and Footsoldiers around {npc:254151}'s camp",
+  "comment": "{item:258771} Al'Aketh Cultist's Ear · {npc:254151} Vayn Moongaze",
+  "fa": "{item:258771}: Stormchaserها و Footsoldierهای دور کمپ {npc:254151}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:257944}, the missive",
+  "comment": "Step 93: Elegael Thornpaw, the missive | {npc:257944} Elegael Thornpaw",
+  "fa": "{npc:257944}، نامه"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{quest:93159} lives west of {npc:257944}. The Zephyrseed Cones lie in the woods between his hut and {npc:257944}.",
+  "comment": "{quest:93159} The Strange Hermit · {npc:257944} Elegael Thornpaw | plural, as words: Zephyrseed Cones = {object:613238} Zephyrseed Cone",
+  "fa": "{quest:93159} غرب {npc:257944} زندگی می‌کند. Zephyrseed Coneها در جنگل بین کلبه‌اش و {npc:257944} خوابیده‌اند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{quest:93159} has a Camping 101 for engineers too, and takes it back once your {skill:202} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 95: Camping 101: Engineering | {quest:93159} The Strange Hermit · {skill:202} Engineering",
+  "fa": "{quest:93159} یک Camping 101 برای مهندس‌ها هم دارد و وقتی مهارت {skill:202} تو 20 شد آن را پس می‌گیرد: تا آن موقع جمع کن یا بساز، راهنما در این فاصله ادامه می‌دهد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16833}: kill these as you meet them",
+  "comment": "Step 96: Ruins of Ban'aethal: kill these as you meet them | {area:16833} Ruins of Ban'aethal",
+  "fa": "{area:16833}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "North of the cones: the Wind Hollows drift around the refugees' camp, the {item:266433} lie between the tents, and {npc:259013} lies at its north end.",
+  "comment": "{item:266433} Abandoned Belongings · {npc:259013} Resaan Nimbuswalker | plural, as words: Wind Hollows = {npc:251676} Wind Hollow",
+  "fa": "شمال مخروط‌ها: Wind Hollowها دور کمپ پناهنده‌ها شناورند، {item:266433} بین چادرها خوابیده‌اند و {npc:259013} در انتهای شمالی‌اش خوابیده است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Back to the Hermit",
+  "comment": "Step 97: Back to the Hermit",
+  "fa": "برگرد پیش Hermit"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "talk to the {npc:251684}",
+  "comment": "Step 98: Strange Hermit | {npc:251684} Strange Hermit",
+  "fa": "با {npc:251684} حرف بزن"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The {area:16629}",
+  "comment": "Step 99: The Shrine of Akir | {area:16629} Shrine of Akir",
+  "fa": "{area:16629}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Fight north to the {area:16629}. Guardians, Spiritcallers and Blademasters hold the approach; {npc:253576} waits at the shrine's door, {npc:253590} inside the inner sanctum.",
+  "comment": "{area:16629} Shrine of Akir · {npc:253576} Hyusaa Quickbreeze · {npc:253590} Valennia Stormfist",
+  "fa": "به سمت شمال بجنگ تا {area:16629}. Guardianها، Spiritcallerها و Blademasterها مسیر نزدیک شدن را گرفته‌اند؛ {npc:253576} کنار در معبد منتظر است، {npc:253590} داخل حرم داخلی."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{item:263993}: {npc:257196} holds it, west of the shrine's approach; defeat him for it on the way in",
+  "comment": "{item:263993} Skybreaker Bulwark · {npc:257196} Zaal Stormshield",
+  "fa": "{item:263993}: {npc:257196} آن را دارد، غرب مسیر نزدیک شدن معبد؛ در راه داخل برایش شکستش بده"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:253590}, in the sanctum; upstairs",
+  "comment": "{npc:253590} Valennia Stormfist",
+  "fa": "{npc:253590}، در حرم؛ طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Portal to {area:16630}",
+  "comment": "Step 100: Portal to Rohashi Spires | {area:16630} Rohashi Spires",
+  "fa": "پورتال به {area:16630}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Lorthuna waits up on the {area:16630}, east of the shrine: take the Portal to {area:16630} in the inner sanctum, beside Valennia, and cross the heights east to {npc:252475}. When she falls, the {object:617084} beside her takes you back to town.",
+  "comment": "Step 101: High Priestess Lorthuna | {area:16630} Rohashi Spires · {npc:252475} Elaadrin Evengale · {object:617084} Portal to Valanaar",
+  "fa": "Lorthuna بالای {area:16630} منتظر است، شرق معبد: پورتال به {area:16630} در حرم داخلی را بگیر، کنار Valennia، و ارتفاعات را به سمت شرق رد کن پیش {npc:252475}. وقتی افتاد، {object:617084} کنارش تو را به شهر برمی‌گرداند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{area:16638}, the fate of Zephras",
+  "comment": "Step 102: Valanaar, the fate of Zephras | {area:16638} Valanaar",
+  "fa": "{area:16638}، سرنوشت Zephras"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "The {object:617084} sets you down beside {npc:252475} at the south end of the town. {npc:252476} is at the north end, {npc:259012} a few steps north-west of her.",
+  "comment": "{object:617084} Portal to Valanaar · {npc:252475} Elaadrin Evengale · {npc:252476} Talaanis Shadowsong · {npc:259012} Ealaane Nimbuswalker",
+  "fa": "{object:617084} تو را کنار {npc:252475} در انتهای جنوبی شهر پیاده می‌کند. {npc:252476} در انتهای شمالی است، {npc:259012} چند قدم شمال‌غربی او."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252475} sends you on to {area:279}. Take the skycutter from the dock tower just south of {area:16638}: it lands by the Kirin Tor camp west of {area:279}, beside {npc:259084} and the Skyborne Portal.",
+  "comment": "Step 105: Elaadrin Evengale | {npc:252475} Elaadrin Evengale · {area:279} Dalaran · {area:16638} Valanaar · {npc:259084} Denaaris Stargale",
+  "fa": "{npc:252475} تو را ادامه می‌فرستد به {area:279}. skycutter را از برج اسکله درست جنوب {area:16638} بگیر: کنار کمپ Kirin Tor غرب {area:279} فرود می‌آید، کنار {npc:259084} و پورتال Skyborne."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:252475}: {npc:259084} waits by the Skyborne portal",
+  "comment": "{npc:252475} Elaadrin Evengale · {npc:259084} Denaaris Stargale",
+  "fa": "{npc:252475}: {npc:259084} کنار پورتال Skyborne منتظر است"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Leave {zone:2521} to {zone:1416}",
+  "comment": "Step 106: Leave Zephras Isle to Alterac Mountains | {zone:2521} Zephras Isle · {zone:1416} Alterac Mountains",
+  "fa": "از {zone:2521} برو به {zone:1416}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:259084} stands beside the Skyborne Portal, where the skycutter lands by the Kirin Tor camp west of {area:279}. The portal takes you to {zone:1453}.",
+  "comment": "Step 107: Denaaris Stargale | {npc:259084} Denaaris Stargale · {area:279} Dalaran · {zone:1453} Stormwind",
+  "fa": "{npc:259084} کنار پورتال Skyborne ایستاده است، جایی که skycutter کنار کمپ Kirin Tor غرب {area:279} فرود می‌آید. پورتال تو را به {zone:1453} می‌برد."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:259084}, inside",
+  "comment": "{npc:259084} Denaaris Stargale",
+  "fa": "{npc:259084}، داخل"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:270459}, beside {npc:259084}: for {npc:5504} in {zone:1453}",
+  "comment": "{npc:270459} Alfina Nightgaze · {npc:259084} Denaaris Stargale · {npc:5504} Sheldras Moontree · {zone:1453} Stormwind",
+  "fa": "{npc:270459}، کنار {npc:259084}: برای {npc:5504} در {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{object:631299}, inside",
+  "comment": "{object:631299} Skyborne Portal to Stormwind",
+  "fa": "{object:631299}، داخل"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Bolvar Fordragon stands in the throne room of {object:2117}, at the north end of the city. Then leave by the main gate for {zone:1436}.",
+  "comment": "Step 109: Stormwind Keep | {object:2117} Stormwind Keep · {zone:1436} Westfall",
+  "fa": "Bolvar Fordragon در تالار تخت {object:2117} ایستاده است، در انتهای شمالی شهر. بعد از دروازهٔ اصلی برو بیرون به سمت {zone:1436}."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "For {npc:234} at {area:108}",
+  "comment": "{npc:234} Gryan Stoutmantle · {area:108} Sentinel Hill",
+  "fa": "برای {npc:234} در {area:108}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:1646} stands in {object:2098}, on the way from the Keep to the main gate: his compass is in his old house in {zone:1436}, on the way.",
+  "comment": "Step 110: Baros Alexston | {npc:1646} Baros Alexston · {object:2098} Cathedral Square · {zone:1436} Westfall",
+  "fa": "{npc:1646} در {object:2098} ایستاده است، در راه از Keep تا دروازهٔ اصلی: قطب‌نماش در خانهٔ قدیمی‌اش در {zone:1436} است، در راه."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{zone:1453} trainers",
+  "comment": "Step 111: Stormwind trainers | {zone:1453} Stormwind",
+  "fa": "مربی‌های {zone:1453}"
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Level 14 spells while you're in {zone:1453}: warriors and rogues train in {object:2100}, hunters in the {object:28027}, mages in the Wizard's Sanctum of the {object:2101}. Druids train with {npc:5504} below.",
+  "comment": "{zone:1453} Stormwind · {object:2100} Old Town · {object:28027} Dwarven District · {object:2101} Mage Quarter · {npc:5504} Sheldras Moontree",
+  "fa": "وقتی در {zone:1453} هستی اسپل‌های لول 14 را بگیر: Warriorها و Rogueها در {object:2100} تمرین می‌کنند، Hunterها در {object:28027}، Mageها در Wizard's Sanctum مربوط به {object:2101}. Druidها پایین با {npc:5504} تمرین می‌کنند."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "{npc:5504}, {zone:1453}'s druid trainer, teaches you {spell:18960}. {npc:11802}'s welcome waits for your {spell:499} trip at the end of {zone:1439}.",
+  "comment": "Step 116: Sheldras Moontree | {npc:5504} Sheldras Moontree · {zone:1453} Stormwind · {spell:18960} Teleport: Moonglade · {npc:11802} Dendrite Starblaze · {spell:499} Cat Form · {zone:1439} Darkshore",
+  "fa": "{npc:5504}، مربی Druid مربوط به {zone:1453}، {spell:18960} را به تو یاد می‌دهد. خوش‌آمد {npc:11802} برای سفر {spell:499} تو در پایان {zone:1439} منتظر است."
+ },
+ {
+  "guide": "forever/alliance/skyborne/01-zephras-isle",
+  "en": "Level 14 spells while you're with {npc:5504}.",
+  "comment": "{npc:5504} Sheldras Moontree",
+  "fa": "وقتی با {npc:5504} هستی اسپل‌های لول 14 را بگیر."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Leave {zone:1454} by the main gate and follow the road south through {zone:1411}. Before it turns west to the {area:814} bridge, step east into {area:362}: {npc:3336} stands on the west side of town, {npc:3142} in the middle.",
+  "comment": "Step 1: Razor Hill | {zone:1454} Orgrimmar · {zone:1411} Durotar · {area:814} Southfury River · {area:362} Razor Hill · {npc:3336} Takrin Pathseeker · {npc:3142} Orgnil Soulscar",
+  "fa": "از دروازهٔ اصلی از {zone:1454} برو بیرون و جاده را به سمت جنوب در {zone:1411} دنبال کن. قبل از اینکه به سمت غرب به پل {area:814} بپیچد، به سمت شرق وارد {area:362} شو: {npc:3336} در سمت غربی شهر ایستاده است، {npc:3142} در وسط."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3336}: {npc:3337} at {area:379}, on the way",
+  "comment": "{npc:3336} Takrin Pathseeker · {npc:3337} Kargal Battlescar · {area:379} Far Watch Post",
+  "fa": "{npc:3336}: {npc:3337} در {area:379}، در راه"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3142} stands in the middle of {area:362}.",
+  "comment": "Step 2: Orgnil Soulscar | {npc:3142} Orgnil Soulscar · {area:362} Razor Hill",
+  "fa": "{npc:3142} وسط {area:362} ایستاده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3142}: {quest:99051}, from {zone:1411}'s naga beach",
+  "comment": "{npc:3142} Orgnil Soulscar · {quest:99051} Threat from Below · {zone:1411} Durotar",
+  "fa": "{npc:3142}: {quest:99051}، از ساحل Naga مربوط به {zone:1411}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:5810} stands at {area:379} with {npc:3337} and {quest:809}.",
+  "comment": "Step 4: Uzzek | {npc:5810} Uzzek · {area:379} Far Watch Post · {npc:3337} Kargal Battlescar · {quest:809} Ak'Zeloth",
+  "fa": "{npc:5810} در {area:379} با {npc:3337} و {quest:809} ایستاده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Back west to the road and over the {area:814} bridge: {area:379} sits just above it on the {zone:1413} side. {npc:3337}, {quest:809} and {npc:5810} stand together. Orcs and Trolls: after taking {quest:924} from {quest:809}, grab a {item:4986} beside him (30-minute timer) for the {object:3525} north of the Crossroads.",
+  "comment": "Step 5: Far Watch Post | {area:814} Southfury River · {area:379} Far Watch Post · {zone:1413} The Barrens · {npc:3337} Kargal Battlescar · {quest:809} Ak'Zeloth · {npc:5810} Uzzek · {quest:924} The Demon Seed · {item:4986} Flawed Power Stone · {object:3525} Altar of Fire",
+  "fa": "به سمت غرب برگرد به جاده و از پل {area:814} رد شو: {area:379} درست بالای آن در سمت {zone:1413} نشسته است. {npc:3337}، {quest:809} و {npc:5810} با هم ایستاده‌اند. Orcها و Trollها: بعد از گرفتن {quest:924} از {quest:809}، یک {item:4986} کنارش بردار (تایمر 30 دقیقه‌ای) برای {object:3525} شمال Crossroads."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:809}, beside {npc:3337}: from {npc:3216} in {zone:1454}",
+  "comment": "{quest:809} Ak'Zeloth · {npc:3337} Kargal Battlescar · {npc:3216} Neeru Fireblade · {zone:1454} Orgrimmar",
+  "fa": "{quest:809}، کنار {npc:3337}: از {npc:3216} در {zone:1454}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:809}: grab a {item:4986} beside him",
+  "comment": "{quest:809} Ak'Zeloth · {item:4986} Flawed Power Stone",
+  "fa": "{quest:809}: یک {item:4986} کنارش بردار"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Leave {zone:1454} by the main gate and follow the road south through {zone:1411}, then west over the {area:814} bridge: {npc:5810} stands at {area:379} just above it, on the road to the Crossroads.",
+  "comment": "Step 6: Far Watch Post | {zone:1454} Orgrimmar · {zone:1411} Durotar · {area:814} Southfury River · {npc:5810} Uzzek · {area:379} Far Watch Post",
+  "fa": "از دروازهٔ اصلی از {zone:1454} برو بیرون و جاده را به سمت جنوب در {zone:1411} دنبال کن، بعد به سمت غرب از پل {area:814} رد شو: {npc:5810} در {area:379} درست بالای آن ایستاده است، در جادهٔ Crossroads."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:5810} stands at {area:379}, just above the {area:814} bridge.",
+  "comment": "Step 7: Far Watch Post | {npc:5810} Uzzek · {area:379} Far Watch Post · {area:814} Southfury River",
+  "fa": "{npc:5810} در {area:379} ایستاده است، درست بالای پل {area:814}."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "You arrive from {area:379}. {npc:3489} and {npc:3338} stand by the inn, Helbrim and {npc:3464} by the north gate; {npc:3615}, {npc:3429} and {npc:3449} on the tower platform.",
+  "comment": "Step 8: The Crossroads | {area:379} Far Watch Post · {npc:3489} Zargh · {npc:3338} Sergra Darkthorn · {npc:3464} Gazrog · {npc:3615} Devrak · {npc:3429} Thork · {npc:3449} Darsok Swiftdagger",
+  "fa": "از {area:379} می‌رسی. {npc:3489} و {npc:3338} کنار مسافرخانه ایستاده‌اند، Helbrim و {npc:3464} کنار دروازهٔ شمالی؛ {npc:3615}، {npc:3429} و {npc:3449} روی سکوی برج."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3390}: {quest:1358}, from Zinge",
+  "comment": "{npc:3390} Apothecary Helbrim · {quest:1358} Sample for Helbrim",
+  "fa": "{npc:3390}: {quest:1358}، از Zinge"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3615}, on the tower",
+  "comment": "{npc:3615} Devrak",
+  "fa": "{npc:3615}، روی برج"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3449}: the harpies come later, in the {area:383}",
+  "comment": "{npc:3449} Darsok Swiftdagger · {area:383} Dry Hills",
+  "fa": "{npc:3449}: هارپی‌ها بعداً می‌آیند، در {area:383}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:3429}'s supply crates lie in the Razormane camp's north-east, among the Flesheaters and Berserkers (18-19, elite): it needs a group of 3. Skip it if you are alone.",
+  "comment": "Step 9: Thork | {npc:3429} Thork",
+  "fa": "این‌ها ماب الیت‌اند: پارتی گرفتن تشویق می‌شود، دنبال آدم‌هایی بگرد که با هم انجامش بدهید. صندوق‌های تدارکات {npc:3429} در شمال‌شرقی کمپ Razormane خوابیده‌اند، میان Flesheaterها و Berserkerها (18-19، الیت): به گروه 3 نفره نیاز دارد. اگر تنهایی ردش کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3429}, on the tower",
+  "comment": "{npc:3429} Thork",
+  "fa": "{npc:3429}، روی برج"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Head north from the Crossroads up onto {area:384} while your {item:4986} is active: fight through the Burning Blade cultists (10-14) to the {object:3525} at the top and destroy the {object:3524}.",
+  "comment": "Step 10: The Demon Seed | {area:384} Dreadmist Peak · {item:4986} Flawed Power Stone · {object:3525} Altar of Fire · {object:3524} Demon Seed",
+  "fa": "از Crossroads به سمت شمال برو بالا روی {area:384} وقتی {item:4986} تو فعال است: از میان فرقه‌گراهای Burning Blade (10-14) بجنگ تا {object:3525} در بالا و {object:3524} را نابود کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{object:3525}, on {area:384}",
+  "comment": "{object:3525} Altar of Fire · {area:384} Dreadmist Peak",
+  "fa": "{object:3525}، روی {area:384}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:5878} camps beside the road east toward {area:392}.",
+  "comment": "Step 11: Thun'grim Firegaze | {npc:5878} Thun'grim Firegaze · {area:392} Ratchet",
+  "fa": "{npc:5878} کنار جادهٔ شرقی به سمت {area:392} کمپ زده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Razormane camp",
+  "comment": "Step 12: Razormane camp",
+  "fa": "کمپ Razormane"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The Razormane camp lies east of the Crossroads. Warriors: the {object:58369} stands in the camp. Shamans: the quilboar drop the {item:5026}.\nCareful: The chest stands next to a broken wagon, guarded by a pair of Razormanes, including hunters that can pull more quilboar into the fight.",
+  "comment": "{object:58369} Stolen Iron Chest · {item:5026} Fire Tar",
+  "fa": "کمپ Razormane شرق Crossroads خوابیده است. Warriorها: {object:58369} در کمپ ایستاده است. Shamanها: کوئیل‌بورها {item:5026} را دراپ می‌کنند.\nمواظب باش: صندوق کنار یک واگن شکسته ایستاده، نگهبانی‌شده با یک جفت Razormane، از جمله Hunterهایی که می‌توانند کوئیل‌بورهای بیشتری را وارد دعوا کنند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Razormane camp: {npc:3429}'s quilboar",
+  "comment": "Step 13: Razormane camp: Thork's quilboar | {npc:3429} Thork",
+  "fa": "کمپ Razormane: کوئیل‌بورهای {npc:3429}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "While you are in the camp: {npc:3429}'s Water Seekers and Thornweavers in its western half, the Hunters in the middle, and, if you took his supplies with a group, the supply crates at its eastern end.\nCareful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand in the camp's north-east, beside the supply crates: pull the quilboar away from them one at a time.",
+  "comment": "{npc:3429} Thork | plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater",
+  "fa": "وقتی در کمپ هستی: Water Seekerها و Thornweaverهای {npc:3429} در نیمهٔ غربی‌اش، Hunterها در وسط و، اگر تدارکاتش را با گروه گرفتی، صندوق‌های تدارکات در انتهای شرقی‌اش.\nمواظب باش: Razormane Flesheaterها و Berserkerها (18-19) الیت‌اند؛ در شمال‌شرقی کمپ، کنار صندوق‌های تدارکات ایستاده‌اند: کوئیل‌بورها را یکی‌یکی از آن‌ها دور پول کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3429}'s supply crates",
+  "comment": "Step 14: Thork's supply crates | {npc:3429} Thork",
+  "fa": "صندوق‌های تدارکات {npc:3429}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "With your group: the supply crates sit at the camp's eastern end. Careful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand beside the crates.",
+  "comment": "plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater",
+  "fa": "با گروهت: صندوق‌های تدارکات در انتهای شرقی کمپ نشسته‌اند. مواظب باش: Razormane Flesheaterها و Berserkerها (18-19) الیت‌اند؛ کنار صندوق‌ها ایستاده‌اند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Just east of the Razormane camp, hand {quest:924} back to {npc:3521} at {area:379}.",
+  "comment": "Step 15: Far Watch Post: The Demon Seed | {quest:924} The Demon Seed · {npc:3521} Ak'Zeloth · {area:379} Far Watch Post",
+  "fa": "درست شرق کمپ Razormane، {quest:924} را برگردان به {npc:3521} در {area:379}."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:5900}'s shrine is back east over the bridge and up the trail, and he makes {item:6636} from the tar and pouch. The Sapta shows the {npc:5893} by the brazier next to him, and its {item:6655} goes into the brazier.",
+  "comment": "Step 17: Telf Joolam | {npc:5900} Telf Joolam · {item:6636} Fire Sapta · {npc:5893} Minor Manifestation of Fire · {item:6655} Glowing Ember",
+  "fa": "معبد {npc:5900} برگشت شرق از پل و بالای مسیر است و او از قیر و کیسه {item:6636} می‌سازد. Sapta، {npc:5893} را کنار منقل کنارش نشان می‌دهد و {item:6655} آن داخل منقل می‌رود."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:5907}: {npc:2523}, your {item:5176} and the {item:263412}",
+  "comment": "Step 19: Kranal Fiss | {npc:5907} Kranal Fiss · {npc:2523} Searing Totem · {item:5176} Fire Totem · {item:263412} Totem of Charged Flames",
+  "fa": "{npc:5907}: {npc:2523}، {item:5176} تو و {item:263412}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{area:380} is your base for this guide. Everyone you need stands within a few steps of the inn: {npc:3338} by the inn, Helbrim and {npc:3464} by the north gate, then up the tower to {npc:3615}, the wind rider master, {npc:3429} and {npc:3449}, and {npc:3448} at the south gate on the way out.",
+  "comment": "Step 21: The Crossroads | {area:380} The Crossroads · {npc:3338} Sergra Darkthorn · {npc:3464} Gazrog · {npc:3615} Devrak · {npc:3429} Thork · {npc:3449} Darsok Swiftdagger · {npc:3448} Tonga Runetotem",
+  "fa": "{area:380} پایگاه تو برای این راهنماست. هر کسی که لازم داری در چند قدم مسافرخانه ایستاده است: {npc:3338} کنار مسافرخانه، Helbrim و {npc:3464} کنار دروازهٔ شمالی، بعد بالای برج پیش {npc:3615}، مسئول wind rider، {npc:3429} و {npc:3449} و {npc:3448} کنار دروازهٔ جنوبی در راه بیرون."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:860}: {quest:842}, from {area:379}",
+  "comment": "{quest:860} Sergra Darkthorn · {quest:842} Crossroads Conscription · {area:379} Far Watch Post",
+  "fa": "{quest:860}: {quest:842}، از {area:379}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3429}, at the top of the tower",
+  "comment": "{npc:3429} Thork",
+  "fa": "{npc:3429}، بالای برج"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Raptor Heads as you go",
+  "comment": "Step 23: Raptor Heads as you go | plural, as words: Raptor Heads = {item:5062} Raptor Head",
+  "fa": "Raptor Headها در راه"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Sunscale raptors roam the plains north and east of the Crossroads, and about three in four drop a head: kill the ones you pass on the way. Careful: Sunscale Screechers call nearby allies within 30 yd once below 30% health.",
+  "comment": "plural, as words: Sunscale Screechers = {npc:3255} Sunscale Screecher",
+  "fa": "رپتورهای Sunscale در دشت‌های شمال و شرق Crossroads می‌چرخند و حدود سه از چهارتا سر دراپ می‌کنند: آن‌هایی را که در راه از کنارشان رد می‌شوی بکش. مواظب باش: Sunscale Screecherها وقتی سلامتی‌شان زیر 30% شد متحدان نزدیک در 30 yd را صدا می‌زنند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Plainstrider Beaks as you go",
+  "comment": "Step 24: Plainstrider Beaks as you go | plural, as words: Plainstrider Beaks = {item:5087} Plainstrider Beak",
+  "fa": "Plainstrider Beakها در راه"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Plainstriders roam the plains all over the {zone:1413}, and about one in four drops a beak: kill the ones you pass on the way.",
+  "comment": "{zone:1413} The Barrens",
+  "fa": "Plainstriderها در دشت‌های همه‌جای {zone:1413} می‌چرخند و حدود یکی از چهارتا منقار دراپ می‌کند: آن‌هایی را که در راه از کنارشان رد می‌شوی بکش."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "In the camp, Water Seekers and Thornweavers hold the western half, Hunters the middle; the supply crates (with a group only) sit at its eastern end.\nPlainstriders here count toward the beaks.\nCareful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand in the camp's north-east, beside the supply crates: pull the quilboar away from them one at a time.",
+  "comment": "Step 25: Razormane camp | plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater",
+  "fa": "در کمپ، Water Seekerها و Thornweaverها نیمهٔ غربی را گرفته‌اند، Hunterها وسط را؛ صندوق‌های تدارکات (فقط با گروه) در انتهای شرقی‌اش نشسته‌اند.\nPlainstriderهای اینجا برای منقارها حساب‌اند.\nمواظب باش: Razormane Flesheaterها و Berserkerها (18-19) الیت‌اند؛ در شمال‌شرقی کمپ، کنار صندوق‌های تدارکات ایستاده‌اند: کوئیل‌بورها را یکی‌یکی از آن‌ها دور پول کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Finish the Plainstrider Beaks",
+  "comment": "Step 27: Finish the Plainstrider Beaks | plural, as words: Plainstrider Beaks = {item:5087} Plainstrider Beak",
+  "fa": "Plainstrider Beakها را تمام کن"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Still short of seven? Plainstriders are thickest on the plains north of the Crossroads, along the road north.",
+  "comment": "",
+  "fa": "هنوز از هفت تا کم داری؟ Plainstriderها در دشت‌های شمال Crossroads، در امتداد جادهٔ شمالی، پرتراکم‌ترین‌اند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:3438} and the Geomancers and Defenders of The Disruption Ends stand in the camp's eastern half, among the Flesheaters and Berserkers (18-19, elite): it needs a group of 3. Skip it if you are alone.",
+  "comment": "Step 30: Thork | {npc:3438} Kreenig Snarlsnout",
+  "fa": "این‌ها ماب الیت‌اند: پارتی گرفتن تشویق می‌شود، دنبال آدم‌هایی بگرد که با هم انجامش بدهید. {npc:3438} و Geomancerها و Defenderهای The Disruption Ends در نیمهٔ شرقی کمپ ایستاده‌اند، میان Flesheaterها و Berserkerها (18-19، الیت): به گروه 3 نفره نیاز دارد. اگر تنهایی ردش کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Zhevra Runners graze along the road east toward {area:392}: take their hooves on the way out.",
+  "comment": "{area:392} Ratchet | plural, as words: Zhevra Runners = {npc:3242} Zhevra Runner",
+  "fa": "Zhevra Runnerها در امتداد جادهٔ شرقی به سمت {area:392} چرا می‌کنند: سم‌هایشان را در راه بیرون بگیر."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Follow the road south-east to {area:392} on the coast: {npc:3391} and {npc:7161} at the north end of town, {npc:3442} and {npc:16227}, {npc:3446} and the WANTED poster, then {quest:1492} on the dock on the way out south.",
+  "comment": "Step 32: Ratchet | {area:392} Ratchet · {npc:3391} Gazlowe · {npc:7161} Wrenix the Wretched · {npc:3442} Sputtervalve · {npc:16227} Bragok · {npc:3446} Mebok Mizzyrix · {quest:1492} Wharfmaster Dizzywig",
+  "fa": "جاده را به سمت جنوب‌شرق دنبال کن تا {area:392} در ساحل: {npc:3391} و {npc:7161} در انتهای شمالی شهر، {npc:3442} و {npc:16227}، {npc:3446} و پوستر WANTED، بعد {quest:1492} روی اسکله در راه بیرون به سمت جنوب."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3391}, upstairs",
+  "comment": "{npc:3391} Gazlowe",
+  "fa": "{npc:3391}، طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3442}: the console is in the {area:382}, later",
+  "comment": "{npc:3442} Sputtervalve · {area:382} Sludge Fen",
+  "fa": "{npc:3442}: کنسول در {area:382} است، بعداً"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:16227}, beside {npc:3442}",
+  "comment": "{npc:16227} Bragok · {npc:3442} Sputtervalve",
+  "fa": "{npc:16227}، کنار {npc:3442}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3446}, beside the WANTED poster: the Sunscale raptors come on the next {area:392} stop, at 18",
+  "comment": "{npc:3446} Mebok Mizzyrix · {area:392} Ratchet",
+  "fa": "{npc:3446}، کنار پوستر WANTED: رپتورهای Sunscale در توقف بعدی {area:392} می‌آیند، در 18"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The WANTED poster: {npc:3467} comes on the next {area:392} stop too",
+  "comment": "{npc:3467} Baron Longshore · {area:392} Ratchet",
+  "fa": "پوستر WANTED: {npc:3467} هم در توقف بعدی {area:392} می‌آید"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:1492}, on the dock",
+  "comment": "{quest:1492} Wharfmaster Dizzywig",
+  "fa": "{quest:1492}، روی اسکله"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:1492}: the emerald comes from the {area:381}, later",
+  "comment": "{quest:1492} Wharfmaster Dizzywig · {area:381} Boulder Lode Mine",
+  "fa": "{quest:1492}: زمرد از {area:381} می‌آید، بعداً"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Keep {npc:3446}'s {quest:865} and {npc:3467} for the next {area:392} stop, at 18: Scytheclaws you meet on the plains before then drop the horns too.",
+  "comment": "{npc:3446} Mebok Mizzyrix · {quest:865} Raptor Horns · {npc:3467} Baron Longshore · {area:392} Ratchet",
+  "fa": "{quest:865} مربوط به {npc:3446} و {npc:3467} را برای توقف بعدی {area:392} نگه دار، در 18: Scytheclawهایی که قبل از آن در دشت‌ها می‌بینی هم شاخ‌ها را دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{zone:1413}: kill these as you meet them",
+  "comment": "Step 33: The Barrens: kill these as you meet them | {zone:1413} The Barrens",
+  "fa": "{zone:1413}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The pirates camp on the beach south of {area:392}: the piles of complicated parts lie in the sand among them. {npc:3467} (16) stands at the camp's southern end: leave him for the next {area:392} stop.",
+  "comment": "{area:392} Ratchet · {npc:3467} Baron Longshore",
+  "fa": "دزدهای دریایی در ساحل جنوب {area:392} کمپ زده‌اند: توده‌های قطعه‌های پیچیده در شن میانشان خوابیده‌اند. {npc:3467} (16) در انتهای جنوبی کمپ ایستاده است: او را برای توقف بعدی {area:392} بگذار."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3391}: the crates lie at the south end of the beach camp, on the next {area:392} stop at 18",
+  "comment": "Step 34: Ratchet | {npc:3391} Gazlowe · {area:392} Ratchet",
+  "fa": "{npc:3391}: صندوق‌ها در انتهای جنوبی کمپ ساحل خوابیده‌اند، در توقف بعدی {area:392} در 18"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Fly to Crossroads",
+  "comment": "Step 35: Fly to Crossroads",
+  "fa": "به Crossroads پرواز کن"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:267310} stands on the north-east side of the Crossroads. {quest:97003} is a group quest: {npc:267307} is a level 20 elite boar in the Razormane's {area:1699} cave, east of the town, where the route goes back for {npc:3438} later.",
+  "comment": "Step 37: Gur'ak | {npc:267310} Gur'ak · {quest:97003} Chol'aruk the Ravener · {npc:267307} Chol'aruk · {area:1699} Thorn Hill · {npc:3438} Kreenig Snarlsnout",
+  "fa": "{npc:267310} در سمت شمال‌شرقی Crossroads ایستاده است. {quest:97003} یک کوئست گروهی است: {npc:267307} یک گراز الیت لول 20 در غار {area:1699} مربوط به Razormane است، شرق شهر، جایی که مسیر بعداً برای {npc:3438} برمی‌گردد."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "West to {npc:3389}'s watch post on the Kolkar border.",
+  "comment": "Step 38: Regthar Deathgate | {npc:3389} Regthar Deathgate",
+  "fa": "به سمت غرب برو به پست دیده‌بانی {npc:3389} در مرز Kolkar."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The pools lie just north of {npc:3389}. Walk into the water to explore them; the Laden Mushrooms for Helbrim grow around them. Kill every Kolkar you pass for bracers. {npc:3394} stands in the Kolkar camp west of the pools.\nCareful: the Kolkar stand in packs around their camp west of the pools, and the Stormers cast from range: pull them one at a time from the edge. When anyone starts {npc:3389}'s {quest:4021}, Kolkar Invaders (16-17) and {npc:9456} (20, elite) charge his watch post: keep away from it until the attack is over.",
+  "comment": "{npc:3389} Regthar Deathgate · {npc:3394} Barak Kodobane · {quest:4021} Counterattack! · {npc:9456} Warlord Krom'zar | plural, as words: Laden Mushrooms = {object:3640} Laden Mushroom · Kolkar Invaders = {npc:9524} Kolkar Invader",
+  "fa": "برکه‌ها درست شمال {npc:3389} خوابیده‌اند. وارد آب شو تا کشفشان کنی؛ Laden Mushroomهای Helbrim دورشان رشد می‌کنند. هر Kolkarی را که از کنارش رد می‌شوی برای بازوبندها بکش. {npc:3394} در کمپ Kolkar غرب برکه‌ها ایستاده است.\nمواظب باش: Kolkarها دسته‌ای دور کمپشان غرب برکه‌ها ایستاده‌اند و Stormerها از راه دور کست می‌کنند: از لبه یکی‌یکی پولشان کن. وقتی کسی {quest:4021} مربوط به {npc:3389} را شروع کند، Kolkar Invaderها (16-17) و {npc:9456} (20، الیت) به پست دیده‌بانی‌اش حمله می‌کنند: تا پایان حمله از آن دور بمان."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3389}: {npc:3395} comes out when you kill the Kolkar at the {area:388}, later",
+  "comment": "Step 40: Regthar Deathgate | {npc:3389} Regthar Deathgate · {npc:3395} Verog the Dervish · {area:388} Stagnant Oasis",
+  "fa": "{npc:3389}: {npc:3395} وقتی Kolkarهای {area:388} را بکشی بیرون می‌آید، بعداً"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "West to the {area:383}. Any Witchwing harpy drops a talon: keep to the eastern slopes, where the Witchwing Harpies and Roguefeathers (14-15) nest; the Slayers and Windcallers (16-17) hold the western hills. Savannah Prowlers hunt the plains between {npc:3389} and the hills: take their claws on the way.\nCareful: There are 2 Witchwing Ambushers (level 17-18). They stay stealthed with Sneak while out of combat.",
+  "comment": "{area:383} Dry Hills · {npc:3389} Regthar Deathgate | plural, as words: Savannah Prowlers = {npc:3425} Savannah Prowler · Witchwing Ambushers = {npc:3279} Witchwing Ambusher",
+  "fa": "به سمت غرب برو به {area:383}. هر هارپی Witchwing چنگال دراپ می‌کند: در دامنه‌های شرقی بمان، جایی که Witchwing Harpyها و Roguefeatherها (14-15) لانه دارند؛ Slayerها و Windcallerها (16-17) تپه‌های غربی را گرفته‌اند. Savannah Prowlerها در دشت‌های بین {npc:3389} و تپه‌ها شکار می‌کنند: پنجه‌هایشان را در راه بگیر.\nمواظب باش: 2 Witchwing Ambusher (لول 17-18) هستند. بیرون از مبارزه با Sneak استیلث می‌مانند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The {object:4141} stands at the Venture Co. research site west of the {area:382}. Close the three valves around the drill, use the console again, then take the {item:5089} from {npc:3471} beside it.\nCareful: Several guards stand within aggro range of the valves, respawn in under about 3 minutes, and run at low health to bring back help; nearby mobs also join if you use a valve while they are close.",
+  "comment": "Step 42: Samophlange | {object:4141} Control Console · {area:382} Sludge Fen · {item:5089} Console Key · {npc:3471} Tinkerer Sniggles",
+  "fa": "{object:4141} در سایت تحقیقاتی Venture Co. غرب {area:382} ایستاده است. سه شیر دور دریل را ببند، دوباره از کنسول استفاده کن، بعد {item:5089} را از {npc:3471} کنارش بگیر.\nمواظب باش: چند نگهبان در محدودهٔ اگروی شیرها ایستاده‌اند، در کمتر از حدود 3 دقیقه ریسپاون می‌شوند و با سلامتی کم می‌دوند تا کمک بیاورند؛ ماب‌های نزدیک هم اگر وقتی نزدیک‌اند از شیر استفاده کنی وارد می‌شوند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3442} in {area:392}: on the next {area:392} stop",
+  "comment": "{npc:3442} Sputtervalve · {area:392} Ratchet",
+  "fa": "{npc:3442} در {area:392}: در توقف بعدی {area:392}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Back to the Razormane camp. Geomancers and Defenders hold its eastern half; {npc:3438} walks among them. Careful: Razormane Flesheaters and Berserkers (18-19) are elites in the camp's north-east, near {npc:3438} and the supply crates, and {npc:267307} (20, elite) lies in the cave under {area:1699} beside them: pull {npc:3438} and the quilboar away from them one at a time, and leave the cave alone unless you are in a group.",
+  "comment": "{npc:3438} Kreenig Snarlsnout · {npc:267307} Chol'aruk · {area:1699} Thorn Hill | plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater",
+  "fa": "برگرد به کمپ Razormane. Geomancerها و Defenderها نیمهٔ شرقی‌اش را گرفته‌اند؛ {npc:3438} میانشان راه می‌رود. مواظب باش: Razormane Flesheaterها و Berserkerها (18-19) در شمال‌شرقی کمپ الیت‌اند، نزدیک {npc:3438} و صندوق‌های تدارکات و {npc:267307} (20، الیت) در غار زیر {area:1699} کنارشان خوابیده است: {npc:3438} و کوئیل‌بورها را یکی‌یکی از آن‌ها دور پول کن و غار را رها کن مگر اینکه در گروه باشی."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:267307} (level 20 elite) needs a group of 3 and sits deep in the cave under {area:1699}, past the Razormane Flesheaters and Berserkers (18-19, elite). Skip it if you are alone.",
+  "comment": "{npc:267307} Chol'aruk · {area:1699} Thorn Hill | plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater",
+  "fa": "این‌ها ماب الیت‌اند: پارتی گرفتن تشویق می‌شود، دنبال آدم‌هایی بگرد که با هم انجامش بدهید. {npc:267307} (الیت لول 20) به گروه 3 نفره نیاز دارد و عمیق در غار زیر {area:1699} نشسته است، بعد از Razormane Flesheaterها و Berserkerها (18-19، الیت). اگر تنهایی ردش کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{area:1699} cave",
+  "comment": "{area:1699} Thorn Hill",
+  "fa": "غار {area:1699}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3338} by the inn first, then Helbrim by the north gate, {npc:3429} and {npc:3449} on the tower platform, {npc:3432} by the inn, and {npc:3448} at the south gate last. His seed test waits for the {npc:3395} pass at the {area:388}: go straight on north-west to the {area:383}. After the spores Helbrim offers {quest:853}, a delivery to {zone:1456} within 45 minutes: this route doesn't go there, so leave it (Druids take it on the next Crossroads stop, right before their flight to {zone:1456}).",
+  "comment": "Step 45: The Crossroads | {npc:3338} Sergra Darkthorn · {npc:3429} Thork · {npc:3449} Darsok Swiftdagger · {npc:3432} Mankrik · {npc:3448} Tonga Runetotem · {npc:3395} Verog the Dervish · {area:388} Stagnant Oasis · {area:383} Dry Hills · {quest:853} Apothecary Zamah · {zone:1456} Thunder Bluff",
+  "fa": "اول {npc:3338} کنار مسافرخانه، بعد Helbrim کنار دروازهٔ شمالی، {npc:3429} و {npc:3449} روی سکوی برج، {npc:3432} کنار مسافرخانه و {npc:3448} کنار دروازهٔ جنوبی آخر. تست بذرش منتظر گذر {npc:3395} در {area:388} است: مستقیم ادامه بده به سمت شمال‌غرب به {area:383}. بعد از هاگ‌ها Helbrim، {quest:853} را پیشنهاد می‌دهد، تحویلی به {zone:1456} در 45 دقیقه: این مسیر آنجا نمی‌رود، پس رهایش کن (Druidها آن را در توقف بعدی Crossroads می‌گیرند، درست قبل از پروازشان به {zone:1456})."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3432}: his wife lies at the north edge of the Bristleback camps, later",
+  "comment": "{npc:3432} Mankrik",
+  "fa": "{npc:3432}: همسرش در لبهٔ شمالی کمپ‌های Bristleback خوابیده است، بعداً"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3448}: the bubbling fissure at the {area:388}, on the {npc:3395} pass",
+  "comment": "{npc:3448} Tonga Runetotem · {area:388} Stagnant Oasis · {npc:3395} Verog the Dervish",
+  "fa": "{npc:3448}: شکاف حباب‌دار در {area:388}، در گذر {npc:3395}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "North-west to the {area:383}: the Witchwing Slayers hold their western end; they wear the rings.\nCareful: Some stealthed harpy ambushers wait in the area and stay hidden until you get close. A level 19 elite harpy also patrols there.",
+  "comment": "{area:383} Dry Hills | plural, as words: Witchwing Slayers = {npc:3278} Witchwing Slayer",
+  "fa": "به سمت شمال‌غرب برو به {area:383}: Witchwing Slayerها انتهای غربی‌شان را گرفته‌اند؛ حلقه‌ها را پوشیده‌اند.\nمواظب باش: چند هارپی کمین‌گر استیلث در منطقه منتظرند و تا نزدیک نشوی پنهان می‌مانند. یک هارپی الیت لول 19 هم آنجا گشت می‌زند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "East from the keg toward {quest:881}: {npc:3682} camps below the hills, and his errands lie in the plains beside his camp.",
+  "comment": "Step 50: Vrang Wildgore | {quest:881} Echeyakee · {npc:3682} Vrang Wildgore",
+  "fa": "از بشکه به سمت شرق به طرف {quest:881}: {npc:3682} زیر تپه‌ها کمپ زده است و کارهایش در دشت‌های کنار کمپش خوابیده‌اند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Savannah lions",
+  "comment": "Step 51: Savannah lions",
+  "fa": "شیرهای Savannah"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Savannah Patriarchs roam the plains east of {npc:3682}'s camp, and the Sprung Traps lie among them.",
+  "comment": "{npc:3682} Vrang Wildgore | plural, as words: Savannah Patriarchs = {npc:3241} Savannah Patriarch · Sprung Traps = {object:640104} Sprung Trap",
+  "fa": "Savannah Patriarchها در دشت‌های شرق کمپ {npc:3682} می‌چرخند و Sprung Trapها میانشان خوابیده‌اند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:261366}, the hermit on the ridge behind {npc:3682}: on the next {area:383} visit, with {npc:3452}",
+  "comment": "Step 52: Vrang Wildgore | {npc:261366} Walton · {npc:3682} Vrang Wildgore · {area:383} Dry Hills · {npc:3452} Serena Bloodfeather",
+  "fa": "{npc:261366}، زاهد روی خط‌الرأس پشت {npc:3682}: در سر زدن بعدی به {area:383}، با {npc:3452}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "South-east on the way back to the Crossroads: {quest:881}, a white lion, prowls the plains north of the Razormane camp.\nCareful: Savannah Huntresses roam around the lair. They respawn quickly and often join the fight alongside {quest:881}, so clear them out before you blow the horn.\nSunscale raptors here count toward the heads.",
+  "comment": "Step 53: Echeyakee | {quest:881} Echeyakee",
+  "fa": "به سمت جنوب‌شرق در راه برگشت به Crossroads: {quest:881}، یک شیر سفید، در دشت‌های شمال کمپ Razormane می‌چرخد.\nمواظب باش: Savannah Huntressها دور لانه می‌چرخند. سریع ریسپاون می‌شوند و اغلب کنار {quest:881} وارد دعوا می‌شوند، پس قبل از دمیدن در شاخ پاکشان کن.\nرپتورهای Sunscale اینجا برای سرها حساب‌اند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Finish the Raptor Heads",
+  "comment": "Step 54: Finish the Raptor Heads | plural, as words: Raptor Heads = {item:5062} Raptor Head",
+  "fa": "Raptor Headها را تمام کن"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Still short of twelve? Sunscale Screechers are thickest on the open plains just north of {quest:881}'s lair: finish there, then head back south-west to the Crossroads, keeping west of the Razormane camp.",
+  "comment": "{quest:881} Echeyakee | plural, as words: Sunscale Screechers = {npc:3255} Sunscale Screecher",
+  "fa": "هنوز از دوازده تا کم داری؟ Sunscale Screecherها در دشت‌های باز درست شمال لانهٔ {quest:881} پرتراکم‌ترین‌اند: آنجا تمام کن، بعد برگرد به سمت جنوب‌غرب به Crossroads و غرب کمپ Razormane بمان."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "In from the north gate: {npc:3464} first, {npc:3338} by the inn, then up to {npc:3449} and {npc:3429} on the tower platform, where the flight master stands.",
+  "comment": "Step 55: The Crossroads | {npc:3464} Gazrog · {npc:3338} Sergra Darkthorn · {npc:3449} Darsok Swiftdagger · {npc:3429} Thork",
+  "fa": "از دروازهٔ شمالی وارد شو: اول {npc:3464}، {npc:3338} کنار مسافرخانه، بعد بالا پیش {npc:3449} و {npc:3429} روی سکوی برج، جایی که مسئول پرواز ایستاده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3464}: the {quest:3281}, in a raptor nest north-west of {area:385}",
+  "comment": "{npc:3464} Gazrog · {quest:3281} Stolen Silver · {area:385} Northwatch Hold",
+  "fa": "{npc:3464}: {quest:3281}، در لانهٔ رپتوری شمال‌غربی {area:385}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3390}: 45 minutes, for Zamah on the {zone:1456} step next",
+  "comment": "{npc:3390} Apothecary Helbrim · {zone:1456} Thunder Bluff",
+  "fa": "{npc:3390}: 45 دقیقه، برای Zamah در مرحلهٔ بعدی {zone:1456}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3338}: the raptor nests south of the Crossroads",
+  "comment": "{npc:3338} Sergra Darkthorn",
+  "fa": "{npc:3338}: لانه‌های رپتور جنوب Crossroads"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3449}, on the tower: {quest:876} leads the harpies in the {area:383}",
+  "comment": "{npc:3449} Darsok Swiftdagger · {quest:876} Serena Bloodfeather · {area:383} Dry Hills",
+  "fa": "{npc:3449}، روی برج: {quest:876} هارپی‌ها را در {area:383} رهبری می‌کند"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Fly from the Crossroads to {area:1638}. {quest:853} waits in the {area:2197}, the cave under {area:1640}: hand in the spores there first, while their time runs. Then {npc:3033} trains you on {area:1639}.",
+  "comment": "Step 56: Thunder Bluff | {area:1638} Thunder Bluff · {quest:853} Apothecary Zamah · {area:2197} Pools of Vision · {area:1640} Spirit Rise · {npc:3033} Turak Runetotem · {area:1639} Elder Rise",
+  "fa": "از Crossroads به {area:1638} پرواز کن. {quest:853} در {area:2197} منتظر است، غار زیر {area:1640}: اول هاگ‌ها را آنجا تحویل بده، وقتی وقتشان می‌گذرد. بعد {npc:3033} روی {area:1639} به تو آموزش می‌دهد."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:853}, in the {area:2197}",
+  "comment": "{quest:853} Apothecary Zamah · {area:2197} Pools of Vision",
+  "fa": "{quest:853}، در {area:2197}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:11802} stands upstairs in his building in {area:2361}: go up inside, the arrow cannot tell the floors apart. The Shrine Baubles lie on the bed of {area:656} and fade within minutes: swim one straight to the {area:2362} on the north-west shore, use it there and speak to {npc:11799}. {quest:28} runs on a timer: no teleport or Hearthstone until {npc:11799} has it.",
+  "comment": "{npc:11802} Dendrite Starblaze · {area:2361} Nighthaven · {area:656} Lake Elune'ara · {area:2362} Shrine of Remulos · {npc:11799} Tajarri · {quest:28} Trial of the Lake | plural, as words: Shrine Baubles = {item:15877} Shrine Bauble",
+  "fa": "{npc:11802} طبقهٔ بالای ساختمانش در {area:2361} ایستاده است: از داخل برو بالا، پیکان طبقه‌ها را از هم تشخیص نمی‌دهد. Shrine Baubleها در بستر {area:656} خوابیده‌اند و در چند دقیقه محو می‌شوند: یکی را مستقیم شنا کن تا {area:2362} در ساحل شمال‌غربی، آنجا استفاده‌اش کن و با {npc:11799} حرف بزن. {quest:28} تایمر دارد: تا {npc:11799} آن را نگیرد هیچ تلپورتی یا Hearthstoneی نیست."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:6127}: {area:384}, next guide",
+  "comment": "{quest:6127} The Principal Source · {area:384} Dreadmist Peak",
+  "fa": "{quest:6127}: {area:384}، راهنمای بعدی"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "At the {area:2362} terrace, beside {npc:11799}",
+  "comment": "{area:2362} Shrine of Remulos · {npc:11799} Tajarri",
+  "fa": "در تراس {area:2362}، کنار {npc:11799}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:11799}, at the {area:2362}",
+  "comment": "{npc:11799} Tajarri · {area:2362} Shrine of Remulos",
+  "fa": "{npc:11799}، در {area:2362}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:30}, carried: one half pendant in the {area:382} in this guide, the other underwater off Silverpine on the way to {area:287} at 21; the pendant is handed in after {area:287}",
+  "comment": "{quest:30} Trial of the Sea Lion · {area:382} Sludge Fen · {area:287} Hillsbrad",
+  "fa": "{quest:30}، همراهت: یک نیم‌آویز در {area:382} در این راهنما، دیگری زیر آب کنار Silverpine در راه {area:287} در 21؛ آویز بعد از {area:287} تحویل داده می‌شود"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:11798} in {area:2361} flies druids there",
+  "comment": "{npc:11798} Bunthen Plainswind · {area:2361} Nighthaven",
+  "fa": "{npc:11798} در {area:2361} Druidها را آنجا پرواز می‌دهد"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Fly from {zone:1456} straight on to {area:392}.",
+  "comment": "{zone:1456} Thunder Bluff · {area:392} Ratchet",
+  "fa": "از {zone:1456} مستقیم ادامه بده به {area:392}."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Crossroads flight master",
+  "comment": "Step 60: Fly to Ratchet",
+  "fa": "مسئول پرواز Crossroads"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "WANTED poster",
+  "comment": "Step 61: Ratchet",
+  "fa": "پوستر WANTED"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "For your {area:718} run: {npc:3446}'s next errand, {quest:1491}.",
+  "comment": "Step 62: Mebok Mizzyrix | {area:718} Wailing Caverns · {npc:3446} Mebok Mizzyrix · {quest:1491} Smart Drinks",
+  "fa": "برای ران {area:718} تو: کار بعدی {npc:3446}، {quest:1491}."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3292}: tusks and kidneys below {npc:3682}'s camp, horn from Stormsnouts near {area:378}",
+  "comment": "{npc:3292} Brewmaster Drohn · {npc:3682} Vrang Wildgore · {area:378} Camp Taurajo | plural, as words: Stormsnouts = {npc:3240} Stormsnout",
+  "fa": "{npc:3292}: عاج‌ها و کلیه‌ها زیر کمپ {npc:3682}، شاخ از Stormsnoutها نزدیک {area:378}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3442}: keep it, {quest:1483} is on the {area:1076} in Stonetalon, at the end of this guide",
+  "comment": "Step 64: Ratchet | {npc:3442} Sputtervalve · {quest:1483} Ziz Fizziks · {area:1076} Webwinder Path",
+  "fa": "{npc:3442}: نگهش دار، {quest:1483} روی {area:1076} در Stonetalon است، در پایان این راهنما"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3442}: {npc:9316} stands on the road north of the Crossroads, on the way to the {area:382}",
+  "comment": "{npc:3442} Sputtervalve · {npc:9316} Wenikee Boltbucket · {area:382} Sludge Fen",
+  "fa": "{npc:3442}: {npc:9316} در جادهٔ شمال Crossroads ایستاده است، در راه {area:382}"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:209797} (level 20 elite) needs a group of 2. Skip it if you are alone.",
+  "comment": "Step 65: Bruuz | {npc:209797} Bruuz",
+  "fa": "این‌ها ماب الیت‌اند: پارتی گرفتن تشویق می‌شود، دنبال آدم‌هایی بگرد که با هم انجامش بدهید. {npc:209797} (الیت لول 20) به گروه 2 نفره نیاز دارد. اگر تنهایی ردش کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3391} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 66: Ratchet | {npc:3391} Gazlowe",
+  "fa": "{npc:3391} طبقهٔ بالای ساختمانش ایستاده است: از داخل برو بالا، پیکان طبقه‌ها را از هم تشخیص نمی‌دهد."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Raptor nests",
+  "comment": "Step 67: Raptor nests",
+  "fa": "لانه‌های رپتور"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Sunscale Scytheclaws guard the three nests. Most Sunscale raptors drop a {item:5165}, and each nest takes one.",
+  "comment": "{item:5165} Sunscale Feather | plural, as words: Sunscale Scytheclaws = {npc:3256} Sunscale Scytheclaw",
+  "fa": "Sunscale Scytheclawها از سه لانه نگهبانی می‌دهند. بیشتر رپتورهای Sunscale یک {item:5165} دراپ می‌کنند و هر لانه یکی می‌گیرد."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{area:1697}: kill these as you meet them",
+  "comment": "Step 68: Raptor Grounds: kill these as you meet them | {area:1697} Raptor Grounds",
+  "fa": "{area:1697}: این‌ها را همان‌طور که بهشان می‌رسی بکش"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Sunscale Scytheclaws hunt the plains around the {area:1697}; they drop the horns. {npc:3446} takes them back in {area:392}; any still missing come with {npc:3682}'s hills later.\nSouth-east toward the coast: the stolen silver lies in a raptor nest north-west of {area:385}.",
+  "comment": "{area:1697} Raptor Grounds · {npc:3446} Mebok Mizzyrix · {area:392} Ratchet · {npc:3682} Vrang Wildgore · {area:385} Northwatch Hold | plural, as words: Sunscale Scytheclaws = {npc:3256} Sunscale Scytheclaw",
+  "fa": "Sunscale Scytheclawها در دشت‌های دور {area:1697} شکار می‌کنند؛ شاخ‌ها را دراپ می‌کنند. {npc:3446} آن‌ها را در {area:392} پس می‌گیرد؛ هر کدام هنوز کم باشد با تپه‌های {npc:3682} بعداً می‌آید.\nبه سمت جنوب‌شرق به طرف ساحل: سیلور دزدیده‌شده در لانهٔ رپتوری شمال‌غربی {area:385} خوابیده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "East to the beach, at the south end of the pirate camp: the crate of boots and the fragile crate with the lens sit there, and {npc:3467} (16) stands beside them.",
+  "comment": "Step 69: Stolen Booty | {npc:3467} Baron Longshore",
+  "fa": "به سمت شرق برو به ساحل، در انتهای جنوبی کمپ دزدهای دریایی: صندوق چکمه‌ها و صندوق شکننده با عدسی آنجا نشسته‌اند و {npc:3467} (16) کنارشان ایستاده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Back north along the beach to {area:392}.",
+  "comment": "Step 70: Ratchet | {area:392} Ratchet",
+  "fa": "در امتداد ساحل به سمت شمال برگرد به {area:392}."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3446}, beside the WANTED poster",
+  "comment": "{npc:3446} Mebok Mizzyrix",
+  "fa": "{npc:3446}، کنار پوستر WANTED"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3490} beside {npc:3448} sells {item:2449}, three at a time until he restocks.",
+  "comment": "Step 75: Dreadmist Peak | {npc:3490} Hula'mahi · {npc:3448} Tonga Runetotem · {item:2449} Earthroot",
+  "fa": "{npc:3490} کنار {npc:3448}، {item:2449} می‌فروشد، سه‌تا سه‌تا تا دوباره موجود کند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{item:2449} from {npc:3490}; herbalists pick it on the plains",
+  "comment": "{item:2449} Earthroot · {npc:3490} Hula'mahi",
+  "fa": "{item:2449} از {npc:3490}؛ گیاه‌کارها آن را در دشت‌ها می‌چینند"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Kolkar camp",
+  "comment": "Step 76: Kolkar camp",
+  "fa": "کمپ Kolkar"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Lost Barrens Kodos roam the plains around the Kolkar camp north-west of {npc:3389}; herbalists pick {item:2449} there too.",
+  "comment": "{npc:3389} Regthar Deathgate · {item:2449} Earthroot | plural, as words: Lost Barrens Kodos = {npc:3234} Lost Barrens Kodo",
+  "fa": "Lost Barrens Kodoها در دشت‌های دور کمپ Kolkar شمال‌غربی {npc:3389} می‌چرخند؛ گیاه‌کارها آنجا هم {item:2449} می‌چینند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "North along the road from the Crossroads toward the {area:382}: {npc:9316} stands at her camp beside the road.",
+  "comment": "Step 77: Wenikee Boltbucket | {area:382} Sludge Fen · {npc:9316} Wenikee Boltbucket",
+  "fa": "در امتداد جاده از Crossroads به سمت شمال به طرف {area:382}: {npc:9316} در کمپش کنار جاده ایستاده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:3439} stands inside the Venture Co. camp in the {area:382}; {npc:3445} carries the key.",
+  "comment": "Step 78: Ignition | {npc:3439} Wizzlecrank's Shredder · {area:382} Sludge Fen · {npc:3445} Supervisor Lugwizzle",
+  "fa": "{npc:3439} داخل کمپ Venture Co. در {area:382} ایستاده است؛ {npc:3445} کلید را دارد."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The {object:177794} lies at the north edge of the {area:382}, by the Venture Co. tower. It holds the {item:15883} for {quest:30}.",
+  "comment": "Step 79: Strange Lockbox | {object:177794} Strange Lockbox · {area:382} Sludge Fen · {item:15883} Half Pendant of Aquatic Agility · {quest:30} Trial of the Sea Lion",
+  "fa": "{object:177794} در لبهٔ شمالی {area:382} خوابیده است، کنار برج Venture Co. آن {item:15883} برای {quest:30} را دارد."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Wizzlecrank drives his shredder out of the camp: stay with him and kill whatever attacks him. {npc:3442} takes it in {area:392}.\nCareful: The route leads west and climbs a ramp. Once you reach the top, two Venture Company mobs ambush you.",
+  "comment": "Step 80: The Escape | {npc:3442} Sputtervalve · {area:392} Ratchet",
+  "fa": "Wizzlecrank خردکننده‌اش را از کمپ بیرون می‌راند: با او بمان و هر چه به او حمله می‌کند بکش. {npc:3442} آن را در {area:392} می‌گیرد.\nمواظب باش: مسیر به سمت غرب می‌رود و از یک رمپ بالا می‌رود. وقتی به بالا رسیدی، دو ماب Venture Company کمینت می‌کنند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The tool buckets with the slugs lie around the Venture Co. drill site in the {area:382}.",
+  "comment": "Step 81: Nugget Slugs | {area:382} Sludge Fen",
+  "fa": "سطل‌های ابزار با حلزون‌ها دور سایت دریل Venture Co. در {area:382} خوابیده‌اند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "The Venture Co. Overseers and Enforcers at the mine in the north-east corner of the zone drop the {item:5097}.",
+  "comment": "{item:5097} Cats Eye Emerald | plural, as words: Venture Co. Overseers = {npc:3286} Venture Co. Overseer",
+  "fa": "Venture Co. Overseerها و Enforcerها در معدن گوشهٔ شمال‌شرقی زون {item:5097} را دراپ می‌کنند."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "West from the mine to {npc:9316}'s camp, then west toward the {area:383} for {npc:261366} and {quest:876}.",
+  "comment": "Step 83: Wenikee Boltbucket | {npc:9316} Wenikee Boltbucket · {area:383} Dry Hills · {npc:261366} Walton · {quest:876} Serena Bloodfeather",
+  "fa": "از معدن به سمت غرب برو به کمپ {npc:9316}، بعد به سمت غرب به طرف {area:383} برای {npc:261366} و {quest:876}."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Keep it: {quest:3923} is in {zone:1454}'s {object:172958}, on the {zone:1454} trip at 20",
+  "comment": "{quest:3923} Rilli Greasygob · {zone:1454} Orgrimmar · {object:172958} Valley of Honor",
+  "fa": "نگهش دار: {quest:3923} در {object:172958} مربوط به {zone:1454} است، در سفر {zone:1454} در 20"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:821}: lions and plainstriders",
+  "comment": "Step 84: Chen's Empty Keg: lions and plainstriders | {quest:821} Chen's Empty Keg",
+  "fa": "{quest:821}: شیرها و Plainstriderها"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Savannah Prowlers (14-15) and Ornery Plainstriders (16-17) roam the plains west of {npc:9316} on the way to the {area:383}: gather the tusks and kidneys here.",
+  "comment": "{npc:9316} Wenikee Boltbucket · {area:383} Dry Hills | plural, as words: Savannah Prowlers = {npc:3425} Savannah Prowler · Ornery Plainstriders = {npc:3245} Ornery Plainstrider",
+  "fa": "Savannah Prowlerها (14-15) و Ornery Plainstriderها (16-17) در دشت‌های غرب {npc:9316} در راه {area:383} می‌چرخند: عاج‌ها و کلیه‌ها را اینجا جمع کن."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:261366}, the hermit, stands on the ridge behind {npc:3682}'s camp.",
+  "comment": "Step 85: Walton | {npc:261366} Walton · {npc:3682} Vrang Wildgore",
+  "fa": "{npc:261366}، زاهد، روی خط‌الرأس پشت کمپ {npc:3682} ایستاده است."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{npc:262119} and his marines hold the wrecked caravan south of {npc:261366}. The marines are linked: pulling one calls the rest. Pull from the edge and run; they leash short, so you can thin the camp one at a time before tackling the Corporal.",
+  "comment": "Step 86: Trouble in the Valley | {npc:262119} Corporal Adamore · {npc:261366} Walton",
+  "fa": "{npc:262119} و تفنگدارهای دریایی‌اش کاروان خراب‌شدهٔ جنوب {npc:261366} را گرفته‌اند. تفنگدارهای دریایی لینک‌اند: پول کردن یکی بقیه را صدا می‌زند. از لبه پول کن و بدو؛ لیش کوتاهی دارند، پس می‌توانی کمپ را یکی‌یکی خلوت کنی قبل از اینکه سراغ سرجوخه بروی."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "Assist {npc:261366}: stay by him when {npc:261367} and the {area:21} marines come up the ridge",
+  "comment": "Step 87: Walton | {npc:261366} Walton · {npc:261367} Terry Longdrink · {area:21} Kul Tiras",
+  "fa": "به {npc:261366} کمک کن: وقتی {npc:261367} و تفنگدارهای دریایی {area:21} از خط‌الرأس بالا می‌آیند کنارش بمان"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "West along the {area:383} ridge from {npc:261366}: {quest:876} (level 20) leads the Witchwing harpies in the hills to the west.\nCareful: The route in passes stealthed Harpy Ambushers and an elite harpy that patrols.",
+  "comment": "{area:383} Dry Hills · {npc:261366} Walton · {quest:876} Serena Bloodfeather | was: [\"North to the {area:383}: {quest:876} leads the Witchwing harpies in the hills to the west.\\nCareful: The route in passes stealthed Harpy Ambushers and an elite harpy that patrols.\"] = \"Kuzeye, {area:383} tepelerine: batıdaki tepelerde Witchwing harpilerine {quest:876} önderlik eder.\\nDikkat: İçeri giden yol, gizlenmiş Harpy Ambushers'ın ve devriye gezen elit bir harpinin yanından geçer.\"",
+  "fa": "در امتداد خط‌الرأس {area:383} از {npc:261366} به سمت غرب برو: {quest:876} (لول 20) هارپی‌های Witchwing را در تپه‌های غرب رهبری می‌کند.\nمواظب باش: مسیر داخل از کنار Harpy Ambusherهای استیلث و یک هارپی الیت که گشت می‌زند رد می‌شود."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "{quest:865}, if still open: Sunscale Scytheclaws prowl among the lions below {npc:3682}'s camp",
+  "comment": "{quest:865} Raptor Horns · {npc:3682} Vrang Wildgore | plural, as words: Sunscale Scytheclaws = {npc:3256} Sunscale Scytheclaw",
+  "fa": "{quest:865}، اگر هنوز باز است: Sunscale Scytheclawها میان شیرهای زیر کمپ {npc:3682} می‌چرخند"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "the Crossroads",
+  "comment": "Step 89: the Crossroads",
+  "fa": "Crossroads"
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "South down the road to the Crossroads: {npc:3449} stands on the tower platform, {npc:3448} at the south gate.",
+  "comment": "{npc:3449} Darsok Swiftdagger · {npc:3448} Tonga Runetotem",
+  "fa": "جاده را به سمت جنوب پایین برو تا Crossroads: {npc:3449} روی سکوی برج ایستاده است، {npc:3448} کنار دروازهٔ جنوبی."
+ },
+ {
+  "guide": "forever/horde/02-the-barrens",
+  "en": "He gives you the {item:15826}",
+  "comment": "{item:15826} Curative Animal Salve",
+  "fa": "او {item:15826} را به تو می‌دهد"
+ }
+]

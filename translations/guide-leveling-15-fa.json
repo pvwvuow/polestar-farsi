@@ -1,0 +1,1238 @@
+[
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:3418} stands at {area:378}, where the road from {zone:1412} meets the {area:458} north to the Crossroads.",
+  "comment": "Step 84: Kirge Sternhorn | {npc:3418} Kirge Sternhorn · {area:378} Camp Taurajo · {zone:1412} Mulgore · {area:458} Gold Road",
+  "fa": "{npc:3418} در {area:378} ایستاده است، جایی که جادهٔ {zone:1412} به {area:458} به سمت شمال تا Crossroads می‌رسد."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:3418}: for {npc:3429} at the Crossroads",
+  "comment": "{npc:3418} Kirge Sternhorn · {npc:3429} Thork",
+  "fa": "{npc:3418}: برای {npc:3429} در Crossroads"
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:10378}, beside {npc:3418}",
+  "comment": "{npc:10378} Omusa Thunderhorn · {npc:3418} Kirge Sternhorn",
+  "fa": "{npc:10378}، کنار {npc:3418}"
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "Leave {zone:1412} by the south-eastern pass and follow the road to the Crossroads. {npc:3448} stands at the south gate, {quest:860} by the inn, {npc:3615} on the tower platform. {area:380}' own quests come after {zone:1421}, in the {zone:1413} guide.",
+  "comment": "Step 86: The Crossroads | {zone:1412} Mulgore · {npc:3448} Tonga Runetotem · {quest:860} Sergra Darkthorn · {npc:3615} Devrak · {area:380} The Crossroads · {zone:1421} Silverpine Forest · {zone:1413} Barrens",
+  "fa": "از گذرگاه جنوب‌شرقی از {zone:1412} بیرون برو و جاده را تا Crossroads دنبال کن. {npc:3448} کنار دروازهٔ جنوبی ایستاده است، {quest:860} کنار مسافرخانه و {npc:3615} روی سکوی برج. کوئست‌های خود {area:380} بعد از {zone:1421}، در راهنمای {zone:1413} می‌آیند."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:3429}, by the wind rider tower",
+  "comment": "{npc:3429} Thork",
+  "fa": "{npc:3429}، کنار برج مسئول گریفون"
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:3615}, the wind rider master",
+  "comment": "{npc:3615} Devrak",
+  "fa": "{npc:3615}، مسئول گریفون"
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:3483} sells armor on the north side of the Crossroads. His bundle goes to {npc:3615}, who sends it with you on the flight to {zone:1456} you take for {npc:3033} anyway.",
+  "comment": "Step 87: Jahan Hawkwing | {npc:3483} Jahan Hawkwing · {npc:3615} Devrak · {zone:1456} Thunder Bluff · {npc:3033} Turak Runetotem",
+  "fa": "{npc:3483} در سمت شمال Crossroads زره می‌فروشد. بسته‌اش پیش {npc:3615} می‌رود، که آن را با تو در پرواز به {zone:1456} می‌فرستد؛ پروازی که به هر حال برای {npc:3033} می‌گیری."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "Class turn-in in {area:1638}",
+  "comment": "Step 88: Class turn-in in Thunder Bluff | {area:1638} Thunder Bluff",
+  "fa": "تحویل کلاس در {area:1638}"
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:8359}, by the wind riders on the central rise",
+  "comment": "{npc:8359} Ahanu",
+  "fa": "{npc:8359}، کنار گریفون‌ها روی بلندی مرکزی"
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:5907} stands alone on the ridge above the Razormane camp, north-east of the Crossroads on the road to {area:379}.",
+  "comment": "Step 93: Kranal Fiss | {npc:5907} Kranal Fiss · {area:379} Far Watch Post",
+  "fa": "{npc:5907} تنها روی خط‌الرأس بالای کمپ Razormane ایستاده است، شمال‌شرق Crossroads در جادهٔ {area:379}."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{area:379} sits above the {area:814} bridge on the road to {zone:1454}: {npc:5810} stands beside {npc:3337}.",
+  "comment": "Step 94: Uzzek | {area:379} Far Watch Post · {area:814} Southfury River · {zone:1454} Orgrimmar · {npc:5810} Uzzek · {npc:3337} Kargal Battlescar",
+  "fa": "{area:379} بالای پل {area:814} در جادهٔ {zone:1454} نشسته است: {npc:5810} کنار {npc:3337} ایستاده است."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "Over the bridge below {area:379} and south along the {zone:1411} bank of the river to where a narrow trail climbs the mountain: {npc:5900} keeps the shrine at the top. Mind the edges on the way up, and come back down the same trail.",
+  "comment": "Step 95: Telf Joolam | {area:379} Far Watch Post · {zone:1411} Durotar · {npc:5900} Telf Joolam",
+  "fa": "از پل زیر {area:379} رد شو و در امتداد ساحل {zone:1411} رودخانه به سمت جنوب برو تا جایی که مسیر باریکی از کوه بالا می‌رود: {npc:5900} زیارتگاه بالای آن را نگه می‌دارد. در راه بالا مراقب لبه‌ها باش و از همان مسیر برگرد پایین."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "Thunder Lizards and Lightning Hides graze on {area:369}, beside the road north to {zone:1454}; any of them can drop a {item:6486}. {npc:5810} takes them when the next guide passes {area:379}.\nCareful: Halikor, a level 12 elite, roams {area:369} among the lizards: watch for him before you pull.",
+  "comment": "{area:369} Thunder Ridge · {zone:1454} Orgrimmar · {item:6486} Singed Scale · {npc:5810} Uzzek · {area:379} Far Watch Post | plural, as words: Thunder Lizards = {npc:3130} Thunder Lizard · Lightning Hides = {npc:3131} Lightning Hide",
+  "fa": "Thunder Lizardها و Lightning Hideها در {area:369}، کنار جادهٔ شمال به {zone:1454} چرا می‌کنند؛ هر کدامشان می‌تواند یک {item:6486} دراپ کند. {npc:5810} وقتی راهنمای بعدی از {area:379} رد می‌شود آن‌ها را تحویل می‌گیرد.\nمواظب باش: Halikor، یک الیت لول 12، در {area:369} میان مارمولک‌ها پرسه می‌زند: قبل از پول‌کردن مراقبش باش."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "{npc:3293} camps beside the road north to {zone:1454}, below {area:370}. The stolen sacks lie along the road just east of him.",
+  "comment": "Step 97: Rezlak | {npc:3293} Rezlak · {zone:1454} Orgrimmar · {area:370} Drygulch Ravine",
+  "fa": "{npc:3293} کنار جادهٔ شمال به {zone:1454}، زیر {area:370} کمپ زده است. کیسه‌های دزدیده‌شده در امتداد جاده درست شرق او قرار دارند."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "Savages and Storm Witches nest in {area:370}, east of {npc:3293}. A Storm Witch drops the {item:277661}, which starts {quest:97281}.\nShamans: the Burning Blade Cultists by {area:371}, at the ravine's south end, drop the {item:6652}. The {item:5026} comes from the Razormane on the next guide's first visit to their camp.",
+  "comment": "{area:370} Drygulch Ravine · {npc:3293} Rezlak · {item:277661} Dull Storm Orb · {quest:97281} A Simmering Storm · {area:371} Dustwind Cave · {item:6652} Reagent Pouch · {item:5026} Fire Tar | plural, as words: Burning Blade Cultists = {npc:3199} Burning Blade Cultist",
+  "fa": "Savageها و Storm Witchها در {area:370}، شرق {npc:3293} لانه کرده‌اند. یک Storm Witch، {item:277661} را دراپ می‌کند که {quest:97281} را شروع می‌کند.\nShamanها: Burning Blade Cultistهای کنار {area:371}، در انتهای جنوبی دره، {item:6652} را دراپ می‌کنند. {item:5026} از Razormaneها در اولین بازدید راهنمای بعدی از کمپشان می‌آید."
+ },
+ {
+  "guide": "forever/horde/tauren/01-mulgore",
+  "en": "From {npc:3293}'s camp, go on to {zone:1454}'s main gate, a few hundred yards away. The next guide starts in {zone:1454} and takes the zeppelin to {zone:1420} and {zone:1421}.",
+  "comment": "{npc:3293} Rezlak · {zone:1454} Orgrimmar · {zone:1420} Tirisfal Glades · {zone:1421} Silverpine Forest",
+  "fa": "از کمپ {npc:3293} به دروازهٔ اصلی {zone:1454} ادامه بده، چند صد یارد آن‌طرف‌تر. راهنمای بعدی در {zone:1454} شروع می‌شود و زپلین را به {zone:1420} و {zone:1421} می‌گیرد."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:3707}, the priest trainer at the Den",
+  "comment": "{npc:3707} Ken'jai",
+  "fa": "{npc:3707}، مربی Priest در Den"
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:9796} stands just outside the Den's entrance.",
+  "comment": "Step 6: Galgar | {npc:9796} Galgar",
+  "fa": "{npc:9796} درست بیرون ورودی Den ایستاده است."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:11378} first, just east of the Den as you come down from the cave; then inside the Den ({npc:3143}, your trainer, {npc:3707}), and {npc:3145} and {npc:5887} at the entrance on the way out east to {npc:6786}.",
+  "comment": "Step 19: Zureetha Fargaze | {npc:11378} Foreman Thazz'ril · {npc:3143} Gornek · {npc:3707} Ken'jai · {npc:3145} Zureetha Fargaze · {npc:5887} Canaga Earthcaller · {npc:6786} Ukor",
+  "fa": "اول {npc:11378}، درست شرق Den وقتی از غار پایین می‌آیی؛ بعد داخل Den ({npc:3143}، مربی تو، {npc:3707})، و {npc:3145} و {npc:5887} در ورودی در راه خروج به سمت شرق پیش {npc:6786}."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:3707}, the priest trainer at the Den: for {npc:3706} in {area:362}",
+  "comment": "{npc:3707} Ken'jai · {npc:3706} Tai'jin · {area:362} Razor Hill",
+  "fa": "{npc:3707}، مربی Priest در Den: برای {npc:3706} در {area:362}"
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "Follow the road east out of the valley to {area:367} on the coast.\nCareful: Ukorsbane (8) is elite and walks among the Ridgeshade spiders in the camp south of {area:362}: pull the spiders away from him.",
+  "comment": "Step 22: Sen'jin Village | {area:367} Sen'jin Village · {area:362} Razor Hill",
+  "fa": "جاده را به سمت شرق بیرون از دره تا {area:367} در ساحل دنبال کن.\nمواظب باش: Ukorsbane (8) الیت است و میان عنکبوت‌های Ridgeshade در کمپ جنوب {area:362} راه می‌رود: عنکبوت‌ها را از او دور پول کن."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "Priests: {quest:5648} counts only {spell:613} (Rank 2). {npc:3706} trains priests too: learn it from her now if you have not yet.",
+  "comment": "Step 33: Razor Hill | {quest:5648} Garments of Spirituality · {spell:613} Lesser Heal · {npc:3706} Tai'jin",
+  "fa": "Priestها: {quest:5648} فقط {spell:613} (Rank 2) را حساب می‌کند. {npc:3706} هم به Priestها آموزش می‌دهد: اگر هنوز یادش نگرفته‌ای، همین حالا از او یادش بگیر."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:3706}, in the barracks beside {npc:266940}",
+  "comment": "{npc:3706} Tai'jin · {npc:266940} Turroc",
+  "fa": "{npc:3706}، در سربازخانه کنار {npc:266940}"
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:12430} kneels behind the rocks just off the road south of {area:362}, on your way to the keep. Cast {spell:613} (Rank 2) on her, then {spell:1243}: Rank 1 of {spell:613} does not count.",
+  "comment": "Step 40: Grunt Kor'ja | {npc:12430} Grunt Kor'ja · {area:362} Razor Hill · {spell:613} Lesser Heal · {spell:1243} Power Word: Fortitude",
+  "fa": "{npc:12430} پشت سنگ‌ها درست کنار جادهٔ جنوب {area:362} زانو زده است، در راهت به قلعه. {spell:613} (Rank 2) را رویش کست کن، بعد {spell:1243} را: Rank 1 از {spell:613} حساب نمی‌شود."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "Heal and fortify {npc:12430}",
+  "comment": "{npc:12430} Grunt Kor'ja",
+  "fa": "{npc:12430} را هیل کن و Fortitude بزن"
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:3706}, beside {npc:266940}: the {item:16606}",
+  "comment": "{npc:3706} Tai'jin · {npc:266940} Turroc · {item:16606} Juju Hex Robes",
+  "fa": "{npc:3706}، کنار {npc:266940}: {item:16606}"
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "Makrura and surf crawlers line the beaches north-east of Sen'jin; the Taillasher eggs sit in nests along the beach.\nThe gnomish toolboxes lie in the wreckage along the shore east and south-east of {area:362}. Follow the shore south to Sen'jin.",
+  "comment": "{area:362} Razor Hill",
+  "fa": "Makruraها و surf crawlerها ساحل‌های شمال‌شرق Sen'jin را پر کرده‌اند؛ تخم‌های Taillasher در لانه‌هایی در امتداد ساحل قرار دارند.\nجعبه‌ابزارهای گنومی در لاشه‌ها در امتداد ساحل شرق و جنوب‌شرق {area:362} قرار دارند. ساحل را به سمت جنوب تا Sen'jin دنبال کن."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "Wade across to the northern Echo Isle. The Matriarch prowls among the raptors there; Durotar Tigers roam the isle and the shore south of Sen'jin.",
+  "comment": "Step 49: Bloodtalon Matriarch | plural, as words: Durotar Tigers = {npc:3121} Durotar Tiger",
+  "fa": "از آب رد شو تا Echo Isle شمالی. Matriarch میان رپتورهای آنجا پرسه می‌زند؛ Durotar Tigerها در جزیره و ساحل جنوب Sen'jin پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "Head south through the isles. The Loa idols lie all over the southern isles; Voodoo and Hexed Trolls hold them and drop the Hexed Pendants. {quest:826} and Minshina's cage are on the southernmost isle.\nCareful: the trolls stand close together and the Voodoo Trolls cast from range: pull one at a time. {quest:826} himself is level 10.\nWade back west to the shore south of Sen'jin when the isles are done.",
+  "comment": "{quest:826} Zalazane | plural, as words: Hexed Trolls = {npc:3207} Hexed Troll · Hexed Pendants = {item:275724} Hexed Pendant · Voodoo Trolls = {npc:3206} Voodoo Troll",
+  "fa": "به سمت جنوب از میان جزیره‌ها برو. بت‌های Loa در همهٔ جزیره‌های جنوبی قرار دارند؛ Voodoo Trollها و Hexed Trollها آن‌ها را نگه می‌دارند و Hexed Pendantها را دراپ می‌کنند. {quest:826} و قفس Minshina در جنوبی‌ترین جزیره هستند.\nمواظب باش: ترول‌ها نزدیک هم ایستاده‌اند و Voodoo Trollها از راه دور کست می‌کنند: هر بار یکی را پول کن. خود {quest:826} لول 10 است.\nوقتی جزیره‌ها تمام شدند، از آب به سمت غرب برگرد به ساحل جنوب Sen'jin."
+ },
+ {
+  "guide": "forever/horde/troll/01-durotar",
+  "en": "{npc:3706}, for {npc:6018} in {zone:1454}: keep it",
+  "comment": "{npc:3706} Tai'jin · {npc:6018} Ur'kyo · {zone:1454} Orgrimmar",
+  "fa": "{npc:3706}، برای {npc:6018} در {zone:1454}: نگهش دار"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "You rise in the crypt at the south end of {area:154}. {npc:1568} waits just outside.",
+  "comment": "Step 1: Undertaker Mordo | {area:154} Deathknell · {npc:1568} Undertaker Mordo",
+  "fa": "در دخمهٔ انتهای جنوبی {area:154} برمی‌خیزی. {npc:1568} درست بیرون منتظر است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Follow the path north into {area:154}; Sarvis stands in front of the church.",
+  "comment": "Step 2: Shadow Priest Sarvis | {area:154} Deathknell",
+  "fa": "مسیر را به سمت شمال داخل {area:154} دنبال کن؛ Sarvis جلوی کلیسا ایستاده است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Mindless Zombies",
+  "comment": "Step 3: Mindless Zombies | plural, as words: Mindless Zombies = {npc:1501} Mindless Zombie",
+  "fa": "Mindless Zombieها"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The zombies shamble around the graveyard and the houses just east of the church.",
+  "comment": "",
+  "fa": "زامبی‌ها دور قبرستان و خانه‌های درست شرق کلیسا تلوتلوخوران راه می‌روند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1569}: the scroll for {npc:244808}",
+  "comment": "Step 4: Shadow Priest Sarvis | {npc:1569} Shadow Priest Sarvis · {npc:244808} Aramis Hammerhand",
+  "fa": "{npc:1569}: طومار برای {npc:244808}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1661}, beside the church; inside",
+  "comment": "{npc:1661} Novice Elreth",
+  "fa": "{npc:1661}، کنار کلیسا؛ داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2119}, the warrior trainer; inside",
+  "comment": "{npc:2119} Dannal Stern",
+  "fa": "{npc:2119}، مربی Warrior؛ داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2122}, the rogue trainer",
+  "comment": "{npc:2122} David Trias",
+  "fa": "{npc:2122}، مربی Rogue"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2123}, the priest trainer in the church",
+  "comment": "{npc:2123} Dark Cleric Duesten",
+  "fa": "{npc:2123}، مربی Priest در کلیسا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2124}, the mage trainer, in the church",
+  "comment": "{npc:2124} Isabella",
+  "fa": "{npc:2124}، مربی Mage، در کلیسا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2126}, the warlock trainer",
+  "comment": "{npc:2126} Maximillion",
+  "fa": "{npc:2126}، مربی Warlock"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {area:154} trainers stand around the church",
+  "comment": "{area:154} Deathknell",
+  "fa": "مربی‌های {area:154} دور کلیسا ایستاده‌اند"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{quest:90902}: the {npc:259377} lie around the church. Heal five of them with {spell:635}.",
+  "comment": "Step 5: Injured Deathguard | {quest:90902} Rediscovering the Light · {npc:259377} Injured Deathguard · {spell:635} Holy Light",
+  "fa": "{quest:90902}: {npc:259377}ها دور کلیسا قرار دارند. پنج‌تایشان را با {spell:635} درمان کن."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{area:154}: kill these as you meet them",
+  "comment": "Step 6: Deathknell: kill these as you meet them | {area:154} Deathknell",
+  "fa": "{area:154}: این‌ها را هر وقت دیدی بکش"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Rattlecage Skeletons wander the ruined houses in the north half of {area:154}. Young Scavengers and Duskbats roam all around the village; the Ragged Scavengers and Mangy Duskbats are on its east side. {npc:1661} wants their paws and wings: kill them as you meet them while you clear the skeletons.",
+  "comment": "{area:154} Deathknell · {npc:1661} Novice Elreth | plural, as words: Rattlecage Skeletons = {npc:1890} Rattlecage Skeleton · Young Scavengers = {npc:1508} Young Scavenger · Ragged Scavengers = {npc:1509} Ragged Scavenger · Mangy Duskbats = {npc:1513} Mangy Duskbat",
+  "fa": "Rattlecage Skeletonها در خانه‌های ویران نیمهٔ شمالی {area:154} پرسه می‌زنند. Young Scavengerها و Duskbatها دور تا دور روستا پرسه می‌زنند؛ Ragged Scavengerها و Mangy Duskbatها در سمت شرق آن هستند. {npc:1661} پنجه‌ها و بال‌هایشان را می‌خواهد: وقتی اسکلت‌ها را پاک می‌کنی، هر وقت دیدیشان بکششان."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back to the church",
+  "comment": "Step 7: Back to the church",
+  "fa": "برگرد به کلیسا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1661}, inside",
+  "comment": "{npc:1661} Novice Elreth",
+  "fa": "{npc:1661}، داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:244808}: {spell:635}, once five {npc:259377} are healed",
+  "comment": "{npc:244808} Aramis Hammerhand · {spell:635} Holy Light · {npc:259377} Injured Deathguard",
+  "fa": "{npc:244808}: {spell:635}، وقتی پنج {npc:259377} درمان شدند"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1569}, inside",
+  "comment": "{npc:1569} Shadow Priest Sarvis",
+  "fa": "{npc:1569}، داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:244808}, inside",
+  "comment": "{npc:244808} Aramis Hammerhand",
+  "fa": "{npc:244808}، داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1570}, in the church",
+  "comment": "{npc:1570} Executor Arren",
+  "fa": "{npc:1570}، در کلیسا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {object:164662} lie beside the ruined houses in the north of {area:154}.",
+  "comment": "Step 8: Scavenging Deathknell | {object:164662} Equipment Boxes · {area:154} Deathknell",
+  "fa": "{object:164662} کنار خانه‌های ویران در شمال {area:154} قرار دارند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back to {area:154}",
+  "comment": "Step 9: Back to Deathknell | {area:154} Deathknell",
+  "fa": "برگرد به {area:154}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {npc:246143}",
+  "comment": "Step 10: The Frightened Paladin | {npc:246143} Frightened Paladin",
+  "fa": "{npc:246143}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{quest:91208}: the {npc:246143} fled into the hills west of the church, on the way to {area:155}.",
+  "comment": "{quest:91208} Coming to Terms · {npc:246143} Frightened Paladin · {area:155} Night Web's Hollow",
+  "fa": "{quest:91208}: {npc:246143} به تپه‌های غرب کلیسا فرار کرده است، در راه {area:155}."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Offer aid to the {npc:246143}",
+  "comment": "{npc:246143} Frightened Paladin",
+  "fa": "به {npc:246143} کمک پیشنهاد بده"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Head west to the cave. The Young Night Web Spiders sit outside; the Night Web Spiders and the cocooned {npc:271961} are inside.\nCareful: A low-level character can die quickly if it pulls several Night Web Spiders in the cave at the same time.",
+  "comment": "{npc:271961} Webbed Forsaken | plural, as words: Young Night Web Spiders = {npc:1504} Young Night Web Spider · Night Web Spiders = {npc:1505} Night Web Spider",
+  "fa": "به سمت غرب به غار برو. Young Night Web Spiderها بیرون نشسته‌اند؛ Night Web Spiderها و {npc:271961}های پیله‌شده داخل هستند.\nمواظب باش: یک کاراکتر لول‌پایین اگر چند Night Web Spider را هم‌زمان در غار پول کند، می‌تواند سریع بمیرد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "attack the cocoons inside the cave to free them; below ground",
+  "comment": "",
+  "fa": "به پیله‌های داخل غار حمله کن تا آزادشان کنی؛ زیر زمین"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Free the {npc:271961}",
+  "comment": "{npc:271961} Webbed Forsaken",
+  "fa": "{npc:271961}ها را آزاد کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The Scarlet farm",
+  "comment": "Step 13: The Scarlet farm",
+  "fa": "مزرعهٔ Scarlet"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The Scarlet Converts and Initiates hold the farm east of {area:154}. {npc:1919} wanders between the farmhouses: his remains are for {quest:6395}.",
+  "comment": "{area:154} Deathknell · {npc:1919} Samuel Fipps · {quest:6395} Marla's Last Wish | plural, as words: Scarlet Converts = {npc:1506} Scarlet Convert",
+  "fa": "Scarlet Convertها و Initiateها مزرعهٔ شرق {area:154} را نگه می‌دارند. {npc:1919} میان خانه‌های مزرعه پرسه می‌زند: بقایای او برای {quest:6395} است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{item:16333}, from {npc:1919}",
+  "comment": "{item:16333} Samuel's Remains · {npc:1919} Samuel Fipps",
+  "fa": "{item:16333}، از {npc:1919}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{object:178090} is in the {area:154} graveyard, beside the church.",
+  "comment": "Step 14: Marla's Grave | {object:178090} Marla's Grave · {area:154} Deathknell",
+  "fa": "{object:178090} در قبرستان {area:154}، کنار کلیسا است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1667} stands at the south end of the Scarlet farm.\nCareful: He is flanked by two Scarlet guards, one a convert and the other an initiate, who may join the fight.",
+  "comment": "Step 16: Meven Korgal | {npc:1667} Meven Korgal",
+  "fa": "{npc:1667} در انتهای جنوبی مزرعهٔ Scarlet ایستاده است.\nمواظب باش: دو نگهبان Scarlet در دو طرفش هستند، یکی convert و دیگری initiate، که ممکن است وارد مبارزه شوند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2123}, the priest trainer in the church, sends you to {npc:2129} in {area:159}. Train {spell:613} (Rank 2) from him now: the wounded guard Beryl sends you to needs it.",
+  "comment": "Step 18: Dark Cleric Duesten | {npc:2123} Dark Cleric Duesten · {npc:2129} Dark Cleric Beryl · {area:159} Brill · {spell:613} Lesser Heal",
+  "fa": "{npc:2123}، مربی Priest در کلیسا، تو را پیش {npc:2129} در {area:159} می‌فرستد. {spell:613} (Rank 2) را همین حالا از او یاد بگیر: نگهبان زخمی‌ای که Beryl تو را پیشش می‌فرستد به آن نیاز دارد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2123}: for {npc:2129} in {area:159}",
+  "comment": "{npc:2123} Dark Cleric Duesten · {npc:2129} Dark Cleric Beryl · {area:159} Brill",
+  "fa": "{npc:2123}: برای {npc:2129} در {area:159}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Leave {area:154} by the road north-east. {npc:6784} stands by the farmhouse at the {area:156}; {npc:1519} stands by the road just past it.",
+  "comment": "Step 19: Solliden Farmstead | {area:154} Deathknell · {npc:6784} Calvin Montague · {area:156} Solliden Farmstead · {npc:1519} Deathguard Simmer",
+  "fa": "از جادهٔ شمال‌شرق از {area:154} بیرون برو. {npc:6784} کنار خانهٔ مزرعه در {area:156} ایستاده است؛ {npc:1519} کنار جاده درست بعد از آن ایستاده است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Level 6",
+  "comment": "Step 20: Level 6",
+  "fa": "لول 6"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Top up here to level 6 before the pumpkins: the Tirisfal Farmers and Scarlet Warriors in the fields are 6-7. The Decrepit Darkhounds (5-6) roam the hills just east of the farm.",
+  "comment": "plural, as words: Tirisfal Farmers = {npc:1934} Tirisfal Farmer · Scarlet Warriors = {npc:1535} Scarlet Warrior · Decrepit Darkhounds = {npc:1547} Decrepit Darkhound",
+  "fa": "اینجا تا لول 6 تاپ‌آپ کن قبل از کدوها: Tirisfal Farmerها و Scarlet Warriorهای مزرعه‌ها 6-7 هستند. Decrepit Darkhoundها (5-6) در تپه‌های درست شرق مزرعه پرسه می‌زنند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "grind on {npc:1547}",
+  "comment": "{npc:1547} Decrepit Darkhound",
+  "fa": "روی {npc:1547} گرایند کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Tirisfal Pumpkins",
+  "comment": "Step 21: Tirisfal Pumpkins | plural, as words: Tirisfal Pumpkins = {object:375} Tirisfal Pumpkin",
+  "fa": "Tirisfal Pumpkinها"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The pumpkins grow in the Scarlet-held fields just north-west of the farmhouse.\nCareful: Farmers stand close to the pumpkins, so you can pull more than one at once. Scarlet mobs are found around the edges of the farm and a bit to the northwest. {npc:1936} (8, rare) walks the field.",
+  "comment": "{npc:1936} Farmer Solliden",
+  "fa": "کدوها در مزرعه‌های تحت کنترل Scarlet درست شمال‌غرب خانهٔ مزرعه رشد می‌کنند.\nمواظب باش: Farmerها نزدیک کدوها ایستاده‌اند، پس می‌توانی بیش از یکی را هم‌زمان پول کنی. ماب‌های Scarlet دور لبه‌های مزرعه و کمی شمال‌غرب پیدا می‌شوند. {npc:1936} (8، ریر) در مزرعه راه می‌رود."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:10666}, the big abomination, walks the road from here east past {area:166} almost to {area:159}, and back: if he isn't at the arrow, follow the road east until you meet him. The {item:12737} grows along the road around him.",
+  "comment": "Step 22: Gordo | {npc:10666} Gordo · {area:166} Cold Hearth Manor · {area:159} Brill · {item:12737} Gloom Weed",
+  "fa": "{npc:10666}، ابومینیشن بزرگ، در جاده از اینجا به سمت شرق از کنار {area:166} تقریباً تا {area:159} راه می‌رود و برمی‌گردد: اگر کنار فلش نیست، جاده را به سمت شرق دنبال کن تا به او برسی. {item:12737} در امتداد جاده دور او رشد می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1496} and {npc:1742} stand at the west end of {area:159}, where the road from Solliden comes in.",
+  "comment": "Step 23: Deathguard Dillinger | {npc:1496} Deathguard Dillinger · {npc:1742} Deathguard Bartholomew · {area:159} Brill",
+  "fa": "{npc:1496} و {npc:1742} در انتهای غربی {area:159} ایستاده‌اند، جایی که جادهٔ Solliden وارد می‌شود."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1742}, beside Dillinger",
+  "comment": "{npc:1742} Deathguard Bartholomew",
+  "fa": "{npc:1742}، کنار Dillinger"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Holland walks around the north side of {area:159}, a few steps from Dillinger.",
+  "comment": "Step 24: Junior Apothecary Holland | {area:159} Brill",
+  "fa": "Holland دور سمت شمال {area:159} راه می‌رود، چند قدم از Dillinger."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:10665} walks around {area:159}: look inside the circle on the map",
+  "comment": "{npc:10665} Junior Apothecary Holland · {area:159} Brill",
+  "fa": "{npc:10665} دور {area:159} راه می‌رود: داخل دایره روی نقشه را نگاه کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Dry Branches",
+  "comment": "Step 25: Dry Branches",
+  "fa": "Dry Branchها"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The Dry Branches lie on the ground around the west edge of {area:159} — stay along this north-west loop clear of the {npc:36} to the south.",
+  "comment": "{area:159} Brill · {npc:36} Harvest Golem",
+  "fa": "Dry Branchها روی زمین دور لبهٔ غربی {area:159} قرار دارند — در این حلقهٔ شمال‌غربی بمان و از {npc:36}های جنوب دور باش."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor camps just south-west of town. With a profession learned, she also offers its Camping 101, which its trainer takes: in {area:159}, east of {area:159} for fishing, at Linnea's camp, or in the {zone:1458} in the next guide.",
+  "comment": "Step 26: Eleanor Shackleton | {area:159} Brill · {zone:1458} Undercity",
+  "fa": "Eleanor درست جنوب‌غرب شهر کمپ زده است. اگر حرفه‌ای یاد گرفته باشی، او Camping 101 آن را هم می‌دهد که مربی‌اش تحویل می‌گیرد: در {area:159}، شرق {area:159} برای ماهیگیری، در کمپ Linnea، یا در {zone:1458} در راهنمای بعدی."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "/sit by her campfire until you get {spell:1229451}",
+  "comment": "{spell:1229451} Boosted Rest",
+  "fa": "کنار آتش کمپ او /sit بزن تا {spell:1229451} را بگیری"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5759} takes it once your {skill:129} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 27: Camping 101: First Aid | {npc:5759} Nurse Neela · {skill:129} First Aid",
+  "fa": "{npc:5759} وقتی اسکیل {skill:129} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:5759}",
+  "comment": "{npc:5759} Nurse Neela",
+  "fa": "Eleanor: برای {npc:5759}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5695} takes it once your {skill:333} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 28: Camping 101: Enchanting | {npc:5695} Vance Undergloom · {skill:333} Enchanting",
+  "fa": "{npc:5695} وقتی اسکیل {skill:333} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:5695}",
+  "comment": "{npc:5695} Vance Undergloom",
+  "fa": "Eleanor: برای {npc:5695}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2114} takes it once your {skill:182} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 29: Camping 101: Herbalism | {npc:2114} Faruza · {skill:182} Herbalism",
+  "fa": "{npc:2114} وقتی اسکیل {skill:182} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:2114}",
+  "comment": "{npc:2114} Faruza",
+  "fa": "Eleanor: برای {npc:2114}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2132} takes it once your {skill:171} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 30: Camping 101: Alchemy | {npc:2132} Carolai Anise · {skill:171} Alchemy",
+  "fa": "{npc:2132} وقتی اسکیل {skill:171} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:2132}",
+  "comment": "{npc:2132} Carolai Anise",
+  "fa": "Eleanor: برای {npc:2132}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:6289} takes it once your {skill:393} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 31: Camping 101: Skinning | {npc:6289} Rand Rhobart · {skill:393} Skinning",
+  "fa": "{npc:6289} وقتی اسکیل {skill:393} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:6289}",
+  "comment": "{npc:6289} Rand Rhobart",
+  "fa": "Eleanor: برای {npc:6289}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:3549} takes it once your {skill:165} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 32: Camping 101: Leatherworking | {npc:3549} Shelene Rhobart · {skill:165} Leatherworking",
+  "fa": "{npc:3549} وقتی اسکیل {skill:165} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:3549}",
+  "comment": "{npc:3549} Shelene Rhobart",
+  "fa": "Eleanor: برای {npc:3549}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:3523} takes it once your {skill:197} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 33: Camping 101: Tailoring | {npc:3523} Bowen Brisboise · {skill:197} Tailoring",
+  "fa": "{npc:3523} وقتی اسکیل {skill:197} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:3523}",
+  "comment": "{npc:3523} Bowen Brisboise",
+  "fa": "Eleanor: برای {npc:3523}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:4598}",
+  "comment": "Step 34: Camping 101: Mining | {npc:4598} Brom Killian",
+  "fa": "Eleanor: برای {npc:4598}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:4605}",
+  "comment": "Step 35: Camping 101: Blacksmithing | {npc:4605} Basil Frye",
+  "fa": "Eleanor: برای {npc:4605}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:4586}",
+  "comment": "Step 36: Camping 101: Engineering | {npc:4586} Graham Van Talen",
+  "fa": "Eleanor: برای {npc:4586}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5690} takes it once your {skill:356} skill is 20: gather or craft until then, the guide carries on meanwhile.",
+  "comment": "Step 37: Camping 101: Fishing | {npc:5690} Clyde Kellen · {skill:356} Fishing",
+  "fa": "{npc:5690} وقتی اسکیل {skill:356} تو به 20 برسد آن را تحویل می‌گیرد: تا آن موقع گدر یا کرفت کن، راهنمایی در این فاصله ادامه پیدا می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Eleanor: for {npc:5690}",
+  "comment": "{npc:5690} Clyde Kellen",
+  "fa": "Eleanor: برای {npc:5690}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1518} is in the apothecary's house on the west side of the square, {npc:1515} in front of the inn with the Wanted poster beside him, {npc:1499} in the town hall on the square's north side. The inn comes last, in one go.",
+  "comment": "Step 38: Brill | {npc:1518} Apothecary Johaan · {npc:1515} Executor Zygand · {npc:1499} Magistrate Sevren",
+  "fa": "{npc:1518} در خانهٔ داروساز در سمت غرب میدان است، {npc:1515} جلوی مسافرخانه با پوستر Wanted کنارش و {npc:1499} در شهرداری در سمت شمال میدان. مسافرخانه آخر می‌آید، یکجا."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:246152}, the Paladin trainer",
+  "comment": "{npc:246152} Shari Stilwell",
+  "fa": "{npc:246152}، مربی Paladin"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1515}, in front of the inn",
+  "comment": "{npc:1515} Executor Zygand",
+  "fa": "{npc:1515}، جلوی مسافرخانه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1499}, in the town hall",
+  "comment": "{npc:1499} Magistrate Sevren",
+  "fa": "{npc:1499}، در شهرداری"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2114}, beside Johaan: {quest:97957}",
+  "comment": "Step 39: Faruza | {npc:2114} Faruza · {quest:97957} Camping 101: Herbalism",
+  "fa": "{npc:2114}، کنار Johaan: {quest:97957}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2132}, beside Johaan: {quest:97951}",
+  "comment": "Step 40: Carolai Anise | {npc:2132} Carolai Anise · {quest:97951} Camping 101: Alchemy",
+  "fa": "{npc:2132}، کنار Johaan: {quest:97951}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "From level 7 {npc:2132}, beside Johaan in the apothecary's house, offers her elixir quest; below 7 it waits for the next {area:159} visit.",
+  "comment": "Step 41: Carolai Anise | {npc:2132} Carolai Anise · {area:159} Brill",
+  "fa": "از لول 7 {npc:2132}، کنار Johaan در خانهٔ داروساز، کوئست اکسیرش را می‌دهد؛ زیر 7 تا بازدید بعدی {area:159} صبر می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2132}, beside Johaan; inside",
+  "comment": "{npc:2132} Carolai Anise",
+  "fa": "{npc:2132}، کنار Johaan؛ داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Use the {item:286176} on five idle Deathguards around town",
+  "comment": "Step 42: Discipline | {item:286176} Executor's Motivator",
+  "fa": "از {item:286176} روی پنج Deathguard بیکار دور شهر استفاده کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Everything here is inside the inn, through its door on the south side: {npc:5688} at the bar, {npc:265944} at the north end of the ground floor, the {npc:1931} in the cellar under that end, and {npc:2128} (mages), {npc:2129} (priests), {npc:2127} (warlocks) and {npc:2130} (rogues) upstairs: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 44: Gallows' End Tavern | {npc:5688} Innkeeper Renee · {npc:265944} William Pickman · {npc:1931} Captured Scarlet Zealot · {npc:2128} Cain Firesong · {npc:2129} Dark Cleric Beryl · {npc:2127} Rupert Boch · {npc:2130} Marion Call",
+  "fa": "همه‌چیز اینجا داخل مسافرخانه است، از درش در سمت جنوب: {npc:5688} کنار بار، {npc:265944} در انتهای شمالی طبقهٔ همکف، {npc:1931} در زیرزمین زیر آن انتها، و {npc:2128} (Mageها)، {npc:2129} (Priestها)، {npc:2127} (Warlockها) و {npc:2130} (Rogueها) بالا: از پله‌های داخل برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:265944}, at the inn's north end: Camping 101 asks you to learn it",
+  "comment": "{npc:265944} William Pickman",
+  "fa": "{npc:265944}، در انتهای شمالی مسافرخانه: Camping 101 از تو می‌خواهد یادش بگیری"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The cellar stairs",
+  "comment": "Step 45: The cellar stairs",
+  "fa": "پله‌های زیرزمین"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {npc:1931} is in the cellar under the inn's north end. The stairs down start at the west side of that end: go down them, then turn east to him.",
+  "comment": "{npc:1931} Captured Scarlet Zealot",
+  "fa": "{npc:1931} در زیرزمین زیر انتهای شمالی مسافرخانه است. پله‌های پایین از سمت غرب آن انتها شروع می‌شوند: از آن‌ها پایین برو، بعد به سمت شرق به طرف او بپیچ."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back up from the cellar: {npc:2128} (mages), {npc:2129} (priests), {npc:2127} (warlocks) and {npc:2130} (rogues) are upstairs, {npc:2131} (warriors) on the ground floor; take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 46: Gallows' End Tavern | {npc:2128} Cain Firesong · {npc:2129} Dark Cleric Beryl · {npc:2127} Rupert Boch · {npc:2130} Marion Call · {npc:2131} Austil de Mon",
+  "fa": "از زیرزمین برگرد بالا: {npc:2128} (Mageها)، {npc:2129} (Priestها)، {npc:2127} (Warlockها) و {npc:2130} (Rogueها) بالا هستند، {npc:2131} (Warriorها) در طبقهٔ همکف؛ از پله‌های داخل برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {npc:1931}, in the inn's cellar",
+  "comment": "{npc:1931} Captured Scarlet Zealot",
+  "fa": "{npc:1931}، در زیرزمین مسافرخانه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {area:159} trainers are in the inn ({npc:2131} downstairs, the rest upstairs); {npc:246152}, the Paladin trainer, by the square",
+  "comment": "{area:159} Brill · {npc:2131} Austil de Mon · {npc:246152} Shari Stilwell",
+  "fa": "مربی‌های {area:159} در مسافرخانه هستند ({npc:2131} پایین، بقیه بالا)؛ {npc:246152}، مربی Paladin، کنار میدان"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2129}, upstairs",
+  "comment": "{npc:2129} Dark Cleric Beryl",
+  "fa": "{npc:2129}، بالا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5759}, by the bar: {quest:97955}",
+  "comment": "Step 47: Nurse Neela | {npc:5759} Nurse Neela · {quest:97955} Camping 101: First Aid",
+  "fa": "{npc:5759}، کنار بار: {quest:97955}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1500} and {npc:1521}",
+  "comment": "Step 49: Coleman Farthing and Gretchen Dedmar | {npc:1500} Coleman Farthing · {npc:1521} Gretchen Dedmar",
+  "fa": "{npc:1500} و {npc:1521}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Still in the inn: from level 7 {npc:1500} on the ground floor and {npc:1521} upstairs offer their quests; below 7 they wait for the next {area:159} visit.",
+  "comment": "{npc:1500} Coleman Farthing · {npc:1521} Gretchen Dedmar · {area:159} Brill",
+  "fa": "هنوز در مسافرخانه: از لول 7 {npc:1500} در طبقهٔ همکف و {npc:1521} بالا کوئست‌هایشان را می‌دهند؛ زیر 7 تا بازدید بعدی {area:159} صبر می‌کنند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1500}, in the inn",
+  "comment": "{npc:1500} Coleman Farthing",
+  "fa": "{npc:1500}، در مسافرخانه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1521}, upstairs",
+  "comment": "{npc:1521} Gretchen Dedmar",
+  "fa": "{npc:1521}، بالا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1495}'s camp",
+  "comment": "Step 50: Deathguard Linnea's camp | {npc:1495} Deathguard Linnea",
+  "fa": "کمپ {npc:1495}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Follow the road south-east from {area:159} past the zeppelin towers. Linnea, Kristof and {npc:3549} camp by the road.",
+  "comment": "{area:159} Brill · {npc:3549} Shelene Rhobart",
+  "fa": "جاده را به سمت جنوب‌شرق از {area:159} از کنار برج‌های زپلین دنبال کن. Linnea، Kristof و {npc:3549} کنار جاده کمپ زده‌اند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Ask {npc:251001} for his report",
+  "comment": "{npc:251001} Deathguard Kristof",
+  "fa": "از {npc:251001} گزارشش را بخواه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:6289}, beside {npc:3549}: {quest:97960}",
+  "comment": "Step 51: Rand Rhobart | {npc:6289} Rand Rhobart · {npc:3549} Shelene Rhobart · {quest:97960} Camping 101: Skinning",
+  "fa": "{npc:6289}، کنار {npc:3549}: {quest:97960}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back up the road and through {area:159} to its west end.",
+  "comment": "Step 53: Deathguard Dillinger | {area:159} Brill",
+  "fa": "برگرد بالا در جاده و از میان {area:159} تا انتهای غربی‌اش برو."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Ask {npc:1496} for his report",
+  "comment": "{npc:1496} Deathguard Dillinger",
+  "fa": "از {npc:1496} گزارشش را بخواه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{area:166}: kill these as you meet them",
+  "comment": "Step 54: Cold Hearth Manor: kill these as you meet them | {area:166} Cold Hearth Manor",
+  "fa": "{area:166}: این‌ها را هر وقت دیدی بکش"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1525} and Ravaged Corpses shamble through the fields just west of {area:159}; Decrepit Darkhounds roam there and on west along the road toward {npc:10666}. Johaan wants their blood, {npc:3549} their hides.",
+  "comment": "{npc:1525} Rotting Dead · {area:159} Brill · {npc:10666} Gordo · {npc:3549} Shelene Rhobart | plural, as words: Ravaged Corpses = {npc:1526} Ravaged Corpse · Decrepit Darkhounds = {npc:1547} Decrepit Darkhound",
+  "fa": "{npc:1525}ها و Ravaged Corpseها در مزرعه‌های درست غرب {area:159} تلوتلوخوران راه می‌روند؛ Decrepit Darkhoundها آنجا و به سمت غرب در امتداد جاده به طرف {npc:10666} پرسه می‌زنند. Johaan خونشان را می‌خواهد، {npc:3549} پوستشان را."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:3523}, by the road west of {area:159}: {quest:97961}",
+  "comment": "Step 55: Bowen Brisboise | {npc:3523} Bowen Brisboise · {area:159} Brill · {quest:97961} Camping 101: Tailoring",
+  "fa": "{npc:3523}، کنار جادهٔ غرب {area:159}: {quest:97961}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:10666} walks the long road west of {area:159}, past {area:166}, and back: the arrow follows his road west until you meet him.",
+  "comment": "Step 56: Gordo | {npc:10666} Gordo · {area:159} Brill · {area:166} Cold Hearth Manor",
+  "fa": "{npc:10666} در جادهٔ طولانی غرب {area:159}، از کنار {area:166} راه می‌رود و برمی‌گردد: فلش جاده‌اش را به سمت غرب دنبال می‌کند تا به او برسی."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Ask {npc:10666} for his report",
+  "comment": "{npc:10666} Gordo",
+  "fa": "از {npc:10666} گزارشش را بخواه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:6784} stands by the farmhouse at the {area:156}, on the way to the Crusader's Outpost.",
+  "comment": "Step 57: Calvin Montague | {npc:6784} Calvin Montague · {area:156} Solliden Farmstead",
+  "fa": "{npc:6784} کنار خانهٔ مزرعه در {area:156} ایستاده است، در راه Crusader's Outpost."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:6784}, by the farmhouse: talk to him for the duel; he offers it once {npc:5688} has his letter",
+  "comment": "{npc:6784} Calvin Montague · {npc:5688} Innkeeper Renee",
+  "fa": "{npc:6784}، کنار خانهٔ مزرعه: برای دوئل با او صحبت کن؛ وقتی {npc:5688} نامه‌اش را داشته باشد آن را می‌دهد"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Beat {npc:6784} in the duel",
+  "comment": "{npc:6784} Calvin Montague",
+  "fa": "{npc:6784} را در دوئل شکست بده"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Crusader's Outpost",
+  "comment": "Step 58: Crusader's Outpost",
+  "fa": "Crusader's Outpost"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Scarlet Warriors guard the outpost north-west of the pumpkin fields. {npc:275954} is held inside: talk to him and stay with him until he is out.\nCareful: Scarlet Warriors are level 6-7 and not elite. Once their health falls to 15% they run off to bring help, so more of them may join the fight.",
+  "comment": "{npc:275954} Bareth Dawnstone | plural, as words: Scarlet Warriors = {npc:1535} Scarlet Warrior",
+  "fa": "Scarlet Warriorها از پاسگاه شمال‌غرب مزرعه‌های کدو نگهبانی می‌دهند. {npc:275954} داخل نگه داشته شده است: با او صحبت کن و تا وقتی بیرون می‌آید کنارش بمان.\nمواظب باش: Scarlet Warriorها لول 6-7 هستند و الیت نیستند. وقتی سلامتی‌شان به 15% برسد برای آوردن کمک فرار می‌کنند، پس ممکن است تعداد بیشتری وارد مبارزه شوند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:275954}, on the top floor",
+  "comment": "{npc:275954} Bareth Dawnstone",
+  "fa": "{npc:275954}، در طبقهٔ بالا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Escort {npc:275954} out of the outpost",
+  "comment": "{npc:275954} Bareth Dawnstone",
+  "fa": "{npc:275954} را از پاسگاه بیرون اسکورت کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back east along the road to {area:159}. {npc:2128} (mages), {npc:2129} (priests), {npc:2127} (warlocks) and {npc:2130} (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 59: Brill | {area:159} Brill · {npc:2128} Cain Firesong · {npc:2129} Dark Cleric Beryl · {npc:2127} Rupert Boch · {npc:2130} Marion Call",
+  "fa": "در امتداد جاده به سمت شرق برگرد به {area:159}. {npc:2128} (Mageها)، {npc:2129} (Priestها)، {npc:2127} (Warlockها) و {npc:2130} (Rogueها) بالای مسافرخانه ایستاده‌اند: از پله‌های داخل برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{item:2320} from {npc:2118}, for Gretchen",
+  "comment": "{item:2320} Coarse Thread · {npc:2118} Abigail Shiel",
+  "fa": "{item:2320} از {npc:2118}، برای Gretchen"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:12428} kneels by the north gate of {area:159}'s graveyard, on your way north. Cast {spell:613} (Rank 2) on him, then {spell:1243}: Fortitude first does not count.",
+  "comment": "Step 60: Deathguard Kel | {npc:12428} Deathguard Kel · {area:159} Brill · {spell:613} Lesser Heal · {spell:1243} Power Word: Fortitude",
+  "fa": "{npc:12428} کنار دروازهٔ شمالی قبرستان {area:159} زانو زده است، در راهت به سمت شمال. {spell:613} (Rank 2) را رویش کست کن، بعد {spell:1243} را: Fortitude اول حساب نمی‌شود."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Heal and fortify {npc:12428}",
+  "comment": "{npc:12428} Deathguard Kel",
+  "fa": "{npc:12428} را هیل کن و Fortitude بزن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{zone:1420}: kill these as you meet them",
+  "comment": "Step 61: Tirisfal Glades: kill these as you meet them | {zone:1420} Tirisfal Glades",
+  "fa": "{zone:1420}: این‌ها را هر وقت دیدی بکش"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Greater Duskbats (6-7) fly over the fields around {area:159} and along the road north: Gretchen wants their pelts, {npc:3549} their wings. The Vampiric Duskbats (8-9) farther out drop them too, but hit harder.\nThe {quest:5482} grows in the graveyard fields just north of {area:159}, where the Rot Hide Graverobbers dig; all the Rot Hides drop the ichor.\nThe Rot Hide Mongrels hold the hills further north, around {area:164}. Leave {npc:1753} (level 11) in his hut for now: the guide comes back for him after {area:157}.\nThe Vile Fin murlocs line the north shore: they all drop the scales, and the Minor Oracles and Muckdwellers the skins for {npc:3549}. Straight north of {area:159} the shore holds Puddlejumpers and Minor Oracles (7-9) with no Muckdwellers (9-10) close by.",
+  "comment": "{area:159} Brill · {npc:3549} Shelene Rhobart · {quest:5482} Doom Weed · {area:164} Garren's Haunt · {npc:1753} Maggot Eye · {area:157} Agamand Mills | plural, as words: Greater Duskbats = {npc:1553} Greater Duskbat · Vampiric Duskbats = {npc:1554} Vampiric Duskbat · Rot Hide Graverobbers = {npc:1941} Rot Hide Graverobber · Rot Hide Mongrels = {npc:1675} Rot Hide Mongrel",
+  "fa": "Greater Duskbatها (6-7) بالای مزرعه‌های دور {area:159} و در امتداد جادهٔ شمال پرواز می‌کنند: Gretchen پوستشان را می‌خواهد، {npc:3549} بال‌هایشان را. Vampiric Duskbatهای (8-9) دورتر هم آن‌ها را دراپ می‌کنند، اما سخت‌تر می‌زنند.\n{quest:5482} در مزرعه‌های قبرستان درست شمال {area:159} رشد می‌کند، جایی که Rot Hide Graverobberها حفر می‌کنند؛ همهٔ Rot Hideها ichor را دراپ می‌کنند.\nRot Hide Mongrelها تپه‌های دورتر به سمت شمال، دور {area:164} را نگه می‌دارند. {npc:1753} (لول 11) را فعلاً در کلبه‌اش رها کن: راهنما بعد از {area:157} برای او برمی‌گردد.\nمورلاک‌های Vile Fin ساحل شمال را پر کرده‌اند: همه‌شان فلس‌ها را دراپ می‌کنند و Minor Oracleها و Muckdwellerها پوست‌ها را برای {npc:3549}. درست شمال {area:159} ساحل Puddlejumperها و Minor Oracleها (7-9) را دارد، بدون Muckdwellerهای (9-10) نزدیک."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1675} walks around {area:164}: look inside the circle on the map",
+  "comment": "{npc:1675} Rot Hide Mongrel · {area:164} Garren's Haunt",
+  "fa": "{npc:1675} دور {area:164} راه می‌رود: داخل دایره روی نقشه را نگاه کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2128} (mages), {npc:2129} (priests), {npc:2127} (warlocks) and {npc:2130} (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 62: Brill | {npc:2128} Cain Firesong · {npc:2129} Dark Cleric Beryl · {npc:2127} Rupert Boch · {npc:2130} Marion Call",
+  "fa": "{npc:2128} (Mageها)، {npc:2129} (Priestها)، {npc:2127} (Warlockها) و {npc:2130} (Rogueها) بالای مسافرخانه ایستاده‌اند: از پله‌های داخل برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:246152}, the Paladin trainer: {quest:91282}, to {quest:96899}",
+  "comment": "{npc:246152} Shari Stilwell · {quest:91282} A Second Home · {quest:96899} Bandarion Keep",
+  "fa": "{npc:246152}، مربی Paladin: {quest:91282}، به {quest:96899}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1499}, inside",
+  "comment": "{npc:1499} Magistrate Sevren",
+  "fa": "{npc:1499}، داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2129}, upstairs: the {item:16607}",
+  "comment": "{npc:2129} Dark Cleric Beryl · {item:16607} Acolyte's Sacrificial Robes",
+  "fa": "{npc:2129}، بالا: {item:16607}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "From level 10 {npc:1738} offers {quest:96895}: {npc:267009} waits at Linnea's camp, the next stop. Below 10 it waits for the {area:159} visit after {area:157}.",
+  "comment": "Step 63: Deathguard Terrence | {npc:1738} Deathguard Terrence · {quest:96895} The Argent Emissary · {npc:267009} Hadric Harlson · {area:159} Brill · {area:157} Agamand Mills",
+  "fa": "از لول 10 {npc:1738}، {quest:96895} را می‌دهد: {npc:267009} در کمپ Linnea منتظر است، توقف بعدی. زیر 10 تا بازدید {area:159} بعد از {area:157} صبر می‌کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Follow the road south-east from {area:159} past the zeppelin towers.",
+  "comment": "Step 64: Deathguard Linnea's camp | {area:159} Brill",
+  "fa": "جاده را به سمت جنوب‌شرق از {area:159} از کنار برج‌های زپلین دنبال کن."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:267009} stands at the camp beside Linnea.",
+  "comment": "Step 65: Hadric Harlson | {npc:267009} Hadric Harlson",
+  "fa": "{npc:267009} در کمپ کنار Linnea ایستاده است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back up the road to {area:159}, on the way north-west to {area:157}. The Wanted poster for {npc:1753} stands beside {npc:1515}, in front of the inn.",
+  "comment": "Step 66: Magistrate Sevren | {area:159} Brill · {area:157} Agamand Mills · {npc:1753} Maggot Eye · {npc:1515} Executor Zygand",
+  "fa": "برگرد بالا در جاده به {area:159}، در راه شمال‌غرب به {area:157}. پوستر Wanted برای {npc:1753} کنار {npc:1515}، جلوی مسافرخانه ایستاده است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The Wanted poster beside Zygand",
+  "comment": "",
+  "fa": "پوستر Wanted کنار Zygand"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Follow the road north-west to {area:157}. {npc:1657} walks the graveyard south of the mills; Nissa, Gregor and {npc:1656} haunt the mills themselves. Rattlecage and Cracked Skull Soldiers drop the ribs, Darkeye Bonecasters the skulls, and any of them may drop {item:2839}.\nCareful: Rotting undead and Darkeye Bonecasters near the Agamands can join a fight as adds.",
+  "comment": "{area:157} Agamand Mills · {npc:1657} Devlin Agamand · {npc:1656} Thurman Agamand · {item:2839} A Letter to Yvette | plural, as words: Cracked Skull Soldiers = {npc:1523} Cracked Skull Soldier · Darkeye Bonecasters = {npc:1522} Darkeye Bonecaster",
+  "fa": "جاده را به سمت شمال‌غرب تا {area:157} دنبال کن. {npc:1657} در قبرستان جنوب آسیاب‌ها راه می‌رود؛ Nissa، Gregor و {npc:1656} خود آسیاب‌ها را تسخیر کرده‌اند. Rattlecageها و Cracked Skull Soldierها دنده‌ها را دراپ می‌کنند، Darkeye Bonecasterها جمجمه‌ها را و هر کدامشان ممکن است {item:2839} را دراپ کند.\nمواظب باش: undeadهای پوسیده و Darkeye Bonecasterهای نزدیک Agamandها می‌توانند به‌عنوان اد وارد مبارزه شوند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1655}; upstairs",
+  "comment": "{npc:1655} Nissa Agamand",
+  "fa": "{npc:1655}؛ بالا"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{item:2839}, a rare drop",
+  "comment": "{item:2839} A Letter to Yvette",
+  "fa": "{item:2839}، یک دراپ ریر"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Only if the letter dropped",
+  "comment": "",
+  "fa": "فقط اگر نامه دراپ شد"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "On the way back to {area:159}, {area:164} is the Rot Hide camp on the hill east of the mills, south of the shore. {npc:1753} stands in the hut.\nCareful: {npc:1753} is level 11 and gnoll guards stand outside the hut and can join the fight: clear them one at a time first. If you slip past them and fight him inside, he fights alone.",
+  "comment": "Step 68: Maggot Eye | {area:159} Brill · {area:164} Garren's Haunt · {npc:1753} Maggot Eye",
+  "fa": "در راه برگشت به {area:159}، {area:164} کمپ Rot Hide روی تپهٔ شرق آسیاب‌ها، جنوب ساحل است. {npc:1753} در کلبه ایستاده است.\nمواظب باش: {npc:1753} لول 11 است و نگهبان‌های gnoll بیرون کلبه ایستاده‌اند و می‌توانند وارد مبارزه شوند: اول آن‌ها را هر بار یکی پاک کن. اگر از کنارشان رد شوی و داخل با او بجنگی، تنها می‌جنگد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{item:3635}; inside",
+  "comment": "{item:3635} Maggot Eye's Paw",
+  "fa": "{item:3635}؛ داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1560}, in the inn",
+  "comment": "Step 69: Brill | {npc:1560} Yvette Farthing",
+  "fa": "{npc:1560}، در مسافرخانه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2128}: {npc:4568} in the {zone:1458} takes it",
+  "comment": "{npc:2128} Cain Firesong · {npc:4568} Anastasia Hartwell · {zone:1458} Undercity",
+  "fa": "{npc:2128}: {npc:4568} در {zone:1458} آن را تحویل می‌گیرد"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5724}: {npc:5675} in the {zone:1458} takes it",
+  "comment": "{npc:5724} Ageron Kargal · {npc:5675} Carendin Halgar · {zone:1458} Undercity",
+  "fa": "{npc:5724}: {npc:5675} در {zone:1458} آن را تحویل می‌گیرد"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1499}: {area:158}, on the way to Leonid",
+  "comment": "{npc:1499} Magistrate Sevren · {area:158} Agamand Family Crypt",
+  "fa": "{npc:1499}: {area:158}، در راه Leonid"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1738}, if you were below 10 on the last {area:159} visit",
+  "comment": "{npc:1738} Deathguard Terrence · {area:159} Brill",
+  "fa": "{npc:1738}، اگر در بازدید قبلی {area:159} زیر 10 بودی"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:6390} waits in the mausoleum on the hill just north of town, and the gate's trigger lets him out.",
+  "comment": "Step 70: Ulag the Cleaver | {npc:6390} Ulag the Cleaver",
+  "fa": "{npc:6390} در مقبرهٔ روی تپهٔ درست شمال شهر منتظر است و تریگر دروازه او را بیرون می‌آورد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Walk south from {area:159} to the {area:153} and down into the {area:1497}. {npc:5675} stands in the {object:36082}. The Scarlet camp is just west of the ruins.",
+  "comment": "Step 71: Carendin Halgar | {area:159} Brill · {area:153} Ruins of Lordaeron · {area:1497} Undercity · {npc:5675} Carendin Halgar · {object:36082} Magic Quarter",
+  "fa": "از {area:159} به سمت جنوب تا {area:153} پیاده برو و پایین داخل {area:1497} شو. {npc:5675} در {object:36082} ایستاده است. کمپ Scarlet درست غرب خرابه‌هاست."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:4551}, the bat handler, on the way down from the Ruins",
+  "comment": "{npc:4551} Michael Garrett",
+  "fa": "{npc:4551}، مسئول خفاش، در راه پایین از خرابه‌ها"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5675}: he offers {quest:1473} only once this is handed in",
+  "comment": "{npc:5675} Carendin Halgar · {quest:1473} Creature of the Void",
+  "fa": "{npc:5675}: او {quest:1473} را فقط وقتی این تحویل داده شود می‌دهد"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Walk south from {area:159} to the {area:153} and down into the {area:1497}. {npc:4568} stands in the {object:36082}. The Scarlet camp is just west of the ruins.",
+  "comment": "Step 72: Anastasia Hartwell | {area:159} Brill · {area:153} Ruins of Lordaeron · {area:1497} Undercity · {npc:4568} Anastasia Hartwell · {object:36082} Magic Quarter",
+  "fa": "از {area:159} به سمت جنوب تا {area:153} پیاده برو و پایین داخل {area:1497} شو. {npc:4568} در {object:36082} ایستاده است. کمپ Scarlet درست غرب خرابه‌هاست."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back to {zone:1420}",
+  "comment": "Step 73: Back to Tirisfal Glades | {zone:1420} Tirisfal Glades",
+  "fa": "برگرد به {zone:1420}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The Scarlet camp",
+  "comment": "",
+  "fa": "کمپ Scarlet"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Follow the road south-west from {area:159} to the Scarlet Crusade camp. {npc:1662} stands at its south end; every Scarlet there can drop a ring.",
+  "comment": "Step 74: Tirisfal Glades: kill these as you meet them | {area:159} Brill · {npc:1662} Captain Perrine",
+  "fa": "جاده را به سمت جنوب‌غرب از {area:159} تا کمپ Scarlet Crusade دنبال کن. {npc:1662} در انتهای جنوبی آن ایستاده است؛ هر Scarlet آنجا می‌تواند یک حلقه دراپ کند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1537} walks around here: look inside the circle on the map",
+  "comment": "{npc:1537} Scarlet Zealot",
+  "fa": "{npc:1537} دور اینجا راه می‌رود: داخل دایره روی نقشه را نگاه کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{object:37098} stands beside {npc:1662} at the camp's south end.",
+  "comment": "Step 75: Perrine's Chest | {object:37098} Perrine's Chest · {npc:1662} Captain Perrine",
+  "fa": "{object:37098} کنار {npc:1662} در انتهای جنوبی کمپ ایستاده است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:267009} stands at {npc:1495}'s camp, on the road to the cult's farm.",
+  "comment": "Step 77: Hadric Harlson | {npc:267009} Hadric Harlson · {npc:1495} Deathguard Linnea",
+  "fa": "{npc:267009} در کمپ {npc:1495} ایستاده است، در جادهٔ مزرعهٔ فرقه."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{area:165}: kill these as you meet them",
+  "comment": "Step 78: Balnir Farmstead: kill these as you meet them | {area:165} Balnir Farmstead",
+  "fa": "{area:165}: این‌ها را هر وقت دیدی بکش"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Follow the road east past the cult's farm. Bleeding Horrors and Wandering Spirits haunt the graves on the east side of the farmstead, where the {quest:99142} grows: Linnea wants eight of each.\nThe Scarlet Friars camp just north-east of the graves; {npc:1664} stands among them.\nThe spiders lurk in the woods at the far east end of the glades.\nCareful: Riptear (13) is elite and prowls west and north of the Scarlet Friars' camp: watch for him before you pull.",
+  "comment": "{quest:99142} Tomb Weed · {npc:1664} Captain Vachon | plural, as words: Bleeding Horrors = {npc:1529} Bleeding Horror · Wandering Spirits = {npc:1532} Wandering Spirit · Scarlet Friars = {npc:1538} Scarlet Friar",
+  "fa": "جاده را به سمت شرق از کنار مزرعهٔ فرقه دنبال کن. Bleeding Horrorها و Wandering Spiritها قبرهای سمت شرق مزرعه را تسخیر کرده‌اند، جایی که {quest:99142} رشد می‌کند: Linnea هشت‌تا از هر کدام می‌خواهد.\nScarlet Friarها درست شمال‌شرق قبرها کمپ زده‌اند؛ {npc:1664} میانشان ایستاده است.\nعنکبوت‌ها در جنگل‌های انتهای شرقی دوردست gladeها کمین کرده‌اند.\nمواظب باش: Riptear (13) الیت است و غرب و شمال کمپ Scarlet Friarها پرسه می‌زند: قبل از پول‌کردن مراقبش باش."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{item:7227}, in the farmstead's garden",
+  "comment": "{item:7227} Balnir Snapdragons",
+  "fa": "{item:7227}، در باغ مزرعه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "On the way back west, the Cult of the Damned holds the farm just south-east of {npc:1495}'s camp. The Necrotic Crystal Fragments lie on the ground among the cultists, and the cultists carry some too.\nCareful: the cultists (10-12) stand close together and the Neophytes cast: pull one at a time from the edge of the farm.",
+  "comment": "{npc:1495} Deathguard Linnea | plural, as words: Necrotic Crystal Fragments = {item:275851} Necrotic Crystal Fragment",
+  "fa": "در راه برگشت به سمت غرب، Cult of the Damned مزرعهٔ درست جنوب‌شرق کمپ {npc:1495} را نگه می‌دارد. Necrotic Crystal Fragmentها روی زمین میان فرقه‌ای‌ها قرار دارند و فرقه‌ای‌ها هم چندتایی حمل می‌کنند.\nمواظب باش: فرقه‌ای‌ها (10-12) نزدیک هم ایستاده‌اند و Neophyteها کست می‌کنند: از لبهٔ مزرعه هر بار یکی را پول کن."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back up the road to {area:159}. {npc:2128} (mages), {npc:2129} (priests), {npc:2127} (warlocks) and {npc:2130} (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.",
+  "comment": "Step 81: Brill | {area:159} Brill · {npc:2128} Cain Firesong · {npc:2129} Dark Cleric Beryl · {npc:2127} Rupert Boch · {npc:2130} Marion Call",
+  "fa": "برگرد بالا در جاده به {area:159}. {npc:2128} (Mageها)، {npc:2129} (Priestها)، {npc:2127} (Warlockها) و {npc:2130} (Rogueها) بالای مسافرخانه ایستاده‌اند: از پله‌های داخل برو، فلش نمی‌تواند طبقه‌ها را از هم تشخیص دهد."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:1518}: for Renferrel at the {area:228}",
+  "comment": "{npc:1518} Apothecary Johaan · {area:228} Sepulcher",
+  "fa": "{npc:1518}: برای Renferrel در {area:228}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The {npc:2211}, in the inn's cellar",
+  "comment": "{npc:2211} Captured Mountaineer",
+  "fa": "{npc:2211}، در زیرزمین مسافرخانه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:5690}, east of {area:159}: {quest:97956}",
+  "comment": "Step 82: Clyde Kellen | {npc:5690} Clyde Kellen · {area:159} Brill · {quest:97956} Camping 101: Fishing",
+  "fa": "{npc:5690}، شرق {area:159}: {quest:97956}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "On the way north-west past {area:157} toward Leonid: enter the Family Crypt north of the mills. Clear the Wailing and Rotting Ancestors (9-11) on the way in, then defeat {npc:1658} (13) inside for his skull.",
+  "comment": "{area:157} Agamand Mills · {npc:1658} Captain Dargol | plural, as words: Rotting Ancestors = {npc:1530} Rotting Ancestor",
+  "fa": "در راه شمال‌غرب از کنار {area:157} به طرف Leonid: وارد Family Crypt شمال آسیاب‌ها شو. Wailing Ancestorها و Rotting Ancestorها (9-11) را در راه ورود پاک کن، بعد {npc:1658} (13) را داخل برای جمجمه‌اش شکست بده."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "North-west from {area:159} past {area:157} to the {area:16616}. Leonid stands just north of {npc:246389}'s camp.\n{npc:246389} and {npc:259190} camp at the forest's edge just south of Leonid. Every class can take both quests once {quest:96896} is handed in (level 10). They send you into the cellar under {area:16881}, the next stop.",
+  "comment": "Step 84: Leonid Barthalomew the Revered | {area:159} Brill · {area:157} Agamand Mills · {area:16616} Whispering Forest · {npc:246389} Hilda the Breaker · {npc:259190} Ephram Barbaro · {quest:96896} A Righteous Cause · {area:16881} Shadowvale",
+  "fa": "از {area:159} به سمت شمال‌غرب از کنار {area:157} تا {area:16616} برو. Leonid درست شمال کمپ {npc:246389} ایستاده است.\n{npc:246389} و {npc:259190} در لبهٔ جنگل درست جنوب Leonid کمپ زده‌اند. هر کلاسی می‌تواند هر دو کوئست را وقتی {quest:96896} تحویل داده شود بگیرد (لول 10). آن‌ها تو را داخل زیرزمین زیر {area:16881} می‌فرستند، توقف بعدی."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Listen to Leonid and {npc:246378}, then talk to him again",
+  "comment": "{npc:246378} Danitha Morr",
+  "fa": "به Leonid و {npc:246378} گوش بده، بعد دوباره با او صحبت کن"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Paladin: {quest:96899}",
+  "comment": "Step 85: Paladin: Bandarion Keep | {quest:96899} Bandarion Keep",
+  "fa": "Paladin: {quest:96899}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:246349} waits at the keep's gate beside Leonid.",
+  "comment": "{npc:246349} Breton Samuels",
+  "fa": "{npc:246349} کنار دروازهٔ قلعه کنار Leonid منتظر است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Paladin: {quest:91285}",
+  "comment": "Step 86: Paladin: Murlocs at the Gates | {quest:91285} Murlocs at the Gates",
+  "fa": "Paladin: {quest:91285}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The Vile Fin murlocs lurk on the bluffs just east of the keep and in the camps around the lake to the south-west, on the way down to {area:16881}.",
+  "comment": "{area:16881} Shadowvale",
+  "fa": "مورلاک‌های Vile Fin روی صخره‌های درست شرق قلعه و در کمپ‌های دور دریاچه به سمت جنوب‌غرب کمین کرده‌اند، در راه پایین به {area:16881}."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Vile Fin Attackers",
+  "comment": "plural, as words: Vile Fin Attackers = {npc:250283} Vile Fin Attacker",
+  "fa": "Vile Fin Attackerها"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Vile Fin Seers",
+  "comment": "plural, as words: Vile Fin Seers = {npc:250282} Vile Fin Seer",
+  "fa": "Vile Fin Seerها"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{area:16881} is the hollow at the west edge of the glades, south-west of the {area:16616}. Go down into the big basement under the ruined house (only a floor and a few pillars left, not the two-storey house): the bottles lie on its floor among the Shadowvale Lurchers and Mystics.",
+  "comment": "{area:16881} Shadowvale · {area:16616} Whispering Forest | plural, as words: Shadowvale Lurchers = {npc:260428} Shadowvale Lurcher",
+  "fa": "{area:16881} گودی لبهٔ غربی gladeهاست، جنوب‌غرب {area:16616}. پایین داخل زیرزمین بزرگ زیر خانهٔ ویران برو (فقط یک کف و چند ستون باقی مانده، نه خانهٔ دوطبقه): بطری‌ها روی کف آن میان Shadowvale Lurcherها و Mysticها قرار دارند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "the basement under the ruined house",
+  "comment": "",
+  "fa": "زیرزمین زیر خانهٔ ویران"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "the {item:286269}, at the basement's south end",
+  "comment": "{item:286269} Glowing Crystal Fragment",
+  "fa": "{item:286269}، در انتهای جنوبی زیرزمین"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "the Shadowvale Lurchers and Mystics drop the bones; below ground",
+  "comment": "plural, as words: Shadowvale Lurchers = {npc:260428} Shadowvale Lurcher",
+  "fa": "Shadowvale Lurcherها و Mysticها استخوان‌ها را دراپ می‌کنند؛ زیر زمین"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:246389} and {npc:259190}",
+  "comment": "Step 88: Hilda the Breaker and Ephram Barbaro | {npc:246389} Hilda the Breaker · {npc:259190} Ephram Barbaro",
+  "fa": "{npc:246389} و {npc:259190}"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "Back up to the forest's edge south of the keep's gate: {npc:246389} and {npc:259190} take the bones and the crystal.",
+  "comment": "{npc:246389} Hilda the Breaker · {npc:259190} Ephram Barbaro",
+  "fa": "برگرد بالا به لبهٔ جنگل جنوب دروازهٔ قلعه: {npc:246389} و {npc:259190} استخوان‌ها و کریستال را تحویل می‌گیرند."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:259190} and {npc:246389} at the forest's edge, {npc:246349} at the gate, {npc:246393} and {npc:246394} nearby, {npc:246378} inside.",
+  "comment": "Step 89: Paladin: Bandarion Keep | {npc:259190} Ephram Barbaro · {npc:246389} Hilda the Breaker · {npc:246349} Breton Samuels · {npc:246393} Jorin Croge · {npc:246394} Ander Solliden · {npc:246378} Danitha Morr",
+  "fa": "{npc:259190} و {npc:246389} در لبهٔ جنگل، {npc:246349} کنار دروازه، {npc:246393} و {npc:246394} نزدیک و {npc:246378} داخل."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:246378}, inside the keep",
+  "comment": "{npc:246378} Danitha Morr",
+  "fa": "{npc:246378}، داخل قلعه"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{npc:2132}, inside",
+  "comment": "Step 90: Brill | {npc:2132} Carolai Anise",
+  "fa": "{npc:2132}، داخل"
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "{object:1661} is under the {area:153}, beside the zeppelin towers, on the way south into {zone:1421}. {npc:5675} is in the {object:36082}: use the {item:6284} on the summoning circle beside him and defeat the voidwalker. {npc:4606} is in the {object:36070}. {npc:4568} is in the {object:36082} too.",
+  "comment": "{object:1661} The Undercity · {area:153} Ruins of Lordaeron · {zone:1421} Silverpine Forest · {npc:5675} Carendin Halgar · {object:36082} Magic Quarter · {item:6284} Runes of Summoning · {npc:4606} Aelthalyste · {object:36070} War Quarter · {npc:4568} Anastasia Hartwell | was: [\"{object:1661} is under the {area:153}, beside the zeppelin towers. {npc:5675} is in the {object:36082}: use the {item:6284} on the summoning circle beside him and defeat the voidwalker. {npc:4606} is in the {object:36070}. {npc:4568} is in the {object:36082} too.\"] = \"{object:1661}, {area:153}'ın altında, zeplin kulelerinin yanında. {npc:5675} {object:36082}'da: yanındaki çağırma dairesinin üzerinde {item:6284}'ı kullan ve voidwalker'ı yen. {npc:4606} {object:36070}'da. {npc:4568} da {object:36082}'da.\"",
+  "fa": "{object:1661} زیر {area:153} است، کنار برج‌های زپلین، در راه جنوب داخل {zone:1421}. {npc:5675} در {object:36082} است: از {item:6284} روی دایرهٔ سامن کنار او استفاده کن و voidwalker را شکست بده. {npc:4606} در {object:36070} است. {npc:4568} هم در {object:36082} است."
+ },
+ {
+  "guide": "forever/horde/undead/01-tirisfal-glades",
+  "en": "The next guide walks south from the {area:1497} into {zone:1421}.",
+  "comment": "{area:1497} Undercity · {zone:1421} Silverpine Forest",
+  "fa": "راهنمای بعدی از {area:1497} به سمت جنوب داخل {zone:1421} می‌رود."
+ }
+]

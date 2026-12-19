@@ -1,0 +1,3302 @@
+[
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "%s: this action takes one button, or one with %s",
+  "tr": "%s: bu eylem tek düğme ya da %s ile birlikte bir düğme alır",
+  "fa": "%s: این اکشن یک دکمه می‌گیرد، یا یک دکمه همراه با %s"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": " or ",
+  "tr": " ya da ",
+  "fa": " یا "
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Bind",
+  "tr": "Ata",
+  "fa": "بایند"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Choose",
+  "tr": "Seç",
+  "fa": "انتخاب"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Switch",
+  "tr": "Değiştir",
+  "fa": "تغییر"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Select",
+  "tr": "Seç",
+  "fa": "انتخاب کردن"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Unbind",
+  "tr": "Atamayı kaldır",
+  "fa": "آن‌بایند"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Default",
+  "tr": "Varsayılan",
+  "fa": "پیش‌فرض"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Move",
+  "tr": "Taşı",
+  "fa": "جابه‌جایی"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Adjust",
+  "tr": "Ayarla",
+  "fa": "تنظیم"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Tabs",
+  "tr": "Sekmeler",
+  "fa": "تب‌ها"
+ },
+ {
+  "group": "UI/Gamepad.lua",
+  "en": "Use the gamepad here",
+  "tr": "Burada gamepad kullan",
+  "fa": "اینجا از گیم‌پد استفاده کن"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Use the item",
+  "tr": "Eşyayı kullan",
+  "fa": "استفاده از آیتم"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Point the arrow",
+  "tr": "Oku yönlendir",
+  "fa": "فلش را نشانه بگیر"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Details",
+  "tr": "Ayrıntılar",
+  "fa": "جزئیات"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Minimize",
+  "tr": "Küçült",
+  "fa": "کوچک کردن"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Back to the game",
+  "tr": "Oyuna dön",
+  "fa": "برگشت به بازی"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "%s, then press a button, or hold one and press another. Tap %s to cancel, hold it to bind %s. %s unbinds.",
+  "tr": "%s, ardından bir düğmeye bas ya da birini basılı tutup başka birine bas. İptal için %s düğmesine dokun; basılı tutarsan %s atanır. %s atamayı kaldırır.",
+  "fa": "%s، بعد یک دکمه را فشار بده، یا یکی را نگه دار و دیگری را فشار بده. برای لغو روی %s ضربه بزن، نگهش دار تا %s بایند شود. %s آن‌بایند می‌کند."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "%s, then press a button. Tap %s to cancel, hold it to bind %s. %s unbinds.",
+  "tr": "%s, ardından bir düğmeye bas. İptal için %s düğmesine dokun; basılı tutarsan %s atanır. %s atamayı kaldırır.",
+  "fa": "%s، بعد یک دکمه را فشار بده. برای لغو روی %s ضربه بزن، نگهش دار تا %s بایند شود. %s آن‌بایند می‌کند."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Click, then press a key; Escape cancels. Right-click unbinds.",
+  "tr": "Tıkla, ardından bir tuşa bas; Escape iptal eder. Sağ tık atamayı kaldırır.",
+  "fa": "کلیک کن، بعد یک کلید را فشار بده؛ Escape لغو می‌کند. راست‌کلیک آن‌بایند می‌کند."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Press a button…",
+  "tr": "Bir düğmeye bas…",
+  "fa": "یک دکمه را فشار بده…"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Press a key…",
+  "tr": "Bir tuşa bas…",
+  "fa": "یک کلید را فشار بده…"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "+%d",
+  "tr": "+%d",
+  "fa": "+%d"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Not bound",
+  "tr": "Atanmadı",
+  "fa": "بایند نشده"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "The game refused that key.",
+  "tr": "Oyun bu tuşu kabul etmedi.",
+  "fa": "بازی آن کلید را قبول نکرد."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Gamepad",
+  "tr": "Gamepad",
+  "fa": "گیم‌پد"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Key bindings",
+  "tr": "Tuş atamaları",
+  "fa": "بایندهای کلید"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Your gamepad",
+  "tr": "Gamepad'in",
+  "fa": "گیم‌پد تو"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Button names",
+  "tr": "Düğme adları",
+  "fa": "نام دکمه‌ها"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "The names and shapes Polestar shows for your gamepad's buttons. Automatic reads them off the gamepad.",
+  "tr": "Polestar'ın gamepad düğmeleri için gösterdiği adlar ve şekiller. “Otomatik” bunları gamepad'den okur.",
+  "fa": "نام‌ها و شکل‌هایی که Polestar برای دکمه‌های گیم‌پدت نشان می‌دهد. حالت خودکار آن‌ها را از روی گیم‌پد می‌خواند."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Automatic",
+  "tr": "Otomatik",
+  "fa": "خودکار"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Xbox (A, B, X, Y)",
+  "tr": "Xbox (A, B, X, Y)",
+  "fa": "Xbox (A, B, X, Y)"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "PlayStation (shapes)",
+  "tr": "PlayStation (şekiller)",
+  "fa": "PlayStation (شکل‌ها)"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Navigate Polestar's windows",
+  "tr": "Polestar pencerelerinde gezin",
+  "fa": "پنجره‌های Polestar را بچرخ"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "While a Polestar window is open, the D-pad moves through it, A selects, B closes, LB and RB change tabs, Y restores a default. Out of combat; the game gets every button back when the window closes.",
+  "tr": "Bir Polestar penceresi açıkken D-pad pencerede gezinir, A seçer, B kapatır, LB ve RB sekme değiştirir, Y varsayılanı geri yükler. Yalnızca savaş dışında; pencere kapanınca oyun tüm düğmeleri geri alır.",
+  "fa": "وقتی پنجرهٔ Polestar باز است، D-pad در آن جابه‌جا می‌شود، A انتخاب می‌کند، B می‌بندد، LB و RB تب عوض می‌کنند، Y پیش‌فرض را برمی‌گرداند. بیرون از کامبت؛ وقتی پنجره بسته شود، بازی همهٔ دکمه‌ها را پس می‌گیرد."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Button hints",
+  "tr": "Düğme ipuçları",
+  "fa": "راهنمای دکمه‌ها"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "A bar under the window says what each button does, and B sits on the close button.",
+  "tr": "Pencerenin altındaki bir çubuk her düğmenin ne yaptığını gösterir; kapatma düğmesinde de B görünür.",
+  "fa": "نواری زیر پنجره می‌گوید هر دکمه چه کار می‌کند، و B روی دکمهٔ بستن می‌نشیند."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "The guide",
+  "tr": "Rehber",
+  "fa": "راهنمایی"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Quest buttons",
+  "tr": "Görev düğmeleri",
+  "fa": "دکمه‌های کوئست"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "The guide window holds the gamepad until B: the D-pad picks a line, A points the arrow there or uses the item, X shows its details, LB and RB change steps, Y minimizes the window. A window that opened by itself, such as a route choice, waits for this button before it takes the gamepad.",
+  "tr": "Rehber penceresi B'ye basana kadar gamepad'i tutar: D-pad bir satır seçer, A oku oraya çevirir ya da eşyayı kullanır, X ayrıntılarını gösterir, LB ve RB adım değiştirir, Y pencereyi küçültür. Rota seçimi gibi kendiliğinden açılan bir pencere, gamepad'i almadan önce bu düğmeyi bekler.",
+  "fa": "پنجرهٔ راهنمایی تا B گیم‌پد را نگه می‌دارد: D-pad یک خط را انتخاب می‌کند، A فلش را به آنجا نشانه می‌گیرد یا از آیتم استفاده می‌کند، X جزئیاتش را نشان می‌دهد، LB و RB مرحله عوض می‌کنند، Y پنجره را کوچک می‌کند. پنجره‌ای که خودش باز شده، مثل انتخاب مسیر، قبل از گرفتن گیم‌پد منتظر این دکمه می‌ماند."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Browsing the guide needs the game's gamepad interface (Options, Gamepad, Enable Gamepad UI), or Use with the keyboard and mouse on Polestar's Gamepad page with a gamepad plugged in.",
+  "tr": "Rehberde gezinmek için oyunun gamepad arayüzü (Options, Gamepad, Enable Gamepad UI) ya da gamepad takılıyken Polestar'ın Gamepad sayfasındaki “Klavye ve fareyle kullan” seçeneği gerekir.",
+  "fa": "مرور راهنمایی به رابط گیم‌پد بازی نیاز دارد (Options، Gamepad، Enable Gamepad UI)، یا در صفحهٔ Gamepad مال Polestar با گیم‌پد وصل‌شده، «استفاده همراه با کیبورد و موس» را روشن کن."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Use with the keyboard and mouse",
+  "tr": "Klavye ve fareyle kullan",
+  "fa": "استفاده همراه با کیبورد و موس"
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "Off, Polestar uses the gamepad only with the game's gamepad interface (Options, Gamepad, Enable Gamepad UI). On, also with the keyboard and mouse interface, while the gamepad is turned on in the game's options and plugged in.",
+  "tr": "Kapalıyken Polestar gamepad'i yalnızca oyunun gamepad arayüzüyle (Options, Gamepad, Enable Gamepad UI) kullanır. Açıkken, gamepad oyunun seçeneklerinde açık ve takılı olduğu sürece klavye ve fare arayüzüyle de kullanır.",
+  "fa": "خاموش: Polestar فقط با رابط گیم‌پد بازی از گیم‌پد استفاده می‌کند (Options، Gamepad، Enable Gamepad UI). روشن: با رابط کیبورد و موس هم، وقتی گیم‌پد در تنظیمات بازی روشن و وصل است."
+ },
+ {
+  "group": "UI/GamepadGuide.lua",
+  "en": "With the game's gamepad interface on, slash commands are off: the game blocks gamepad actions after any addon command typed in chat. This box runs the same commands, such as next, options or way 52 40, without the chat. It also opens from the minimap button's menu.",
+  "tr": "Oyunun gamepad arayüzü açıkken slash komutları kapalıdır: sohbete yazılan herhangi bir eklenti komutundan sonra oyun gamepad eylemlerini engeller. Bu kutu next, options ya da way 52 40 gibi aynı komutları sohbete gerek kalmadan çalıştırır. Mini harita düğmesinin menüsünden de açılır.",
+  "fa": "با رابط گیم‌پد بازی روشن، دستورهای اسلش خاموش‌اند: بازی بعد از هر دستور ادان که در چت تایپ شود، اکشن‌های گیم‌پد را بلاک می‌کند. این باکس همان دستورها را، مثل next، options یا way 52 40، بدون چت اجرا می‌کند. از منوی دکمهٔ مینی‌مپ هم باز می‌شود."
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "step %d",
+  "tr": "adım %d",
+  "fa": "مرحلهٔ %d"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "%s · %s",
+  "tr": "%s · %s",
+  "fa": "%s · %s"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Turn in at this step · %s",
+  "tr": "Bu adımda teslim et · %s",
+  "fa": "تحویل در این مرحله · %s"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Turn in at %s",
+  "tr": "Teslim: %s",
+  "fa": "تحویل در %s"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Earlier turn-in · %s — check",
+  "tr": "Daha erken teslim · %s — kontrol et",
+  "fa": "تحویل زودتر · %s — بررسی کن"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Skipped turn-in · %s — check",
+  "tr": "Atlanan teslim · %s — kontrol et",
+  "fa": "تحویل ردشده · %s — بررسی کن"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Turn-in plan depends on your next route choice",
+  "tr": "Teslim planı bir sonraki rota seçimine bağlı",
+  "fa": "پلن تحویل به انتخاب مسیر بعدی‌ات بستگی دارد"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Next guide is not loaded; turn-in plan unavailable",
+  "tr": "Sonraki rehber yüklenmedi; teslim planı kullanılamıyor",
+  "fa": "راهنمایی بعدی لود نشده؛ پلن تحویل در دسترس نیست"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "No turn-in in this route",
+  "tr": "Bu rotada teslim yok",
+  "fa": "در این مسیر تحویلی نیست"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Select a guide to see its turn-in plan",
+  "tr": "Teslim planını görmek için bir rehber seç",
+  "fa": "برای دیدن پلن تحویلش یک راهنمایی انتخاب کن"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "%s (optional)",
+  "tr": "%s (isteğe bağlı)",
+  "fa": "%s (اختیاری)"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Grey for your level",
+  "tr": "Seviyene göre gri",
+  "fa": "برای لول تو خاکستری است"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Rare drop, slow",
+  "tr": "Nadir düşüyor, yavaş",
+  "fa": "دراپ ریر، کند"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Low XP for the walk",
+  "tr": "Yola göre az XP",
+  "fa": "XP کم برای این راه"
+ },
+ {
+  "group": "Core/RoutePlan.lua",
+  "en": "Good XP: worth keeping",
+  "tr": "İyi XP: elinde tutmaya değer",
+  "fa": "XP خوب: نگهش دار"
+ },
+ {
+  "group": "UI/QuestieTurnIns.lua",
+  "en": "Polestar: %s",
+  "tr": "Polestar: %s",
+  "fa": "Polestar: %s"
+ },
+ {
+  "group": "UI/QuestieTurnIns.lua",
+  "en": "Show planned turn-ins in Questie",
+  "tr": "Planlanan teslimleri Questie'de göster",
+  "fa": "نشان دادن تحویل‌های برنامه‌ریزی‌شده در Questie"
+ },
+ {
+  "group": "UI/QuestieTurnIns.lua",
+  "en": "Completed quests in Questie's tracker show their Polestar turn-in step. Earlier, skipped and unplanned hand-ins are flagged.",
+  "tr": "Questie takipçisindeki tamamlanmış görevler, Polestar'daki teslim adımlarını gösterir. Daha erken, atlanmış ve plansız teslimler işaretlenir.",
+  "fa": "کوئست‌های تمام‌شده در ترکر Questie مرحلهٔ تحویل Polestarشان را نشان می‌دهند. تحویل‌های زودتر، ردشده و بدون پلن علامت می‌خورند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Holy",
+  "tr": "Holy",
+  "fa": "Holy"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Protection",
+  "tr": "Protection",
+  "fa": "Protection"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Retribution (quickest solo, with a two-hander and Seal of Command) or Protection (safe group pulls, dungeon-tank ready). Holy suits raids; it can level through its melee build, more slowly, if you want to heal dungeons on the way.",
+  "tr": "Retribution (iki elli silah ve Seal of Command ile tek başına en hızlısı) ya da Protection (yaratık gruplarını güvenle çeker, zindanda tank olmaya hazır) olarak seviye atla. Holy raid'lere uygundur; yolda zindanlarda iyileştirme yapmak istersen yakın dövüş yapısıyla, daha yavaş da olsa seviye atlayabilir.",
+  "fa": "با Retribution لول بزن (سریع‌ترین سولو، با سلاح دو دستی و Seal of Command) یا Protection (پول‌های گروهی امن، آمادهٔ تانک دانجن). Holy به درد رید می‌خورد؛ می‌تواند با بیلد میلی‌اش لول بزند، کندتر، اگر می‌خواهی در راه دانجن هیل کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Start with Divine Intellect: more mana means you can melee and still cover your own (or a group's) healing.",
+  "tr": "Divine Intellect ile başla: daha fazla mana, yakın dövüşe girip yine de kendi (ya da bir grubun) iyileştirmesini karşılayabilmen demek.",
+  "fa": "با Divine Intellect شروع کن: مانای بیشتر یعنی می‌توانی میلی بزنی و باز هیل خودت (یا گروهت) را پوشش بدهی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Seals raises every seal and Judgement here, which is where Holy's leveling damage comes from.",
+  "tr": "Improved Seals buradaki her mührü ve Judgement'ı güçlendirir; Holy'nin seviye atlarkenki hasarı buradan gelir.",
+  "fa": "Improved Seals همهٔ سیل‌ها و Judgement اینجا را بالا می‌برد، که دمیج لولینگ Holy از همین‌جا می‌آید."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Reverence keeps a trickle of regen going while casting; three ranks unlock Illumination.",
+  "tr": "Reverence büyü yaparken az da olsa yenilenmeyi sürdürür; üç rankı Illumination'ı açar.",
+  "fa": "Reverence هنگام کست یک ریجن کم‌کم نگه می‌دارد؛ سه رنک Illumination را باز می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Illumination refunds mana on critical heals and is the heart of Holy's staying power.",
+  "tr": "Illumination kritik iyileştirmelerde mana geri verir ve Holy'nin dayanıklılığının kalbidir.",
+  "fa": "Illumination روی هیل‌های کریت مانا برمی‌گرداند و قلب ماندگاری Holy است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Holy Shock is a talent on Forever: an instant heal or Holy hit, handy for emergencies and for pulling.",
+  "tr": "Holy Shock, Forever'da bir yetenektir: anında bir iyileştirme ya da Holy vuruşu; acil durumlarda ve çekmek için kullanışlı.",
+  "fa": "Holy Shock در Forever یک تلنت است: هیل یا ضربهٔ Holy فوری، به‌دردبخور برای شرایط اضطراری و پول کردن."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Holy Power raises Holy Shock's crit chance, feeding Illumination and Infusion of Light.",
+  "tr": "Holy Power, Holy Shock'un kritik şansını artırır; bu da Illumination ve Infusion of Light'ı besler.",
+  "fa": "Holy Power شانس کریت Holy Shock را بالا می‌برد و Illumination و Infusion of Light را تغذیه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Light's Vigil turns Holy Shock into a group-heal burst; this is the signature Forever Holy talent.",
+  "tr": "Light's Vigil, Holy Shock'u ani bir grup iyileştirmesine dönüştürür; Forever'daki Holy'nin imza yeteneği budur.",
+  "fa": "Light's Vigil، Holy Shock را به یک برست هیل گروهی تبدیل می‌کند؛ این تلنت شاخص Holy در Forever است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The remaining 20 points go to Retribution: cheaper spells and more melee crit while questing, ending in Seal of Command.",
+  "tr": "Kalan 20 puan Retribution'a gider: görev yaparken daha ucuz büyüler ve daha fazla yakın dövüş kritiği, sonunda da Seal of Command.",
+  "fa": "20 پوینت باقی‌مانده به Retribution می‌رود: اسپل‌های ارزان‌تر و کریت میلی بیشتر هنگام کوئست، و در پایان Seal of Command."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Open with Redoubt: blocking pays off at once, and Shield Specialization needs all five ranks.",
+  "tr": "Redoubt ile başla: bloklamanın faydası hemen görülür, Shield Specialization da beş rankın hepsini ister.",
+  "fa": "با Redoubt باز کن: بلاک کردن همان اول جواب می‌دهد، و Shield Specialization هر پنج رنک را می‌خواهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Precision and Anticipation help you land hits and dodge them while questing with a shield.",
+  "tr": "Precision ve Anticipation, kalkanla görev yaparken vuruşlarını isabet ettirmene ve gelen vuruşlardan kaçınmana yardım eder.",
+  "fa": "Precision و Anticipation کمکت می‌کنند هنگام کوئست با شیلد ضربه بزنی و از ضربه‌ها جاخالی بدهی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Seal of Fury and Improved Righteous Fury begin the mana and mitigation cycle Forever tanking is built on.",
+  "tr": "Improved Seal of Fury ve Improved Righteous Fury, Forever'da tanklığın üzerine kurulduğu mana ve hasar azaltma döngüsünü başlatır.",
+  "fa": "Improved Seal of Fury و Improved Righteous Fury چرخهٔ مانا و کاهش دمیجی را شروع می‌کنند که تانکینگ Forever رویش ساخته شده."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Around 20 points in, you match the usual dungeon-tank setup: Shield Specialization, Sacred Duty and Swift Judgement are complete.",
+  "tr": "Yaklaşık 20 puanda alışılmış zindan tankı düzenine ulaşırsın: Shield Specialization, Sacred Duty ve Swift Judgement tamamlanmıştır.",
+  "fa": "حدود 20 پوینت که بگذاری، به ستاپ معمول تانک دانجن می‌رسی: Shield Specialization، Sacred Duty و Swift Judgement کامل‌اند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Templar's Bulwark is an absorb cooldown that scales with your health, and Holy Shield later in the plan requires it.",
+  "tr": "Templar's Bulwark, canınla ölçeklenen, bekleme süreli bir hasar emme becerisidir; planda daha sonra gelen Holy Shield de onu gerektirir.",
+  "fa": "Templar's Bulwark یک کول‌داون ابزورب است که با هلثت اسکیل می‌شود، و Holy Shield در ادامهٔ پلن به آن نیاز دارد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Iron Creed adds threat and damage reduction to Holy Strike while Righteous Fury is active.",
+  "tr": "Iron Creed, Righteous Fury etkinken Holy Strike'a tehdit ve hasar azaltma ekler.",
+  "fa": "Iron Creed وقتی Righteous Fury فعال است به Holy Strike تریت و کاهش دمیج اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Holy Shield is the capstone: more block uptime, with Holy damage each time you block. Ideal for pulling packs.",
+  "tr": "Holy Shield ağacın zirve yeteneğidir: daha uzun süre blok, her blokladığında da Holy hasarı. Yaratık gruplarını çekmek için ideal.",
+  "fa": "Holy Shield کپ‌استون است: آپ‌تایم بلاک بیشتر، با دمیج Holy در هر بلاک. ایده‌آل برای پول کردن پک‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Leftover points buy armor, a quicker Hammer of Justice, and Holy Strength and seal damage for leveling.",
+  "tr": "Artan puanlar zırha, daha hızlı bir Hammer of Justice'e, seviye atlamak için de Holy Strength'e ve mühür hasarına gider.",
+  "fa": "پوینت‌های اضافه آرمور، Hammer of Justice سریع‌تر، و Holy Strength و دمیج سیل برای لولینگ می‌خرند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Benediction lowers the mana cost of Judgement, Holy Strike and seals, so you rest less between fights.",
+  "tr": "Benediction; Judgement, Holy Strike ve mühürlerin mana maliyetini düşürür; böylece dövüşler arasında daha az dinlenirsin.",
+  "fa": "Benediction هزینهٔ مانای Judgement، Holy Strike و سیل‌ها را کم می‌کند، پس بین فایت‌ها کمتر استراحت می‌کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Seal of Command is the main two-hander seal for leveling; take it as soon as it opens.",
+  "tr": "Seal of Command, seviye atlarken iki elli silahla kullanılan ana mühürdür; açılır açılmaz al.",
+  "fa": "Seal of Command سیل اصلی دو دستی برای لولینگ است؛ به‌محض باز شدن بگیرش."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Sanctified Judgement gives mana back and is the prerequisite arrow for Vengeance.",
+  "tr": "Sanctified Judgement mana geri verir ve Vengeance'ın ön koşul okudur.",
+  "fa": "Sanctified Judgement مانا برمی‌گرداند و فلش پیش‌نیاز Vengeance است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Sacred Arbiter strengthens Holy Strike and keeps Judgements rolling, and completes the 20 points row 5 asks for.",
+  "tr": "Sacred Arbiter, Holy Strike'ı güçlendirir, Judgement'ların sürekli dönmesini sağlar ve 5. sıranın istediği 20 puanı tamamlar.",
+  "fa": "Sacred Arbiter، Holy Strike را قوی‌تر می‌کند و Judgementها را در جریان نگه می‌دارد، و 20 پوینتی را که ردیف 5 می‌خواهد کامل می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Vengeance, then Two-Handed Weapon Specialization: the crit-driven damage core of the two-hander plan.",
+  "tr": "Önce Vengeance, sonra Two-Handed Weapon Specialization: iki elli silah planının kritik vuruşa dayalı hasar çekirdeği.",
+  "fa": "Vengeance، بعد Two-Handed Weapon Specialization: هستهٔ دمیج کریت‌محور پلن دو دستی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Pursuit of Justice adds run speed. Champion of the Light is left out while the Retribution Aura spell-power bug keeps spell damage low.",
+  "tr": "Pursuit of Justice koşu hızı ekler. Retribution Aura'daki büyü gücü hatası büyü hasarını düşük tuttuğu sürece Champion of the Light dışarıda bırakılır.",
+  "fa": "Pursuit of Justice سرعت دویدن اضافه می‌کند. Champion of the Light کنار گذاشته شده، تا وقتی باگ اسپل‌پاور Retribution Aura دمیج اسپل را پایین نگه می‌دارد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Twist of Light makes swapping seals cheaper and adds seal echoes; it is Forever's seal-twisting talent.",
+  "tr": "Twist of Light mühür değiştirmeyi ucuzlatır ve mühür yankıları ekler; Forever'ın mühür değiştirme (seal twisting) yeteneğidir.",
+  "fa": "Twist of Light عوض کردن سیل‌ها را ارزان‌تر می‌کند و اکوی سیل اضافه می‌کند؛ تلنت سیل‌تویستینگ Forever است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Spare points go to Divine Strength and Holy's Improved Seals for damage, then Deflection for survival.",
+  "tr": "Artan puanlar hasar için Divine Strength'e ve Holy'deki Improved Seals'e, sonra hayatta kalmak için Deflection'a gider.",
+  "fa": "پوینت‌های اضافه به Divine Strength و Improved Seals مال Holy برای دمیج می‌روند، بعد Deflection برای بقا."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Combat with a sword (Riposte, Blade Flurry, Adrenaline Rush) for the steadiest kills, or Assassination with daggers and poisons (Mutilate). Subtlety's Hemorrhage plan suits stealth openers and is slower solo.",
+  "tr": "En istikrarlı öldürmeler için kılıçla Combat (Riposte, Blade Flurry, Adrenaline Rush) ya da hançer ve zehirlerle Assassination (Mutilate) olarak seviye atla. Subtlety'nin Hemorrhage planı gizlilikten açılışlara uygundur ve tek başına daha yavaştır.",
+  "fa": "با Combat و شمشیر لول بزن (Riposte، Blade Flurry، Adrenaline Rush) برای یکدست‌ترین کیل‌ها، یا Assassination با دگر و پویزن (Mutilate). پلن Hemorrhage مال Subtlety به درد اوپنرهای استلث می‌خورد و سولو کندتر است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Malice first: crit for every attack and poison, and it opens Lethality.",
+  "tr": "Önce Malice: her saldırı ve zehir için kritik şansı, ayrıca Lethality'yi açar.",
+  "fa": "اول Malice: کریت برای هر اتک و پویزن، و Lethality را باز می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Ruthlessness gives finishers a chance at a free combo point; Murder adds damage against humanoids and giants.",
+  "tr": "Ruthlessness, bitirici hamlelere bedava bir kombo puanı şansı verir; Murder, insansılara ve devlere karşı hasar ekler.",
+  "fa": "Ruthlessness به فینیشرها شانس یک کمبو پوینت مجانی می‌دهد؛ Murder علیه هیومنویدها و جاینت‌ها دمیج اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Relentless Strikes refunds energy from finishers, so fights flow without waiting.",
+  "tr": "Relentless Strikes bitirici hamlelerden enerji iade eder; böylece dövüşler beklemeden akar.",
+  "fa": "Relentless Strikes از فینیشرها انرژی برمی‌گرداند، پس فایت‌ها بدون انتظار جریان دارند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Poisons puts poisons on more often and makes charges last; take them as soon as you train poisons.",
+  "tr": "Improved Poisons zehirlerin daha sık işlemesini ve yüklerin daha uzun dayanmasını sağlar; zehirleri öğrenir öğrenmez al.",
+  "fa": "Improved Poisons پویزن‌ها را بیشتر می‌نشاند و چارج‌ها را ماندگارتر می‌کند؛ به‌محض یاد گرفتن پویزن‌ها بگیرشان."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mutilate is Forever's dual-wield dagger strike: two combo points a use, and more damage on poisoned targets.",
+  "tr": "Mutilate, Forever'ın çift hançerle vurulan saldırısıdır: her kullanımda iki kombo puanı ve zehirli hedeflere daha fazla hasar.",
+  "fa": "Mutilate ضربهٔ دگر دوال‌ویلد Forever است: هر استفاده دو کمبو پوینت، و دمیج بیشتر روی تارگت‌های پویزن‌شده."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Seal Fate turns crits into extra combo points; with Malice and Lethality it is the core of the build.",
+  "tr": "Seal Fate kritik vuruşları ek kombo puanlarına çevirir; Malice ve Lethality ile birlikte yapının çekirdeğidir.",
+  "fa": "Seal Fate کریت‌ها را به کمبو پوینت اضافه تبدیل می‌کند؛ با Malice و Lethality هستهٔ بیلد است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Venom is the capstone: a finisher that strengthens your poisons for a while.",
+  "tr": "Venom zirve yeteneğidir: zehirlerini bir süre güçlendiren bir bitirici hamle.",
+  "fa": "Venom کپ‌استون است: فینیشری که پویزن‌هایت را مدتی قوی‌تر می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Combat: cheaper Sinister Strikes, a stronger Eviscerate, more hit and parry, Riposte and a stronger off-hand.",
+  "tr": "Son 20 puan Combat'a gider: daha ucuz Sinister Strike, daha güçlü bir Eviscerate, daha fazla isabet ve savuşturma, Riposte ve daha güçlü bir ikincil el.",
+  "fa": "20 پوینت آخر به Combat می‌رود: Sinister Strike ارزان‌تر، Eviscerate قوی‌تر، هیت و پری بیشتر، Riposte و آف‌هند قوی‌تر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Sinister Strike first: cheaper Sinister Strikes are the biggest early gain.",
+  "tr": "Önce Improved Sinister Strike: daha ucuz Sinister Strike, başlardaki en büyük kazançtır.",
+  "fa": "اول Improved Sinister Strike: Sinister Strike ارزان‌تر بزرگ‌ترین سود اول کار است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Precision helps you hit more often; it also opens Dual Wield Specialization.",
+  "tr": "Precision daha sık isabet ettirmeni sağlar; Dual Wield Specialization'ı da açar.",
+  "fa": "Precision کمکت می‌کند بیشتر هیت بزنی؛ Dual Wield Specialization را هم باز می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Riposte follows each parry with a heavy strike that also disarms.",
+  "tr": "Riposte her savuşturmanın ardından silahsızlandıran ağır bir darbe vurur.",
+  "fa": "Riposte بعد از هر پری یک ضربهٔ سنگین می‌زند که دیس‌آرم هم می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Blade Flurry is faster attacks and cleave on demand; Hack and Slash then adds extra attacks with swords and axes.",
+  "tr": "Blade Flurry, istediğin anda daha hızlı saldırılar ve çoklu hedefe vuruş demektir; ardından Hack and Slash kılıç ve baltalarla ek saldırılar ekler.",
+  "fa": "Blade Flurry اتک‌های سریع‌تر و کلیو سر وقت است؛ Hack and Slash بعد با شمشیر و تبر اتک اضافه می‌دهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Adrenaline Rush is the capstone: double energy for 15 seconds, enough for a second mob.",
+  "tr": "Adrenaline Rush zirve yeteneğidir: 15 saniye boyunca iki kat enerji, ikinci bir yaratığa yetecek kadar.",
+  "fa": "Adrenaline Rush کپ‌استون است: انرژی دو برابر برای 15 ثانیه، کافی برای یک ماب دوم."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The remaining points go to Assassination for crit, free combo points, energy refunds and Lethality.",
+  "tr": "Kalan puanlar kritik şansı, bedava kombo puanları, enerji iadeleri ve Lethality için Assassination'a gider.",
+  "fa": "پوینت‌های باقی‌مانده به Assassination می‌روند برای کریت، کمبو پوینت مجانی، برگشت انرژی و Lethality."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Opportunity adds damage to Backstab, Ambush and Garrote, your stealth openers.",
+  "tr": "Opportunity, gizlilikten açılış saldırıların olan Backstab, Ambush ve Garrote'a hasar ekler.",
+  "fa": "Opportunity به Backstab، Ambush و Garrote، اوپنرهای استلثت، دمیج اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Ambush and Initiative make the opener the fight: a likely crit and extra combo points.",
+  "tr": "Improved Ambush ve Initiative açılışı dövüşün kendisi yapar: büyük olasılıkla bir kritik vuruş ve ek kombo puanları.",
+  "fa": "Improved Ambush و Initiative اوپنر را خود فایت می‌کنند: کریت محتمل و کمبو پوینت اضافه."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Serrated Blades ignores armor and is the way into Hemorrhage.",
+  "tr": "Serrated Blades zırhı yok sayar ve Hemorrhage'a giden yoldur.",
+  "fa": "Serrated Blades آرمور را نادیده می‌گیرد و راه رسیدن به Hemorrhage است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Hemorrhage is your main builder from here, with any weapon, and it adds to Rupture damage.",
+  "tr": "Buradan sonra her silahla ana kombo puanı kazandırıcın Hemorrhage'dır; Rupture hasarını da artırır.",
+  "fa": "Hemorrhage از اینجا بیلدر اصلی‌ات است، با هر سلاحی، و به دمیج Rupture اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Quietus adds damage to Hemorrhage and Ghostly Strike on a low-health target, finishing mobs sooner.",
+  "tr": "Quietus, canı az olan bir hedefe karşı Hemorrhage ve Ghostly Strike'a hasar ekler; yaratıkları daha çabuk bitirir.",
+  "fa": "Quietus روی تارگت کم‌هلث به Hemorrhage و Ghostly Strike دمیج اضافه می‌کند و ماب‌ها را زودتر تمام می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Thousand Cuts is the capstone: Rupture ticks make your next Hemorrhage cheaper.",
+  "tr": "Thousand Cuts zirve yeteneğidir: Rupture'ın her tiki bir sonraki Hemorrhage'ını ucuzlatır.",
+  "fa": "Thousand Cuts کپ‌استون است: تیک‌های Rupture، Hemorrhage بعدی‌ات را ارزان‌تر می‌کنند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Arms with a two-hander (Mortal Strike, Sweeping Strikes) or Fury (Enrage, Death Wish, then Flurry and Bloodthirst with two weapons). Protection is slower alone but ready to tank any dungeon on the way.",
+  "tr": "İki elli silahla Arms (Mortal Strike, Sweeping Strikes) ya da Fury (Enrage, Death Wish, ardından iki silahla Flurry ve Bloodthirst) olarak seviye atla. Protection tek başına daha yavaştır ama yoldaki her zindanda tank olmaya hazırdır.",
+  "fa": "با Arms و سلاح دو دستی لول بزن (Mortal Strike، Sweeping Strikes) یا Fury (Enrage، Death Wish، بعد Flurry و Bloodthirst با دو سلاح). Protection تنها کندتر است ولی آماده است در راه هر دانجنی را تانک کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Heroic Strike first: Heroic Strike is your main rage dump, and a cheaper one means more of them.",
+  "tr": "Önce Improved Heroic Strike: Heroic Strike öfkeni harcamanın ana yoludur; daha ucuz olması daha sık kullanabilmen demek.",
+  "fa": "اول Improved Heroic Strike: Heroic Strike دامپ اصلی ریج توست، و ارزان‌ترش یعنی تعداد بیشترشان."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Tactical Mastery keeps rage when you swap stances, so Charge, Overpower and Battle Stance openers cost you nothing.",
+  "tr": "Improved Tactical Mastery duruş değiştirdiğinde öfkeni korur; böylece Charge, Overpower ve Battle Stance açılışları sana hiçbir şeye mal olmaz.",
+  "fa": "Improved Tactical Mastery هنگام عوض کردن استنس ریج را نگه می‌دارد، پس اوپنرهای Charge، Overpower و Battle Stance هیچ هزینه‌ای برایت ندارند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Anger Management is a steady rage trickle in every fight; on Forever it also slows rage loss between pulls.",
+  "tr": "Anger Management her dövüşte sürekli az az öfke verir; Forever'da ayrıca çekişler arasında öfke kaybını yavaşlatır.",
+  "fa": "Anger Management در هر فایت یک جریان کم‌کم ریج است؛ در Forever از دست رفتن ریج بین پول‌ها را هم کند می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Rend and Deep Wounds turn your crits into bleeds; Deep Wounds also opens Impale.",
+  "tr": "Improved Rend ve Deep Wounds kritik vuruşlarını kanamaya çevirir; Deep Wounds, Impale'i de açar.",
+  "fa": "Improved Rend و Deep Wounds کریت‌هایت را به بلید تبدیل می‌کنند؛ Deep Wounds، Impale را هم باز می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Sweeping Strikes makes two-mob pulls quick; Weaponmaster then adds crit, armor penetration or extra attacks for your weapon type.",
+  "tr": "Sweeping Strikes iki yaratıklı çekişleri hızlandırır; ardından Weaponmaster silah türüne göre kritik şansı, zırh delme ya da ek saldırılar ekler.",
+  "fa": "Sweeping Strikes پول‌های دو مابی را سریع می‌کند؛ Weaponmaster بعد برای نوع سلاحت کریت، آرمور پنترشن یا اتک اضافه می‌دهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Slam stops Slam from resetting your swing: a free hit between big two-hander swings.",
+  "tr": "Improved Slam, Slam'in vuruş zamanlayıcını sıfırlamasını engeller: büyük iki elli silah savuruşları arasında bedava bir vuruş.",
+  "fa": "Improved Slam جلوی ریست شدن سوینگت با Slam را می‌گیرد: یک هیت مجانی بین سوینگ‌های بزرگ دو دستی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mortal Strike is the capstone and your hardest-hitting strike for the rest of the climb.",
+  "tr": "Mortal Strike zirve yeteneğidir ve seviye yolculuğunun geri kalanında en sert vuran saldırındır.",
+  "fa": "Mortal Strike کپ‌استون و سخت‌ترین ضربه‌ات برای بقیهٔ مسیر است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Fury: Cruelty and Unbridled Wrath give more crit and more rage.",
+  "tr": "Son 20 puan Fury'ye gider: Cruelty ve Unbridled Wrath daha fazla kritik şansı ve daha fazla öfke verir.",
+  "fa": "20 پوینت آخر به Fury می‌رود: Cruelty و Unbridled Wrath کریت و ریج بیشتری می‌دهند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Enrage finishes the plan: a damage boost that is often up while you take hits.",
+  "tr": "Planı Enrage bitirir: darbe aldıkça sık sık etkin olan bir hasar artışı.",
+  "fa": "Enrage پلن را تمام می‌کند: بوست دمیجی که وقتی ضربه می‌خوری اغلب فعال است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Cruelty first: more crit for every build, and the way into the Fury tree.",
+  "tr": "Önce Cruelty: her yapı için daha fazla kritik şansı ve Fury ağacına giriş yolu.",
+  "fa": "اول Cruelty: کریت بیشتر برای هر بیلد، و راه ورود به درخت Fury."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Unbridled Wrath means more rage from every swing, which matters most with two fast weapons.",
+  "tr": "Unbridled Wrath her savuruştan daha fazla öfke demektir; bu en çok iki hızlı silahla önem kazanır.",
+  "fa": "Unbridled Wrath یعنی ریج بیشتر از هر سوینگ، که با دو سلاح سریع بیشترین اهمیت را دارد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Piercing Howl stops runners and lets you walk away from a bad pull.",
+  "tr": "Piercing Howl kaçanları durdurur ve kötü giden bir çekişten yürüyerek uzaklaşmanı sağlar.",
+  "fa": "Piercing Howl رانرها را متوقف می‌کند و می‌گذارد از یک پول بد دور شوی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Enrage raises your physical damage after you are hit, so it is often up while you take hits.",
+  "tr": "Enrage darbe aldıktan sonra fiziksel hasarını artırır; bu yüzden darbe aldıkça sık sık etkindir.",
+  "fa": "Enrage بعد از ضربه خوردن دمیج فیزیکی‌ات را بالا می‌برد، پس وقتی ضربه می‌خوری اغلب فعال است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Dual Wield Specialization: more off-hand damage and rage now that you carry two weapons.",
+  "tr": "Dual Wield Specialization: artık iki silah taşıdığına göre daha fazla ikincil el hasarı ve öfke.",
+  "fa": "Dual Wield Specialization: حالا که دو سلاح داری، دمیج و ریج آف‌هند بیشتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Bloodthirst is the capstone: a strong instant attack and a little run speed between mobs.",
+  "tr": "Bloodthirst zirve yeteneğidir: güçlü, anında bir saldırı ve yaratıklar arasında biraz koşu hızı.",
+  "fa": "Bloodthirst کپ‌استون است: اتک فوری قوی و کمی سرعت دویدن بین ماب‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Gore Drinker turns your rage cooldowns into self-healing, so you rest less.",
+  "tr": "Gore Drinker, öfke veren bekleme süreli becerilerini kendini iyileştirmeye dönüştürür; böylece daha az dinlenirsin.",
+  "fa": "Gore Drinker کول‌داون‌های ریجت را به سلف‌هیل تبدیل می‌کند، پس کمتر استراحت می‌کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Spare points go to Arms for cheaper Heroic Strikes, stance-swap rage, Anger Management and Deep Wounds.",
+  "tr": "Artan puanlar daha ucuz Heroic Strike, duruş değiştirirken korunan öfke, Anger Management ve Deep Wounds için Arms'a gider.",
+  "fa": "پوینت‌های اضافه به Arms می‌روند برای Heroic Strike ارزان‌تر، ریج تعویض استنس، Anger Management و Deep Wounds."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Shield Specialization: more blocks, and on Forever each block also gives rage.",
+  "tr": "Shield Specialization: daha fazla blok; Forever'da her blok ayrıca öfke verir.",
+  "fa": "Shield Specialization: بلاک بیشتر، و در Forever هر بلاک ریج هم می‌دهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Revenge makes Revenge, which you can use after each block, a real damage hit.",
+  "tr": "Improved Revenge, her bloktan sonra kullanabildiğin Revenge'i gerçek bir hasar vuruşuna çevirir.",
+  "fa": "Improved Revenge، Revenge را که بعد از هر بلاک می‌توانی بزنی، به یک هیت دمیج واقعی تبدیل می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Last Stand is your emergency cooldown when a pull goes wrong.",
+  "tr": "Last Stand, bir çekiş kötü gittiğinde acil durum becerindir.",
+  "fa": "Last Stand کول‌داون اضطراری‌ات است وقتی یک پول خراب می‌شود."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Vanguard lets you Charge from Defensive Stance: no stance dance to open a pull.",
+  "tr": "Vanguard, Defensive Stance'teyken Charge kullanmanı sağlar: bir çekişi açmak için duruşlar arasında gidip gelmek yok.",
+  "fa": "Vanguard می‌گذارد از Defensive Stance، Charge کنی: برای باز کردن پول، رقص استنس لازم نیست."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Concussion Blow is a stun on demand, for an interrupt or to reach a runner.",
+  "tr": "Concussion Blow istediğin anda bir sersemletmedir; büyü kesmek ya da kaçan birine yetişmek için.",
+  "fa": "Concussion Blow یک استان سر وقت است، برای اینتراپت یا رسیدن به یک رانر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Bastion adds damage to everything you do with a shield on; it is what makes Protection level well.",
+  "tr": "Bastion, kalkan takılıyken yaptığın her şeye hasar ekler; Protection'ı seviye atlamada iyi yapan budur.",
+  "fa": "Bastion به هر کاری که با شیلد می‌کنی دمیج اضافه می‌کند؛ همان چیزی است که Protection را خوب لول می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Shield Slam is the capstone: a big hit that grows with your block value, and high threat for dungeons.",
+  "tr": "Shield Slam zirve yeteneğidir: blok değerinle büyüyen sert bir vuruş ve zindanlar için yüksek tehdit.",
+  "fa": "Shield Slam کپ‌استون است: هیت بزرگی که با بلاک ولیوت رشد می‌کند، و تریت بالا برای دانجن‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Defiance, Improved Thunder Clap and Improved Shield Wall round out the tank kit for dungeons.",
+  "tr": "Defiance, Improved Thunder Clap ve Improved Shield Wall zindanlar için tank donanımını tamamlar.",
+  "fa": "Defiance، Improved Thunder Clap و Improved Shield Wall کیت تانک را برای دانجن‌ها کامل می‌کنند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 10 points go to Arms: cheaper Heroic Strikes and Improved Tactical Mastery for swaps to Battle Stance.",
+  "tr": "Son 10 puan Arms'a gider: daha ucuz Heroic Strike ve Battle Stance'e geçişler için Improved Tactical Mastery.",
+  "fa": "10 پوینت آخر به Arms می‌رود: Heroic Strike ارزان‌تر و Improved Tactical Mastery برای تعویض به Battle Stance."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Frost (the safest: slows, freezes and Ice Barrier) or Fire (more damage, with Pyroblast openers and Blast Wave). Arcane builds around Arcane Blast and Arcane Power and wants more mana between pulls.",
+  "tr": "Frost (en güvenlisi: yavaşlatmalar, dondurmalar ve Ice Barrier) ya da Fire (daha fazla hasar, Pyroblast açılışları ve Blast Wave ile) olarak seviye atla. Arcane, Arcane Blast ve Arcane Power üzerine kuruludur ve çekişler arasında daha fazla mana ister.",
+  "fa": "با Frost لول بزن (امن‌ترین: اسلو، فریز و Ice Barrier) یا Fire (دمیج بیشتر، با اوپنرهای Pyroblast و Blast Wave). Arcane دور Arcane Blast و Arcane Power ساخته می‌شود و بین پول‌ها مانای بیشتری می‌خواهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Channeling first: Arcane Missiles, and later Arcane Blast, keep going when a mob hits you.",
+  "tr": "Önce Improved Channeling: bir yaratık sana vurduğunda Arcane Missiles ve daha sonra Arcane Blast kesilmeden devam eder.",
+  "fa": "اول Improved Channeling: Arcane Missiles، و بعداً Arcane Blast، وقتی مابی به تو می‌زند ادامه می‌دهند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Arcane Concentration gives free casts now and then, and opens Arcane Meditation.",
+  "tr": "Arcane Concentration ara sıra bedava büyü verir ve Arcane Meditation'ı açar.",
+  "fa": "Arcane Concentration گاهی کست مجانی می‌دهد و Arcane Meditation را باز می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Arcane Blast is Forever's Arcane builder: each cast adds spell power for the next.",
+  "tr": "Arcane Blast, Forever'da Arcane'in güç biriktiren büyüsüdür: her kullanım bir sonrakine büyü gücü ekler.",
+  "fa": "Arcane Blast بیلدر Arcane در Forever است: هر کست برای بعدی اسپل‌پاور اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Missile Barrage: Arcane Blast, Arcane Wrath, Fireball and Frostbolt can make your next Arcane Missiles faster and cheaper.",
+  "tr": "Missile Barrage: Arcane Blast, Arcane Wrath, Fireball ve Frostbolt bir sonraki Arcane Missiles büyünü daha hızlı ve daha ucuz yapabilir.",
+  "fa": "Missile Barrage: Arcane Blast، Arcane Wrath، Fireball و Frostbolt می‌توانند Arcane Missiles بعدی‌ات را سریع‌تر و ارزان‌تر کنند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Arcane Meditation keeps mana coming back while you cast, so you drink less.",
+  "tr": "Arcane Meditation büyü yaparken mananın geri gelmesini sürdürür; böylece daha az içersin.",
+  "fa": "Arcane Meditation هنگام کست مانا را برمی‌گرداند، پس کمتر می‌نوشی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Arcane Wrath, opened by Arcane Blast, is a nuke that grows with your maximum mana. Its point does not count toward the Arcane tiers, so the plan spends 32 points in Arcane.",
+  "tr": "Arcane Blast ile açılan Arcane Wrath, en yüksek manana göre büyüyen sert bir hasar büyüsüdür. Puanı Arcane ağacındaki sıraların açılmasına sayılmaz; bu yüzden plan Arcane'e 32 puan harcar.",
+  "fa": "Arcane Wrath که Arcane Blast بازش می‌کند، نیوکی است که با حداکثر مانایت رشد می‌کند. پوینتش برای ردیف‌های Arcane حساب نمی‌شود، پس پلن 32 پوینت در Arcane خرج می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Presence of Mind makes one spell instant: an opener, or a finisher on a runner.",
+  "tr": "Presence of Mind bir büyüyü anında yapar: bir açılış ya da kaçan birini bitirmek için.",
+  "fa": "Presence of Mind یک اسپل را فوری می‌کند: یک اوپنر، یا فینیشر روی یک رانر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Arcane Power is the capstone: more damage for more mana, best with Presence of Mind on a tough target.",
+  "tr": "Arcane Power zirve yeteneğidir: daha fazla manaya daha fazla hasar; zorlu bir hedefe karşı Presence of Mind ile en iyisi.",
+  "fa": "Arcane Power کپ‌استون است: دمیج بیشتر در برابر مانای بیشتر، بهترینش با Presence of Mind روی تارگتی سخت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The remaining 19 points go to Frost for a quicker Frostbolt, a shorter Frost Nova cooldown, longer slows and Ice Block.",
+  "tr": "Kalan 19 puan daha hızlı bir Frostbolt, daha kısa Frost Nova bekleme süresi, daha uzun yavaşlatmalar ve Ice Block için Frost'a gider.",
+  "fa": "19 پوینت باقی‌مانده به Frost می‌رود برای Frostbolt سریع‌تر، کول‌داون کوتاه‌تر Frost Nova، اسلوهای طولانی‌تر و Ice Block."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Fireball first: a faster Fireball is more damage every fight.",
+  "tr": "Önce Improved Fireball: daha hızlı bir Fireball her dövüşte daha fazla hasar demektir.",
+  "fa": "اول Improved Fireball: Fireball سریع‌تر یعنی دمیج بیشتر در هر فایت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Ignite adds burn damage to every Fire crit.",
+  "tr": "Ignite her Fire büyüsü kritiğine yanma hasarı ekler.",
+  "fa": "Ignite به هر کریت Fire دمیج سوختن اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Pyroblast is a big opener from range; cast it first, then Fireball.",
+  "tr": "Pyroblast uzaktan güçlü bir açılıştır; önce onu, sonra Fireball kullan.",
+  "fa": "Pyroblast اوپنر بزرگی از دور است؛ اول آن را کست کن، بعد Fireball."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Master of Elements gives mana back on crits, so you rest less.",
+  "tr": "Master of Elements kritik vuruşlarda mana geri verir; böylece daha az dinlenirsin.",
+  "fa": "Master of Elements روی کریت‌ها مانا برمی‌گرداند، پس کمتر استراحت می‌کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Critical Mass and Blast Wave: more crits, and an area attack and daze for when two mobs reach you.",
+  "tr": "Critical Mass ve Blast Wave: daha fazla kritik, ayrıca iki yaratık sana ulaştığında alan saldırısı ve sersemletme.",
+  "fa": "Critical Mass و Blast Wave: کریت بیشتر، و اتک ایریا و دیز برای وقتی دو ماب به تو می‌رسند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Fire Power raises your Fire damage for each of your Fire effects on the target: Ignite, Pyroblast's burn and the like.",
+  "tr": "Fire Power, hedefteki her Fire etkin için Fire hasarını artırır: Ignite, Pyroblast'ın yanması ve benzerleri.",
+  "fa": "Fire Power به ازای هر افکت Fire تو روی تارگت، دمیج Fire تو را بالا می‌برد: Ignite، سوختن Pyroblast و مانند آن‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Combustion is the capstone: a crit cooldown for elites and big pulls.",
+  "tr": "Combustion zirve yeteneğidir: elitler ve büyük çekişler için bekleme süreli bir kritik artışı.",
+  "fa": "Combustion کپ‌استون است: کول‌داون کریت برای الیت‌ها و پول‌های بزرگ."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Arcane: a stronger wand for finishing mobs, then Arcane Concentration's free casts and Arcane Meditation's regen while casting.",
+  "tr": "Son 20 puan Arcane'e gider: yaratıkları bitirmek için daha güçlü bir değnek, ardından Arcane Concentration'ın bedava büyüleri ve Arcane Meditation'ın büyü yaparken sağladığı yenilenme.",
+  "fa": "20 پوینت آخر به Arcane می‌رود: وند قوی‌تر برای تمام کردن ماب‌ها، بعد کست‌های مجانی Arcane Concentration و ریجن Arcane Meditation هنگام کست."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Frostbolt first: a faster Frostbolt is your main gain for the early levels.",
+  "tr": "Önce Improved Frostbolt: daha hızlı bir Frostbolt ilk seviyelerdeki ana kazancındır.",
+  "fa": "اول Improved Frostbolt: Frostbolt سریع‌تر سود اصلی‌ات برای لول‌های اول است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Ice Shards makes Frost crits hit much harder.",
+  "tr": "Ice Shards, Frost kritiklerinin çok daha sert vurmasını sağlar.",
+  "fa": "Ice Shards کریت‌های Frost را خیلی سخت‌تر می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Frost Nova and Ice Block are your escapes: freeze, step back, keep casting.",
+  "tr": "Improved Frost Nova ve Ice Block kaçış yollarındır: dondur, geri çekil, büyü yapmaya devam et.",
+  "fa": "Improved Frost Nova و Ice Block فرارهایت هستند: فریز کن، عقب برو، به کست ادامه بده."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Shatter adds a large crit chance against frozen targets: Frost Nova, then Frostbolt or Ice Lance.",
+  "tr": "Shatter donmuş hedeflere karşı yüksek kritik şansı ekler: önce Frost Nova, sonra Frostbolt ya da Ice Lance.",
+  "fa": "Shatter علیه تارگت‌های فریزشده شانس کریت بزرگی اضافه می‌کند: Frost Nova، بعد Frostbolt یا Ice Lance."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Ice Barrier is the capstone: an absorb shield that also stops pushback while you cast.",
+  "tr": "Ice Barrier zirve yeteneğidir: hasar emen bir kalkan; büyü yaparken geri itilmeyi de önler.",
+  "fa": "Ice Barrier کپ‌استون است: شیلد ابزوربی که هنگام کست جلوی پوش‌بک را هم می‌گیرد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Affliction (instant Corruption, Siphon Life, drains) or Demonology (a tougher Voidwalker, Soul Link) for the fewest deaths. Destruction hits hardest with Conflagrate and Incinerate but needs more rest.",
+  "tr": "En az ölümle ilerlemek için Affliction (anında Corruption, Siphon Life, drain büyüleri) ya da Demonology (daha dayanıklı bir Voidwalker, Soul Link) olarak seviye atla. Destruction, Conflagrate ve Incinerate ile en sert vurur ama daha çok dinlenme ister.",
+  "fa": "با Affliction لول بزن (Corruption فوری، Siphon Life، درین‌ها) یا Demonology (Voidwalker سخت‌تر، Soul Link) برای کمترین مرگ‌ها. Destruction با Conflagrate و Incinerate سخت‌ترین ضربه را می‌زند ولی استراحت بیشتری می‌خواهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Corruption makes Corruption instant: the core of Affliction leveling.",
+  "tr": "Improved Corruption, Corruption'ı anında yapar: Affliction ile seviye atlamanın özü.",
+  "fa": "Improved Corruption، Corruption را فوری می‌کند: هستهٔ لولینگ Affliction."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Drains and Soul Harvest make Drain Life a heal and Drain Soul a mana return on kills.",
+  "tr": "Improved Drains ve Soul Harvest, Drain Life'ı bir iyileştirmeye, Drain Soul'u da öldürmelerde mana kazancına çevirir.",
+  "fa": "Improved Drains و Soul Harvest، Drain Life را هیل و Drain Soul را روی کیل‌ها برگشت مانا می‌کنند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Nightfall gives an instant Shadow Bolt now and then while your damage over time ticks.",
+  "tr": "Nightfall, zamana yayılan hasarın işlerken ara sıra anında bir Shadow Bolt verir.",
+  "fa": "Nightfall گاهی وقتی دمیج اوور تایمت تیک می‌زند یک Shadow Bolt فوری می‌دهد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Siphon Life adds another self-heal over time to the rotation.",
+  "tr": "Siphon Life rotasyona zamana yayılan bir kendini iyileştirme daha ekler.",
+  "fa": "Siphon Life یک سلف‌هیل اوور تایم دیگر به روتیشن اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Shadow Mastery adds damage to every Shadow spell.",
+  "tr": "Shadow Mastery her Shadow büyüsüne hasar ekler.",
+  "fa": "Shadow Mastery به هر اسپل Shadow دمیج اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Wrack is the capstone: a strong channel that raises the damage the target takes from your other Shadow damage-over-time effects by 10%.",
+  "tr": "Wrack zirve yeteneğidir: hedefin, diğer zamana yayılan Shadow hasarı etkilerinden aldığı hasarı %10 artıran güçlü bir kanalize büyü.",
+  "fa": "Wrack کپ‌استون است: چنل قوی‌ای که دمیجی را که تارگت از افکت‌های دمیج اوور تایم Shadow دیگرت می‌گیرد 10% بالا می‌برد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Demonology: more Stamina, a tougher Voidwalker, quicker summons and Demonic Sacrifice.",
+  "tr": "Son 20 puan Demonology'ye gider: daha fazla Stamina, daha dayanıklı bir Voidwalker, daha hızlı çağırmalar ve Demonic Sacrifice.",
+  "fa": "20 پوینت آخر به Demonology می‌رود: Stamina بیشتر، Voidwalker سخت‌تر، سامن سریع‌تر و Demonic Sacrifice."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Demonic Embrace first: more Stamina means more Life Taps and fewer deaths.",
+  "tr": "Önce Demonic Embrace: daha fazla Stamina, daha çok Life Tap ve daha az ölüm demektir.",
+  "fa": "اول Demonic Embrace: Stamina بیشتر یعنی Life Tap بیشتر و مرگ کمتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Voidwalker makes your tank pet hold mobs better and shield you.",
+  "tr": "Improved Voidwalker, tank petinin yaratıkları daha iyi tutmasını ve seni korumasını sağlar.",
+  "fa": "Improved Voidwalker پت تانکت را وادار می‌کند ماب‌ها را بهتر نگه دارد و از تو محافظت کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Soul Link shares your damage with your pet: with a Voidwalker you rarely die.",
+  "tr": "Soul Link aldığın hasarı petinle paylaşır: Voidwalker ile nadiren ölürsün.",
+  "fa": "Soul Link دمیجت را با پتت تقسیم می‌کند: با یک Voidwalker به‌ندرت می‌میری."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Demonic Pact is the capstone: you keep Demonic Sacrifice's effect when you summon another demon.",
+  "tr": "Demonic Pact zirve yeteneğidir: başka bir iblis çağırdığında Demonic Sacrifice'ın etkisini korursun.",
+  "fa": "Demonic Pact کپ‌استون است: وقتی دیمن دیگری سامن می‌کنی، افکت Demonic Sacrifice را نگه می‌داری."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The rest goes to Affliction: an instant Corruption, stronger drains and Life Tap, and Nightfall's free Shadow Bolts.",
+  "tr": "Gerisi Affliction'a gider: anında Corruption, daha güçlü drain büyüleri ve Life Tap, bir de Nightfall'ın bedava Shadow Bolt'ları.",
+  "fa": "بقیه به Affliction می‌رود: Corruption فوری، درین‌ها و Life Tap قوی‌تر، و Shadow Boltهای مجانی Nightfall."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Bane first: faster Shadow Bolts and Immolates.",
+  "tr": "Önce Bane: daha hızlı Shadow Bolt ve Immolate.",
+  "fa": "اول Bane: Shadow Bolt و Immolate سریع‌تر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Ruin makes Destruction crits hit much harder.",
+  "tr": "Ruin, Destruction kritiklerinin çok daha sert vurmasını sağlar.",
+  "fa": "Ruin کریت‌های Destruction را خیلی سخت‌تر می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Conflagrate turns your Immolate into burst damage; open with Immolate, then Conflagrate.",
+  "tr": "Conflagrate, Immolate'ini ani bir hasara çevirir; önce Immolate, sonra Conflagrate kullan.",
+  "fa": "Conflagrate، Immolateات را به برست دمیج تبدیل می‌کند؛ با Immolate باز کن، بعد Conflagrate."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Incinerate is the capstone: a strong Fire nuke, best on an Immolated target.",
+  "tr": "Incinerate zirve yeteneğidir: güçlü bir Fire hasar büyüsü; en iyisi Immolate etkisindeki bir hedefe.",
+  "fa": "Incinerate کپ‌استون است: نیوک Fire قوی، بهترینش روی تارگت Immolateشده."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Feral Combat: Cat Form for quick kills, Bear Form for tough pulls, and no drinking. Balance kills from range with roots and Starfire; Restoration heals any dungeon and quests slowly with Wrath.",
+  "tr": "Feral Combat olarak seviye atla: hızlı öldürmeler için Cat Form, zorlu çekişler için Bear Form, üstelik içmeye gerek yok. Balance köklerle ve Starfire ile uzaktan öldürür; Restoration her zindanda iyileştirme yapabilir, görevleri ise Wrath ile yavaş yapar.",
+  "fa": "با Feral Combat لول بزن: Cat Form برای کیل‌های سریع، Bear Form برای پول‌های سخت، و بدون نوشیدن. Balance از دور با روت و Starfire می‌کشد؛ Restoration هر دانجنی را هیل می‌کند و با Wrath آهسته کوئست می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Wrath first: a faster, cheaper Wrath is most of your early damage.",
+  "tr": "Önce Improved Wrath: daha hızlı ve ucuz bir Wrath, başlardaki hasarının çoğudur.",
+  "fa": "اول Improved Wrath: Wrath سریع‌تر و ارزان‌تر بیشتر دمیج اول کارت است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Moonglow and Nature's Majesty: cheaper spells and more crit.",
+  "tr": "Moonglow ve Nature's Majesty: daha ucuz büyüler ve daha fazla kritik.",
+  "fa": "Moonglow و Nature's Majesty: اسپل‌های ارزان‌تر و کریت بیشتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Entangling Roots holds a mob in place while you nuke it from range.",
+  "tr": "Improved Entangling Roots, sen uzaktan büyü yağdırırken yaratığı yerinde tutar.",
+  "fa": "Improved Entangling Roots ماب را سر جایش نگه می‌دارد وقتی از دور نیوکش می‌کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Nature's Grace speeds up your next spell after a crit.",
+  "tr": "Nature's Grace bir kritikten sonra bir sonraki büyünü hızlandırır.",
+  "fa": "Nature's Grace بعد از یک کریت اسپل بعدی‌ات را سریع‌تر می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Moonkin Form is the capstone: armor and more free casts while you nuke.",
+  "tr": "Moonkin Form zirve yeteneğidir: büyü yağdırırken zırh ve daha fazla bedava büyü.",
+  "fa": "Moonkin Form کپ‌استون است: آرمور و کست مجانی بیشتر وقتی نیوک می‌کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Restoration: fewer interrupted casts, Naturalist's damage, regen while casting and stronger heals.",
+  "tr": "Son 20 puan Restoration'a gider: daha az kesilen büyü, Naturalist'in hasarı, büyü yaparken yenilenme ve daha güçlü iyileştirmeler.",
+  "fa": "20 پوینت آخر به Restoration می‌رود: کست اینتراپت‌شده کمتر، دمیج Naturalist، ریجن هنگام کست و هیل‌های قوی‌تر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Ferocity first: cheaper Claw, Rake and Maul in both forms.",
+  "tr": "Önce Ferocity: iki formda da daha ucuz Claw, Rake ve Maul.",
+  "fa": "اول Ferocity: Claw، Rake و Maul ارزان‌تر در هر دو فرم."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Savage Fury and Sharpened Claws add damage and crit in Cat and Bear Form.",
+  "tr": "Savage Fury ve Sharpened Claws, Cat Form ve Bear Form'da hasar ve kritik ekler.",
+  "fa": "Savage Fury و Sharpened Claws در Cat و Bear Form دمیج و کریت اضافه می‌کنند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Predatory Strikes adds attack power in forms; it scales with your level, not your gear.",
+  "tr": "Predatory Strikes formlardayken saldırı gücü ekler; ekipmanınla değil, seviyenle ölçeklenir.",
+  "fa": "Predatory Strikes در فرم‌ها اتک‌پاور اضافه می‌کند؛ با لولت اسکیل می‌شود، نه با گیرت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Leader of the Pack adds crit for you and your group.",
+  "tr": "Leader of the Pack sana ve grubuna kritik şansı ekler.",
+  "fa": "Leader of the Pack برای تو و گروهت کریت اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Berserk is the capstone: a cooldown that makes Primal Bite hit several targets.",
+  "tr": "Berserk zirve yeteneğidir: Primal Bite'ın birden çok hedefe vurmasını sağlayan bekleme süreli bir beceri.",
+  "fa": "Berserk کپ‌استون است: کول‌داونی که Primal Bite را به چند تارگت می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Restoration: rage when you shift, Naturalist's damage, cheaper shifting and regen while casting.",
+  "tr": "Son 20 puan Restoration'a gider: form değiştirdiğinde öfke, Naturalist'in hasarı, daha ucuz form değiştirme ve büyü yaparken yenilenme.",
+  "fa": "20 پوینت آخر به Restoration می‌رود: ریج هنگام شیفت، دمیج Naturalist، شیفت ارزان‌تر و ریجن هنگام کست."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Nature's Focus first: your casts go through while a mob hits you.",
+  "tr": "Önce Nature's Focus: bir yaratık sana vururken büyülerin kesilmez.",
+  "fa": "اول Nature's Focus: وقتی مابی به تو می‌زند کست‌هایت رد می‌شوند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Reflection keeps mana coming back while casting, so you rest less.",
+  "tr": "Reflection büyü yaparken mananın geri gelmesini sürdürür; böylece daha az dinlenirsin.",
+  "fa": "Reflection هنگام کست مانا را برمی‌گرداند، پس کمتر استراحت می‌کنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Swiftmend uses up a Rejuvenation or Regrowth for a big instant heal.",
+  "tr": "Swiftmend, bir Rejuvenation ya da Regrowth'u tüketerek anında büyük bir iyileştirme yapar.",
+  "fa": "Swiftmend یک Rejuvenation یا Regrowth را مصرف می‌کند برای یک هیل فوری بزرگ."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Wild Growth is the capstone: a heal over time on your whole group.",
+  "tr": "Wild Growth zirve yeteneğidir: tüm grubuna zamana yayılan bir iyileştirme.",
+  "fa": "Wild Growth کپ‌استون است: هیل اوور تایم روی کل گروهت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Balance so you can still kill quest mobs: a faster, cheaper Wrath, roots and more crit.",
+  "tr": "Son 20 puan, görev yaratıklarını yine de öldürebilmen için Balance'a gider: daha hızlı ve ucuz bir Wrath, kökler ve daha fazla kritik.",
+  "fa": "20 پوینت آخر به Balance می‌رود تا هنوز بتوانی ماب‌های کوئست را بکشی: Wrath سریع‌تر و ارزان‌تر، روت و کریت بیشتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Enhancement (Flurry, Stormstrike, Maelstrom Weapon) for steady melee with few rests, or Elemental (Lightning Overload, Lava Burst) to kill from range. Restoration heals dungeons well and levels slowly alone.",
+  "tr": "Az dinlenmeyle istikrarlı yakın dövüş için Enhancement (Flurry, Stormstrike, Maelstrom Weapon) ya da uzaktan öldürmek için Elemental (Lightning Overload, Lava Burst) olarak seviye atla. Restoration zindanlarda iyi iyileştirir, tek başına ise yavaş seviye atlar.",
+  "fa": "با Enhancement لول بزن (Flurry، Stormstrike، Maelstrom Weapon) برای میلی یکدست با استراحت کم، یا Elemental (Lightning Overload، Lava Burst) برای کشتن از دور. Restoration دانجن‌ها را خوب هیل می‌کند و تنها آهسته لول می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Concussion first: more damage from Lightning Bolt and Earth Shock, your two main spells.",
+  "tr": "Önce Concussion: iki ana büyün olan Lightning Bolt ve Earth Shock'tan daha fazla hasar.",
+  "fa": "اول Concussion: دمیج بیشتر از Lightning Bolt و Earth Shock، دو اسپل اصلی‌ات."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Elemental Focus makes some casts free, which is the main mana saver for the early levels.",
+  "tr": "Elemental Focus bazı büyüleri bedava yapar; ilk seviyelerde mana tasarrufunun ana kaynağı budur.",
+  "fa": "Elemental Focus بعضی کست‌ها را مجانی می‌کند، که ذخیره‌کنندهٔ اصلی مانا برای لول‌های اول است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Lava Burst is a big Fire nuke, best after Flame Shock; Call of Flame makes it stronger.",
+  "tr": "Lava Burst güçlü bir Fire hasar büyüsüdür, en iyisi Flame Shock'tan sonra; Call of Flame onu güçlendirir.",
+  "fa": "Lava Burst نیوک Fire بزرگی است، بهترینش بعد از Flame Shock؛ Call of Flame قوی‌ترش می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Lightning Overload sometimes casts a second, smaller Lightning Bolt for free.",
+  "tr": "Lightning Overload bazen bedavaya ikinci, daha küçük bir Lightning Bolt atar.",
+  "fa": "Lightning Overload گاهی یک Lightning Bolt دوم و کوچک‌تر را مجانی کست می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Elemental Mastery is the capstone: for a while, quicker Lightning Bolts and Lava Bursts and no cooldown on Chain Lightning.",
+  "tr": "Elemental Mastery zirve yeteneğidir: bir süreliğine daha hızlı Lightning Bolt ve Lava Burst, Chain Lightning'de de bekleme süresi yok.",
+  "fa": "Elemental Mastery کپ‌استون است: مدتی Lightning Bolt و Lava Burst سریع‌تر و بدون کول‌داون برای Chain Lightning."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Enhancement: more Intellect, more crit, a stronger Lightning Shield and cheaper Shocks.",
+  "tr": "Son 20 puan Enhancement'a gider: daha fazla Intellect, daha fazla kritik, daha güçlü bir Lightning Shield ve daha ucuz Shock büyüleri.",
+  "fa": "20 پوینت آخر به Enhancement می‌رود: Intellect بیشتر، کریت بیشتر، Lightning Shield قوی‌تر و Shock ارزان‌تر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Thundering Strikes first: crit for spells and attacks, and the way into the tree.",
+  "tr": "Önce Thundering Strikes: büyüler ve saldırılar için kritik, ayrıca ağaca giriş yolu.",
+  "fa": "اول Thundering Strikes: کریت برای اسپل‌ها و اتک‌ها، و راه ورود به درخت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mental Dexterity turns your Intellect into attack power, so mana gear helps your melee too; it also opens Flurry.",
+  "tr": "Mental Dexterity, Intellect'ini saldırı gücüne çevirir; böylece mana ekipmanı yakın dövüşüne de yarar. Flurry'yi de açar.",
+  "fa": "Mental Dexterity، Intellect تو را به اتک‌پاور تبدیل می‌کند، پس گیر مانا به میلی‌ات هم کمک می‌کند؛ Flurry را هم باز می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Flurry speeds up your swings after a crit and is the core of Enhancement's damage.",
+  "tr": "Flurry bir kritikten sonra vuruşlarını hızlandırır ve Enhancement'ın hasarının özüdür.",
+  "fa": "Flurry بعد از یک کریت سوینگ‌هایت را سریع‌تر می‌کند و هستهٔ دمیج Enhancement است."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Stormstrike is an instant strike that raises the damage your next spells do.",
+  "tr": "Stormstrike, sonraki büyülerinin hasarını artıran anında bir vuruştur.",
+  "fa": "Stormstrike ضربهٔ فوری‌ای است که دمیج اسپل‌های بعدی‌ات را بالا می‌برد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Maelstrom Weapon makes your next Lightning Bolt faster and cheaper as you hit.",
+  "tr": "Maelstrom Weapon, vurdukça bir sonraki Lightning Bolt'unu daha hızlı ve ucuz yapar.",
+  "fa": "Maelstrom Weapon هرچه می‌زنی Lightning Bolt بعدی‌ات را سریع‌تر و ارزان‌تر می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Rage of the Farseer is the capstone: a big attack-speed cooldown for elites and pulls.",
+  "tr": "Rage of the Farseer zirve yeteneğidir: elitler ve çekişler için bekleme süreli büyük bir saldırı hızı artışı.",
+  "fa": "Rage of the Farseer کپ‌استون است: کول‌داون سرعت اتک بزرگ برای الیت‌ها و پول‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Elemental for stronger Shocks, cheaper casts and more crit from spells.",
+  "tr": "Son 20 puan daha güçlü Shock büyüleri, daha ucuz büyüler ve büyülerden daha fazla kritik için Elemental'e gider.",
+  "fa": "20 پوینت آخر به Elemental می‌رود برای Shock قوی‌تر، کست ارزان‌تر و کریت بیشتر از اسپل‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Tidal Focus first: cheaper heals, and more hit for your Lightning Bolts while you quest.",
+  "tr": "Önce Tidal Focus: daha ucuz iyileştirmeler ve görev yaparken Lightning Bolt'ların için daha fazla isabet.",
+  "fa": "اول Tidal Focus: هیل ارزان‌تر، و هیت بیشتر برای Lightning Boltهایت وقتی کوئست می‌زنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Totemic Focus: cheaper totems, which you drop on every pull while leveling.",
+  "tr": "Totemic Focus: seviye atlarken her çekişte diktiğin totemler daha ucuza gelir.",
+  "fa": "Totemic Focus: توتم ارزان‌تر، که هنگام لولینگ در هر پول می‌اندازی‌شان."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mindfulness keeps half your mana regeneration going while casting.",
+  "tr": "Mindfulness büyü yaparken mana yenilenmenin yarısını sürdürür.",
+  "fa": "Mindfulness نصف ریجنریشن مانایت را هنگام کست نگه می‌دارد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Nature's Swiftness makes one heal instant: your emergency button.",
+  "tr": "Nature's Swiftness bir iyileştirmeyi anında yapar: acil durum düğmen.",
+  "fa": "Nature's Swiftness یک هیل را فوری می‌کند: دکمهٔ اضطراری‌ات."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Riptide is the capstone: a quick heal with a heal over time for dungeons.",
+  "tr": "Riptide zirve yeteneğidir: zindanlar için, zamana yayılan iyileştirmesi de olan hızlı bir iyileştirme.",
+  "fa": "Riptide کپ‌استون است: هیل سریع با هیل اوور تایم برای دانجن‌ها."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Elemental, so your Lightning Bolts and Shocks still kill while you quest.",
+  "tr": "Son 20 puan Elemental'e gider; böylece görev yaparken Lightning Bolt ve Shock büyülerin yine öldürür.",
+  "fa": "20 پوینت آخر به Elemental می‌رود، تا Lightning Bolt و Shockهایت وقتی کوئست می‌زنی هنوز بکشند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Feral Combat",
+  "tr": "Feral Combat",
+  "fa": "Feral Combat"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Restoration",
+  "tr": "Restoration",
+  "fa": "Restoration"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Beast Mastery: your pet tanks and does much of the damage, so you rarely stop. Marksmanship hits harder from range with Careful Aim and Sniper Shot; Survival fights in melee with Predator's Edge and Lacerating Strikes.",
+  "tr": "Beast Mastery olarak seviye atla: petin tanklık yapar ve hasarın çoğunu verir, böylece nadiren durursun. Marksmanship, Careful Aim ve Sniper Shot ile uzaktan daha sert vurur; Survival ise Predator's Edge ve Lacerating Strikes ile yakın dövüşte savaşır.",
+  "fa": "با Beast Mastery لول بزن: پتت تانک می‌کند و بخش زیادی از دمیج را می‌زند، پس به‌ندرت می‌ایستی. Marksmanship از دور با Careful Aim و Sniper Shot سخت‌تر می‌زند؛ Survival در میلی با Predator's Edge و Lacerating Strikes می‌جنگد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Deadly Aspects first: more from Aspect of the Hawk while your pet holds the mob.",
+  "tr": "Önce Deadly Aspects: petin yaratığı tutarken Aspect of the Hawk'tan daha fazla verim.",
+  "fa": "اول Deadly Aspects: بهرهٔ بیشتر از Aspect of the Hawk وقتی پتت ماب را نگه داشته."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Unleashed Fury adds pet damage, and your pet is most of your damage.",
+  "tr": "Unleashed Fury petinin hasarını artırır; hasarının çoğu da petinden gelir.",
+  "fa": "Unleashed Fury دمیج پت اضافه می‌کند، و پتت بیشتر دمیج توست."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Intimidation stuns through your pet: a breather when a mob turns on you.",
+  "tr": "Intimidation petin aracılığıyla sersemletir: bir yaratık sana döndüğünde nefes alacak zaman.",
+  "fa": "Intimidation از طریق پتت استان می‌کند: نفسی تازه وقتی مابی رو به تو می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Bestial Wrath is the capstone: your pet's big damage cooldown.",
+  "tr": "Bestial Wrath zirve yeteneğidir: petinin bekleme süreli büyük hasar artışı.",
+  "fa": "Bestial Wrath کپ‌استون است: کول‌داون دمیج بزرگ پتت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Marksmanship: more crit, attack power from Intellect, a shorter Rapid Fire and harder ranged crits.",
+  "tr": "Son 20 puan Marksmanship'e gider: daha fazla kritik, Intellect'ten saldırı gücü, daha kısa bekleme süreli Rapid Fire ve daha sert uzak menzil kritikleri.",
+  "fa": "20 پوینت آخر به Marksmanship می‌رود: کریت بیشتر، اتک‌پاور از Intellect، Rapid Fire کوتاه‌تر و کریت‌های رنج سخت‌تر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Lethal Attacks first: crit for every shot.",
+  "tr": "Önce Lethal Attacks: her atış için kritik.",
+  "fa": "اول Lethal Attacks: کریت برای هر شات."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Careful Aim adds attack power from your Intellect.",
+  "tr": "Careful Aim, Intellect'inden saldırı gücü ekler.",
+  "fa": "Careful Aim از Intellect تو اتک‌پاور اضافه می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mortal Shots makes your ranged crits hit much harder.",
+  "tr": "Mortal Shots uzak menzil kritiklerinin çok daha sert vurmasını sağlar.",
+  "fa": "Mortal Shots کریت‌های رنجت را خیلی سخت‌تر می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Sniper Shot is the capstone: a long-range opener that hits hard.",
+  "tr": "Sniper Shot zirve yeteneğidir: sert vuran, uzun menzilli bir açılış.",
+  "fa": "Sniper Shot کپ‌استون است: اوپنر دوربردی که سخت می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Beast Mastery: a stronger Aspect of the Hawk and a tougher, harder-hitting pet.",
+  "tr": "Son 20 puan Beast Mastery'ye gider: daha güçlü bir Aspect of the Hawk ve daha dayanıklı, daha sert vuran bir pet.",
+  "fa": "20 پوینت آخر به Beast Mastery می‌رود: Aspect of the Hawk قوی‌تر و پتی سخت‌تر و سخت‌ترزن."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Tracking first: keep tracking on for its bonus against the mobs you quest on.",
+  "tr": "Önce Improved Tracking: görev için avladığın yaratıklara karşı verdiği bonus için izlemeyi açık tut.",
+  "fa": "اول Improved Tracking: ترکینگ را روشن نگه دار برای بونوسش علیه ماب‌هایی که رویشان کوئست می‌زنی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Deterrence is a dodge and parry cooldown for melee fights that go wrong.",
+  "tr": "Deterrence, kötü giden yakın dövüşler için bekleme süreli bir kaçınma ve savuşturma becerisidir.",
+  "fa": "Deterrence کول‌داون داج و پری برای فایت‌های میلی‌ای است که خراب می‌شوند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Lightning Reflexes adds Agility: more attack power, crit and dodge.",
+  "tr": "Lightning Reflexes Agility ekler: daha fazla saldırı gücü, kritik ve kaçınma.",
+  "fa": "Lightning Reflexes، Agility اضافه می‌کند: اتک‌پاور، کریت و داج بیشتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Lacerating Strikes is the capstone: Mongoose Bite also makes the target bleed.",
+  "tr": "Lacerating Strikes zirve yeteneğidir: Mongoose Bite hedefi ayrıca kanatır.",
+  "fa": "Lacerating Strikes کپ‌استون است: Mongoose Bite تارگت را بلید هم می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Level as Shadow (Spirit Tap, Mind Flay, Shadowform) for the fastest kills and least drinking. Discipline levels with Smite and Penance behind a strong shield; Holy is the dungeon healer and slower alone.",
+  "tr": "En hızlı öldürmeler ve en az içme için Shadow (Spirit Tap, Mind Flay, Shadowform) olarak seviye atla. Discipline güçlü bir kalkanın arkasından Smite ve Penance ile seviye atlar; Holy zindan şifacısıdır ve tek başına daha yavaştır.",
+  "fa": "با Shadow لول بزن (Spirit Tap، Mind Flay، Shadowform) برای سریع‌ترین کیل‌ها و کمترین نوشیدن. Discipline با Smite و Penance پشت شیلدی قوی لول می‌زند؛ Holy هیلر دانجن است و تنها کندتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Power in Light first: more Smite damage, your main attack as Discipline, on targets with your Holy Fire or Shadow Word: Pain.",
+  "tr": "Önce Power in Light: Holy Fire ya da Shadow Word: Pain etkisindeki hedeflere karşı, Discipline olarak ana saldırın olan Smite daha fazla hasar verir.",
+  "fa": "اول Power in Light: دمیج Smite بیشتر، اتک اصلی‌ات به‌عنوان Discipline، روی تارگت‌هایی با Holy Fire یا Shadow Word: Pain تو."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Improved Power Word: Shield: a bigger shield is fewer interrupted casts and less healing.",
+  "tr": "Improved Power Word: Shield: daha büyük bir kalkan, daha az kesilen büyü ve daha az iyileştirme demektir.",
+  "fa": "Improved Power Word: Shield: شیلد بزرگ‌تر یعنی کست اینتراپت‌شده و هیل کمتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Penance is a channelled burst of Holy damage or healing: use it on every mob.",
+  "tr": "Penance kanalize edilen ani bir Holy hasarı ya da iyileştirmesidir: her yaratıkta kullan.",
+  "fa": "Penance برست چنل‌شدهٔ دمیج Holy یا هیل است: روی هر ماب استفاده‌اش کن."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Power Infusion is the capstone: a damage and healing cooldown for you or an ally.",
+  "tr": "Power Infusion zirve yeteneğidir: sana ya da bir müttefikine bekleme süreli hasar ve iyileştirme artışı.",
+  "fa": "Power Infusion کپ‌استون است: کول‌داون دمیج و هیل برای تو یا یک متحد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Shadow: Spirit Tap's regen after kills, a longer Shadow Word: Pain, more Shadow hit, Mind Flay and a quicker Mind Blast.",
+  "tr": "Son 20 puan Shadow'a gider: öldürmelerden sonra Spirit Tap'in yenilenmesi, daha uzun süren Shadow Word: Pain, Shadow büyüleri için daha fazla isabet, Mind Flay ve daha hızlı bir Mind Blast.",
+  "fa": "20 پوینت آخر به Shadow می‌رود: ریجن Spirit Tap بعد از کیل‌ها، Shadow Word: Pain طولانی‌تر، هیت Shadow بیشتر، Mind Flay و Mind Blast سریع‌تر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Holy Specialization first: more crits on Smite and on your heals.",
+  "tr": "Önce Holy Specialization: Smite'ta ve iyileştirmelerinde daha fazla kritik.",
+  "fa": "اول Holy Specialization: کریت بیشتر روی Smite و هیل‌هایت."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Divine Fury speeds up Smite, Holy Fire and your big heals.",
+  "tr": "Divine Fury; Smite, Holy Fire ve büyük iyileştirmelerini hızlandırır.",
+  "fa": "Divine Fury، Smite، Holy Fire و هیل‌های بزرگت را سریع‌تر می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Spiritual Guidance adds 25% of your Spirit to your healing but only 8% to your damage: Spirit gear helps your heals most.",
+  "tr": "Spiritual Guidance, Spirit'inin %25'ini iyileştirmene ama yalnızca %8'ini hasarına ekler: Spirit ekipmanı en çok iyileştirmelerine yarar.",
+  "fa": "Spiritual Guidance، 25% از Spirit تو را به هیلت اضافه می‌کند ولی فقط 8% به دمیجت: گیر Spirit بیشتر به هیل‌هایت کمک می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Prayer of Mending is the capstone: a heal that jumps between your group as they take damage.",
+  "tr": "Prayer of Mending zirve yeteneğidir: grup üyeleri hasar aldıkça aralarında sıçrayan bir iyileştirme.",
+  "fa": "Prayer of Mending کپ‌استون است: هیلی که وقتی گروهت دمیج می‌خورد بینشان می‌پرد."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "The last 20 points go to Discipline: a stronger wand, a bigger Power Word: Shield, Meditation's regen while casting and more Intellect.",
+  "tr": "Son 20 puan Discipline'e gider: daha güçlü bir değnek, daha büyük bir Power Word: Shield, Meditation'ın büyü yaparken sağladığı yenilenme ve daha fazla Intellect.",
+  "fa": "20 پوینت آخر به Discipline می‌رود: وند قوی‌تر، Power Word: Shield بزرگ‌تر، ریجن Meditation هنگام کست و Intellect بیشتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mental Strength comes last: on Forever its points do not count toward the Discipline tiers.",
+  "tr": "Mental Strength en sona kalır: Forever'da puanları Discipline ağacındaki sıraların açılmasına sayılmaz.",
+  "fa": "Mental Strength آخر می‌آید: در Forever پوینت‌هایش برای ردیف‌های Discipline حساب نمی‌شوند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Spirit Tap first: after each kill your regen jumps, so you drink far less.",
+  "tr": "Önce Spirit Tap: her öldürmeden sonra yenilenmen fırlar, böylece çok daha az içersin.",
+  "fa": "اول Spirit Tap: بعد از هر کیل ریجنت می‌پرد، پس خیلی کمتر می‌نوشی."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Mind Flay is your main damage and slow from here; Improved Mind Flay makes it hit harder.",
+  "tr": "Buradan sonra ana hasarın ve yavaşlatman Mind Flay'dir; Improved Mind Flay onun daha sert vurmasını sağlar.",
+  "fa": "Mind Flay از اینجا دمیج و اسلوی اصلی‌ات است؛ Improved Mind Flay سخت‌ترش می‌زند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Vampiric Embrace heals you from your Shadow damage.",
+  "tr": "Vampiric Embrace, Shadow hasarınla seni iyileştirir.",
+  "fa": "Vampiric Embrace از دمیج Shadow تو هیلت می‌کند."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Shadowform is the capstone: more Shadow damage and less physical damage taken.",
+  "tr": "Shadowform zirve yeteneğidir: daha fazla Shadow hasarı ve daha az alınan fiziksel hasar.",
+  "fa": "Shadowform کپ‌استون است: دمیج Shadow بیشتر و دمیج فیزیکی دریافتی کمتر."
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "ForeverDB through level 30, Polestar after",
+  "tr": "30. seviyeye kadar ForeverDB, sonrası Polestar",
+  "fa": "ForeverDB تا لول 30، بعد Polestar"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Polestar, with ForeverDB's builds to level 20",
+  "tr": "Polestar, 20. seviyeye kadar ForeverDB'nin yapılarıyla",
+  "fa": "Polestar، با بیلدهای ForeverDB تا لول 20"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Polestar, with ForeverDB's talent data",
+  "tr": "Polestar, ForeverDB'nin yetenek verileriyle",
+  "fa": "Polestar، با دادهٔ تلنت ForeverDB"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "ForeverDB",
+  "tr": "ForeverDB",
+  "fa": "ForeverDB"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "ForeverDB's leveling builds, adapted to level 30",
+  "tr": "ForeverDB'nin seviye atlama yapıları, 30. seviyeye uyarlanmış",
+  "fa": "بیلدهای لولینگ ForeverDB، سازگارشده تا لول 30"
+ },
+ {
+  "group": "Talents/Builds.lua",
+  "en": "Death Wish is a big cooldown for elites and a fear breaker. It also opens Bloodthirst.",
+  "tr": "Death Wish, elite'ler için güçlü bir bekleme süreli yetenek ve korkuyu kırar. Ayrıca Bloodthirst'ün yolunu açar.",
+  "fa": "Death Wish کول‌داون بزرگی برای الیت‌ها و فیربریکر است. Bloodthirst را هم باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Kill %d %s",
+  "tr": "%d %s öldür",
+  "fa": "%d %s را بکش"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Collect %s",
+  "tr": "%s topla",
+  "fa": "%s را جمع کن"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Collect %d %s",
+  "tr": "%d %s topla",
+  "fa": "%d %s جمع کن"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Use %s",
+  "tr": "%s kullan",
+  "fa": "از %s استفاده کن"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Dungeons in leveling guides",
+  "tr": "Seviye rehberlerinde zindanlar",
+  "fa": "دانجن‌ها در راهنمایی‌های لولینگ"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Group quests",
+  "tr": "Grup görevleri",
+  "fa": "کوئست‌های گروهی"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Group quests in leveling guides",
+  "tr": "Seviye rehberlerinde grup görevleri",
+  "fa": "کوئست‌های گروهی در راهنمایی‌های لولینگ"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Tell me when a dungeon opens up",
+  "tr": "Bir zindan açıldığında bana haber ver",
+  "fa": "وقتی دانجنی باز شد به من بگو"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Entrance in Horde territory (outside the Undercity)",
+  "tr": "Giriş Horde topraklarında (Undercity'nin dışında)",
+  "fa": "ورودی در قلمرو Horde (بیرون Undercity)"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Entrance in Alliance territory (in Ironforge)",
+  "tr": "Giriş Alliance topraklarında (Ironforge'da)",
+  "fa": "ورودی در قلمرو Alliance (در Ironforge)"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Entrance in Horde territory (in Orgrimmar)",
+  "tr": "Giriş Horde topraklarında (Orgrimmar'da)",
+  "fa": "ورودی در قلمرو Horde (در Orgrimmar)"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Entrance in Alliance territory (in Stormwind)",
+  "tr": "Giriş Alliance topraklarında (Stormwind'de)",
+  "fa": "ورودی در قلمرو Alliance (در Stormwind)"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Speak with %s",
+  "tr": "%s ile konuş",
+  "fa": "با %s صحبت کن"
+ },
+ {
+  "group": "Dungeons/Dungeons.lua",
+  "en": "Dungeons are turned off (Settings > Discovery > Lookup).",
+  "tr": "Zindanlar kapalı (Ayarlar > Keşif > Arama).",
+  "fa": "دانجن‌ها خاموش‌اند (Settings > Discovery > Lookup)."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Lets Lothos Riftwaker in Blackrock Mountain send you to the Molten Core; without it, walk in through Blackrock Depths.",
+  "tr": "Blackrock Mountain'daki Lothos Riftwaker'ın seni Molten Core'a göndermesini sağlar; bu olmadan Blackrock Depths üzerinden yürüyerek gir.",
+  "fa": "می‌گذارد Lothos Riftwaker در Blackrock Mountain تو را به Molten Core بفرستد؛ بدون آن، از Blackrock Depths پیاده وارد شو."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Douses the Molten Core's runes; Majordomo Executus comes out only when every rune is doused. Duke Hydraxis hands it out once Hands of the Enemy is done.",
+  "tr": "Molten Core'daki rünleri söndürür; Majordomo Executus ancak tüm rünler söndürüldüğünde ortaya çıkar. Duke Hydraxis bunu Hands of the Enemy görevi tamamlanınca verir.",
+  "fa": "رون‌های Molten Core را خاموش می‌کند؛ Majordomo Executus فقط وقتی بیرون می‌آید که هر رون خاموش شده باشد. Duke Hydraxis بعد از تمام شدن Hands of the Enemy آن را می‌دهد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Everyone entering Onyxia's Lair carries the Drakefire Amulet.",
+  "tr": "Onyxia's Lair'e giren herkes Drakefire Amulet taşır.",
+  "fa": "هرکس وارد Onyxia's Lair می‌شود Drakefire Amulet را همراه دارد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Lets you touch the Orb of Command in Upper Blackrock Spire to reach Blackwing Lair; without it, walk in through the spire.",
+  "tr": "Blackwing Lair'e ulaşmak için Upper Blackrock Spire'daki Orb of Command'a dokunmanı sağlar; bu olmadan kulenin içinden yürüyerek gir.",
+  "fa": "می‌گذارد Orb of Command در Upper Blackrock Spire را لمس کنی تا به Blackwing Lair برسی؛ بدون آن، از اسپایر پیاده وارد شو."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Everyone entering Naxxramas needs it; which of the three quests you take depends on your standing with the Argent Dawn.",
+  "tr": "Naxxramas'a giren herkesin buna ihtiyacı var; üç görevden hangisini alacağın Argent Dawn'daki itibar seviyene bağlı.",
+  "fa": "هرکس وارد Naxxramas می‌شود به آن نیاز دارد؛ اینکه کدام‌یک از سه کوئست را بگیری به جایگهت نزد Argent Dawn بستگی دارد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens Scholomance's gate; one key opens it for the group.",
+  "tr": "Scholomance'ın kapısını açar; tek bir anahtar tüm grup için açar.",
+  "fa": "دروازهٔ Scholomance را باز می‌کند؛ یک کلید آن را برای گروه باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the Shadowforge gates in Blackrock Depths; one key opens them for the group.",
+  "tr": "Blackrock Depths'teki Shadowforge kapılarını açar; tek bir anahtar tüm grup için açar.",
+  "fa": "دروازه‌های Shadowforge در Blackrock Depths را باز می‌کند؛ یک کلید آن‌ها را برای گروه باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the cells of Blackrock Depths' prison.",
+  "tr": "Blackrock Depths hapishanesinin hücrelerini açar.",
+  "fa": "سلول‌های زندان Blackrock Depths را باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the Eastwall Gate into Stratholme's Scourge-held districts.",
+  "tr": "Stratholme'un Scourge elindeki mahallelerine açılan Eastwall Gate'i açar.",
+  "fa": "Eastwall Gate به محله‌های تحت سلطهٔ Scourge در Stratholme را باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the inner doors of Dire Maul's North and West wings.",
+  "tr": "Dire Maul'un North ve West kanatlarının iç kapılarını açar.",
+  "fa": "درهای داخلی بال‌های North و West مال Dire Maul را باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens Gnomeregan's back door, the Workshop entrance.",
+  "tr": "Gnomeregan'ın arka kapısını, Workshop girişini açar.",
+  "fa": "در پشتی Gnomeregan، ورودی Workshop، را باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the doors of the Armory and the Cathedral.",
+  "tr": "Armory ve Cathedral'ın kapılarını açar.",
+  "fa": "درهای Armory و Cathedral را باز می‌کند."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Rings the gong by the sacred pool in Zul'Farrak to call Gahz'rilla; one mallet does it for the group. Qiaga the Keeper (elite) on top of the Altar of Zul in the Hinterlands drops the Sacred Mallet: use it at the altar at the very top of Jintha'Alor and it becomes the Mallet of Zul'Farrak. Both places are full of elites.",
+  "tr": "Gahz'rilla'yı çağırmak için Zul'Farrak'taki kutsal havuzun yanındaki gongu çalar; tek bir tokmak tüm grup için yeter. Hinterlands'deki Altar of Zul'un tepesindeki Qiaga the Keeper (elit) Sacred Mallet'i düşürür: onu Jintha'Alor'un en tepesindeki sunakta kullan, Mallet of Zul'Farrak'a dönüşür. İki yer de elitlerle dolu.",
+  "fa": "گنگ کنار استخر مقدس در Zul'Farrak را می‌زند تا Gahz'rilla را صدا کند؛ یک پتک برای گروه کافی است. Qiaga the Keeper (الیت) بالای Altar of Zul در Hinterlands، Sacred Mallet را دراپ می‌کند: در محرابِ بالای بالای Jintha'Alor از آن استفاده کن تا Mallet of Zul'Farrak شود. هر دو جا پر از الیت است."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Calls up Lyn the Ignored, a hidden boss, at the summoning circle in the City of Dalaran's Underbelly, in the small room past Atrexis the Grave Knight. The Black Tome lies on a table up the stairs behind Archmage Arugal in Shadowfang Keep; use it at the Ambermill Leyline Focus, the blue crystal beside Archmage Ataeric in Ambermill's town hall, and it becomes the Tome of Dalaran.",
+  "tr": "City of Dalaran'ın Underbelly bölümünde, Atrexis the Grave Knight'ı geçince gelen küçük odadaki çağırma çemberinde gizli bir boss olan Lyn the Ignored'u çağırır. Black Tome, Shadowfang Keep'te Archmage Arugal'ın arkasındaki merdivenlerin yukarısında bir masanın üzerinde durur; onu Ambermill'in belediye binasında Archmage Ataeric'in yanındaki mavi kristal olan Ambermill Leyline Focus'ta kullan, Tome of Dalaran'a dönüşür.",
+  "fa": "Lyn the Ignored، باس مخفی، را در دایرهٔ سامن در Underbelly شهر Dalaran صدا می‌کند، در اتاق کوچکی بعد از Atrexis the Grave Knight. Black Tome روی میزی بالای پله‌ها پشت Archmage Arugal در Shadowfang Keep است؛ در Ambermill Leyline Focus، کریستال آبی کنار Archmage Ataeric در تالار شهر Ambermill، از آن استفاده کن تا Tome of Dalaran شود."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens a portal from the first khan's spot in Maraudon's outer caves to Earth Song Falls in inner Maraudon; the group walks through it. Celebras the Redeemed makes it once Celebras the Cursed is dead inside.",
+  "tr": "Maraudon'un dış mağaralarındaki ilk khan'ın yerinden iç Maraudon'daki Earth Song Falls'a bir portal açar; grup içinden geçer. Celebras the Redeemed, içerideki Celebras the Cursed öldükten sonra bu portalı açar.",
+  "fa": "پورتالی از جای خان اول در غارهای بیرونی Maraudon به Earth Song Falls در Maraudon داخلی باز می‌کند؛ گروه از آن رد می‌شود. Celebras the Redeemed وقتی Celebras the Cursed داخل مرده باشد آن را می‌سازد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the way into the upper area of Krol'dok Stronghold. Tunk, by the smithy near War Handler Ashka, drops the Krol'dok Moulding; Alphonse Dumas in Farholde Keep forges the key from it with 4 Thick Leather and 12 Iron Bars.",
+  "tr": "Krol'dok Stronghold'un üst bölümüne giden yolu açar. War Handler Ashka'nın yakınındaki demirhanenin yanında duran Tunk, Krol'dok Moulding düşürür; Farholde Keep'teki Alphonse Dumas bundan 4 Thick Leather ve 12 Iron Bar ile anahtarı döver.",
+  "fa": "راه منطقهٔ بالایی Krol'dok Stronghold را باز می‌کند. Tunk، کنار آهنگری نزدیک War Handler Ashka، Krol'dok Moulding را دراپ می‌کند؛ Alphonse Dumas در Farholde Keep کلید را با 4 Thick Leather و 12 Iron Bars از آن می‌سازد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Opens the way into the upper area of Krol'dok Stronghold. Tunk, by the smithy near War Handler Ashka, drops the Krol'dok Moulding; Kreza Darkthorn in Rog'mar forges the key from it with 4 Thick Leather and 12 Iron Bars.",
+  "tr": "Krol'dok Stronghold'un üst bölümüne giden yolu açar. War Handler Ashka'nın yakınındaki demirhanenin yanında duran Tunk, Krol'dok Moulding düşürür; Rog'mar'daki Kreza Darkthorn bundan 4 Thick Leather ve 12 Iron Bar ile anahtarı döver.",
+  "fa": "راه منطقهٔ بالایی Krol'dok Stronghold را باز می‌کند. Tunk، کنار آهنگری نزدیک War Handler Ashka، Krol'dok Moulding را دراپ می‌کند؛ Kreza Darkthorn در Rog'mar کلید را با 4 Thick Leather و 12 Iron Bars از آن می‌سازد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Use %s beside %s: it becomes %s.",
+  "tr": "%s eşyasını %s yanında kullan: %s eşyasına dönüşür.",
+  "fa": "از %s کنار %s استفاده کن: %s می‌شود."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Keep %s in your quest log until you are inside: taking it gives you %s, and dropping the quest takes it back.",
+  "tr": "İçeri girene kadar %s görevini görev günlüğünde tut: görevi alınca sana %s verilir, görevi iptal edersen geri alınır.",
+  "fa": "%s را تا وقتی داخل نشده‌ای در لاگ کوئستت نگه دار: گرفتنش %s را به تو می‌دهد، و دراپ کردن کوئست پسش می‌گیرد."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "Not open on Forever yet: the attunement is ready for when it opens.",
+  "tr": "Forever'da henüz açık değil: attunement, açıldığı zamana hazır.",
+  "fa": "در Forever هنوز باز نشده: اتونمنت برای وقتی باز شود آماده است."
+ },
+ {
+  "group": "Dungeons/Attune.lua",
+  "en": "The Black Tome lies on a table up the stairs behind Archmage Arugal.",
+  "tr": "Black Tome, Archmage Arugal'ın arkasındaki merdivenlerin yukarısında bir masanın üzerinde durur.",
+  "fa": "Black Tome روی میزی بالای پله‌ها پشت Archmage Arugal است."
+ },
+ {
+  "group": "Nav/Handoff.lua",
+  "en": "Hand guiding to Shortest Path Forever",
+  "tr": "Yol göstermeyi Shortest Path Forever'a bırak",
+  "fa": "سپردن راهنمایی به Shortest Path Forever"
+ },
+ {
+  "group": "Nav/Handoff.lua",
+  "en": "Shortest Path Forever's arrow, route and journey take you to each goal. Polestar's arrow, route lines, journey steps, travel button, transport alerts, map clicks and /way step aside; the guide window and map pins stay. Off: Polestar guides, and steps aside only while a journey you started in Shortest Path Forever runs.",
+  "tr": "Her hedefe Shortest Path Forever'ın oku, rotası ve yolculuğu götürür. Polestar'ın oku, rota çizgileri, yolculuk adımları, yolculuk düğmesi, ulaşım uyarıları, harita tıklamaları ve /way devre dışı kalır; rehber penceresi ve harita işaretleri kalır. Kapalıyken: Polestar yol gösterir ve yalnızca Shortest Path Forever'da başlattığın bir yolculuk sürerken kenara çekilir.",
+  "fa": "فلش، مسیر و سفر Shortest Path Forever تو را به هر هدف می‌برند. فلش، خط‌های مسیر، مرحله‌های سفر، دکمهٔ سفر، هشدارهای حمل‌ونقل، کلیک‌های مپ و /way مال Polestar کنار می‌روند؛ پنجرهٔ راهنمایی و پین‌های مپ می‌مانند. خاموش: Polestar راهنمایی می‌کند، و فقط وقتی سفری که در Shortest Path Forever شروع کرده‌ای در حال اجراست کنار می‌رود."
+ },
+ {
+  "group": "Theme/Theme.lua",
+  "en": "Halo",
+  "tr": "Halo",
+  "fa": "هاله"
+ },
+ {
+  "group": "Theme/Theme.lua",
+  "en": "Hearth",
+  "tr": "Ocak",
+  "fa": "شومینه"
+ },
+ {
+  "group": "Theme/Theme.lua",
+  "en": "Blizzard",
+  "tr": "Blizzard",
+  "fa": "Blizzard"
+ },
+ {
+  "group": "Theme/Theme.lua",
+  "en": "Classic",
+  "tr": "Klasik",
+  "fa": "Classic"
+ },
+ {
+  "group": "Theme/Theme.lua",
+  "en": "WoW Forever",
+  "tr": "WoW Forever",
+  "fa": "WoW Forever"
+ },
+ {
+  "group": "Theme/Theme.lua",
+  "en": "The skin %s (from %s) ran into an error, so Polestar's own look stands in until you reload. Its addon may need an update.",
+  "tr": "%s teması (%s kaynaklı) bir hatayla karşılaştı; bu yüzden arayüzü yeniden yükleyene kadar Polestar'ın kendi görünümü kullanılıyor. Temanın eklentisinin güncellenmesi gerekebilir.",
+  "fa": "اسکین %s (از %s) به ارور خورد، پس ظاهر خود Polestar تا وقتی ریلود کنی جایش می‌نشیند. شاید ادانش به آپدیت نیاز داشته باشد."
+ },
+ {
+  "group": "QoL/QuickBind.lua",
+  "en": "Not needed right now: shown so you can bind it.",
+  "tr": "Şu an gerekmiyor: tuş atayabilmen için gösteriliyor.",
+  "fa": "الان لازم نیست: نشان داده می‌شود تا بتوانی بایندش کنی."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Click again for the next name. Shift-drag to move.",
+  "tr": "Sonraki isim için yeniden tıkla. Taşımak için Shift ile sürükle.",
+  "fa": "برای نام بعدی دوباره کلیک کن. برای جابه‌جایی Shift-drag کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Press again to delete",
+  "tr": "Silmek için yeniden bas",
+  "fa": "برای حذف دوباره فشار بده"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Bag space",
+  "tr": "Çanta alanı",
+  "fa": "فضای بگ"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Press twice to delete it.",
+  "tr": "Silmek için iki kez bas.",
+  "fa": "برای حذفش دو بار فشار بده."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "a new icon each press",
+  "tr": "her basışta yeni bir simge",
+  "fa": "هر فشار یک آیکون جدید"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Marks it with %s.",
+  "tr": "%s ile işaretler.",
+  "fa": "با %s علامتش می‌زند."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Marks it with %s if it has no icon yet: you don't lead the party.",
+  "tr": "Henüz simgesi yoksa %s ile işaretler: grubun lideri sen değilsin.",
+  "fa": "اگر هنوز آیکون ندارد با %s علامتش می‌زند: تو لیدر پارتی نیستی."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Marks nothing: in a raid only the leader and assistants set icons.",
+  "tr": "Hiçbir şeyi işaretlemez: raid'de simgeleri yalnızca lider ve yardımcılar koyabilir.",
+  "fa": "چیزی را علامت نمی‌زند: در رید فقط لیدر و دستیارها آیکون می‌گذارند."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Target and wave",
+  "tr": "Hedef al ve el salla",
+  "fa": "تارگت و دست تکان دادن"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "You can take the quest this item starts. Click to read it.",
+  "tr": "Bu eşyanın başlattığı görevi alabilirsin. Okumak için tıkla.",
+  "fa": "می‌توانی کوئستی را که این آیتم شروع می‌کند بگیری. برای خواندنش کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Folded: targets the first of %d names that is close. Left-click the Polestar mark to show them all.",
+  "tr": "Daraltılmış: %d isimden yakında olan ilkini hedef alır. Hepsini göstermek için Polestar işaretine sol tıkla.",
+  "fa": "تاشده: اولین نام از %d نام نزدیک را تارگت می‌کند. برای نشان دادن همه‌شان روی نشان Polestar چپ‌کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Click to target it. Shift-drag to move.",
+  "tr": "Hedef almak için tıkla. Taşımak için Shift ile sürükle.",
+  "fa": "برای تارگت کردنش کلیک کن. برای جابه‌جایی Shift-drag کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Click to target it. Drag to move.",
+  "tr": "Hedef almak için tıkla. Taşımak için sürükle.",
+  "fa": "برای تارگت کردنش کلیک کن. برای جابه‌جایی درگ کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Right-click: target and ping for your group.",
+  "tr": "Sağ tıkla: hedef al ve grubun için pingle.",
+  "fa": "راست‌کلیک: تارگت و پینگ برای گروهت."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Target list",
+  "tr": "Hedef listesi",
+  "fa": "فهرست تارگت"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "%s targets the first name in the list that is close.",
+  "tr": "%s, listede yakında olan ilk ismi hedef alır.",
+  "fa": "%s اولین نام نزدیک در فهرست را تارگت می‌کند."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Bind a key to the target button (Options > Keybindings > Polestar, or hover this mark in Quick Keybind Mode) to target the first name in the list that is close.",
+  "tr": "Listede yakında olan ilk ismi hedef almak için hedef düğmesine bir tuş ata (Options > Keybindings > Polestar ya da Quick Keybind Mode'dayken bu işaretin üzerine gel).",
+  "fa": "کلیدی را به دکمهٔ تارگت بایند کن (Options > Keybindings > Polestar، یا در Quick Keybind Mode روی این نشان هاور کن) تا اولین نام نزدیک در فهرست را تارگت کنی."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "The list folds to one row after this fight.",
+  "tr": "Bu dövüşten sonra liste tek satıra daralır.",
+  "fa": "فهرست بعد از این فایت به یک ردیف تا می‌شود."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "The whole list shows after this fight.",
+  "tr": "Bu dövüşten sonra listenin tamamı görünür.",
+  "fa": "کل فهرست بعد از این فایت نشان داده می‌شود."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Left-click to show the whole list.",
+  "tr": "Listenin tamamını göstermek için sol tıkla.",
+  "fa": "برای نشان دادن کل فهرست چپ‌کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Left-click to fold the list to one row.",
+  "tr": "Listeyi tek satıra daraltmak için sol tıkla.",
+  "fa": "برای تا کردن فهرست به یک ردیف چپ‌کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Right-click for its settings. Shift-drag to move.",
+  "tr": "Ayarları için sağ tıkla. Taşımak için Shift ile sürükle.",
+  "fa": "برای تنظیماتش راست‌کلیک کن. برای جابه‌جایی Shift-drag کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Right-click for its settings. Drag to move.",
+  "tr": "Ayarları için sağ tıkla. Taşımak için sürükle.",
+  "fa": "برای تنظیماتش راست‌کلیک کن. برای جابه‌جایی درگ کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Targets the first name in the list that is close. Click a name to target that one.",
+  "tr": "Listede yakında olan ilk ismi hedef alır. Başka birini hedef almak için o isme tıkla.",
+  "fa": "اولین نام نزدیک در فهرست را تارگت می‌کند. برای تارگت آن یکی، روی نام کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Dragging the Polestar mark in combat places the buttons after the fight.",
+  "tr": "Savaştayken Polestar işaretini sürüklersen düğmeler dövüşten sonra yerleşir.",
+  "fa": "درگ کردن نشان Polestar در کامبت دکمه‌ها را بعد از فایت می‌نشاند."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Press to equip",
+  "tr": "Kuşanmak için bas",
+  "fa": "برای اکویپ فشار بده"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Press to equip it.",
+  "tr": "Kuşanmak için bas.",
+  "fa": "برای اکویپ کردنش فشار بده."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Click to disenchant it.",
+  "tr": "Disenchant etmek için tıkla.",
+  "fa": "برای دیس‌انچنت کردنش کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "%s ×%d",
+  "tr": "%s ×%d",
+  "fa": "%s ×%d"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Targets any of: %s",
+  "tr": "Şunlardan herhangi birini hedefler: %s",
+  "fa": "هرکدام از این‌ها را تارگت می‌کند: %s"
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Click again for the next name.",
+  "tr": "Sonraki isim için yeniden tıkla.",
+  "fa": "برای نام بعدی دوباره کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Click to target it.",
+  "tr": "Hedef almak için tıkla.",
+  "fa": "برای تارگت کردنش کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "Right-click for its settings.",
+  "tr": "Ayarları için sağ tıkla.",
+  "fa": "برای تنظیماتش راست‌کلیک کن."
+ },
+ {
+  "group": "QoL/Buttons.lua",
+  "en": "×%d objectives",
+  "tr": "×%d hedef",
+  "fa": "×%d هدف"
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Imported",
+  "tr": "İçe aktarılanlar",
+  "fa": "ایمپورت شد"
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string is damaged or incomplete. Copy the whole string again.",
+  "tr": "Bu içe aktarma metni bozuk ya da eksik. Metnin tamamını yeniden kopyala.",
+  "fa": "این رشتهٔ ایمپورت خراب یا ناقص است. کل رشته را دوباره کپی کن."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string needs a newer Polestar.",
+  "tr": "Bu içe aktarma metni için daha yeni bir Polestar sürümü gerekiyor.",
+  "fa": "این رشتهٔ ایمپورت به Polestar جدیدتری نیاز دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string holds no guide.",
+  "tr": "Bu içe aktarma metninde rehber yok.",
+  "fa": "این رشتهٔ ایمپورت هیچ راهنمایی‌ای ندارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide id %s must start with its author's own id, as in yendi/cozy-sleeping-bag.",
+  "tr": "Rehberin ID'si (%s), yendi/cozy-sleeping-bag örneğindeki gibi yazarının kendi ID'siyle başlamalı.",
+  "fa": "آیدی راهنمایی‌اش %s باید با آیدی خود نویسنده‌اش شروع شود، مثل yendi/cozy-sleeping-bag."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Guides under %s/ come from the community addon %s, which is installed.",
+  "tr": "%s/ altındaki rehberler, kurulu olan %s topluluk eklentisinden gelir.",
+  "fa": "راهنمایی‌های زیر %s/ از ادان کامیونیتی %s می‌آیند، که نصب است."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has %d steps; an import string holds %d at most. A bigger guide comes as a community addon.",
+  "tr": "Metindeki rehberde %d adım var; bir içe aktarma metni en fazla %d adım alır. Daha büyük bir rehber topluluk eklentisi olarak gelir.",
+  "fa": "راهنمایی‌اش %d مرحله دارد؛ رشتهٔ ایمپورت حداکثر %d نگه می‌دارد. راهنمایی بزرگ‌تر به‌صورت ادان کامیونیتی می‌آید."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "It leads on to %s, which is neither one of Polestar's guides nor an imported one: import that guide first.",
+  "tr": "Bu rehber %s rehberine devam ediyor; o da ne Polestar rehberlerinden biri ne de içe aktarılmış: önce o rehberi içe aktar.",
+  "fa": "به %s ادامه می‌دهد، که نه یکی از راهنمایی‌های Polestar است نه ایمپورت‌شده: اول آن راهنمایی را ایمپورت کن."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string holds a field Polestar does not read (%s). It may need a newer Polestar.",
+  "tr": "Bu içe aktarma metninde Polestar'ın okumadığı bir alan var (%s). Daha yeni bir Polestar sürümü gerekebilir.",
+  "fa": "این رشتهٔ ایمپورت فیلدی دارد که Polestar نمی‌خواند (%s). شاید به Polestar جدیدتری نیاز داشته باشد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Paste an import string.",
+  "tr": "Bir içe aktarma metni yapıştır.",
+  "fa": "یک رشتهٔ ایمپورت پیست کن."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string is too long: Polestar reads up to %d characters.",
+  "tr": "Bu içe aktarma metni çok uzun: Polestar en fazla %d karakter okur.",
+  "fa": "این رشتهٔ ایمپورت خیلی طولانی است: Polestar تا %d کاراکتر می‌خواند."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This is not a Polestar import string.",
+  "tr": "Bu bir Polestar içe aktarma metni değil.",
+  "fa": "این رشتهٔ ایمپورت Polestar نیست."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This game client cannot read import strings.",
+  "tr": "Bu oyun istemcisi içe aktarma metinlerini okuyamaz.",
+  "fa": "این کلاینت بازی نمی‌تواند رشته‌های ایمپورت را بخواند."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string holds a text longer than Polestar reads (%s): %d characters at most.",
+  "tr": "Bu içe aktarma metninde Polestar'ın okuyabileceğinden uzun bir metin var (%s): en fazla %d karakter.",
+  "fa": "این رشتهٔ ایمپورت متنی طولانی‌تر از چیزی که Polestar می‌خواند دارد (%s): حداکثر %d کاراکتر."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "This import string holds too much: Polestar reads up to %d KB of guide data.",
+  "tr": "Bu içe aktarma metni çok fazla veri içeriyor: Polestar en fazla %d KB rehber verisi okur.",
+  "fa": "این رشتهٔ ایمپورت خیلی زیاد دارد: Polestar تا %d KB دادهٔ راهنمایی می‌خواند."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has %d goals in step %d; an import string holds %d per step at most.",
+  "tr": "Metindeki rehberin %2$d. adımında %1$d hedef var; bir içe aktarma metni adım başına en fazla %3$d hedef alır.",
+  "fa": "راهنمایی‌اش %d هدف در مرحلهٔ %d دارد؛ رشتهٔ ایمپورت حداکثر %d در هر مرحله نگه می‌دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has %d candidates in a goal; an import string holds %d per goal at most.",
+  "tr": "Metindeki rehberde bir hedefte %d aday var; bir içe aktarma metni hedef başına en fazla %d aday alır.",
+  "fa": "راهنمایی‌اش در یک هدف %d کاندید دارد؛ رشتهٔ ایمپورت حداکثر %d در هر هدف نگه می‌دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has more than one direct turn-in for quest %d in step %d.",
+  "tr": "Metindeki rehberde %d numaralı görev için %d. adımda birden fazla doğrudan teslim var.",
+  "fa": "راهنمایی‌اش برای کوئست %d در مرحلهٔ %d بیش از یک تحویل مستقیم دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has a candidate coordinate outside 0-100.",
+  "tr": "Metindeki rehberde 0-100 aralığı dışında bir aday koordinatı var.",
+  "fa": "راهنمایی‌اش مختصات کاندیدی بیرون از 0-100 دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has a spot coordinate outside 0-100.",
+  "tr": "Metindeki rehberde 0-100 aralığı dışında bir konum koordinatı var.",
+  "fa": "راهنمایی‌اش مختصات نقطه‌ای بیرون از 0-100 دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has a map frame with missing fields.",
+  "tr": "Metindeki rehberde alanları eksik bir harita çerçevesi var.",
+  "fa": "راهنمایی‌اش قاب مپی با فیلدهای گمشده دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has a degenerate map frame (zero extent).",
+  "tr": "Metindeki rehberde bozuk bir harita çerçevesi var (boyutu sıfır).",
+  "fa": "راهنمایی‌اش قاب مپ تباهی دارد (گسترهٔ صفر)."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has a map frame with out-of-range coordinates.",
+  "tr": "Metindeki rehberde koordinatları aralık dışında olan bir harita çerçevesi var.",
+  "fa": "راهنمایی‌اش قاب مپی با مختصات بیرون از بازه دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "No imported guides to remove.",
+  "tr": "Kaldırılacak içe aktarılmış rehber yok.",
+  "fa": "راهنمایی ایمپورت‌شده‌ای برای حذف نیست."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Removed %d imported guide(s).",
+  "tr": "%d içe aktarılmış rehber kaldırıldı.",
+  "fa": "%d راهنمایی ایمپورت‌شده حذف شد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Usage: /polestar import delete <guide-id>",
+  "tr": "Kullanım: /polestar import delete <rehber-id>",
+  "fa": "کاربرد: /polestar import delete <guide-id>"
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Removed imported guide %s.",
+  "tr": "İçe aktarılmış %s rehberi kaldırıldı.",
+  "fa": "راهنمایی ایمپورت‌شدهٔ %s حذف شد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "No imported guide with id %s.",
+  "tr": "%s ID'li içe aktarılmış bir rehber yok.",
+  "fa": "راهنمایی ایمپورت‌شده‌ای با آیدی %s نیست."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Its guide has %d entries in %s; an import string holds %d there at most.",
+  "tr": "Metindeki rehberde %d kayıt var (%s içinde); bir içe aktarma metni orada en fazla %d kayıt alır.",
+  "fa": "راهنمایی‌اش %d ورودی در %s دارد؛ رشتهٔ ایمپورت آنجا حداکثر %d نگه می‌دارد."
+ },
+ {
+  "group": "Core/Import.lua",
+  "en": "Open Settings, Community guides, Import a guide; import clear / import delete <id>: remove imports",
+  "tr": "Ayarlar, Topluluk rehberleri, Rehber içe aktar bölümünü aç; import clear / import delete <id>: içe aktarılanları kaldır",
+  "fa": "تنظیمات، راهنمایی‌های کامیونیتی، ایمپورت کردن راهنمایی را باز کن؛ import clear / import delete <id>: حذف ایمپورت‌ها"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "by %s",
+  "tr": "%s tarafından",
+  "fa": "از %s"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "1 step",
+  "tr": "1 adım",
+  "fa": "1 مرحله"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "%d steps",
+  "tr": "%d adım",
+  "fa": "%d مرحله"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "levels %d–%d",
+  "tr": "%d–%d. seviyeler",
+  "fa": "لول‌های %d–%d"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Alliance and Horde",
+  "tr": "Alliance ve Horde",
+  "fa": "Alliance و Horde"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "You have version %s of this guide. Update replaces it and keeps your progress where its steps are unchanged.",
+  "tr": "Bu rehberin %s sürümü sende var. “Güncelle” onu değiştirir ve adımları değişmeyen yerlerde ilerlemeni korur.",
+  "fa": "نسخهٔ %s این راهنمایی را داری. آپدیت جایش را می‌گیرد و پیشرفتت را جایی که مرحله‌هایش عوض نشده‌اند نگه می‌دارد."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "This guide is already imported, at this version.",
+  "tr": "Bu rehber bu sürümüyle zaten içe aktarılmış.",
+  "fa": "این راهنمایی قبلاً ایمپورت شده، با همین نسخه."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "You have a newer version (%s) of this guide imported.",
+  "tr": "Bu rehberin daha yeni bir sürümünü (%s) zaten içe aktarmışsın.",
+  "fa": "نسخهٔ جدیدتری (%s) از این راهنمایی را ایمپورت کرده‌ای."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Updated %s.",
+  "tr": "%s güncellendi.",
+  "fa": "%s آپدیت شد."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Imported %s. Find it in the guide menu under Community guides, Imported.",
+  "tr": "%s içe aktarıldı. Rehber menüsünde Topluluk rehberleri, İçe aktarılanlar altında bulabilirsin.",
+  "fa": "%s ایمپورت شد. در منوی راهنمایی زیر راهنمایی‌های کامیونیتی، ایمپورت‌شده پیدایش کن."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Paste an import string here (Ctrl+V)",
+  "tr": "Bir içe aktarma metnini buraya yapıştır (Ctrl+V)",
+  "fa": "رشتهٔ ایمپورت را اینجا پیست کن (Ctrl+V)"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Delete",
+  "tr": "Sil",
+  "fa": "حذف"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Import string",
+  "tr": "İçe aktarma metni",
+  "fa": "رشتهٔ ایمپورت"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "One small guide: a quest chain, an item, a mount, an errand.",
+  "tr": "Tek bir küçük rehber: bir görev zinciri, bir eşya, bir binek, bir ayak işi.",
+  "fa": "یک راهنمایی کوچک: زنجیرهٔ کوئست، آیتم، مانت، کار دم‌دستی."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Its author shares it as text, anywhere. Paste it below.",
+  "tr": "Yazarı onu herhangi bir yerde metin olarak paylaşır. Aşağıya yapıştır.",
+  "fa": "نویسنده‌اش آن را به‌صورت متن، هرجا، به اشتراک می‌گذارد. پایین پیستش کن."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Updates: paste the newer string, then Update.",
+  "tr": "Güncellemeler: yeni metni yapıştır, sonra “Güncelle”ye bas.",
+  "fa": "آپدیت‌ها: رشتهٔ جدیدتر را پیست کن، بعد آپدیت."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "One guide of up to %d steps.",
+  "tr": "En fazla %d adımlık tek bir rehber.",
+  "fa": "یک راهنمایی تا %d مرحله."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Import",
+  "tr": "İçe aktar",
+  "fa": "ایمپورت"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "No imported guides yet.",
+  "tr": "Henüz içe aktarılmış rehber yok.",
+  "fa": "هنوز راهنمایی ایمپورت‌شده‌ای نیست."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Update",
+  "tr": "Güncelle",
+  "fa": "آپدیت"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "Your imported guides",
+  "tr": "İçe aktardığın rehberler",
+  "fa": "راهنمایی‌های ایمپورت‌شدهٔ تو"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "version %s",
+  "tr": "sürüm %s",
+  "fa": "نسخهٔ %s"
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "The author differs from the stored guide's.",
+  "tr": "Yazar, kayıtlı rehberin yazarından farklı.",
+  "fa": "نویسنده با نویسندهٔ راهنمایی ذخیره‌شده فرق دارد."
+ },
+ {
+  "group": "UI/Import.lua",
+  "en": "The licence differs from the stored guide's.",
+  "tr": "Lisans, kayıtlı rehberin lisansından farklı.",
+  "fa": "لایسنس با لایسنس راهنمایی ذخیره‌شده فرق دارد."
+ },
+ {
+  "group": "Nav/Pins.lua",
+  "en": "Polestar trail dots",
+  "tr": "Polestar iz noktaları",
+  "fa": "نقطه‌های رد Polestar"
+ },
+ {
+  "group": "Nav/Pins.lua",
+  "en": "Click to open the zone's map",
+  "tr": "Bölgenin haritasını açmak için tıkla",
+  "fa": "برای باز کردن مپ زون کلیک کن"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Dots",
+  "tr": "Noktalar",
+  "fa": "نقطه‌ها"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Intensity",
+  "tr": "Yoğunluk",
+  "fa": "شدت"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Density",
+  "tr": "Sıklık",
+  "fa": "تراکم"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Smaller, dimmer, calmer twinkles that drift less; no glow at 100%.",
+  "tr": "Daha küçük, daha soluk, daha sakin ve daha az kayan pırıltılar; %100'de parıltı yok.",
+  "fa": "جرقه‌های کوچک‌تر، کم‌نورتر و آرام‌تر که کمتر شناور می‌شوند؛ در 100% هیچ گلویی نیست."
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Sparkle size",
+  "tr": "Pırıltı boyutu",
+  "fa": "اندازهٔ جرقه"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Each sparkle's size before subtlety.",
+  "tr": "Her pırıltının, incelik ayarından önceki boyutu.",
+  "fa": "اندازهٔ هر جرقه قبل از ظرافت."
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "How fast the sparkles drift toward the goal; 0 holds them still.",
+  "tr": "Pırıltıların hedefe doğru ne kadar hızlı kaydığı; 0 onları sabit tutar.",
+  "fa": "جرقه‌ها با چه سرعتی به‌سوی هدف شناور می‌شوند؛ 0 ثابت نگهشان می‌دارد."
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "A ceiling on each map, whatever the density.",
+  "tr": "Sıklık ne olursa olsun her haritada bir üst sınır.",
+  "fa": "سقفی روی هر مپ، هرچه تراکم باشد."
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Sparkle colour",
+  "tr": "Pırıltı rengi",
+  "fa": "رنگ جرقه"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Loot gold is the colour of the game's own loot sparkle. Route colours tint each leg as the dots are.",
+  "tr": "Ganimet altını, oyunun kendi ganimet pırıltısının rengidir. Rota renkleri her etabı noktalar gibi renklendirir.",
+  "fa": "طلایی لوت رنگ جرقهٔ لوت خود بازی است. رنگ‌های مسیر هر بخش را مثل نقطه‌ها رنگ می‌کنند."
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Loot gold",
+  "tr": "Ganimet altını",
+  "fa": "طلایی لوت"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Arcane blue",
+  "tr": "Arcane mavisi",
+  "fa": "آبی Arcane"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Fel green",
+  "tr": "Fel yeşili",
+  "fa": "سبز Fel"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Rose",
+  "tr": "Gül pembesi",
+  "fa": "رز"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Starlight",
+  "tr": "Yıldız ışığı",
+  "fa": "نور ستاره"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Route colours",
+  "tr": "Rota renkleri",
+  "fa": "رنگ‌های مسیر"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Whole route",
+  "tr": "Tüm rota",
+  "fa": "کل مسیر"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Sparkle the legs after this one too, fainter. Off: only the leg you are on.",
+  "tr": "Bundan sonraki etaplar da daha soluk pırıldasın. Kapalıyken: yalnızca bulunduğun etap.",
+  "fa": "بخش‌های بعد از این را هم جرقه بزن، کم‌نورتر. خاموش: فقط بخشی که در آن هستی."
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Cyan",
+  "tr": "Camgöbeği",
+  "fa": "فیروزه‌ای"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Magenta",
+  "tr": "Macenta",
+  "fa": "سرخابی"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "White",
+  "tr": "Beyaz",
+  "fa": "سفید"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Minimap opacity",
+  "tr": "Mini harita opaklığı",
+  "fa": "شفافیت مینی‌مپ"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Minimap size",
+  "tr": "Mini harita boyutu",
+  "fa": "اندازهٔ مینی‌مپ"
+ },
+ {
+  "group": "UI/LineStyle.lua",
+  "en": "Route colour",
+  "tr": "Rota rengi",
+  "fa": "رنگ مسیر"
+ },
+ {
+  "group": "QoL/XPMark.lua",
+  "en": "Guide: %d",
+  "tr": "Rehber: %d",
+  "fa": "راهنمایی: %d"
+ },
+ {
+  "group": "QoL/XPMark.lua",
+  "en": "Guide: %d (%d levels)",
+  "tr": "Rehber: %d (%d seviye)",
+  "fa": "راهنمایی: %d (%d لول)"
+ },
+ {
+  "group": "QoL/XPMark.lua",
+  "en": "Guide: %d%% of this level",
+  "tr": "Rehber: bu seviyenin %%%d kadarı",
+  "fa": "راهنمایی: %d%% از این لول"
+ },
+ {
+  "group": "QoL/XPMark.lua",
+  "en": "Guide: %d (%d%%)",
+  "tr": "Rehber: %d (%%%d)",
+  "fa": "راهنمایی: %d (%d%%)"
+ },
+ {
+  "group": "QoL/Bind.lua",
+  "en": "Bound your Hearthstone to %s.",
+  "tr": "Hearthstone'un artık %s konumuna bağlı.",
+  "fa": "Hearthstone تو به %s بایند شد."
+ },
+ {
+  "group": "QoL/Bind.lua",
+  "en": "Bound your Hearthstone.",
+  "tr": "Hearthstone'un bağlandı.",
+  "fa": "Hearthstone تو بایند شد."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "+%s levels",
+  "tr": "+%s seviye",
+  "fa": "+%s لول"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "+%d%% of a level",
+  "tr": "+%%%d seviye",
+  "fa": "+%d%% از یک لول"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 quest for you, not done yet.",
+  "tr": "Senin için henüz yapılmamış 1 görev.",
+  "fa": "1 کوئست برای تو، هنوز تمام نشده."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d quests for you, not done yet.",
+  "tr": "Senin için henüz yapılmamış %d görev.",
+  "fa": "%d کوئست برای تو، هنوز تمام نشده‌اند."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%s XP from quests, about %s from %d kills the guide asks for.",
+  "tr": "Görevlerden %1$s XP, rehberin istediği %3$d öldürmeden yaklaşık %2$s.",
+  "fa": "%s XP از کوئست‌ها، حدود %s از %d کیلی که راهنمایی می‌خواهد."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 kill or loot goal could not be estimated.",
+  "tr": "1 öldürme ya da ganimet hedefi tahmin edilemedi.",
+  "fa": "1 هدف کیل یا لوت تخمین زده نشد."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d kill or loot goals could not be estimated.",
+  "tr": "%d öldürme ya da ganimet hedefi tahmin edilemedi.",
+  "fa": "%d هدف کیل یا لوت تخمین زده نشدند."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 gives less XP: by then you are 6 or more levels above it.",
+  "tr": "1 tanesi daha az XP verir: o zamana kadar onun 6 ya da daha fazla seviye üstünde olursun.",
+  "fa": "1 XP کمتری می‌دهد: تا آن موقع 6 لول یا بیشتر بالاتر از آن هستی."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d give less XP: by then you are 6 or more levels above them.",
+  "tr": "%d tanesi daha az XP verir: o zamana kadar onların 6 ya da daha fazla seviye üstünde olursun.",
+  "fa": "%d XP کمتری می‌دهند: تا آن موقع 6 لول یا بیشتر بالاتر از آن‌ها هستی."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 more has no XP known and is not counted.",
+  "tr": "1 tanesinin daha XP değeri bilinmiyor ve sayılmadı.",
+  "fa": "1 تای دیگر XP شناخته‌شده‌ای ندارد و حساب نمی‌شود."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d more have no XP known and are not counted.",
+  "tr": "%d tanesinin daha XP değeri bilinmiyor ve sayılmadı.",
+  "fa": "%d تای دیگر XP شناخته‌شده‌ای ندارند و حساب نمی‌شوند."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Quests you have done are left out.",
+  "tr": "Yaptığın görevler hesaba katılmadı.",
+  "fa": "کوئست‌هایی که تمام کرده‌ای کنار گذاشته می‌شوند."
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Start: level %d",
+  "tr": "Başlangıç: %d. seviye",
+  "fa": "شروع: لول %d"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Now: %d%% into level %d",
+  "tr": "Şimdi: %2$d. seviyede %%%1$d",
+  "fa": "حالا: %d%% در لول %d"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "After: level %d",
+  "tr": "Sonra: %d. seviye",
+  "fa": "بعد: لول %d"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "After: %d%% into level %d",
+  "tr": "Sonra: %2$d. seviyede %%%1$d",
+  "fa": "بعد: %d%% در لول %d"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Recommended: level %d",
+  "tr": "Önerilen: %d. seviye",
+  "fa": "پیشنهادی: لول %d"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "<1%",
+  "tr": "<%1",
+  "fa": "<1%"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "+%d%%",
+  "tr": "+%%%d",
+  "fa": "+%d%%"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Need level %d first",
+  "tr": "Önce %d. seviye gerekli",
+  "fa": "اول لول %d لازم است"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Need a quest chain first",
+  "tr": "Önce bir görev zinciri gerekli",
+  "fa": "اول یک زنجیرهٔ کوئست لازم است"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Ready to take and hand in",
+  "tr": "Alıp teslim etmeye hazır",
+  "fa": "آمادهٔ گرفتن و تحویل"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 not for your class",
+  "tr": "1 tanesi sınıfına uygun değil",
+  "fa": "1 تا برای کلاس تو نیست"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d not for your class",
+  "tr": "%d tanesi sınıfına uygun değil",
+  "fa": "%d تا برای کلاس تو نیستند"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 not for your race",
+  "tr": "1 tanesi ırkına uygun değil",
+  "fa": "1 تا برای ریس تو نیست"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d not for your race",
+  "tr": "%d tanesi ırkına uygun değil",
+  "fa": "%d تا برای ریس تو نیستند"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 for the other faction",
+  "tr": "1 tanesi karşı taraf için",
+  "fa": "1 تا برای فکشن دیگر است"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d for the other faction",
+  "tr": "%d tanesi karşı taraf için",
+  "fa": "%d تا برای فکشن دیگرند"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 closed by a quest you took",
+  "tr": "1 tanesi aldığın bir görev yüzünden kapandı",
+  "fa": "1 تا با کوئستی که گرفتی بسته شده"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d closed by a quest you took",
+  "tr": "%d tanesi aldığın bir görev yüzünden kapandı",
+  "fa": "%d تا با کوئستی که گرفتی بسته شده‌اند"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 alternative to another quest",
+  "tr": "1 tanesi başka bir görevin alternatifi",
+  "fa": "1 جایگزین برای کوئستی دیگر"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d alternatives to other quests",
+  "tr": "%d tanesi başka görevlerin alternatifi",
+  "fa": "%d جایگزین برای کوئست‌های دیگر"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 already done",
+  "tr": "1 tanesi zaten yapıldı",
+  "fa": "1 تا قبلاً تمام شده"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d already done",
+  "tr": "%d tanesi zaten yapıldı",
+  "fa": "%d تا قبلاً تمام شده‌اند"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "1 with no XP known",
+  "tr": "1 tanesinin XP değeri bilinmiyor",
+  "fa": "1 تا بدون XP شناخته‌شده"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "%d with no XP known",
+  "tr": "%d tanesinin XP değeri bilinmiyor",
+  "fa": "%d تا بدون XP شناخته‌شده"
+ },
+ {
+  "group": "UI/LevelTip.lua",
+  "en": "Not counted: %s",
+  "tr": "Sayılmayanlar: %s",
+  "fa": "حساب نمی‌شود: %s"
+ },
+ {
+  "group": "Gear/Pawn.lua",
+  "en": "%s (copy)",
+  "tr": "%s (kopya)",
+  "fa": "%s (کپی)"
+ },
+ {
+  "group": "Gear/Gear.lua",
+  "en": "Scored by Forever Leveling BiS",
+  "tr": "Forever Leveling BiS tarafından puanlandı",
+  "fa": "امتیازدهی‌شده با Forever Leveling BiS"
+ },
+ {
+  "group": "Gear/Gear.lua",
+  "en": "Scored by Forever Leveling BiS (%s)",
+  "tr": "Forever Leveling BiS tarafından puanlandı (%s)",
+  "fa": "امتیازدهی‌شده با Forever Leveling BiS (%s)"
+ },
+ {
+  "group": "Gear/Gear.lua",
+  "en": "Bear",
+  "tr": "Ayı",
+  "fa": "خرس"
+ },
+ {
+  "group": "Gear/Gear.lua",
+  "en": "Survival (melee)",
+  "tr": "Survival (yakın dövüş)",
+  "fa": "Survival (میلی)"
+ },
+ {
+  "group": "Gear/Gear.lua",
+  "en": "Forever Leveling BiS gives it no gain now",
+  "tr": "Forever Leveling BiS şu an buna kazanç vermiyor",
+  "fa": "Forever Leveling BiS الان هیچ سودی برایش نمی‌بیند"
+ },
+ {
+  "group": "Maps/ServiceClusters.lua",
+  "en": "Previous",
+  "tr": "Önceki",
+  "fa": "قبلی"
+ },
+ {
+  "group": "Maps/ServiceClusters.lua",
+  "en": "NPC services",
+  "tr": "NPC hizmetleri",
+  "fa": "خدمات NPC"
+ },
+ {
+  "group": "Maps/ServiceClusters.lua",
+  "en": "%d service points",
+  "tr": "%d hizmet noktası",
+  "fa": "%d نقطهٔ خدمات"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Mailboxes",
+  "tr": "Posta kutuları",
+  "fa": "صندوق‌های پست"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Class trainers",
+  "tr": "Sınıf eğitmenleri",
+  "fa": "مربی‌های کلاس"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Weapon masters",
+  "tr": "Silah ustaları",
+  "fa": "استادهای سلاح"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Auctioneers",
+  "tr": "Müzayedeciler",
+  "fa": "حراج‌گذارها"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Bankers",
+  "tr": "Bankacılar",
+  "fa": "بانکدارها"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Battlemasters",
+  "tr": "Savaş ustaları",
+  "fa": "بتل‌مسترها"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Spirit healers",
+  "tr": "Ruh şifacıları",
+  "fa": "روح‌درمانگرها"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Stable masters",
+  "tr": "Ahır ustaları",
+  "fa": "استادهای اصطبل"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Profession trainers",
+  "tr": "Meslek eğitmenleri",
+  "fa": "مربی‌های پروفشن"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "NPC service data is unavailable. Reinstall the complete Polestar package, including Polestar_Codex.",
+  "tr": "NPC hizmet verileri kullanılamıyor. Polestar_Codex dahil Polestar paketinin tamamını yeniden kur.",
+  "fa": "دادهٔ خدمات NPC در دسترس نیست. پکیج کامل Polestar را دوباره نصب کن، شامل Polestar_Codex."
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Polestar: NPC services",
+  "tr": "Polestar: NPC hizmetleri",
+  "fa": "Polestar: خدمات NPC"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Show NPC services",
+  "tr": "NPC hizmetlerini göster",
+  "fa": "نشان دادن خدمات NPC"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Service icons on the minimap",
+  "tr": "Mini haritada hizmet simgeleri",
+  "fa": "آیکون‌های خدمات روی مینی‌مپ"
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Marks friendly service NPCs and mailboxes on zone and city maps using Polestar's bundled Codex. Click an individual icon to set a waypoint, or a city group to choose an NPC and destination; choose categories here or in the map's tracking menu. Flight masters and inns have their own toggles under Dungeons and travel.",
+  "tr": "Polestar'la birlikte gelen Codex'i kullanarak bölge ve şehir haritalarında dost hizmet NPC'lerini ve posta kutularını işaretler. Hedef noktası koymak için tek bir simgeye, bir NPC ve varış yeri seçmek için bir şehir grubuna tıkla; kategorileri burada ya da haritanın izleme menüsünde seç. Uçuş ustaları ve hanların kendi açma-kapama seçenekleri Zindanlar ve seyahat altında.",
+  "fa": "NPCهای خدماتی دوستانه و صندوق‌های پست را روی مپ‌های زون و شهر با Codex همراه Polestar علامت می‌زند. روی یک آیکون تکی کلیک کن تا نقطهٔ مسیر بگذاری، یا روی گروه شهری تا NPC و مقصد انتخاب کنی؛ دسته‌ها را اینجا یا در منوی ترکینگ مپ انتخاب کن. مسئول پروازها و مسافرخانه‌ها زیر دانجن‌ها و سفر تیک‌های خودشان را دارند."
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Shows the enabled NPC service categories on the minimap as well.",
+  "tr": "Etkin NPC hizmet kategorilerini mini haritada da gösterir.",
+  "fa": "دسته‌های خدمات NPC فعال را روی مینی‌مپ هم نشان می‌دهد."
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Shows trainers for your character's class.",
+  "tr": "Karakterinin sınıfına ait eğitmenleri gösterir.",
+  "fa": "مربی‌های کلاس کاراکترت را نشان می‌دهد."
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Shows this service category on the map.",
+  "tr": "Bu hizmet kategorisini haritada gösterir.",
+  "fa": "این دستهٔ خدمات را روی مپ نشان می‌دهد."
+ },
+ {
+  "group": "Maps/Services.lua",
+  "en": "Transmogrifiers",
+  "tr": "Transmog ustaları",
+  "fa": "ترنسموگریفایرها"
+ },
+ {
+  "group": "UI/GearScales.lua",
+  "en": "Save",
+  "tr": "Kaydet",
+  "fa": "ذخیره"
+ },
+ {
+  "group": "UI/GearScales.lua",
+  "en": "Rename",
+  "tr": "Yeniden adlandır",
+  "fa": "تغییر نام"
+ },
+ {
+  "group": "UI/GearScales.lua",
+  "en": "In use",
+  "tr": "Kullanımda",
+  "fa": "در حال استفاده"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Special thanks to:",
+  "tr": "Özel teşekkürler:",
+  "fa": "تشکر ویژه از:"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Guiding Stars",
+  "tr": "Yol gösteren yıldızlar",
+  "fa": "ستاره‌های راهنما"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Everyone who supports Polestar and helps build it.",
+  "tr": "Polestar'ı destekleyen ve geliştirilmesine yardım eden herkes.",
+  "fa": "همهٔ کسانی که از Polestar حمایت می‌کنند و در ساختنش کمک می‌کنند."
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Thank you to everyone who supports Polestar and helps build it",
+  "tr": "Polestar'ı destekleyen ve geliştirilmesine yardım eden herkese teşekkürler",
+  "fa": "ممنون از همهٔ کسانی که از Polestar حمایت می‌کنند و در ساختنش کمک می‌کنند"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Polestar is open source:",
+  "tr": "Polestar açık kaynaklıdır:",
+  "fa": "Polestar اوپن‌سورس است:"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "contribute on GitHub",
+  "tr": "GitHub'da katkıda bulun",
+  "fa": "در GitHub مشارکت کن"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Contribute on GitHub",
+  "tr": "GitHub'da katkıda bulun",
+  "fa": "در GitHub مشارکت کن"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Top supporter",
+  "tr": "En büyük destekçi",
+  "fa": "حامی برتر"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Top contributor",
+  "tr": "En çok katkı veren",
+  "fa": "مشارکت‌کنندهٔ برتر"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Top bug reporter",
+  "tr": "En çok hata bildiren",
+  "fa": "گزارش‌دهندهٔ برتر باگ"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Supporters",
+  "tr": "Destekçiler",
+  "fa": "حامیان"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Contributors",
+  "tr": "Katkıda bulunanlar",
+  "fa": "مشارکت‌کنندگان"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Pull requests on GitHub",
+  "tr": "GitHub'daki pull request'ler",
+  "fa": "پول ریکوئست‌ها در GitHub"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Bug reporters",
+  "tr": "Hata bildirenler",
+  "fa": "گزارش‌دهندگان باگ"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Confirmed reports",
+  "tr": "Doğrulanmış bildirimler",
+  "fa": "گزارش‌های تأییدشده"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Thank you for making Polestar possible.",
+  "tr": "Polestar'ı mümkün kıldığınız için teşekkürler.",
+  "fa": "ممنون که Polestar را ممکن کردی."
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "No names here yet.",
+  "tr": "Burada henüz isim yok.",
+  "fa": "هنوز نامی اینجا نیست."
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Translators",
+  "tr": "Çevirmenler",
+  "fa": "مترجمان"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Language",
+  "tr": "Dil",
+  "fa": "زبان"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Ideas",
+  "tr": "Fikirler",
+  "fa": "ایده‌ها"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Pull request or issue",
+  "tr": "Pull request ya da issue",
+  "fa": "پول ریکوئست یا ایشو"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "German",
+  "tr": "Almanca",
+  "fa": "آلمانی"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Spanish (Spain)",
+  "tr": "İspanyolca (İspanya)",
+  "fa": "اسپانیایی (اسپانیا)"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Spanish (Latin America)",
+  "tr": "İspanyolca (Latin Amerika)",
+  "fa": "اسپانیایی (آمریکای لاتین)"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "French",
+  "tr": "Fransızca",
+  "fa": "فرانسوی"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Korean",
+  "tr": "Korece",
+  "fa": "کره‌ای"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Portuguese (Brazil)",
+  "tr": "Portekizce (Brezilya)",
+  "fa": "پرتغالی (برزیل)"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Russian",
+  "tr": "Rusça",
+  "fa": "روسی"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Chinese (simplified)",
+  "tr": "Çince (basitleştirilmiş)",
+  "fa": "چینی (ساده‌شده)"
+ },
+ {
+  "group": "UI/Thanks.lua",
+  "en": "Chinese (traditional)",
+  "tr": "Çince (geleneksel)",
+  "fa": "چینی (سنتی)"
+ },
+ {
+  "group": "Core/Data.lua",
+  "en": "Polestar no longer uses the old folders Polestar_Guides_<language> and Polestar_Names_<language> (%s): Polestar_<language> holds both now. Close the game and delete them from Interface/AddOns.",
+  "tr": "Polestar artık eski Polestar_Guides_<dil> ve Polestar_Names_<dil> klasörlerini kullanmıyor (%s): ikisi de artık Polestar_<dil> içinde. Oyunu kapat ve bunları Interface/AddOns klasöründen sil.",
+  "fa": "Polestar دیگر از فولدرهای قدیمی Polestar_Guides_<language> و Polestar_Names_<language> استفاده نمی‌کند (%s): حالا Polestar_<language> هر دو را دارد. بازی را ببند و آن‌ها را از Interface/AddOns حذف کن."
+ },
+ {
+  "group": "Core/Data.lua",
+  "en": "Polestar no longer uses its %d walking map folders named Polestar_Nav_R (Polestar_Nav_R0_6_6 and the like): Polestar_Nav_EK and Polestar_Nav_Kalimdor hold those maps now. Close the game and delete the Polestar_Nav_R folders from Interface/AddOns.",
+  "tr": "Polestar artık Polestar_Nav_R adlı %d yürüme haritası klasörünü (Polestar_Nav_R0_6_6 ve benzerleri) kullanmıyor: bu haritalar artık Polestar_Nav_EK ve Polestar_Nav_Kalimdor içinde. Oyunu kapat ve Polestar_Nav_R klasörlerini Interface/AddOns klasöründen sil.",
+  "fa": "Polestar دیگر از %d فولدر مپ پیاده‌روی‌اش به نام Polestar_Nav_R استفاده نمی‌کند (Polestar_Nav_R0_6_6 و مانند آن): حالا Polestar_Nav_EK و Polestar_Nav_Kalimdor آن مپ‌ها را دارند. بازی را ببند و فولدرهای Polestar_Nav_R را از Interface/AddOns حذف کن."
+ },
+ {
+  "group": "Core/Data.lua",
+  "en": "Your install is mixed or incomplete (%s). Close the game, delete every Polestar folder in Interface/AddOns and install Polestar again: with the Polestar Client, the CurseForge app, or the latest zip from GitHub Releases (not \"Source code\").",
+  "tr": "Kurulumun karışık ya da eksik (%s). Oyunu kapat, Interface/AddOns içindeki tüm Polestar klasörlerini sil ve Polestar'ı yeniden kur: Polestar Client ile, CurseForge uygulamasıyla ya da GitHub Releases'deki en son zip dosyasıyla (\"Source code\" değil).",
+  "fa": "نصب تو مخلوط یا ناقص است (%s). بازی را ببند، هر فولدر Polestar در Interface/AddOns را حذف کن و Polestar را دوباره نصب کن: با Polestar Client، اپ CurseForge، یا آخرین زیپ از GitHub Releases (نه \"Source code\")."
+ },
+ {
+  "group": "Alts/Snapshot.lua",
+  "en": "Show your characters",
+  "tr": "Karakterlerini göster",
+  "fa": "نشان دادن کاراکترهایت"
+ },
+ {
+  "group": "Alts/Options.lua",
+  "en": "Keep a note of each character you play, for the Characters page (/pole alts).",
+  "tr": "Karakterler sayfası için oynadığın her karakteri not et (/pole alts).",
+  "fa": "از هر کاراکتری که بازی می‌کنی یادداشتی نگه دار، برای صفحهٔ کاراکترها (/pole alts)."
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Last played",
+  "tr": "Son oynanan",
+  "fa": "آخرین بازی"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Most rested",
+  "tr": "En dinlenmiş",
+  "fa": "بیشترین استراحت‌کرده"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "None yet",
+  "tr": "Henüz yok",
+  "fa": "هنوز هیچ‌کدام"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Gold",
+  "tr": "Altın",
+  "fa": "طلا"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Playing",
+  "tr": "Oynuyor",
+  "fa": "در حال بازی"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Level %d %s %s",
+  "tr": "%d. seviye %s %s",
+  "fa": "لول %d %s %s"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Playing now",
+  "tr": "Şu an oynuyor",
+  "fa": "الان در حال بازی"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Last played %s",
+  "tr": "Son oynama: %s",
+  "fa": "آخرین بازی %s"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Max level",
+  "tr": "Azami seviye",
+  "fa": "لول مکس"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "%d%% to %d",
+  "tr": "%2$d. seviyeye %%%1$d",
+  "fa": "%d%% تا %d"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Rested, projected to now",
+  "tr": "Dinlenmiş XP, şu ana göre tahmin",
+  "fa": "استراحت‌کرده، پیش‌بینی‌شده تا حالا"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "No characters yet.",
+  "tr": "Henüz karakter yok.",
+  "fa": "هنوز کاراکتری نیست."
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Turned off: showing what was saved",
+  "tr": "Kapalı: kaydedilenler gösteriliyor",
+  "fa": "خاموش: نشان دادن آنچه ذخیره شده بود"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "%d characters on %d realms · each as of their last logout",
+  "tr": "%d karakter, %d sunucuda · her biri son çıkış yaptığı andaki hâliyle",
+  "fa": "%d کاراکتر در %d رلم · هرکدام از آخرین لاگ‌اوتشان"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "1 character on %s",
+  "tr": "%s sunucusunda 1 karakter",
+  "fa": "1 کاراکتر در %s"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "1 character on %s · each as of their last logout",
+  "tr": "%s sunucusunda 1 karakter · son çıkış yaptığı andaki hâliyle",
+  "fa": "1 کاراکتر در %s · هرکدام از آخرین لاگ‌اوتشان"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "%d characters on %s · each as of their last logout",
+  "tr": "%d karakter, %s sunucusunda · her biri son çıkış yaptığı andaki hâliyle",
+  "fa": "%d کاراکتر در %s · هرکدام از آخرین لاگ‌اوتشان"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "1 character",
+  "tr": "1 karakter",
+  "fa": "1 کاراکتر"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "1 character · each as of their last logout",
+  "tr": "1 karakter · son çıkış yaptığı andaki hâliyle",
+  "fa": "1 کاراکتر · هرکدام از آخرین لاگ‌اوتشان"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "%d characters · each as of their last logout",
+  "tr": "%d karakter · her biri son çıkış yaptığı andaki hâliyle",
+  "fa": "%d کاراکتر · هرکدام از آخرین لاگ‌اوتشان"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Forget %s",
+  "tr": "%s karakterini unut",
+  "fa": "فراموش کردن %s"
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Another character named %s was saved before Forever's client stopped giving addons the realm name. Polestar can't tell whether it is this one, so it stays listed as it was; forget it if it is.",
+  "tr": "Forever istemcisi eklentilere sunucu adını vermeyi bırakmadan önce %s adlı başka bir karakter kaydedilmişti. Polestar onun bu karakter olup olmadığını anlayamıyor, bu yüzden eskisi gibi listede kalıyor; bu karakterse onu unut.",
+  "fa": "کاراکتر دیگری به نام %s قبل از اینکه کلاینت Forever دادن نام رلم به ادان‌ها را متوقف کند ذخیره شده بود. Polestar نمی‌تواند بگوید همین است یا نه، پس همان‌طور که بود فهرست می‌شود؛ اگر همین است فراموشش کن."
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "%d characters named %s were saved on different realms before Forever's client stopped giving addons the realm name. Polestar can't tell which one you are playing, so they stay listed as they were and this character has a new entry; forget the old one that was this character.",
+  "tr": "%2$s adlı %1$d karakter, Forever istemcisi eklentilere sunucu adını vermeyi bırakmadan önce farklı sunucularda kaydedilmişti. Polestar hangisini oynadığını anlayamıyor, bu yüzden hepsi eskisi gibi listede kalıyor ve bu karakter için yeni bir kayıt açıldı; bu karaktere ait olan eski kaydı unut.",
+  "fa": "%d کاراکتر به نام %s قبل از اینکه کلاینت Forever دادن نام رلم به ادان‌ها را متوقف کند در رلم‌های مختلف ذخیره شده بودند. Polestar نمی‌تواند بگوید کدام را بازی می‌کنی، پس همان‌طور که بودند فهرست می‌شوند و این کاراکتر ورودی جدیدی دارد؛ آن قدیمی‌ای را که این کاراکتر بود فراموش کن."
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Rares met on %d realms are kept apart: Forever's client no longer gives addons the realm name, so Polestar can't tell which of them this is. Rares lists what you meet from now on.",
+  "tr": "%d sunucuda karşılaşılan nadir yaratıklar ayrı tutuluyor: Forever istemcisi artık eklentilere sunucu adını vermiyor, bu yüzden Polestar bunlardan hangisinin bu sunucu olduğunu anlayamıyor. Nadir yaratıklar sayfası bundan sonra karşılaştıklarını listeler.",
+  "fa": "ریرهای دیده‌شده در %d رلم جدا نگه داشته می‌شوند: کلاینت Forever دیگر نام رلم را به ادان‌ها نمی‌دهد، پس Polestar نمی‌تواند بگوید این کدام‌یک از آن‌هاست. ریرها آنچه را از حالا به بعد می‌بینی فهرست می‌کند."
+ },
+ {
+  "group": "Alts/View.lua",
+  "en": "Characters is turned off. Turn it on under Settings > Discovery > Lookup.",
+  "tr": "Karakterler kapalı. Ayarlar > Keşif > Arama altından aç.",
+  "fa": "کاراکترها خاموش است. زیر Settings > Discovery > Lookup روشنش کن."
+ },
+ {
+  "group": "QoL/Keep.lua",
+  "en": "Used in guides:",
+  "tr": "Rehberlerde kullanılıyor:",
+  "fa": "استفاده‌شده در راهنمایی‌ها:"
+ },
+ {
+  "group": "QoL/Keep.lua",
+  "en": "Don't sell, used in guides:",
+  "tr": "Satma, rehberlerde kullanılıyor:",
+  "fa": "نفروش، در راهنمایی‌ها استفاده می‌شود:"
+ },
+ {
+  "group": "QoL/Keep.lua",
+  "en": "%s: step %d (%s)",
+  "tr": "%s: adım %d (%s)",
+  "fa": "%s: مرحلهٔ %d (%s)"
+ },
+ {
+  "group": "QoL/Keep.lua",
+  "en": "%s: step %d",
+  "tr": "%s: adım %d",
+  "fa": "%s: مرحلهٔ %d"
+ },
+ {
+  "group": "QoL/Keep.lua",
+  "en": "%s / %s for %s",
+  "tr": "%s / %s, %s için",
+  "fa": "%s / %s برای %s"
+ }
+]
