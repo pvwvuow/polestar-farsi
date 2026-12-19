@@ -1,0 +1,9 @@
+dist/
+*.zip
+__pycache__/
+.DS_Store
+# Fetched by tools/fetch-font.sh for local and CI zip builds
+addon/PolestarFarsi/Fonts/Vazirmatn.ttf
+# Local WoWFA snapshot used only as build_names.py input
+tools/wowfa-gh/
+addon/PolestarFarsi/Fonts/WoWFAChat.ttf

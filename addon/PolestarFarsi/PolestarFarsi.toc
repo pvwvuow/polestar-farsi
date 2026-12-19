@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Polestar Farsi
+## Notes: Persian (faIR) for Polestar: language registration, Vazirmatn font and Arabic-script shaping. Needs Polestar and Polestar_faIR.
+## Author: Polestar Farsi contributors
+## Version: 0.1.28
+## Category: Polestar
+## Group: Polestar
+## Dependencies: Polestar
+## OptionalDeps: WoWFA
+## SavedVariables: PolestarFarsiDB
+## X-License: GPL-3.0-only
+
+Shape.lua
+Bootstrap.lua

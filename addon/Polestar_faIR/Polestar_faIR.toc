@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Polestar - Persian (faIR)
+## Notes: Interface, guide texts and game names in Persian for Polestar. Version is "dev" on purpose: upstream Polestar's install check compares every Polestar_* folder's Version against its own and warns "mixed or incomplete" for any other number, but this community pack versions independently (see X-PolestarFarsi-Version); "dev" is upstream's own unknown-version value, so the check skips it. There is no Persian game client: chosen with Polestar's Language setting (registered by PolestarFarsi), loaded on demand by Polestar.
+## Author: Polestar Farsi contributors
+## Version: dev
+## X-PolestarFarsi-Version: 0.1.28
+## Category: Polestar
+## Group: Polestar
+## LoadOnDemand: 1
+## Dependencies: Polestar
+## X-Polestar-Texts: guides
+## X-Polestar-Locale: faIR
+## X-License: GPL-3.0-only
+
+Interface.lua
+Names.lua
+Texts.lua
