@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.33"
+local VERSION = "0.1.34"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1411,21 +1411,28 @@ local function adjustJustify(fs, text)
 	end
 end
 
-local function applyVisual(fs, text)
-	local visual, lineCount, prewrapped = buildVisual(fs, text, 1)
-	if visual == text and not prewrapped then return false end
+-- startFactor: a string that already needed narrowing (client
+-- ellipsised the measured fit) must never restart at 1 on reflow or
+-- on an upstream refresh of the same logical text -- restarting
+-- showed the full line, the client ellipsised it, we narrowed, the
+-- box autosized smaller, reflow restarted... the text/ellipsis
+-- flicker Mohammad filmed on tooltip lines (2026-12-19).
+local function applyVisual(fs, text, startFactor)
+	local factor0 = startFactor or 1
+	local visual, lineCount, prewrapped = buildVisual(fs, text, factor0)
+	if visual == text and not prewrapped then return false, factor0 end
 	-- Never flip upstream wordWrap/nonSpaceWrap: explicit breaks render
 	-- either way, and flipping broke exact-fit measurement, IsTruncated
 	-- and pooled-row reuse (overflow audit 0.1.9).
 	fs:SetText(visual)
-	local factor, tries = 1, 0
+	local factor, tries = factor0, 0
 	while tries < 10 and clientRewrapped(fs, lineCount, visual) do
 		factor = factor * 0.9
 		tries = tries + 1
 		visual, lineCount, prewrapped = buildVisual(fs, text, factor)
 		fs:SetText(visual)
 	end
-	return true
+	return true, factor
 end
 
 local reflow
@@ -1450,7 +1457,12 @@ local function layoutOf(fs)
 		str("GetWordWrap"), str("GetNonSpaceWrap"), str("GetMaxLines"),
 		str("GetSpacing"), str("GetJustifyH"), str("GetJustifyV") }, "|")
 end
-local function rememberShaped(fs, text)
+-- Layout minus width/height: hysteresis may only absorb width
+-- breathing, never a wrap/maxLines/justify flip (pooled rows).
+local function layoutRest(layout)
+	return (layout or ""):gsub("^[^|]*|[^|]*|", "")
+end
+local function rememberShaped(fs, text, factor)
 	if mode ~= "manual" then
 		shapedByFs[fs] = nil
 		return
@@ -1460,7 +1472,10 @@ local function rememberShaped(fs, text)
 		local ok, w = pcall(fs.GetWidth, fs)
 		if ok and type(w) == "number" and not isSecret(w) then width = w end
 	end
+	local prev = shapedByFs[fs]
 	shapedByFs[fs] = { logical = text, width = width, fkey = (fontKeyOf(fs)),
+		factor = factor or (prev and prev.logical == text and prev.factor) or 1,
+		truncRetried = prev and prev.logical == text and prev.truncRetried or nil,
 		layout = layoutOf(fs),
 		visual = fs.GetText and select(2, pcall(fs.GetText, fs)) or nil }
 	-- Upstream FitCounts compares GetText() to fs.psFitted (logical);
@@ -1883,6 +1898,26 @@ local function onSetText(fs)
 		markButtonLabel(fs)
 		local known = shapedByFs[fs]
 		if known and known.visual == text then ensureFont(fs, text); return end
+		-- Upstream refresh re-setting the SAME logical text (tooltip
+		-- rebuilds, tracker ticks): reapply the settled visual
+		-- verbatim instead of recomputing from factor 1, which
+		-- flipped full<->ellipsis every refresh. Only a real width
+		-- change (past hysteresis) recomputes.
+		if known and known.logical == text and known.visual then
+			local w
+			if fs.GetWidth then
+				local wok, got = pcall(fs.GetWidth, fs)
+				if wok and type(got) == "number" and not isSecret(got) then w = got end
+			end
+			if (not w or not known.width or known.width <= 0
+				or math.abs(w - known.width) <= math.max(16, known.width * 0.15))
+				and layoutRest(layoutOf(fs)) == layoutRest(known.layout) then
+				ensureFont(fs, text)
+				fs:SetText(known.visual)
+				queueRecheck(fs)
+				return
+			end
+		end
 		-- Already shaped: never re-shape. WoWFA's text is hands-off; a
 		-- string WE shaped (or a tooltip line we fixed) only gets its
 		-- Vazirmatn back if a later font reset took it (squares).
@@ -1954,7 +1989,9 @@ local function onSetText(fs)
 		if not hasLogical(text) then shapedByFs[fs] = nil end
 		ensureFont(fs, text)
 		adjustJustify(fs, text)
-		if applyVisual(fs, text) then rememberShaped(fs, text); queueRecheck(fs) end
+		local applied, factor = applyVisual(fs, text,
+			known and known.logical == text and known.factor or nil)
+		if applied then rememberShaped(fs, text, factor); queueRecheck(fs) end
 	end)
 	busy[fs] = nil
 	if not ok and PolestarFarsiDB and PolestarFarsiDB.debug then
@@ -2007,6 +2044,15 @@ reflow = function(fs)
 		if ok and type(w) == "number" and not isSecret(w) then width = w end
 	end
 	local layout = layoutOf(fs)
+	-- Hysteresis: autosize boxes breathe a few px between the full
+	-- and ellipsised visual; rewrapping on every breath is the
+	-- flicker loop. Small width moves keep the settled visual.
+	if layout ~= entry.layout and width and entry.width and entry.width > 0
+		and math.abs(width - entry.width) <= math.max(12, entry.width * 0.12)
+		and layoutRest(layout) == layoutRest(entry.layout) then
+		entry.layout = layout
+		return
+	end
 	if layout == entry.layout then
 		-- Same layout, but the client ellipsises the drawn line
 		-- (reserve/anchor settled without a layout change we read):
@@ -2018,6 +2064,22 @@ reflow = function(fs)
 		end
 		if not trunc then return end
 		entry.truncRetried = true
+		-- Narrow from where we already were, never restart at 1.
+		busy[fs] = true
+		local rok = pcall(function()
+			local applied, factor = applyVisual(fs, entry.logical,
+				(entry.factor or 1) * 0.9)
+			if applied then
+				entry.factor = factor
+				if fs.GetText then
+					local vok, v = pcall(fs.GetText, fs)
+					if vok and type(v) == "string" then entry.visual = v end
+				end
+				entry.layout = layoutOf(fs)
+			end
+		end)
+		busy[fs] = nil
+		return
 	end
 	-- Exact-fit guard: upstream shrinks a string to its measured width
 	-- (own tooltip, compact rows, tabs); if every visual line already
@@ -2032,6 +2094,15 @@ reflow = function(fs)
 	-- A client-truncated visual is not an exact fit either: the box
 	-- settled narrower than the drawn line (While-here row wrapped by
 	-- the client in visual order, quest-name tail on top). Rewrap.
+	-- An ellipsised visual only earns a rewrap when the box really
+	-- grew; otherwise every SetPoint/SetWidth hook re-ran factor 1,
+	-- showed full text, autosize shrank, and it ellipsised again.
+	if ellipsised and width and entry.width and entry.width > 0
+		and layoutRest(layout) == layoutRest(entry.layout)
+		and width <= entry.width + math.max(20, entry.width * 0.15) then
+		entry.layout = layout
+		return
+	end
 	local clientTrunc = false
 	if fs.IsTruncated then
 		local ok, tr = pcall(fs.IsTruncated, fs)
@@ -2058,7 +2129,10 @@ reflow = function(fs)
 			if fok and forbidden then return end
 		end
 		ensureFont(fs, entry.logical)
-		applyVisual(fs, entry.logical)
+		local _, factor = applyVisual(fs, entry.logical,
+			(width and entry.width and width <= entry.width)
+				and entry.factor or nil)
+		if factor then entry.factor = factor end
 		entry.width, entry.fkey = width, fontKeyOf(fs)
 		entry.layout = layoutOf(fs) -- after apply: autosize may have moved
 		if fs.GetText then
@@ -2276,12 +2350,12 @@ local function fixTooltip(tip, fromLine)
 	if tipBusy[tip] then return end
 	tipBusy[tip] = true
 	local changed = false
+	local name, n
 	pcall(function()
 		if tip.IsForbidden then
 			local ok, forbidden = pcall(tip.IsForbidden, tip)
 			if ok and forbidden then return end
 		end
-		local name, n
 		if tip.GetName then
 			local ok, got = pcall(tip.GetName, tip)
 			if ok and type(got) == "string" and not isSecret(got) then name = got end
@@ -2316,6 +2390,20 @@ local function fixTooltip(tip, fromLine)
 	-- floating in empty space. Only with an owner (a cleared/hidden
 	-- tooltip must not be resurrected) and never while building one
 	-- the owner is about to Show (IsShown false then).
+	-- Show() on an item tooltip rebuilds its lines (OnTooltipSetItem),
+	-- which re-added our line and re-ran this fix: full<->ellipsis
+	-- flicker. Resize at most once per identical line set.
+	local sig
+	if changed and name and n then
+		local parts = { n }
+		for i = 1, n do
+			local l = _G[name .. "TextLeft" .. i]
+			parts[#parts + 1] = (l and l.GetText and select(2, pcall(l.GetText, l))) or ""
+		end
+		sig = table.concat(parts, "\0")
+	end
+	if changed and sig and tip._faIRShownSig == sig then changed = false end
+	if changed and sig then tip._faIRShownSig = sig end
 	if changed and tip.IsShown and tip.Show and tip.GetOwner then
 		local sok, shown = pcall(tip.IsShown, tip)
 		local ook, owner = pcall(tip.GetOwner, tip)

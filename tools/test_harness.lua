@@ -1355,6 +1355,20 @@ check("client-ellipsised goal row rewraps full",
 	goalTrunc:GetNumLines() >= 2
 	and goalTrunc:GetText():find("\226\128\166", 1, true) == nil
 	and goalTrunc:GetText():find("Message", 1, true) ~= nil)
+-- Flicker regression (2026-12-19 tooltip "از Auberdine ..."): the
+-- settled visual must survive upstream refreshes of the same logical
+-- text and small autosize width breathing, byte-identical.
+local flicker = host:CreateFontString()
+flicker.width, flicker.wordWrap, flicker.truncated = 400, true, true
+local flickerText = "پیک دیفیاس را برای |cffb0a0ffA Mysterious Message|r بکش"
+flicker:SetText(flickerText)
+local settled = flicker:GetText()
+flicker:SetText(flickerText) -- upstream refresh, same logical
+eq("refresh same logical keeps settled visual", flicker:GetText(), settled)
+flicker:SetWidth(392) -- autosize breath
+eq("small width breath keeps settled visual", flicker:GetText(), settled)
+flicker:SetText(flickerText)
+eq("refresh after breath still settled", flicker:GetText(), settled)
 local hereRow = host:CreateFontString()
 hereRow.width, hereRow.wordWrap = 240, true
 hereRow:SetText("«خاک زهرآلود (بخش ۹)» \226\136\158 را به آلبا ماه‌زیبا تحویل بده")
@@ -1583,7 +1597,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.33", PolestarFarsi.version, "0.1.33")
+eq("version 0.1.34", PolestarFarsi.version, "0.1.34")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

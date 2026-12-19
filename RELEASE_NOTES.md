@@ -1,3 +1,7 @@
+# Polestar Farsi 0.1.34
+
+- Fix text/ellipsis flicker: settled visual is kept across upstream refreshes and small autosize width changes; narrowing never restarts.
+
 # Polestar Farsi 0.1.33 (test, unpublished)
 
 - Fix: Persian rows ellipsised / client-wrapped where English
