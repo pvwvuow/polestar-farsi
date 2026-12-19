@@ -1,0 +1,1647 @@
+[
+  {
+    "group": "Alts/View.lua",
+    "en": " · full in %s",
+    "fa": " · در %s پر می‌شود"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": " · outside, slower",
+    "fa": " · بیرون، کندتر"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": " · play it or lose the rest",
+    "fa": " · بازیش کن وگرنه بقیه‌اش از دست می‌رود"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "%d chunks waiting for the uploader (about %d KiB of %d KiB)",
+    "fa": "%d تکه منتظر آپلودر است (حدود %d KiB از %d KiB)"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "%d kills · %d quests",
+    "fa": "%d کیل · %d کوئست"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%d to gather",
+    "fa": "%d تا برای جمع کردن"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%d%%",
+    "fa": "%d%%"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%dd",
+    "fa": "%d روز"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%dd %dh",
+    "fa": "%d روز %d ساعت"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%dh",
+    "fa": "%d ساعت"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "%s  ·  %d points  ·  %d yd  ·  stops in %s",
+    "fa": "%s  ·  %d نقطه  ·  %d yd  ·  توقف در %s"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%s XP · %s of a level",
+    "fa": "%s XP · %s از یک لول"
+  },
+  {
+    "group": "QoL/Death.lua",
+    "en": "%s is seen only by the dead: the arrow leads there first. Your corpse is marked on the map.",
+    "fa": "%s را فقط مرده‌ها می‌بینند: فلش اول به آنجا می‌برد. جسدت روی نقشه مشخص است."
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s more, about %s from %s",
+    "fa": "%s بیشتر، حدود %s از %s"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%s%% per 8 h, in an inn or city",
+    "fa": "%s%% در هر 8 ساعت، در مسافرخانه یا شهر"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "%s%% per 8 h, outside an inn (a quarter speed)",
+    "fa": "%s%% در هر 8 ساعت، بیرون مسافرخانه (یک‌چهارم سرعت)"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "%s, underwater",
+    "fa": "%s، زیر آب"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "%s: %d points, %s, %d yd",
+    "fa": "%s: %d نقطه، %s، %d yd"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "* partial: the tracker started partway through that level; a paler bar.",
+    "fa": "* جزئی: ترکر از وسط آن لول شروع شده؛ نوار کم‌رنگ‌تر است."
+  },
+  {
+    "group": "Polestar/Nav/Transit.lua",
+    "en": "...",
+    "fa": "..."
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "/reload or log out to send what's recorded",
+    "fa": "برای فرستادن آنچه ضبط شده /reload کن یا لاگ‌اوت شو"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "A dimmed name has no level saved in this range.",
+    "fa": "اسم کم‌رنگ در این بازه لول ذخیره‌شده‌ای ندارد."
+  },
+  {
+    "group": "Polestar_Options/Quests/GroupFinder.lua",
+    "en": "After your search, with a player in your zone within 350 yards who shares a quest with you. Both players need it on.\n\nWith Group automatically on, your position is whispered to a player it matches, to check you are within 350 yards.\n\nOn: the finder invites them, or accepts their invitation, without a click.\nOff: you choose in the list (Whisper, Invite).\n\nDefault: off.",
+    "fa": "بعد از جستجویت، با بازیکنی در زونت در فاصلهٔ 350 یاردی که کوئستی با تو مشترک دارد. هر دو بازیکن باید روشنش داشته باشند.\n\nبا روشن بودن «گروه به‌صورت خودکار»، موقعیّتت به بازیکنی که پیدا می‌کند ویسپر می‌شود تا بررسی شود در فاصلهٔ 350 یاردی هستی.\n\nروشن: یابنده بدون کلیک آن‌ها را دعوت می‌کند یا دعوتشان را قبول می‌کند.\nخاموش: خودت در فهرست انتخاب می‌کنی (Whisper، Invite).\n\nپیش‌فرض: خاموش."
+  },
+  {
+    "group": "Polestar/GroupFinder/UI/Panel.lua",
+    "en": "After your search, with a player in your zone within 350 yards who shares a quest with you; both need it on. With Group automatically on, your position is whispered to a player it matches, to check you are within 350 yards.",
+    "fa": "بعد از جستجویت، با بازیکنی در زونت در فاصلهٔ 350 یاردی که کوئستی با تو مشترک دارد؛ هر دو باید روشنش داشته باشند. با روشن بودن «گروه به‌صورت خودکار»، موقعیّتت به بازیکنی که پیدا می‌کند ویسپر می‌شود تا بررسی شود در فاصلهٔ 350 یاردی هستی."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "All in hand",
+    "fa": "همه در دست است"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "All levels",
+    "fa": "همهٔ لول‌ها"
+  },
+  {
+    "group": "Polestar_Options/UI/Looks/GuideWindow.lua",
+    "en": "All objectives",
+    "fa": "همهٔ هدف‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Alpha: super compact is new and may still change.",
+    "fa": "Alpha: فوق‌فشرده تازه است و ممکن است هنوز تغییر کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Another of your open guides has a step close by, for example a profession tab's trainer in this town, a dungeon tab's pick-up, or a second leveling tab's quest giver. A click switches to it.",
+    "fa": "یکی دیگر از راهنمایی‌های بازت مرحله‌ای نزدیک دارد، مثلاً ترینر تب حرفه در این شهر، برداشتن کوئست تب دانجن، یا کوئست‌دهندهٔ تب دوم لولینگ. یک کلیک به آن سوییچ می‌کند."
+  },
+  {
+    "group": "Polestar/GroupFinder/UI/Panel.lua",
+    "en": "Answers other players' searches for the quest on your current step with a hidden whisper (name, level, class, language, group size and shared quests, never your position).",
+    "fa": "به جستجوهای بازیکنان دیگر برای کوئست مرحلهٔ فعلی‌ات با یک ویسپر پنهان جواب می‌دهد (اسم، لول، کلاس، زبان، اندازهٔ گروه و کوئست‌های مشترک، هرگز موقعیّتت را نه)."
+  },
+  {
+    "group": "Polestar/Nav/GoTo.lua",
+    "en": "Anvil",
+    "fa": "سندان"
+  },
+  {
+    "group": "Nav/Nearby.lua",
+    "en": "Any",
+    "fa": "هر کدام"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Arctic slate",
+    "fa": "سنگ لوح قطبی"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "At logout",
+    "fa": "هنگام لاگ‌اوت"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Atlas",
+    "fa": "اطلس"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Auto-close off-route quest windows",
+    "fa": "بستن خودکار پنجره‌های کوئست خارج از مسیر"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Auto-resume pause after",
+    "fa": "ادامهٔ خودکار مکث بعد از"
+  },
+  {
+    "group": "Polestar_Options/UI/Options.lua",
+    "en": "Auto-resume when leaving a dungeon",
+    "fa": "ادامهٔ خودکار هنگام خروج از دانجن"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Basic",
+    "fa": "پایه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Beasts open at Skinning %d",
+    "fa": "جانوران در پوست‌کنی %d باز می‌شوند"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Character",
+    "fa": "کاراکتر"
+  },
+  {
+    "group": "Nav/WorldTrail.lua",
+    "en": "Chevrons",
+    "fa": "شورون‌ها"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Choose classic sparkles, a continuous 3D ground ribbon, or flat perspective ground chevrons. Works with any colour and slider setting below.",
+    "fa": "جرقه‌های کلاسیک، نوار زمینی سه‌بعدی پیوسته، یا شورون‌های زمینی تخت با پرسپکتیو را انتخاب کن. با هر رنگ و تنظیم اسلایدر پایین کار می‌کند."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Class looks",
+    "fa": "ظاهر کلاس‌ها"
+  },
+  {
+    "group": "QoL/Rewards.lua",
+    "en": "Click: open Gear advice settings",
+    "fa": "کلیک: باز کردن تنظیمات راهنمای گیر"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Compare up to %d characters. Untick one to choose another.",
+    "fa": "تا %d کاراکتر را مقایسه کن. تیک یکی را بردار تا دیگری را انتخاب کنی."
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "Connects automatically to ForeverLevelingBiS for upgrade tooltips, bag arrows, quest reward upgrades and equip prompts.",
+    "fa": "به‌صورت خودکار به ForeverLevelingBiS وصل می‌شود برای تولتیپ‌های آپگرید، فلش‌های کیف، آپگریدهای جایزهٔ کوئست و پیام‌های پوشیدن."
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "Connects to ForeverLevelingBiS for gear upgrade advice and names the best quest reward to take.",
+    "fa": "به ForeverLevelingBiS برای راهنمای آپگرید گیر وصل می‌شود و بهترین جایزهٔ کوئست برای برداشتن را نام می‌برد."
+  },
+  {
+    "group": "Polestar/GroupFinder/UI/Panel.lua",
+    "en": "Current step: %s",
+    "fa": "مرحلهٔ فعلی: %s"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Dedicated theme",
+    "fa": "تم اختصاصی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Deep forest",
+    "fa": "جنگل عمیق"
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "Delete %s?",
+    "fa": "%s حذف شود؟"
+  },
+  {
+    "group": "QoL/Options.lua",
+    "en": "Disenchanting on item tooltips",
+    "fa": "دیس‌انچنت روی تولتیپ آیتم‌ها"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Earlier levels",
+    "fa": "لول‌های قبلی"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Every spot is done.",
+    "fa": "همهٔ نقطه‌ها تمام شده‌اند."
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "Fish",
+    "fa": "ماهی"
+  },
+  {
+    "group": "Nav/Options.lua",
+    "en": "Follow the game's waypoint",
+    "fa": "نقطهٔ مسیر بازی را دنبال کن"
+  },
+  {
+    "group": "Nav/Options.lua",
+    "en": "Follow the game's waypoint, whether you set it with Ctrl-click on the world map or another addon sets it. Clear it to return to the guide. With map clicks enabled, Ctrl-click the minimap for a temporary destination.",
+    "fa": "نقطهٔ مسیر بازی را دنبال کن، چه با Ctrl+کلیک روی نقشهٔ جهان خودت گذاشته باشی چه ادآن دیگری بگذاردش. پاکش کن تا به راهنمایی برگردی. با فعال بودن کلیک‌های نقشه، برای مقصد موقت روی مینی‌مپ Ctrl+کلیک کن."
+  },
+  {
+    "group": "QoL/Options.lua",
+    "en": "For characters with Enchanting, shows on uncommon and rare gear tooltips what disenchanting it gives.",
+    "fa": "برای کاراکترهای دارای انچنتینگ، روی تولتیپ گیرهای آن‌کامن و ریر نشان می‌دهد دیس‌انچنت کردنشان چه می‌دهد."
+  },
+  {
+    "group": "Gear/Gear.lua",
+    "en": "For stat weights and gear upgrade advice, install ForeverLevelingBiS (or Polesim) — Polestar connects to ForeverLevelingBiS automatically.",
+    "fa": "برای وزن استت‌ها و راهنمای آپگرید گیر، ForeverLevelingBiS (یا Polesim) را نصب کن — Polestar به‌صورت خودکار به ForeverLevelingBiS وصل می‌شود."
+  },
+  {
+    "group": "Gear/Gear.lua",
+    "en": "Forever Leveling BiS",
+    "fa": "Forever Leveling BiS"
+  },
+  {
+    "group": "UI/AuctionBuys.lua",
+    "en": "Forever Price Broker estimate: %s",
+    "fa": "برآورد Forever Price Broker: %s"
+  },
+  {
+    "group": "UI/AuctionBuys.lua",
+    "en": "Forever Profiteer estimate: %s",
+    "fa": "برآورد Forever Profiteer: %s"
+  },
+  {
+    "group": "Gear/Gear.lua",
+    "en": "ForeverLevelingBiS (API version %d): bag arrows connected.",
+    "fa": "ForeverLevelingBiS (نسخهٔ API %d): فلش‌های کیف وصل شدند."
+  },
+  {
+    "group": "Gear/Gear.lua",
+    "en": "ForeverLevelingBiS is installed and connected automatically.",
+    "fa": "ForeverLevelingBiS نصب است و به‌صورت خودکار وصل شده."
+  },
+  {
+    "group": "Gear/Gear.lua",
+    "en": "ForeverLevelingBiS is installed, but turned off in Settings > Questing > Rewards & gear.",
+    "fa": "ForeverLevelingBiS نصب است، ولی در Settings > Questing > Rewards & gear خاموش است."
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "ForeverLevelingBiS is installed. Turn on Use Forever Leveling BiS below to connect it.",
+    "fa": "ForeverLevelingBiS نصب است. «استفاده از Forever Leveling BiS» را در پایین روشن کن تا وصل شود."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Free mode: Your quests",
+    "fa": "حالت آزاد: کوئست‌های تو"
+  },
+  {
+    "group": "Maps/Arcade.lua",
+    "en": "Freedoom Arcade needs Polestar Arcade, a separate addon. Install it from Polestar Client's Add-ons page, or get Polestar Arcade on CurseForge.",
+    "fa": "Freedoom Arcade به Polestar Arcade، یک ادآن جدا، نیاز دارد. آن را از صفحهٔ Add-ons در Polestar Client نصب کن، یا Polestar Arcade را از CurseForge بگیر."
+  },
+  {
+    "group": "Maps/Arcade.lua",
+    "en": "Freedoom Arcade needs Polestar Arcade: turn it on in the AddOns list at character select.",
+    "fa": "Freedoom Arcade به Polestar Arcade نیاز دارد: در فهرست AddOns در صفحهٔ انتخاب کاراکتر روشنش کن."
+  },
+  {
+    "group": "Nav/Nearby.lua",
+    "en": "Friendly",
+    "fa": "دوستانه"
+  },
+  {
+    "group": "Nav/Nearby.lua",
+    "en": "Friendly auction house",
+    "fa": "خانهٔ حراج دوستانه"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Full Mode is active: all quality-of-life helpers, alerts and extra panels are on. Switching to Lite Mode turns them off without erasing your settings.",
+    "fa": "حالت کامل فعال است: همهٔ کمک‌های کیفیت زندگی، هشدارها و پنل‌های اضافه روشن‌اند. سوییچ به حالت لایت آن‌ها را بدون پاک کردن تنظیماتت خاموش می‌کند."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Full in",
+    "fa": "پر می‌شود در"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Full or Lite mode, and the language Polestar shows.",
+    "fa": "حالت کامل یا لایت، و زبانی که Polestar نشان می‌دهد."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Fully rested",
+    "fa": "کاملاً استراحت‌کرده"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Fully rested · %s / %s",
+    "fa": "کاملاً استراحت‌کرده · %s / %s"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Gaining",
+    "fa": "در حال کسب"
+  },
+  {
+    "group": "Gear/Gear.lua",
+    "en": "Gear advice: ForeverLevelingBiS status, or compare an item link",
+    "fa": "راهنمای گیر: وضعیت ForeverLevelingBiS، یا مقایسهٔ لینک یک آیتم"
+  },
+  {
+    "group": "UI/Grouped.lua",
+    "en": "General, mode, language, keybinds, sounds and profiles.",
+    "fa": "عمومی، حالت، زبان، کی‌بایندها، صداها و پروفایل‌ها."
+  },
+  {
+    "group": "UI/GuideFrameKindDungeon.lua",
+    "en": "Go to the dungeon",
+    "fa": "به دانجن برو"
+  },
+  {
+    "group": "Dungeons/Attune.lua",
+    "en": "Grants access to the Vord'anaar Prison within Barrow Deeps.",
+    "fa": "دسترسی به زندان Vord'anaar در Barrow Deeps را می‌دهد."
+  },
+  {
+    "group": "GroupFinder/Door.lua",
+    "en": "Group Finder is off in Lite Mode. Use /polestar full to switch back to Full Mode.",
+    "fa": "یابندهٔ گروه در حالت لایت خاموش است. برای برگشت به حالت کامل از /polestar full استفاده کن."
+  },
+  {
+    "group": "UI/GuideFrameKindDungeon.lua",
+    "en": "Handing in quests",
+    "fa": "تحویل دادن کوئست‌ها"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "Herbs",
+    "fa": "گیاهان"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "Herbs and veins",
+    "fa": "گیاهان و رگه‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Hide details",
+    "fa": "پنهان کردن جزئیات"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Hides this line until another finished quest is off your route.",
+    "fa": "این خط را پنهان می‌کند تا وقتی کوئست تمام‌شدهٔ دیگری خارج از مسیرت باشد."
+  },
+  {
+    "group": "UI/Welcome.lua",
+    "en": "How Polestar picks and trims your routes.",
+    "fa": "Polestar چطور مسیرهایت را انتخاب و کوتاه می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How much of the window shows, in any layout. Right-click goes back to Full.",
+    "fa": "چقدر از پنجره نشان داده شود، در هر چیدمانی. راست‌کلیک به کامل برمی‌گردد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How the window is put together. Your mode, skin and settings stay as they are; a layout you leave gives the window back as it was.",
+    "fa": "پنجره چطور کنار هم چیده شده. حالت، اسکین و تنظیماتت همان می‌مانند؛ چیدمانی که ترکش کنی پنجره را همان‌طور که بود برمی‌گرداند."
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "In Forever's new zones and dungeons the Recorder notes the creatures, your path, quest map points, dungeon floors, boss pulls, where quest givers stand and the objects you open in more detail. Nothing new about you.",
+    "fa": "در زون‌ها و دانجن‌های جدید Forever، ضبط‌کننده موجودات، مسیرت، نقطه‌های نقشهٔ کوئست، طبقه‌های دانجن، پول‌های باس، جای ایستادن کوئست‌دهنده‌ها و اشیایی را که باز می‌کنی با جزئیات بیشتری یادداشت می‌کند. هیچ چیز تازه‌ای دربارهٔ تو نه."
+  },
+  {
+    "group": "Polestar/UI/QuickSettings.lua",
+    "en": "In compact and super compact the party line stays under the step. Off, it shows only while your group holds the step.",
+    "fa": "در فشرده و فوق‌فشرده خط پارتی زیر مرحله می‌ماند. خاموش، فقط وقتی نشان داده می‌شود که گروهت مرحله را نگه داشته باشد."
+  },
+  {
+    "group": "Polestar_Options/UI/Looks/GuideWindow.lua",
+    "en": "In super compact every objective you can work on now shows, together on the goal's bar, for example both mobs of a quest that needs two kinds killed. Off, only the one in front of you.",
+    "fa": "در فوق‌فشرده هر هدفی که الان می‌توانی رویش کار کنی نشان داده می‌شود، با هم روی نوار هدف، مثلاً هر دو ماب کوئستی که کشتن دو نوع را می‌خواهد. خاموش، فقط آنی که جلویت است."
+  },
+  {
+    "group": "Polestar_Options/UI/Looks/GuideWindow.lua",
+    "en": "In super compact the Journey and While you're here get the goal's background in your theme, so they read over the world. Off, they are plain text. The Transparent style draws no background.",
+    "fa": "در فوق‌فشرده «سفر» و «حالا که اینجایی» پس‌زمینهٔ هدف را در تم تو می‌گیرند تا روی دنیا خوانا باشند. خاموش، متن ساده‌اند. سبک شفاف هیچ پس‌زمینه‌ای نمی‌کشد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "In super compact the dim line under the goal (the quest it starts or is for, where its item drops, its drop chance, the guide's note) moves into the goal's tooltip, so the bar holds the goal alone. Warnings stay on the bar.",
+    "fa": "در فوق‌فشرده خط کم‌رنگ زیر هدف (کوئستی که شروعش می‌کند یا برای آن است، آیتمش کجا دراپ می‌شود، شانس دراپش، یادداشت راهنمایی) به تولتیپ هدف می‌رود تا نوار فقط هدف را نگه دارد. هشدارها روی نوار می‌مانند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "In super compact the goal's bar is rounded into a pill; off, its corners are square.",
+    "fa": "در فوق‌فشرده نوار هدف به شکل کپسول گرد می‌شود؛ خاموش، گوشه‌هایش مربعی‌اند."
+  },
+  {
+    "group": "Polestar_FreeMode/Free.lua",
+    "en": "In your bank",
+    "fa": "در بانکت"
+  },
+  {
+    "group": "UI/Grouped.lua",
+    "en": "Install wizard",
+    "fa": "جادوگر نصب"
+  },
+  {
+    "group": "Polestar_Options/UI/Looks/GuideWindow.lua",
+    "en": "Journey and While you're here on a bar",
+    "fa": "«سفر» و «حالا که اینجایی» روی یک نوار"
+  },
+  {
+    "group": "UI/GuideOptions.lua",
+    "en": "Keybinds & Gamepad",
+    "fa": "کی‌بایندها و گیم‌پد"
+  },
+  {
+    "group": "UI/GuideOptions.lua",
+    "en": "Keyboard shortcuts, action keybindings and gamepad controls for Polestar.",
+    "fa": "میانبرهای کیبورد، کی‌بایندینگ‌های اکشن و کنترل‌های گیم‌پد برای Polestar."
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Kills",
+    "fa": "کیل‌ها"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Later levels",
+    "fa": "لول‌های بعدی"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Layout",
+    "fa": "چیدمان"
+  },
+  {
+    "group": "QoL/XP.lua",
+    "en": "Level %d in %s, %s, %s.",
+    "fa": "لول %d در %s، %s، %s."
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Levels %d–%d",
+    "fa": "لول‌های %d–%d"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "List",
+    "fa": "فهرست"
+  },
+  {
+    "group": "Theme/Widgets.lua",
+    "en": "Lite Mode is active. Click to switch to Full Mode.",
+    "fa": "حالت لایت فعال است. برای سوییچ به حالت کامل کلیک کن."
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Lite Mode is active: routes, the guide window, pathing, Dungeons and Attunements are on.",
+    "fa": "حالت لایت فعال است: مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها روشن‌اند."
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Lite Mode is active: routes, the guide window, pathing, Dungeons and Attunements are on. Switch back to Full Mode anytime; your previous settings are kept intact.",
+    "fa": "حالت لایت فعال است: مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها روشن‌اند. هر وقت خواستی به حالت کامل برگرد؛ تنظیمات قبلی‌ات دست‌نخورده می‌مانند."
+  },
+  {
+    "group": "UI/Welcome.lua",
+    "en": "Lite Mode is active: routes, the guide window, pathing, Dungeons and Attunements are on. Switch to Full Mode anytime in Settings or with %s.",
+    "fa": "حالت لایت فعال است: مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها روشن‌اند. هر وقت در تنظیمات یا با %s به حالت کامل سوییچ کن."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Lvl",
+    "fa": "لول"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Mark",
+    "fa": "نشان"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Materials",
+    "fa": "مواد"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Midnight",
+    "fa": "نیمه‌شب"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Mode",
+    "fa": "حالت"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Mode: Full Mode (all features). Use /polestar lite to switch.",
+    "fa": "حالت: حالت کامل (همهٔ قابلیت‌ها). برای سوییچ از /polestar lite استفاده کن."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Mode: Lite Mode (routes, guide window, pathing, Dungeons and Attunements). Use /polestar full to switch.",
+    "fa": "حالت: حالت لایت (مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها). برای سوییچ از /polestar full استفاده کن."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Most it holds",
+    "fa": "بیشترین مقداری که نگه می‌دارد"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Muted text",
+    "fa": "متن خفه"
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "My setup %d",
+    "fa": "چیدمان من %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Needs %d bag slots (%d free)",
+    "fa": "به %d جای کیف نیاز دارد (%d خالی)"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Needs %d bag slots (bags are full)",
+    "fa": "به %d جای کیف نیاز دارد (کیف‌ها پرند)"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Needs 1 bag slot (bags are full)",
+    "fa": "به 1 جای کیف نیاز دارد (کیف‌ها پرند)"
+  },
+  {
+    "group": "Nav/Nearby.lua",
+    "en": "Neutral auction house",
+    "fa": "خانهٔ حراج بی‌طرف"
+  },
+  {
+    "group": "UI/Welcome.lua",
+    "en": "Next: guide choices, route style and look. Quality of life, alerts and extras stay off until you switch back to Full Mode.",
+    "fa": "بعدی: انتخاب‌های راهنمایی، سبک مسیر و ظاهر. کیفیت زندگی، هشدارها و اضافه‌ها تا وقتی به حالت کامل برنگردی خاموش می‌مانند."
+  },
+  {
+    "group": "Polestar/UI/AuctionBuys.lua",
+    "en": "No known source. Auction price available.",
+    "fa": "منبع شناخته‌شده‌ای نیست. قیمت حراج موجود است."
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "No levels saved yet. A character saves each level when it reaches the next, with the XP tracker on (Settings > Quality of Life > Leveling), and shows here once it has logged in on this version.",
+    "fa": "هنوز لولی ذخیره نشده. کاراکتر هر لول را وقتی به لول بعدی می‌رسد ذخیره می‌کند، با روشن بودن ترکر XP (Settings > Quality of Life > Leveling)، و وقتی در این نسخه لاگین کرده باشد اینجا نشان داده می‌شود."
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "No levels saved: %s.",
+    "fa": "لولی ذخیره نشده: %s."
+  },
+  {
+    "group": "Lookup/Sources.lua",
+    "en": "No longer offered",
+    "fa": "دیگر عرضه نمی‌شود"
+  },
+  {
+    "group": "Polestar/GroupFinder/UI/Panel.lua",
+    "en": "No one found yet. Players who search for your current quest later show up here.",
+    "fa": "هنوز کسی پیدا نشده. بازیکنانی که بعداً برای کوئست فعلی‌ات جستجو کنند اینجا نشان داده می‌شوند."
+  },
+  {
+    "group": "Polestar/GroupFinder/Announce.lua",
+    "en": "No quest to group for on your current step.",
+    "fa": "در مرحلهٔ فعلی‌ات کوئستی برای گروه شدن نیست."
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "No trail running. Pick a spot or type a label, then Start trail.",
+    "fa": "ردی در حال اجرا نیست. نقطه‌ای انتخاب کن یا برچسبی تایپ کن، بعد «شروع رد»."
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "None yet.",
+    "fa": "هنوز هیچ‌کدام."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Notices",
+    "fa": "اعلان‌ها"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Now",
+    "fa": "حالا"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Obsidian",
+    "fa": "ابسیدین"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Old looks",
+    "fa": "ظاهرهای قدیمی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Older Polestar looks and skins from other addons. A click puts one on; right-click goes back to the default look.",
+    "fa": "ظاهرهای قدیمی‌تر Polestar و اسکین‌های ادآن‌های دیگر. یک کلیک یکی را می‌پوشاند؛ راست‌کلیک به ظاهر پیش‌فرض برمی‌گردد."
+  },
+  {
+    "group": "QoL/Options.lua",
+    "en": "On the reward choices, a green arrow marks each ForeverLevelingBiS upgrade (with Gear advice on), a thin frame in your accent colour the one to take, and a coin the one that sells for most.",
+    "fa": "روی انتخاب‌های جایزه، فلش سبز هر آپگرید ForeverLevelingBiS را مشخص می‌کند (با روشن بودن راهنمای گیر)، قاب باریک به رنگ تأکیدت آنی را که باید برداری، و سکه آنی را که گران‌تر فروخته می‌شود."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "One line over the step when something needs a word, for example: training is due, your bags are full, or you are looking ahead at another step. A notice the guide waits on (a quest that left your log) still shows when hidden.",
+    "fa": "یک خط بالای مرحله وقتی چیزی نیاز به گفتن دارد، مثلاً: ترینینگ رسیده، کیف‌هایت پرند، یا داری به مرحلهٔ دیگری جلوتر نگاه می‌کنی. اعلانی که راهنمایی منتظرش است (کوئستی که از لاگت رفته) حتی وقتی پنهان است نشان داده می‌شود."
+  },
+  {
+    "group": "Polestar/Core/Engine.lua",
+    "en": "Only if you do not pick %s",
+    "fa": "فقط اگر %s را انتخاب نکنی"
+  },
+  {
+    "group": "Polestar/Core/Engine.lua",
+    "en": "Only if you pick %s",
+    "fa": "فقط اگر %s را انتخاب کنی"
+  },
+  {
+    "group": "Polestar/Maps/Services.lua",
+    "en": "Only learned professions",
+    "fa": "فقط حرفه‌های یادگرفته‌شده"
+  },
+  {
+    "group": "Polestar/GroupFinder/UI/Panel.lua",
+    "en": "Only list players in your current zone (auto-group always requires your zone and within 350 yards).",
+    "fa": "فقط بازیکنان زون فعلی‌ات را فهرست کن (گروه خودکار همیشه زونت و فاصلهٔ 350 یاردی را می‌خواهد)."
+  },
+  {
+    "group": "Polestar_Options/Quests/GroupFinder.lua",
+    "en": "Only list players in your current zone (auto-group always requires your zone and within 350 yards).\n\nOn: players in other zones are hidden from the list.\nOff: players in other zones still appear in the list for a manual invite.\n\nDefault: on.",
+    "fa": "فقط بازیکنان زون فعلی‌ات را فهرست کن (گروه خودکار همیشه زونت و فاصلهٔ 350 یاردی را می‌خواهد).\n\nروشن: بازیکنان زون‌های دیگر از فهرست پنهان‌اند.\nخاموش: بازیکنان زون‌های دیگر برای دعوت دستی هنوز در فهرست می‌آیند.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Only what to do now: the step's goals and While you're here, in one slim bar with no tabs, step bar or progress bar. The gear opens the window's menu; drag the window anywhere to move it.",
+    "fa": "فقط کاری که الان باید بکنی: هدف‌های مرحله و «حالا که اینجایی»، در یک نوار باریک بدون تب، نوار مرحله یا نوار پیشرفت. چرخ‌دنده منوی پنجره را باز می‌کند؛ پنجره را هر جا بکش تا جابه‌جا شود."
+  },
+  {
+    "group": "Dungeons/Attune.lua",
+    "en": "Opens the gate of the Horde's way into the City of Dalaran; one key opens it for the group. The Image of Archmage Modera gives it with Heart of Disruption: keep that quest in your log until you are inside. Alliance characters can enter through the sewer pipe in Cantrips & Crows without a key, or use the sewer grate while holding their Heart of Disruption key.",
+    "fa": "دروازهٔ راه Horde به شهر Dalaran را باز می‌کند؛ یک کلید آن را برای گروه باز می‌کند. Image of Archmage Modera آن را با Heart of Disruption می‌دهد: آن کوئست را تا وقتی داخل شدی در لاگت نگه دار. کاراکترهای Alliance می‌توانند بدون کلید از لولهٔ فاضلاب در Cantrips & Crows وارد شوند، یا وقتی کلید Heart of Disruptionشان را دارند از دریچهٔ فاضلاب استفاده کنند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Order",
+    "fa": "ترتیب"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Panels & cards",
+    "fa": "پنل‌ها و کارت‌ها"
+  },
+  {
+    "group": "Polestar/UI/QuickSettings.lua",
+    "en": "Party line",
+    "fa": "خط پارتی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Pick a clean background tint for every Polestar window, or leave it on Skin default to match your chosen theme. Use the colour swatch beside Background to pick any custom colour.",
+    "fa": "رنگ پس‌زمینهٔ تمیزی برای هر پنجرهٔ Polestar انتخاب کن، یا روی «پیش‌فرض اسکین» بگذار تا با تم انتخابی‌ات جور باشد. از نمونه‌رنگ کنار «پس‌زمینه» برای انتخاب هر رنگ سفارشی استفاده کن."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Pick a theme for every Polestar window: Polestar looks, Class looks, or the game's own WoW Forever, Blizzard and Classic art. Style, compact mode and background colours work across all of them.",
+    "fa": "تمی برای هر پنجرهٔ Polestar انتخاب کن: ظاهرهای Polestar، ظاهرهای کلاس، یا هنر خود بازی WoW Forever، Blizzard و Classic. سبک، حالت فشرده و رنگ‌های پس‌زمینه روی همه‌شان کار می‌کنند."
+  },
+  {
+    "group": "UI/GuideFrameKindDungeon.lua",
+    "en": "Picking up quests",
+    "fa": "برداشتن کوئست‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Pill bar",
+    "fa": "نوار کپسولی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Pitch black",
+    "fa": "سیاهِ سیاه"
+  },
+  {
+    "group": "Maps/MinimapButton.lua",
+    "en": "Polestar (Lite Mode)",
+    "fa": "Polestar (حالت لایت)"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Polestar Recorder",
+    "fa": "ضبط‌کنندهٔ Polestar"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Polestar is already in Full Mode.",
+    "fa": "Polestar از قبل در حالت کامل است."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Polestar is already in Lite Mode (routes, guide window, pathing, Dungeons and Attunements).",
+    "fa": "Polestar از قبل در حالت لایت است (مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها)."
+  },
+  {
+    "group": "Polestar/Core/Pause.lua",
+    "en": "Polestar is paused: the arrow and the guide window step aside.",
+    "fa": "Polestar مکث کرده: فلش و پنجرهٔ راهنمایی کنار می‌روند."
+  },
+  {
+    "group": "Core/Data.lua",
+    "en": "Polestar no longer uses these folders (%s): they are now inside Polestar, Polestar_Guides_Alliance, Polestar_Guides_Horde and Polestar_Skins. Close the game and delete them from Interface/AddOns.",
+    "fa": "Polestar دیگر از این پوشه‌ها استفاده نمی‌کند (%s): حالا داخل Polestar، Polestar_Guides_Alliance، Polestar_Guides_Horde و Polestar_Skins هستند. بازی را ببند و آن‌ها را از Interface/AddOns حذف کن."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Polestar's layout always folds finished goals into one line. Pick a layout that keeps them, such as Atlas, under Layout.",
+    "fa": "چیدمان Polestar همیشه هدف‌های تمام‌شده را در یک خط جمع می‌کند. زیر «چیدمان» چیدمانی انتخاب کن که نگهشان دارد، مثل Atlas."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Polestar's layout draws the Journey under the step. Pick a layout with more Journey styles, such as Atlas, under Layout.",
+    "fa": "چیدمان Polestar «سفر» را زیر مرحله می‌کشد. زیر «چیدمان» چیدمانی با سبک‌های سفر بیشتر انتخاب کن، مثل Atlas."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Polestar's layout keeps its notices on the window. Pick a layout with cards, such as Atlas, under Layout.",
+    "fa": "چیدمان Polestar اعلان‌هایش را روی پنجره نگه می‌دارد. زیر «چیدمان» چیدمانی با کارت انتخاب کن، مثل Atlas."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Polestar's layout shows optional goals in the step. Pick a layout with cards, such as Atlas, under Layout.",
+    "fa": "چیدمان Polestar هدف‌های اختیاری را در مرحله نشان می‌دهد. زیر «چیدمان» چیدمانی با کارت انتخاب کن، مثل Atlas."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Polestar's own layout: the step, its parts and Up next in one window.",
+    "fa": "چیدمان خود Polestar: مرحله، بخش‌هایش و «بعدی» در یک پنجره."
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "Pools",
+    "fa": "حوضچه‌ها"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Progress includes skipped steps and steps completed out of order.",
+    "fa": "پیشرفت شامل مرحله‌های ردشده و مرحله‌های خارج از ترتیب تمام‌شده هم می‌شود."
+  },
+  {
+    "group": "QoL/Options.lua",
+    "en": "Puts on what a turn-in gives when ForeverLevelingBiS calls it an upgrade (with Gear advice on), once it reaches your bags and you are out of combat. Hold Shift at the turn-in to skip.",
+    "fa": "آنچه تحویل می‌دهد را می‌پوشد وقتی ForeverLevelingBiS آپگریدش بداند (با روشن بودن راهنمای گیر)، همین که به کیف‌هایت برسد و بیرون کامبت باشی. هنگام تحویل Shift را نگه دار تا رد شود."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Quest complete",
+    "fa": "کوئست کامل شد"
+  },
+  {
+    "group": "UI/GuideFrameKindDungeon.lua",
+    "en": "Quests before the run",
+    "fa": "کوئست‌های قبل از ران"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Quests of later steps you can pick up or hand in on your way, under the step (Atlas: their card).",
+    "fa": "کوئست‌های مرحله‌های بعدی که در راهت می‌توانی برداری یا تحویل بدهی، زیر مرحله (Atlas: کارتشان)."
+  },
+  {
+    "group": "QoL/Options.lua",
+    "en": "Rare alert cooldown",
+    "fa": "کول‌داون هشدار ریر"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Recorded total",
+    "fa": "مجموع ضبط‌شده"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Recorder: trail on/off",
+    "fa": "ضبط‌کننده: رد روشن/خاموش"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Recording is off",
+    "fa": "ضبط خاموش است"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Reloads the interface (a few seconds) so the recording is on disk.",
+    "fa": "رابط را ریلود می‌کند (چند ثانیه) تا ضبط روی دیسک باشد."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Rested",
+    "fa": "استراحت‌کرده"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Rested %s / %s",
+    "fa": "استراحت‌کرده %s / %s"
+  },
+  {
+    "group": "Polestar_Options/UI/Options.lua",
+    "en": "Resumes Polestar by itself when you leave a dungeon, raid, battleground or arena alive. Turn off to stay paused after leaving an instance.",
+    "fa": "وقتی زنده از دانجن، رید، بتل‌گراند یا آرنا بیرون بیایی Polestar خودش از سر گرفته می‌شود. خاموش کن تا بعد از خروج از اینستنس مکث‌کرده بماند."
+  },
+  {
+    "group": "Polestar/Nav/Travel.lua",
+    "en": "Ride to the %s airship dock",
+    "fa": "به اسکلهٔ کشتی هوایی %s سواری کن"
+  },
+  {
+    "group": "Polestar/Nav/Travel.lua",
+    "en": "Ride to the %s boat pier",
+    "fa": "به اسکلهٔ قایق %s سواری کن"
+  },
+  {
+    "group": "Polestar/Nav/Travel.lua",
+    "en": "Ride to the %s zeppelin platform",
+    "fa": "به سکوی زپلین %s سواری کن"
+  },
+  {
+    "group": "UI/Grouped.lua",
+    "en": "Run Polestar's guided setup wizard again: mode, questing, route and look.",
+    "fa": "جادوگر راه‌اندازی هدایت‌شدهٔ Polestar را دوباره اجرا کن: حالت، کوئستینگ، مسیر و ظاهر."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Same zone only",
+    "fa": "فقط همان زون"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Save now",
+    "fa": "همین حالا ذخیره کن"
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "Save the guide window as it is now, under a name of yours.",
+    "fa": "پنجرهٔ راهنمایی را همان‌طور که الان است، با اسمی از خودت ذخیره کن."
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "Save this setup",
+    "fa": "این چیدمان را ذخیره کن"
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "Saved setups",
+    "fa": "چیدمان‌های ذخیره‌شده"
+  },
+  {
+    "group": "Polestar/GroupFinder/Comm.lua",
+    "en": "Searching is paused while on a flight path.",
+    "fa": "جستجو وقتی روی مسیر پرواز هستی مکث کرده."
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Sets the game's own waypoint where the arrow leads, the flight master or the dock first on a journey, and shows the game's marker for it in the world, with its distance, in the arrow's place. Where the game can't put a waypoint, or tracks something else, the arrow is back. A map pin you set is never replaced.",
+    "fa": "نقطهٔ مسیر خود بازی را جایی می‌گذارد که فلش می‌برد، در سفر اول فلایت‌مستر یا اسکله، و نشانگر بازی را برایش در دنیا، با فاصله‌اش، به جای فلش نشان می‌دهد. جایی که بازی نمی‌تواند نقطهٔ مسیر بگذارد، یا چیز دیگری را دنبال می‌کند، فلش برمی‌گردد. پین نقشه‌ای که خودت گذاشته‌ای هرگز جایگزین نمی‌شود."
+  },
+  {
+    "group": "UI/Controls.lua",
+    "en": "Show or hide",
+    "fa": "نشان بده یا پنهان کن"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Show or switch mode (lite | full)",
+    "fa": "نشان دادن یا سوییچ حالت (lite | full)"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Show the way with the game's marker",
+    "fa": "راه را با نشانگر بازی نشان بده"
+  },
+  {
+    "group": "Polestar_Options/Maps/Options.lua",
+    "en": "Shows profession trainers only for professions this character has learned.",
+    "fa": "ترینرهای حرفه را فقط برای حرفه‌هایی نشان می‌دهد که این کاراکتر یاد گرفته."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Skin default",
+    "fa": "پیش‌فرض اسکین"
+  },
+  {
+    "group": "Maps/Arcade.lua",
+    "en": "Sky Jewels needs Polestar Arcade, a separate addon. Install it from Polestar Client's Add-ons page, or get Polestar Arcade on CurseForge.",
+    "fa": "Sky Jewels به Polestar Arcade، یک ادآن جدا، نیاز دارد. آن را از صفحهٔ Add-ons در Polestar Client نصب کن، یا Polestar Arcade را از CurseForge بگیر."
+  },
+  {
+    "group": "Maps/Arcade.lua",
+    "en": "Sky Jewels needs Polestar Arcade: turn it on in the AddOns list at character select.",
+    "fa": "Sky Jewels به Polestar Arcade نیاز دارد: در فهرست AddOns در صفحهٔ انتخاب کاراکتر روشنش کن."
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Small conveniences: vendors, travel, leveling, tooltips, social and game options.",
+    "fa": "راحتی‌های کوچک: فروشنده‌ها، سفر، لولینگ، تولتیپ‌ها، اجتماعی و گزینه‌های بازی."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Sort: %s",
+    "fa": "مرتب‌سازی: %s"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Spots",
+    "fa": "نقطه‌ها"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Start trail",
+    "fa": "شروع رد"
+  },
+  {
+    "group": "Polestar_Options/Quests/GroupFinder.lua",
+    "en": "Starts the search for the quest on your current step.",
+    "fa": "جستجو برای کوئست مرحلهٔ فعلی‌ات را شروع می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Step & journey",
+    "fa": "مرحله و سفر"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Step keybind targets nearby mobs",
+    "fa": "کی‌بایند مرحله ماب‌های نزدیک را هدف می‌گیرد"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Stop trail",
+    "fa": "توقف رد"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Suggest using the Hearthstone item when it saves travel time. Astral Recall follows Class teleports.",
+    "fa": "وقتی استفاده از آیتم Hearthstone زمان سفر را کم می‌کند پیشنهادش بده. Astral Recall از تلپورت‌های کلاس پیروی می‌کند."
+  },
+  {
+    "group": "UI/GuideFrameMenu.lua",
+    "en": "Super compact",
+    "fa": "فوق‌فشرده"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Switch between Full Mode (all features and quality-of-life helpers) and Lite Mode (routes, guide window, pathing, Dungeons and Attunements). Switching back keeps your previous settings intact.",
+    "fa": "بین حالت کامل (همهٔ قابلیت‌ها و کمک‌های کیفیت زندگی) و حالت لایت (مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها) سوییچ کن. برگشتن تنظیمات قبلی‌ات را دست‌نخورده نگه می‌دارد."
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "Switch to Full Mode",
+    "fa": "سوییچ به حالت کامل"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Switch to Full Mode (all features and quality of life)",
+    "fa": "سوییچ به حالت کامل (همهٔ قابلیت‌ها و کیفیت زندگی)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Switch to Lite Mode (routes, guide window, pathing, Dungeons and Attunements)",
+    "fa": "سوییچ به حالت لایت (مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Switched to Full Mode: all quality-of-life features, alerts and extras are back on.",
+    "fa": "به حالت کامل سوییچ شد: همهٔ قابلیت‌های کیفیت زندگی، هشدارها و اضافه‌ها دوباره روشن‌اند."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Switched to Lite Mode: routes, the guide window, pathing, Dungeons and Attunements are on. Switch back anytime with /polestar full or in Settings.",
+    "fa": "به حالت لایت سوییچ شد: مسیرها، پنجرهٔ راهنمایی، مسیریابی، دانجن‌ها و آتونمنت‌ها روشن‌اند. هر وقت با /polestar full یا در تنظیمات برگرد."
+  },
+  {
+    "group": "UI/AuctionBuys.lua",
+    "en": "TSM estimate: %s",
+    "fa": "برآورد TSM: %s"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Take it from your bank",
+    "fa": "از بانکت برش دار"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Take it from your mail",
+    "fa": "از میلت برش دار"
+  },
+  {
+    "group": "Maps/Arcade.lua",
+    "en": "Tetris needs Polestar Arcade, a separate addon. Install it from Polestar Client's Add-ons page, or get Polestar Arcade on CurseForge.",
+    "fa": "Tetris به Polestar Arcade، یک ادآن جدا، نیاز دارد. آن را از صفحهٔ Add-ons در Polestar Client نصب کن، یا Polestar Arcade را از CurseForge بگیر."
+  },
+  {
+    "group": "Maps/Arcade.lua",
+    "en": "Tetris needs Polestar Arcade: turn it on in the AddOns list at character select.",
+    "fa": "Tetris به Polestar Arcade نیاز دارد: در فهرست AddOns در صفحهٔ انتخاب کاراکتر روشنش کن."
+  },
+  {
+    "group": "Polestar/GroupFinder/Comm.lua",
+    "en": "That quest is not open in your quest log.",
+    "fa": "آن کوئست در لاگ کوئستت باز نیست."
+  },
+  {
+    "group": "UI/Welcome.lua",
+    "en": "The arrow follows the route step you're on.",
+    "fa": "فلش مرحلهٔ مسیری را که رویش هستی دنبال می‌کند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The colour scheme the arrow is drawn in, on Polestar's own look: the windows' (the default), or another. A skin that brings its own colours greys this out.",
+    "fa": "طرح رنگی که فلش با آن کشیده می‌شود، روی ظاهر خود Polestar: مال پنجره‌ها (پیش‌فرض)، یا یکی دیگر. اسکینی که رنگ‌های خودش را بیاورد این را خاکستری می‌کند."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "The game's quest complete chime when a quest in your log has all its objectives done and is ready to hand in. Off while the game's sound effects are off.",
+    "fa": "زنگ «کوئست کامل شد» بازی وقتی کوئستی در لاگت همهٔ هدف‌هایش تمام شده و آمادهٔ تحویل است. وقتی جلوه‌های صوتی بازی خاموش‌اند خاموش است."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The goal",
+    "fa": "هدف"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "The group finder could not join its channel %s: all %d chat channels are full. Leave one custom channel, then try Find a group or Test again.",
+    "fa": "یابندهٔ گروه نتوانست به کانالش %s بپیوندد: هر %d کانال چت پرند. یک کانال سفارشی را ترک کن، بعد دوباره «گروه پیدا کن» یا «تست» را امتحان کن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "The group finder: players on your quests who run Polestar, found and grouped with by a click.\n\nOn: you can search, and the finder joins its channel. The channel is hidden from your chat but public: anyone can join it, and your searches (name, level, class, zone and quests) can be read there.\nOff: it sends nothing and answers no one.\n\nDefault: on.\n\nCommands: /polestar finder (the panel), search, stop, announce, test (checks the channel), debug.",
+    "fa": "یابندهٔ گروه: بازیکنان روی کوئست‌هایت که Polestar اجرا می‌کنند، با یک کلیک پیدا و گروه می‌شوند.\n\nروشن: می‌توانی جستجو کنی، و یابنده به کانالش می‌پیوندد. کانال از چتت پنهان ولی عمومی است: هر کس می‌تواند به آن بپیوندد، و جستجوهایت (اسم، لول، کلاس، زون و کوئست‌ها) آنجا خوانده می‌شوند.\nخاموش: هیچ نمی‌فرستد و به هیچ‌کس جواب نمی‌دهد.\n\nپیش‌فرض: روشن.\n\nدستورها: /polestar finder (پنل)، search، stop، announce، test (کانال را بررسی می‌کند)، debug."
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "The guide window as it is now: its layout, mode, skin, size, place and parts. A click on its card puts it all back.",
+    "fa": "پنجرهٔ راهنمایی همان‌طور که الان است: چیدمان، حالت، اسکین، اندازه، جا و بخش‌هایش. کلیک روی کارتش همه را برمی‌گرداند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The quests close by you can do on the way, in the window (Atlas: their card). Off, they still show on the arrow and the map.",
+    "fa": "کوئست‌های نزدیک که در راه می‌توانی انجام بدهی، در پنجره (Atlas: کارتشان). خاموش، هنوز روی فلش و نقشه نشان داده می‌شوند."
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "The saved setup goes; your settings stay as they are.",
+    "fa": "چیدمان ذخیره‌شده می‌رود؛ تنظیماتت همان می‌مانند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The skin the arrow is drawn in: its colours, dart, glow and text. The windows' (the default), or another, so the arrow keeps one look whatever skin the windows wear.",
+    "fa": "اسکینی که فلش با آن کشیده می‌شود: رنگ‌ها، دارت، درخشش و متنش. مال پنجره‌ها (پیش‌فرض)، یا یکی دیگر، تا فلش هر اسکینی که پنجره‌ها بپوشند یک ظاهر نگه دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The step's optional goals on a card of their own (Atlas). Off, they stay in the step's rows.",
+    "fa": "هدف‌های اختیاری مرحله روی کارت خودشان (Atlas). خاموش، در ردیف‌های مرحله می‌مانند."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The toast and chime for a new suggestion, and its pins on the map and minimap. The window's While you're here stays.",
+    "fa": "توست و زنگ پیشنهاد تازه، و پین‌هایش روی نقشه و مینی‌مپ. «حالا که اینجایی» پنجره می‌ماند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The way to the goal leg by leg, for example walk to the docks, take the boat, then fly to Ironforge, with the time and distance left.",
+    "fa": "راه تا هدف، تکه‌تکه، مثلاً پیاده تا اسکله‌ها، سوار قایق شو، بعد به Ironforge پرواز کن، با زمان و فاصلهٔ باقی‌مانده."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The whole window: the tabs, the step bar, the step and its parts, Up next and the progress bar.",
+    "fa": "کل پنجره: تب‌ها، نوار مرحله، مرحله و بخش‌هایش، «بعدی» و نوار پیشرفت."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The windows' scheme",
+    "fa": "طرح پنجره‌ها"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The windows' skin",
+    "fa": "اسکین پنجره‌ها"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Themed 3D arrows",
+    "fa": "فلش‌های سه‌بعدی تم‌دار"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Things worth doing on the spot, for example a mob nearby that another quest needs, an item to loot on the way, or a timed quest's countdown.",
+    "fa": "کارهایی که همان‌جا ارزش انجام دارند، مثلاً مابی نزدیک که کوئست دیگری می‌خواهد، آیتمی برای لوت در راه، یا شمارش معکوس کوئست زمان‌دار."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "This feature is off in Lite Mode. Switch to Full Mode in Settings or with /polestar full.",
+    "fa": "این قابلیت در حالت لایت خاموش است. در تنظیمات یا با /polestar full به حالت کامل سوییچ کن."
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "This session's trails",
+    "fa": "ردهای این نشست"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Tick a character to show it.",
+    "fa": "تیک کاراکتری را بزن تا نشان داده شود."
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Time",
+    "fa": "زمان"
+  },
+  {
+    "group": "UI/GuideFrameHere.lua",
+    "en": "Timed quest (%d)",
+    "fa": "کوئست زمان‌دار (%d)"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Total time",
+    "fa": "زمان کل"
+  },
+  {
+    "group": "Alts/Leveling.lua",
+    "en": "Total time counts each character's saved levels from its first.",
+    "fa": "زمان کل لول‌های ذخیره‌شدهٔ هر کاراکتر را از اولینش حساب می‌کند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Trail style",
+    "fa": "سبک رد"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "Turn recording on to start a trail.",
+    "fa": "ضبط را روشن کن تا ردی شروع شود."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Turn speed",
+    "fa": "سرعت چرخش"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Twilight plum",
+    "fa": "آلویی گرگ‌ومیش"
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "Under a turn-in step, name the reward to take: an upgrade from ForeverLevelingBiS when installed, else the one that sells for the most. The marks on the game's reward panel are under Quest rewards.",
+    "fa": "زیر مرحلهٔ تحویل، جایزه‌ای را که باید برداری نام ببر: آپگریدی از ForeverLevelingBiS وقتی نصب باشد، وگرنه آنی که گران‌تر فروخته می‌شود. نشان‌های روی پنل جایزهٔ بازی زیر «جایزه‌های کوئست» هستند."
+  },
+  {
+    "group": "Quests/Tooltips.lua",
+    "en": "Use %s on %s",
+    "fa": "از %s روی %s استفاده کن"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "Veins",
+    "fa": "رگه‌ها"
+  },
+  {
+    "group": "Polestar/Nav/Travel.lua",
+    "en": "Walk to the %s airship dock",
+    "fa": "پیاده به اسکلهٔ کشتی هوایی %s برو"
+  },
+  {
+    "group": "Polestar/Nav/Travel.lua",
+    "en": "Walk to the %s boat pier",
+    "fa": "پیاده به اسکلهٔ قایق %s برو"
+  },
+  {
+    "group": "Polestar/Nav/Travel.lua",
+    "en": "Walk to the %s zeppelin platform",
+    "fa": "پیاده به سکوی زپلین %s برو"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Warm espresso",
+    "fa": "اسپرسوی گرم"
+  },
+  {
+    "group": "Quests/Options.lua",
+    "en": "Warn before selling quest items",
+    "fa": "قبل از فروختن آیتم‌های کوئست هشدار بده"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "Well Rested %d/%d",
+    "fa": "خوب استراحت‌کرده %d/%d"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "What the super compact window shows over and under the goal, top to bottom. The goal stays put: drag a line or use its arrows to move it over or under the goal; its eye hides it or shows it again. A notice the guide waits on still shows. Growing upward puts everything over the goal, the lines under it mirrored.",
+    "fa": "پنجرهٔ فوق‌فشرده بالای هدف و زیرش چه نشان می‌دهد، از بالا به پایین. هدف سر جایش می‌ماند: خطی را بکش یا از فلش‌هایش استفاده کن تا بالای هدف یا زیرش برود؛ چشمش پنهانش می‌کند یا دوباره نشانش می‌دهد. اعلانی که راهنمایی منتظرش است هنوز نشان داده می‌شود. رشد به بالا همه‌چیز را بالای هدف می‌گذارد، خط‌های زیرش آینه‌ای."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "What to do now. It stays put: the other lines go over or under it.",
+    "fa": "کاری که الان باید بکنی. سر جایش می‌ماند: خط‌های دیگر بالایش یا زیرش می‌روند."
+  },
+  {
+    "group": "Polestar_Options/Quests/GroupFinder.lua",
+    "en": "When another player searches for a quest on your current step.\n\nOn: the finder answers them with a hidden whisper (name, level, class, language, group size and shared quests with progress counts, never your position), without a click, so you appear on their list.\nOff: you only meet the players who search at the same time as you.\n\nDefault: on.",
+    "fa": "وقتی بازیکن دیگری برای کوئستی در مرحلهٔ فعلی‌ات جستجو می‌کند.\n\nروشن: یابنده بدون کلیک با ویسپر پنهان به آن‌ها جواب می‌دهد (اسم، لول، کلاس، زبان، اندازهٔ گروه و کوئست‌های مشترک با شمار پیشرفت، هرگز موقعیّتت را نه)، تا در فهرستشان بیایی.\nخاموش: فقط بازیکنانی را می‌بینی که هم‌زمان با تو جستجو می‌کنند.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "QoL/Options.lua",
+    "en": "When gear from a kill, a chest or a merchant is a ForeverLevelingBiS upgrade (with Gear advice on), the guide window offers to put it on. Nothing goes on until you press Wear it; Not this one stops it asking about that item.",
+    "fa": "وقتی گیری از کیل، صندوق یا فروشنده آپگرید ForeverLevelingBiS باشد (با روشن بودن راهنمای گیر)، پنجرهٔ راهنمایی پیشنهاد پوشیدنش را می‌دهد. هیچ‌چیز پوشیده نمی‌شود تا «بپوشش» را بزنی؛ «این نه» پرسیدن دربارهٔ آن آیتم را متوقف می‌کند."
+  },
+  {
+    "group": "UI/GuideFrameHere.lua",
+    "en": "While you're here (%d)",
+    "fa": "حالا که اینجایی (%d)"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "While you're here popups",
+    "fa": "پاپ‌آپ‌های «حالا که اینجایی»"
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "With ForeverLevelingBiS installed, say on a quest reward's tooltip whether it is the upgrade to take.",
+    "fa": "با نصب ForeverLevelingBiS، روی تولتیپ جایزهٔ کوئست بگو آیا آپگریدی است که باید برداری یا نه."
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "With ForeverLevelingBiS installed, show a green arrow on each item in your bags that is an upgrade, in the game's bags and in Baganator.",
+    "fa": "با نصب ForeverLevelingBiS، روی هر آیتم در کیف‌هایت که آپگرید است فلش سبز نشان بده، در کیف‌های بازی و در Baganator."
+  },
+  {
+    "group": "Gear/Options.lua",
+    "en": "With ForeverLevelingBiS installed, show on item tooltips how much better or worse an item is than what you wear.",
+    "fa": "با نصب ForeverLevelingBiS، روی تولتیپ آیتم‌ها نشان بده آیتم چقدر از آنچه پوشیده‌ای بهتر یا بدتر است."
+  },
+  {
+    "group": "UI/GuideFrameBanner.lua",
+    "en": "You have %s: %s more to go.",
+    "fa": "تو %s داری: %s دیگر مانده."
+  },
+  {
+    "group": "Polestar/UI/GuideFrame.lua",
+    "en": "You skipped %s, and the steps after it wait on that choice. Undo the skip to pick a way.",
+    "fa": "%s را رد کردی، و مرحله‌های بعدش منتظر آن انتخاب‌اند. رد کردن را برگردان تا راهی انتخاب کنی."
+  },
+  {
+    "group": "UI/LayoutCard.lua",
+    "en": "Your current setup is saved; you can go back to it any time in Settings > Guide window > Essentials.",
+    "fa": "چیدمان فعلی‌ات ذخیره شد؛ هر وقت در Settings > Guide window > Essentials می‌توانی به آن برگردی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Your group's progress on the step's quests, under the step (Atlas: their card).",
+    "fa": "پیشرفت گروهت روی کوئست‌های مرحله، زیر مرحله (Atlas: کارتشان)."
+  },
+  {
+    "group": "UI/Presets.lua",
+    "en": "Your setups, saved by you or before a layout replaced yours: a click puts back every window setting one holds. Save this setup adds the window as it is now; a saved one's trash button deletes it.",
+    "fa": "چیدمان‌هایت، ذخیره‌شده توسط خودت یا قبل از اینکه چیدمانی جای مال تو را بگیرد: یک کلیک هر تنظیم پنجره‌ای را که یکی نگه می‌دارد برمی‌گرداند. «این چیدمان را ذخیره کن» پنجره را همان‌طور که الان است اضافه می‌کند؛ دکمهٔ سطل آشغال چیدمان ذخیره‌شده حذفش می‌کند."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "about %s",
+    "fa": "حدود %s"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "about %s (%d of %d priced)",
+    "fa": "حدود %s (%d از %d قیمت‌گذاری‌شده)"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "about %s from %s",
+    "fa": "حدود %s از %s"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "all 10 chat channels are full",
+    "fa": "هر 10 کانال چت پرند"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "character",
+    "fa": "کاراکتر"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "characters",
+    "fa": "کاراکتر"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "commands: /psrec on | off | ui | mark <text> | trail on [label] | trail off | clear",
+    "fa": "دستورها: /psrec on | off | ui | mark <text> | trail on [label] | trail off | clear"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "every recording not yet uploaded was deleted",
+    "fa": "هر ضبط آپلودنشده حذف شد"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "explorer mode %s",
+    "fa": "حالت کاوشگر %s"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "explorer mode: %s (/psrec explore on | off)",
+    "fa": "حالت کاوشگر: %s (/psrec explore on | off)"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "full",
+    "fa": "پر"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "full within 2 days",
+    "fa": "ظرف 2 روز پر می‌شود"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "fully rested: rest going to waste",
+    "fa": "کاملاً استراحت‌کرده: استراحت دارد هدر می‌رود"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "gold on the account",
+    "fa": "طلای حساب"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "here",
+    "fa": "اینجا"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "install id: %s",
+    "fa": "شناسهٔ نصب: %s"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "last chunk the uploader confirmed: %d (newest: %d)",
+    "fa": "آخرین تکه‌ای که آپلودر تأیید کرد: %d (تازه‌ترین: %d)"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "level %d+",
+    "fa": "لول %d+"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "lvl %d",
+    "fa": "لول %d"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "mark not recorded (not in the world yet)",
+    "fa": "نشان ضبط نشد (هنوز در دنیا نیستی)"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "marked: %s",
+    "fa": "نشان‌گذاری شد: %s"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "max",
+    "fa": "حداکثر"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "no Well Rested ranks seen",
+    "fa": "رتبهٔ «خوب استراحت‌کرده»ای دیده نشد"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "no trail running",
+    "fa": "ردی در حال اجرا نیست"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "none while out of an inn or city",
+    "fa": "بیرون مسافرخانه یا شهر هیچ‌کدام"
+  },
+  {
+    "group": "Polestar/GroupFinder/UI/PartyBox.lua",
+    "en": "not accepted",
+    "fa": "قبول نشده"
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "now: rest is going to waste",
+    "fa": "حالا: استراحت دارد هدر می‌رود"
+  },
+  {
+    "group": "Polestar_Recorder/Recorder.lua",
+    "en": "on, because sharing is on in Polestar Client. /psrec off to stop.",
+    "fa": "روشن، چون اشتراک‌گذاری در Polestar Client روشن است. برای توقف /psrec off."
+  },
+  {
+    "group": "Alts/View.lua",
+    "en": "outside",
+    "fa": "بیرون"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "recording %s",
+    "fa": "در حال ضبط %s"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "recording is off; /psrec on first",
+    "fa": "ضبط خاموش است؛ اول /psrec on"
+  },
+  {
+    "group": "Polestar_Recorder/Explore.lua",
+    "en": "recording more detail here to map this new zone (/psrec explore off to stop)",
+    "fa": "اینجا جزئیات بیشتری ضبط می‌شود تا این زون جدید نقشه‌برداری شود (برای توقف /psrec explore off)"
+  },
+  {
+    "group": "Polestar_Recorder/Recorder.lua",
+    "en": "recordings from the previous Recorder (schema 1) were removed; recording now uses schema 2",
+    "fa": "ضبط‌های ضبط‌کنندهٔ قبلی (طرح 1) حذف شدند؛ ضبط حالا از طرح 2 استفاده می‌کند"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "saving: the interface reloads and the game writes the recording to disk",
+    "fa": "در حال ذخیره: رابط ریلود می‌شود و بازی ضبط را روی دیسک می‌نویسد"
+  },
+  {
+    "group": "Polestar_Recorder/Panel.lua",
+    "en": "spot done: %s",
+    "fa": "نقطه تمام شد: %s"
+  },
+  {
+    "group": "UI/Options.lua",
+    "en": "switch between Lite Mode and Full Mode",
+    "fa": "بین حالت لایت و حالت کامل سوییچ کن"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "the uploader has not confirmed a chunk yet (newest: %d)",
+    "fa": "آپلودر هنوز تکه‌ای را تأیید نکرده (تازه‌ترین: %d)"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "this deletes every recording not yet uploaded. Type |cffffd100/psrec clear confirm|r within %d seconds to proceed.",
+    "fa": "این هر ضبط آپلودنشده را حذف می‌کند. ظرف %d ثانیه |cffffd100/psrec clear confirm|r را تایپ کن تا ادامه پیدا کند."
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "trail already on: %s",
+    "fa": "رد از قبل روشن است: %s"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "trail off: %s, %d points",
+    "fa": "رد خاموش شد: %s، %d نقطه"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "trail on: %s (stops by itself after %d min; /psrec trail off to end)",
+    "fa": "رد روشن شد: %s (بعد از %d دقیقه خودش متوقف می‌شود؛ برای پایان /psrec trail off)"
+  },
+  {
+    "group": "Polestar_Recorder/Trail.lua",
+    "en": "trail stopped after %d min: %s, %d points",
+    "fa": "رد بعد از %d دقیقه متوقف شد: %s، %d نقطه"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "unknown command: %s",
+    "fa": "دستور ناشناخته: %s"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "usage: /psrec explore on | off",
+    "fa": "کاربرد: /psrec explore on | off"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "usage: /psrec mark <text>",
+    "fa": "کاربرد: /psrec mark <text>"
+  },
+  {
+    "group": "Polestar_Recorder/Commands.lua",
+    "en": "usage: /psrec trail on [label] | trail off",
+    "fa": "کاربرد: /psrec trail on [label] | trail off"
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record: done, %d samples, the marker inside the picture in %d of them. Type /reload now so the game saves them.",
+    "fa": "ضبط رد: تمام شد، %d نمونه، مارکر در %d تای آن‌ها داخل تصویر بود. حالا /reload تایپ کن تا بازی ذخیره‌شان کند."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record: the game shows no waypoint marker to record. Switch Blizzard waypoint on (Settings, Guide, Arrow & routes) or track something, then try again.",
+    "fa": "ضبط رد: بازی مارکر وی‌پوینتی برای ضبط نشان نمی‌دهد. وی‌پوینت بلیزارد را روشن کن (Settings، Guide، Arrow & routes) یا چیزی را ترک کن، بعد دوباره تلاش کن."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record 1 of 4 (10 s): face the tracked marker so it shows on screen, about halfway between the middle and one side. Keep still.",
+    "fa": "ضبط رد 1 از 4 (10 ثانیه): رو به مارکر ترک‌شده بایست تا روی صفحه دیده شود، تقریباً وسطِ میان مرکز و یک سمت. بی‌حرکت بمان."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record 2 of 4 (12 s): slowly tilt the view down until it stops, and hold it there. Do not turn.",
+    "fa": "ضبط رد 2 از 4 (12 ثانیه): نما را آرام پایین بیاور تا بایستد و همان‌جا نگهش دار. نچرخ."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record 3 of 4 (12 s): slowly tilt back up, on past level, until it stops looking up, and hold it. Do not turn.",
+    "fa": "ضبط رد 3 از 4 (12 ثانیه): نما را آرام بالا برگردان، از سطح افق هم رد شو تا دیگر بالاتر نرود و همان‌جا نگهش دار. نچرخ."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record 4 of 4 (10 s): back to a normal view, then turn one slow full circle.",
+    "fa": "ضبط رد 4 از 4 (10 ثانیه): به نمای معمول برگرد، بعد یک دور کامل و آرام بچرخ."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record: turn the ground trail on and have a route first.",
+    "fa": "ضبط رد: اول رد زمینی را روشن کن و یک مسیر داشته باش."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record: %d seconds in four steps. Follow the lines as they come.",
+    "fa": "ضبط رد: %d ثانیه در چهار مرحله. خط‌ها را همان‌طور که می‌آیند دنبال کن."
+  },
+  {
+    "group": "Polestar_GroundTrail/Render.lua",
+    "en": "trail record: stopped, nothing kept.",
+    "fa": "ضبط رد: متوقف شد، چیزی نگه داشته نشد."
+  }
+]

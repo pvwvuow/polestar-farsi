@@ -1,0 +1,752 @@
+[
+ {
+  "en": "On the road from {zone:1453} to {zone:1436}, {area:87} is the first stop: {npc:241} stands outside the inn, {npc:240} beside him. {npc:241}'s {quest:40} goes straight to Dughan, who then gives {quest:35}; his {quest:109} goes with you to {zone:1436}.",
+  "tr": "{zone:1453}'den {zone:1436}'a giden yolda ilk durak {area:87}: {npc:241} hanın önünde, {npc:240} da yanında durur. {npc:241}'ın {quest:40} görevi doğrudan Dughan'a gider; o da sonra {quest:35} görevini verir. Dughan'ın {quest:109} görevi seninle {zone:1436}'a gelir.",
+  "comment": "Step 1: Goldshire | {zone:1453} Stormwind · {zone:1436} Westfall · {area:87} Goldshire · {npc:241} Remy \"Two Times\" · {npc:240} Marshal Dughan · {quest:40} A Fishy Peril · {quest:35} Further Concerns · {quest:109} Report to Gryan Stoutmantle",
+  "fa": "در جادهٔ {zone:1453} به {zone:1436}، اولین توقف {area:87} است: {npc:241} بیرون مسافرخانه ایستاده و {npc:240} کنار اوست. کوئست {quest:40} از {npc:241} مستقیم پیش Dughan می‌رود و او بعدش {quest:35} را می‌دهد؛ کوئست {quest:109} او هم با تو به {zone:1436} می‌آید."
+ },
+ {
+  "en": "{npc:240}: for {npc:234} at {area:108}",
+  "tr": "{npc:240}: {area:108}'deki {npc:234} için",
+  "comment": "{npc:240} Marshal Dughan · {npc:234} Gryan Stoutmantle · {area:108} Sentinel Hill",
+  "fa": "{npc:240}: برای {npc:234} در {area:108}"
+ },
+ {
+  "en": "The {area:91}",
+  "tr": "{area:91}",
+  "comment": "Step 2: The Tower of Azora | {area:91} Tower of Azora",
+  "fa": "{area:91}"
+ },
+ {
+  "en": "East along the road past {area:18}: {npc:248242} and {npc:248248} stand at the foot of the tower.",
+  "tr": "Yol boyunca doğuya, {area:18} gölünü geçerek git: {npc:248242} ve {npc:248248} kulenin dibinde durur.",
+  "comment": "{area:18} Crystal Lake · {npc:248242} Hamish Bergwort · {npc:248248} Blixie Fitzwink",
+  "fa": "در جاده به سمت شرق برو و از {area:18} رد شو: {npc:248242} و {npc:248248} پای برج ایستاده‌اند."
+ },
+ {
+  "en": "The bridge",
+  "tr": "Köprü",
+  "comment": "Step 3: The bridge",
+  "fa": "پل"
+ },
+ {
+  "en": "{npc:261} guards the bridge on the road east; {npc:248265} stands just across it. His tools and Thomas's Prowlers and bears are south of the bridge, on the way back.",
+  "tr": "{npc:261} doğu yolundaki köprüyü korur; {npc:248265} hemen karşısında durur. Onun aletleri ile Thomas'ın Prowler'ları ve ayıları köprünün güneyinde, dönüş yolunda.",
+  "comment": "{npc:261} Guard Thomas · {npc:248265} Ormin Pelford | plural, as words: Prowlers = {npc:118} Prowler",
+  "fa": "{npc:261} از پلِ جادهٔ شرقی نگهبانی می‌دهد؛ {npc:248265} درست آن‌طرف پل ایستاده است. ابزارهای او و Prowlerها و خرس‌های Thomas جنوب پل، در راه برگشت‌اند."
+ },
+ {
+  "en": "The {area:88}",
+  "tr": "{area:88}",
+  "comment": "Step 4: The Eastvale Logging Camp | {area:88} Eastvale Logging Camp",
+  "fa": "{area:88}"
+ },
+ {
+  "en": "The camp is north-east of the bridge. Bundles of Wood lie around the camp and in the woods north of it.",
+  "tr": "Kamp köprünün kuzeydoğusunda. Kampın çevresinde ve kuzeyindeki ormanda Bundle of Wood'lar var.",
+  "comment": "",
+  "fa": "کمپ شمال‌شرقی پل است. Bundle of Woodها دور کمپ و در جنگل شمال آن پخش‌اند."
+ },
+ {
+  "en": "{npc:278}, inside",
+  "tr": "{npc:278}, içeride",
+  "comment": "{npc:278} Sara Timberlain",
+  "fa": "{npc:278}، داخل"
+ },
+ {
+  "en": "It lies by the river north-west of the logging camp.",
+  "tr": "Kereste kampının kuzeybatısında, nehrin kenarında.",
+  "comment": "Step 5: A half-eaten body",
+  "fa": "کنار رودخانه، شمال‌غربی کمپ چوب‌بری است."
+ },
+ {
+  "en": "Defias Rogue Wizards camp on the shores of {area:86}; they drop the Red Linen Bandanas too. {object:56} lies in the murloc village on the north-east shore.",
+  "tr": "Defias Rogue Wizard'lar {area:86} kıyılarında kamp kurar; Red Linen Bandana da düşürürler. {object:56} kuzeydoğu kıyısındaki murloc köyünde yatar.",
+  "comment": "{area:86} Stone Cairn Lake · {object:56} Rolf's corpse | plural, as words: Defias Rogue Wizards = {npc:474} Defias Rogue Wizard · Red Linen Bandanas = {item:1019} Red Linen Bandana",
+  "fa": "Defias Rogue Wizardها کنار ساحل‌های {area:86} کمپ زده‌اند؛ Red Linen Bandana هم دراپ می‌کنند. {object:56} در روستای murlocها در ساحل شمال‌شرقی است."
+ },
+ {
+  "en": "Red Linen Bandanas",
+  "tr": "Red Linen Bandanas",
+  "comment": "plural, as words: Red Linen Bandanas = {item:1019} Red Linen Bandana",
+  "fa": "Red Linen Bandanaها"
+ },
+ {
+  "en": "The gnoll camps",
+  "tr": "Gnoll kampları",
+  "comment": "Step 7: The gnoll camps",
+  "fa": "کمپ‌های Gnollها"
+ },
+ {
+  "en": "Riverpaw gnolls camp in the hills west of {area:86}; the {quest:91725} lie in their camps.",
+  "tr": "Riverpaw gnoll'ları {area:86} gölünün batısındaki tepelerde kamp kurar; {quest:91725} onların kamplarında durur.",
+  "comment": "{area:86} Stone Cairn Lake · {quest:91725} Stolen Enchanting Supplies",
+  "fa": "gnollهای Riverpaw در تپه‌های غرب {area:86} کمپ زده‌اند؛ {quest:91725} در کمپ‌هایشان پیدا می‌شود."
+ },
+ {
+  "en": "Follow the hills south to the tower.",
+  "tr": "Tepeleri izleyerek güneye, kuleye git.",
+  "comment": "Step 8: The Tower of Azora",
+  "fa": "تپه‌ها را به سمت جنوب دنبال کن تا به برج برسی."
+ },
+ {
+  "en": "East along the road, then into the river south of the bridge: the {item:247813}, Axe and Toolbox lie in it. Prowlers and Young Forest Bears roam its banks.",
+  "tr": "Yol boyunca doğuya, sonra köprünün güneyindeki nehre gir: {item:247813}, Axe ve Toolbox nehrin içinde. Kıyılarında Prowler ve Young Forest Bear'lar dolaşır.",
+  "comment": "{item:247813} Waterlogged Saw | plural, as words: Prowlers = {npc:118} Prowler · Young Forest Bears = {npc:822} Young Forest Bear",
+  "fa": "در جاده به سمت شرق برو، بعد وارد رودخانهٔ جنوب پل شو: {item:247813} و Axe و Toolbox داخل آن‌اند. Prowlerها و Young Forest Bearها کنار ساحل‌هایش پرسه می‌زنند."
+ },
+ {
+  "en": "{npc:6122}'s {quest:1689} needs {item:6810}: {npc:881} (level 9) stands by the farmhouse of the {area:62}, just south of the river.",
+  "tr": "{npc:6122}'ın {quest:1689} görevi {item:6810} ister: {npc:881} (9. seviye), nehrin hemen güneyindeki {area:62} bostanındaki çiftlik evinin yanında durur.",
+  "comment": "Step 10: Surena Caledon | {npc:6122} Gakin the Darkbinder · {quest:1689} The Binding · {item:6810} Surena's Choker · {npc:881} Surena Caledon · {area:62} Brackwell Pumpkin Patch",
+  "fa": "کوئست {quest:1689} از {npc:6122} به {item:6810} نیاز دارد: {npc:881} (لول 9) کنار خانهٔ مزرعهٔ {area:62}، درست جنوب رودخانه ایستاده است."
+ },
+ {
+  "en": "Follow the road west to {area:87}, on the way to {zone:1436}: {npc:240} stands outside the inn.",
+  "tr": "Yolu batıya, {zone:1436} yolu üzerindeki {area:87} kasabasına kadar izle: {npc:240} hanın önünde durur.",
+  "comment": "Step 13: Goldshire | {area:87} Goldshire · {zone:1436} Westfall · {npc:240} Marshal Dughan",
+  "fa": "جاده را به سمت غرب تا {area:87} دنبال کن، در مسیر {zone:1436}: {npc:240} بیرون مسافرخانه ایستاده است."
+ },
+ {
+  "en": "{npc:6122} is in the cellar of the {object:2164}, in {zone:1453}'s {object:2101}.",
+  "tr": "{npc:6122}, {zone:1453}'deki {object:2101} içinde, {object:2164}'in mahzenindedir.",
+  "comment": "Step 14: The Binding | {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {zone:1453} Stormwind · {object:2101} Mage Quarter",
+  "fa": "{npc:6122} در زیرزمین {object:2164} در {object:2101}ِ {zone:1453} است."
+ },
+ {
+  "en": "{npc:5676}: use the {item:6928} at the circle",
+  "tr": "{npc:5676}: çemberde {item:6928} eşyasını kullan",
+  "comment": "{npc:5676} Summoned Voidwalker · {item:6928} Bloodstone Choker",
+  "fa": "{npc:5676}: {item:6928} را در دایره استفاده کن"
+ },
+ {
+  "en": "Follow the road from Elwynn into {zone:1436}: the Furlbrows sit by their burned farm, the first one on the road. Pick up oats from any {object:2724} you pass on the loop: the rest are gathered in the fields here on the way back.",
+  "tr": "Elwynn'den gelen yolu izleyerek {zone:1436}'a gir: Furlbrow'lar yanmış çiftliklerinin yanında oturur; yoldaki ilk çiftlik bu. Tur boyunca geçtiğin her {object:2724}'tan yulaf al: kalanını dönüşte buradaki tarlalarda toplarsın.",
+  "comment": "Step 16: The Jansen Stead | {zone:1436} Westfall · {object:2724} Sack of Oats",
+  "fa": "جادهٔ Elwynn را دنبال کن و وارد {zone:1436} شو: خانوادهٔ Furlbrow کنار مزرعهٔ سوخته‌شان نشسته‌اند؛ اولین مزرعهٔ سر جاده همین است. از هر {object:2724} که در این دور از کنارش رد می‌شوی جو دوسر بردار: بقیه‌اش در راه برگشت، در زمین‌های همین‌جا جمع می‌شود."
+ },
+ {
+  "en": "{npc:237}: Humans may have it already from {npc:963} in Elwynn",
+  "tr": "{npc:237}: Human'lar bunu Elwynn'deki {npc:963}'dan zaten almış olabilir",
+  "comment": "{npc:237} Farmer Furlbrow · {npc:963} Deputy Rainer",
+  "fa": "{npc:237}: Humanها ممکن است آن را از قبل از {npc:963} در Elwynn گرفته باشند"
+ },
+ {
+  "en": "Only if you looted a {item:1972} in Elwynn: right-click it",
+  "tr": "Yalnızca Elwynn'de bir {item:1972} topladıysan: ona sağ tıkla",
+  "comment": "Step 18: The Jansen Stead | {item:1972} Westfall Deed",
+  "fa": "فقط اگر در Elwynn یک {item:1972} لوت کرده‌ای: رویش راست‌کلیک کن"
+ },
+ {
+  "en": "South along the road, past the fork. {npc:233} stands outside, {npc:235} in the house, {npc:253395} in the barn to the west. Young Goretusks and Fleshrippers roam the fields around the farm: start on livers and the stew's meat on the way.",
+  "tr": "Yol boyunca güneye, yol ayrımını geç. {npc:233} dışarıda, {npc:235} evde, {npc:253395} batıdaki ahırda durur. Çiftliğin çevresindeki tarlalarda Young Goretusk ve Fleshripper'lar dolaşır: yolda ciğerlere ve yahninin etine başla.",
+  "comment": "{npc:233} Farmer Saldean · {npc:235} Salma Saldean · {npc:253395} Ozwin Ironsprocket | plural, as words: Young Goretusks = {npc:454} Young Goretusk",
+  "fa": "در جاده به سمت جنوب برو و از دوراهی رد شو. {npc:233} بیرون، {npc:235} در خانه و {npc:253395} در انبارِ سمت غرب ایستاده است. Young Goretuskها و Fleshripperها در زمین‌های دور مزرعه پرسه می‌زنند: در راه، جمع‌کردن جگرها و گوشت خورش را شروع کن."
+ },
+ {
+  "en": "{npc:235}, inside",
+  "tr": "{npc:235}, içeride",
+  "comment": "{npc:235} Salma Saldean",
+  "fa": "{npc:235}، داخل"
+ },
+ {
+  "en": "Goretusk Snouts",
+  "tr": "Goretusk Snouts",
+  "comment": "Step 20: Goretusk Snouts | plural, as words: Goretusk Snouts = {item:731} Goretusk Snout",
+  "fa": "Goretusk Snoutها"
+ },
+ {
+  "en": "Young Goretusks root in the fields along the road south from Saldean's to {area:108}: take their snouts on the way.",
+  "tr": "Young Goretusk'lar Saldean'ların çiftliğinden {area:108}'e giden yol boyunca tarlalarda eşelenir: yolda burunlarını topla.",
+  "comment": "{area:108} Sentinel Hill | plural, as words: Young Goretusks = {npc:454} Young Goretusk",
+  "fa": "Young Goretuskها در زمین‌های کنار جادهٔ جنوبِ مزرعهٔ Saldean تا {area:108} زمین را می‌کنند: در راه پوزه‌هایشان را بگیر."
+ },
+ {
+  "en": "{item:731}: Young Goretusks east of {area:107}",
+  "tr": "",
+  "comment": "{item:731} Goretusk Snout · {area:107} Saldean's Farm | plural, as words: Young Goretusks = {npc:454} Young Goretusk",
+  "fa": "{item:731}: Young Goretuskها شرق {area:107}"
+ },
+ {
+  "en": "{area:108}'s tower and {npc:523}",
+  "tr": "{area:108} kulesi ve {npc:523}",
+  "comment": "Step 21: Sentinel Hill's tower and Thor | {area:108} Sentinel Hill · {npc:523} Thor",
+  "fa": "برج {area:108} و {npc:523}"
+ },
+ {
+  "en": "{npc:234} and {npc:821} stand at the top of the stone tower, {npc:491} inside it, {npc:523} the gryphon master on the south side of the hill with {npc:878} beside him. {npc:523} gives you Lewis' note for {npc:1323} with a free flight to {zone:1453}: take it now. In {zone:1453}, {npc:279}'s shop is in the {object:2096} by the gryphons, {npc:1323}'s shop, {object:2156}, in {object:2100}; {npc:1646} stands in {object:2098} on the way back to {npc:352}, the gryphon master.",
+  "tr": "{npc:234} ve {npc:821} taş kulenin tepesinde, {npc:491} kulenin içinde, grifon ustası {npc:523} ise tepenin güney tarafında, yanında {npc:878} ile durur. {npc:523} sana {npc:1323} için Lewis'in notunu ve {zone:1453}'e ücretsiz bir uçuş verir: şimdi al. {zone:1453}'de {npc:279}'ın dükkânı grifonların yanında, {object:2096} içinde; {npc:1323}'in dükkânı {object:2156} ise {object:2100} içinde; {npc:1646}, grifon ustası {npc:352}'e dönüş yolunda {object:2098} içinde durur.",
+  "comment": "{npc:234} Gryan Stoutmantle · {npc:821} Captain Danuvin · {npc:491} Quartermaster Lewis · {npc:523} Thor · {npc:878} Scout Galiaan · {npc:1323} Osric Strang · {zone:1453} Stormwind · {npc:279} Morgan Pestle · {object:2096} Trade District · {object:2156} Limited Immunity · {object:2100} Old Town · {npc:1646} Baros Alexston · {object:2098} Cathedral Square · {npc:352} Dungar Longdrink",
+  "fa": "{npc:234} و {npc:821} بالای برج سنگی ایستاده‌اند، {npc:491} داخل برج است و {npc:523}، مسئول گریفون‌ها، در سمت جنوب تپه ایستاده و {npc:878} کنار اوست. {npc:523} یادداشت Lewis برای {npc:1323} را همراه یک پرواز رایگان به {zone:1453} به تو می‌دهد: همین حالا بگیرش. در {zone:1453}، مغازهٔ {npc:279} در {object:2096} کنار گریفون‌هاست و مغازهٔ {npc:1323}، یعنی {object:2156}، در {object:2100} است؛ {npc:1646} در راه برگشت پیش {npc:352}، مسئول گریفون‌ها، در {object:2098} ایستاده است."
+ },
+ {
+  "en": "{npc:491}, inside",
+  "tr": "{npc:491}, içeride",
+  "comment": "{npc:491} Quartermaster Lewis",
+  "fa": "{npc:491}، داخل"
+ },
+ {
+  "en": "{npc:878}, beside {npc:523}",
+  "tr": "{npc:878}, {npc:523}'un yanında",
+  "comment": "{npc:878} Scout Galiaan · {npc:523} Thor",
+  "fa": "{npc:878}، کنار {npc:523}"
+ },
+ {
+  "en": "{npc:523}: the free flight he offers goes to {zone:1453}",
+  "tr": "{npc:523}: teklif ettiği ücretsiz uçuş {zone:1453}'e gider",
+  "comment": "{npc:523} Thor · {zone:1453} Stormwind",
+  "fa": "{npc:523}: پرواز رایگانی که پیشنهاد می‌دهد به {zone:1453} می‌رود"
+ },
+ {
+  "en": "{npc:279}, {object:2096}, by the gryphons",
+  "tr": "{npc:279}, {object:2096}, grifonların yanında",
+  "comment": "Step 22: Osric Strang | {npc:279} Morgan Pestle · {object:2096} Trade District",
+  "fa": "{npc:279}، {object:2096}، کنار گریفون‌ها"
+ },
+ {
+  "en": "{npc:1323}, {object:2156} in {object:2100}",
+  "tr": "{npc:1323}, {object:2100} içindeki {object:2156}",
+  "comment": "{npc:1323} Osric Strang · {object:2156} Limited Immunity · {object:2100} Old Town",
+  "fa": "{npc:1323}، {object:2156} در {object:2100}"
+ },
+ {
+  "en": "{npc:5480} trains warriors in {object:2100}, near {npc:1323}'s shop; the tram from {zone:1455} arrives in the {object:28027}, north of it. {npc:6089} and {npc:6090} stand together by the {object:2152} there. {npc:6090} fights you for his mug. If {npc:5480} doesn't offer {quest:1638}, go straight to {npc:6089}: he gives {quest:1639} without it.",
+  "tr": "{npc:5480}, {object:2100} içinde, {npc:1323}'in dükkânının yakınında Warrior'ları eğitir; {zone:1455}'dan gelen tram, onun kuzeyindeki {object:28027}'e varır. {npc:6089} ve {npc:6090} oradaki {object:2152}'ın yanında birlikte durur. {npc:6090} kupası için seninle dövüşür. {npc:5480} sana {quest:1638} görevini teklif etmezse doğrudan {npc:6089}'a git: o, bu görev olmadan da {quest:1639} görevini verir.",
+  "comment": "Step 23: Defensive Stance | {npc:5480} Ilsa Corbin · {object:2100} Old Town · {npc:1323} Osric Strang · {zone:1455} Ironforge · {object:28027} Dwarven District · {npc:6089} Harry Burlguard · {npc:6090} Bartleby · {object:2152} Pig and Whistle Tavern · {quest:1638} A Warrior's Training · {quest:1639} Bartleby the Drunk",
+  "fa": "{npc:5480} در {object:2100}، نزدیک مغازهٔ {npc:1323} به Warriorها آموزش می‌دهد؛ ترامِ {zone:1455} به {object:28027}، شمال آنجا، می‌رسد. {npc:6089} و {npc:6090} آنجا کنار {object:2152} با هم ایستاده‌اند. {npc:6090} سر لیوانش با تو می‌جنگد. اگر {npc:5480} کوئست {quest:1638} را پیشنهاد نداد، مستقیم پیش {npc:6089} برو: او بدون آن هم {quest:1639} را می‌دهد."
+ },
+ {
+  "en": "{npc:1646}, {object:2098}: his compass is in his old house in {zone:1436}",
+  "tr": "{npc:1646}, {object:2098}: pusulası {zone:1436}'daki eski evinde",
+  "comment": "Step 24: Baros Alexston | {npc:1646} Baros Alexston · {object:2098} Cathedral Square · {zone:1436} Westfall",
+  "fa": "{npc:1646}، {object:2098}: قطب‌نمایش در خانهٔ قدیمی‌اش در {zone:1436} است"
+ },
+ {
+  "en": "Class trainer",
+  "tr": "Sınıf eğitmeni",
+  "comment": "Step 25: Class trainer",
+  "fa": "مربی کلاس"
+ },
+ {
+  "en": "While you're in the city: Warriors and Rogues train in {object:2100}, Paladins and Priests in the Cathedral of Light across {object:2098}, Mages and Warlocks in the {object:2101}, Hunters in the {object:28027}.",
+  "tr": "Şehirdeyken: Warrior ve Rogue'lar {object:2100} içinde, Paladin ve Priest'ler {object:2098} meydanının öbür ucundaki Cathedral of Light'ta, Mage ve Warlock'lar {object:2101} içinde, Hunter'lar {object:28027} içinde eğitim alır.",
+  "comment": "{object:2100} Old Town · {object:2098} Cathedral Square · {object:2101} Mage Quarter · {object:28027} Dwarven District",
+  "fa": "حالا که در شهری: Warriorها و Rogueها در {object:2100}، Paladinها و Priestها در Cathedral of Light آن‌طرف {object:2098}، Mageها و Warlockها در {object:2101} و Hunterها در {object:28027} آموزش می‌بینند."
+ },
+ {
+  "en": "{npc:376} is in the Cathedral of Light, across {object:2098} from {npc:1646}.",
+  "tr": "{npc:376}, Cathedral of Light'ta, {object:2098} meydanının öbür tarafında, {npc:1646}'un karşısında.",
+  "comment": "Step 27: High Priestess Laurena | {npc:376} High Priestess Laurena · {object:2098} Cathedral Square · {npc:1646} Baros Alexston",
+  "fa": "{npc:376} در Cathedral of Light است، آن‌طرف {object:2098}، روبه‌روی {npc:1646}."
+ },
+ {
+  "en": "{npc:352}, the gryphon master",
+  "tr": "{npc:352}, grifon ustası",
+  "comment": "Step 28: Dungar Longdrink | {npc:352} Dungar Longdrink",
+  "fa": "{npc:352}، مسئول گریفون‌ها"
+ },
+ {
+  "en": "{npc:234} and {npc:821} stand at the top of the stone tower. {npc:491} is in the tower, {npc:878} on the south side of the hill, next to the inn and {npc:523} the gryphon master.",
+  "tr": "{npc:234} ve {npc:821} taş kulenin tepesinde durur. {npc:491} kulede, {npc:878} ise tepenin güney tarafında, hanın ve grifon ustası {npc:523}'un yanında.",
+  "comment": "Step 29: Sentinel Hill | {npc:234} Gryan Stoutmantle · {npc:821} Captain Danuvin · {npc:491} Quartermaster Lewis · {npc:878} Scout Galiaan · {npc:523} Thor",
+  "fa": "{npc:234} و {npc:821} بالای برج سنگی ایستاده‌اند. {npc:491} در برج است و {npc:878} در سمت جنوب تپه، کنار مسافرخانه و {npc:523}، مسئول گریفون‌ها، قرار دارد."
+ },
+ {
+  "en": "{npc:491}, inside: back from {zone:1453}",
+  "tr": "{npc:491}, içeride: {zone:1453}'den dönüşte",
+  "comment": "{npc:491} Quartermaster Lewis · {zone:1453} Stormwind",
+  "fa": "{npc:491}، داخل: در برگشت از {zone:1453}"
+ },
+ {
+  "en": "{npc:8931}, beside {npc:878}: the walks back from the farms",
+  "tr": "",
+  "comment": "{npc:8931} Innkeeper Heather · {npc:878} Scout Galiaan",
+  "fa": "{npc:8931}، کنار {npc:878}: برای برگشت‌های پیاده از مزرعه‌ها"
+ },
+ {
+  "en": "{npc:253092}, beside {npc:878}",
+  "tr": "{npc:253092}, {npc:878}'ın yanında",
+  "comment": "{npc:253092} Alba Fairmoon · {npc:878} Scout Galiaan",
+  "fa": "{npc:253092}، کنار {npc:878}"
+ },
+ {
+  "en": "Goretusk Livers as you go",
+  "tr": "Yol üstünde Goretusk Liver'lar",
+  "comment": "Step 31: Goretusk Livers as you go | plural, as words: Goretusk Livers = {item:723} Goretusk Liver",
+  "fa": "Goretusk Liverها در راه"
+ },
+ {
+  "en": "Goretusks and Young Goretusks root along every leg of this loop: kill the ones you pass for the pie's livers.",
+  "tr": "Goretusk ve Young Goretusk'lar bu turun her ayağında eşelenir: turtanın ciğerleri için yanından geçtiklerini öldür.",
+  "comment": "plural, as words: Goretusks = {npc:157} Goretusk · Young Goretusks = {npc:454} Young Goretusk",
+  "fa": "Goretuskها و Young Goretuskها در همهٔ مسیرهای این دور زمین را می‌کنند: آن‌هایی را که از کنارشان رد می‌شوی برای جگرهای پای بکش."
+ },
+ {
+  "en": "{item:729} as you go",
+  "tr": "Yol üstünde {item:729}",
+  "comment": "Step 32: Stringy Vulture Meat as you go | {item:729} Stringy Vulture Meat",
+  "fa": "{item:729} در راه"
+ },
+ {
+  "en": "Fleshrippers circle the fields along this loop: kill the ones you pass for the stew's meat.",
+  "tr": "Fleshripper'lar bu tur boyunca tarlaların üstünde döner: yahninin eti için yanından geçtiklerini öldür.",
+  "comment": "",
+  "fa": "Fleshripperها دور زمین‌های این مسیر می‌چرخند: آن‌هایی را که از کنارشان رد می‌شوی برای گوشت خورش بکش."
+ },
+ {
+  "en": "{item:729}: Fleshrippers",
+  "tr": "{item:729}: Fleshripper'lar",
+  "comment": "{item:729} Stringy Vulture Meat",
+  "fa": "{item:729}: Fleshripperها"
+ },
+ {
+  "en": "{quest:153} as you go",
+  "tr": "{quest:153} görevini yol üstünde yap",
+  "comment": "Step 33: Red Leather Bandanas as you go | {quest:153} Red Leather Bandanas",
+  "fa": "{quest:153} در راه"
+ },
+ {
+  "en": "Every Defias on this loop can drop a {item:829}: the Trappers and Smugglers, and the guards at {object:290}.",
+  "tr": "Bu turdaki her Defias bir {item:829} düşürebilir: Trapper ve Smuggler'lar ile {object:290} başındaki muhafızlar.",
+  "comment": "{item:829} Red Leather Bandana · {object:290} Furlbrow's Wardrobe",
+  "fa": "هر Defias در این دور می‌تواند یک {item:829} دراپ کند: Trapperها و Smugglerها و نگهبان‌های {object:290}."
+ },
+ {
+  "en": "Defias Trappers and Smugglers",
+  "tr": "Defias Trapper ve Smuggler'lar",
+  "comment": "Step 34: Defias Trappers and Smugglers | plural, as words: Defias Trappers = {npc:504} Defias Trapper",
+  "fa": "Defias Trapperها و Smugglerها"
+ },
+ {
+  "en": "North-west from {area:108} toward {area:918}: Defias Trappers and Smugglers camp in the fields between them.",
+  "tr": "{area:108}'den kuzeybatıya, {area:918} çiftliğine doğru: Defias Trapper ve Smuggler'lar ikisinin arasındaki tarlalarda kamp kurar.",
+  "comment": "{area:108} Sentinel Hill · {area:918} Molsen Farm | plural, as words: Defias Trappers = {npc:504} Defias Trapper",
+  "fa": "از {area:108} به سمت شمال‌غرب، به طرف {area:918}: Defias Trapperها و Smugglerها در زمین‌های بین آن دو کمپ زده‌اند."
+ },
+ {
+  "en": "{area:918}'s well",
+  "tr": "{area:918} kuyusu",
+  "comment": "Step 35: Molsen Farm's well | {area:918} Molsen Farm",
+  "fa": "چاه {area:918}"
+ },
+ {
+  "en": "Fill the vial at the farm's well",
+  "tr": "Şişeyi çiftliğin kuyusunda doldur",
+  "comment": "",
+  "fa": "شیشه را در چاه مزرعه پر کن"
+ },
+ {
+  "en": "The gnoll hills",
+  "tr": "Gnoll tepeleri",
+  "comment": "Step 36: The gnoll hills",
+  "fa": "تپه‌های Gnollها"
+ },
+ {
+  "en": "North to the hills above {area:111}: Riverpaw Gnolls and Scouts (level 11-13) roam there, east toward the {area:916}. The gnolls further south and west are 13-19: stay in the north hills.\nCareful: Gnolls that stand close together tend to join a fight as a group. Pulling one at a time is safer.",
+  "tr": "Kuzeye, {area:111} madeninin üstündeki tepelere git: Riverpaw Gnoll ve Scout'lar (11-13. seviye) orada, doğuda {area:916} çiftliğine doğru dolaşır. Daha güneydeki ve batıdaki gnoll'lar 13-19. seviye: kuzey tepelerinde kal.\nDikkat: Birbirine yakın duran gnoll'lar dövüşe grup hâlinde katılma eğilimindedir. Tek tek çekmek daha güvenli.",
+  "comment": "{area:111} Jangolode Mine · {area:916} The Jansen Stead | plural, as words: Riverpaw Gnolls = {npc:117} Riverpaw Gnoll",
+  "fa": "به سمت شمال، به تپه‌های بالای {area:111} برو: Riverpaw Gnollها و Scoutها (لول 11-13) آنجا و به سمت شرق تا {area:916} پرسه می‌زنند. gnollهای جنوبی‌تر و غربی‌تر لول 13-19 هستند: در تپه‌های شمالی بمان.\nمراقب باش: Gnollهایی که نزدیک هم ایستاده‌اند معمولاً گروهی وارد مبارزه می‌شوند. یکی‌یکی پول‌کردنشان امن‌تر است."
+ },
+ {
+  "en": "Gnoll Paws",
+  "tr": "Gnoll Paws",
+  "comment": "plural, as words: Gnoll Paws = {item:725} Gnoll Paw",
+  "fa": "Gnoll Pawها"
+ },
+ {
+  "en": "The {area:2} murlocs",
+  "tr": "{area:2} murloc'ları",
+  "comment": "Step 37: The Longshore murlocs | {area:2} Longshore",
+  "fa": "murlocهای {area:2}"
+ },
+ {
+  "en": "Murloc Coastrunners and Raiders line the north coast from above the mine east toward the {area:916}: work along the beach eastward. They flee at low health: pull one at a time.",
+  "tr": "Murloc Coastrunner ve Raider'lar madenin üstünden doğuya, {area:916} çiftliğine doğru kuzey kıyısını doldurur: sahil boyunca doğuya ilerle. Canları azalınca kaçarlar: tek tek çek.",
+  "comment": "{area:916} The Jansen Stead | plural, as words: Murloc Coastrunners = {npc:126} Murloc Coastrunner",
+  "fa": "Murloc Coastrunnerها و Raiderها در ساحل شمالی، از بالای معدن به سمت شرق تا {area:916} صف کشیده‌اند: در امتداد ساحل به سمت شرق پیش برو. وقتی جونشان کم می‌شود فرار می‌کنند: یکی‌یکی پولشان کن."
+ },
+ {
+  "en": "Longshore Murloc Gills",
+  "tr": "Longshore Murloc Gills",
+  "comment": "plural, as words: Longshore Murloc Gills = {item:254548} Longshore Murloc Gill",
+  "fa": "Longshore Murloc Gillها"
+ },
+ {
+  "en": "{object:290} stands in the ruined house east of the mine, on the way to the {area:916}.\nCareful: Two Defias stand guard inside, one of them the level 15 named {npc:502}. They are linked, so attacking either one brings both.",
+  "tr": "{object:290}, madenin doğusundaki yıkık evde, {area:916} çiftliğine giden yolda durur.\nDikkat: İçeride iki Defias nöbet tutar, biri 15. seviye isimli {npc:502}. Birbirlerine bağlılar, hangisine saldırırsan ikisi birden gelir.",
+  "comment": "Step 38: Furlbrow's Wardrobe | {object:290} Furlbrow's Wardrobe · {area:916} The Jansen Stead · {npc:502} Benny Blaanco",
+  "fa": "{object:290} در خانهٔ خرابهٔ شرق معدن، در مسیر {area:916} است.\nمراقب باش: دو Defias داخل نگهبانی می‌دهند که یکی‌شان {npc:502}، نام‌دارِ لول 15، است. به هم لینک‌اند، پس حمله به هر کدام هر دو را می‌آورد."
+ },
+ {
+  "en": "{object:290}; inside",
+  "tr": "{object:290}; içeride",
+  "comment": "{object:290} Furlbrow's Wardrobe",
+  "fa": "{object:290}؛ داخل"
+ },
+ {
+  "en": "Sacks of Oats in the fields around the farm",
+  "tr": "Çiftliğin çevresindeki tarlalarda Sack of Oats",
+  "comment": "Step 39: The Jansen Stead",
+  "fa": "Sack of Oatsها در زمین‌های دور مزرعه"
+ },
+ {
+  "en": "Fill the vial at the well",
+  "tr": "Şişeyi kuyuda doldur",
+  "comment": "",
+  "fa": "شیشه را در چاه پر کن"
+ },
+ {
+  "en": "Harvest Watchers north of {area:107}",
+  "tr": "{area:107} çiftliğinin kuzeyinde Harvest Watcher'lar",
+  "comment": "{area:107} Saldean's Farm | plural, as words: Harvest Watchers = {npc:114} Harvest Watcher",
+  "fa": "Harvest Watcherها شمال {area:107}"
+ },
+ {
+  "en": "On the way south from the {area:916} to {area:107}: Harvest Watchers (level 14-15) work the fields west of the road. Stick to them: they are the only mechanicals that count for {quest:9}, and they drop everything else here too: the isosprings, gyrostabilizers, {item:732} and sometimes a {item:255155}. Harvest Golems drop some of the parts but don't count, and the Harvest Reapers (17) are too high. {npc:573}, a level 20 rare, walks these fields: leave it alone.",
+  "tr": "{area:916} çiftliğinden güneye, {area:107} çiftliğine giderken: Harvest Watcher'lar (14-15. seviye) yolun batısındaki tarlalarda çalışır. Onlara odaklan: {quest:9} görevi için sayılan tek mekanik yaratıklar onlar ve buradaki diğer her şeyi de düşürürler: isospring'ler, gyrostabilizer'lar, {item:732} ve bazen bir {item:255155}. Harvest Golem'ler parçaların bazılarını düşürür ama sayılmaz; Harvest Reaper'lar (17) ise çok yüksek seviye. 20. seviye nadir yaratık {npc:573} bu tarlalarda dolaşır: ona bulaşma.",
+  "comment": "{area:916} The Jansen Stead · {area:107} Saldean's Farm · {quest:9} The Killing Fields · {item:732} Okra · {item:255155} Precessive Autocognition Assembly · {npc:573} Foe Reaper 4000 | plural, as words: Harvest Watchers = {npc:114} Harvest Watcher · Harvest Golems = {npc:36} Harvest Golem · Harvest Reapers = {npc:115} Harvest Reaper",
+  "fa": "در مسیر جنوب از {area:916} به {area:107}: Harvest Watcherها (لول 14-15) در زمین‌های غرب جاده کار می‌کنند. فقط سراغ آن‌ها برو: تنها مکانیکی‌هایی هستند که برای {quest:9} حساب می‌شوند و بقیهٔ چیزهای اینجا را هم دراپ می‌کنند: isospringها، gyrostabilizerها، {item:732} و گاهی یک {item:255155}. Harvest Golemها بعضی قطعه‌ها را دراپ می‌کنند ولی حساب نمی‌شوند و Harvest Reaperها (17) زیادی قوی‌اند. {npc:573}، یک ریر لول 20، در این زمین‌ها پرسه می‌زند: کاری به کارش نداشته باش."
+ },
+ {
+  "en": "Harvest Watchers, by {area:107} away from {npc:573}",
+  "tr": "",
+  "comment": "{area:107} Saldean's Farm · {npc:573} Foe Reaper 4000 | plural, as words: Harvest Watchers = {npc:114} Harvest Watcher",
+  "fa": "Harvest Watcherها، کنار {area:107}، دور از {npc:573}"
+ },
+ {
+  "en": "{item:814}: keep five for {npc:392} at the {area:115}, later on the route",
+  "tr": "{item:814}: rotanın ilerisinde {area:115}'taki {npc:392} için beş tane sakla",
+  "comment": "{item:814} Flask of Oil · {npc:392} Captain Grayson · {area:115} Westfall Lighthouse",
+  "fa": "{item:814}: پنج تا برای {npc:392} در {area:115} نگه دار، جلوتر در مسیر"
+ },
+ {
+  "en": "Finish the Goretusk Livers",
+  "tr": "Goretusk Liver'ları tamamla",
+  "comment": "Step 41: Finish the Goretusk Livers | plural, as words: Goretusk Livers = {item:723} Goretusk Liver",
+  "fa": "Goretusk Liverها را کامل کن"
+ },
+ {
+  "en": "Still short of eight? Young Goretusks root in the fields just west of {area:107}.",
+  "tr": "Hâlâ sekize ulaşmadın mı? {area:107} çiftliğinin hemen batısındaki tarlalarda Young Goretusk'lar eşelenir.",
+  "comment": "{area:107} Saldean's Farm | plural, as words: Young Goretusks = {npc:454} Young Goretusk",
+  "fa": "هنوز به هشت تا نرسیده‌ای؟ Young Goretuskها در زمین‌های درست غرب {area:107} زمین را می‌کنند."
+ },
+ {
+  "en": "Finish the {item:729}",
+  "tr": "{item:729} toplamayı tamamla",
+  "comment": "Step 42: Finish the Stringy Vulture Meat | {item:729} Stringy Vulture Meat",
+  "fa": "{item:729} را کامل کن"
+ },
+ {
+  "en": "Still short of three? Young Fleshrippers circle the fields north-west of {area:107}.",
+  "tr": "Hâlâ üçe ulaşmadın mı? {area:107} çiftliğinin kuzeybatısındaki tarlaların üstünde Young Fleshripper'lar döner.",
+  "comment": "{area:107} Saldean's Farm | plural, as words: Young Fleshrippers = {npc:199} Young Fleshripper",
+  "fa": "هنوز به سه تا نرسیده‌ای؟ Young Fleshripperها دور زمین‌های شمال‌غرب {area:107} می‌چرخند."
+ },
+ {
+  "en": "Finish the {quest:153}",
+  "tr": "{quest:153} görevini tamamla",
+  "comment": "Step 44: Finish the Red Leather Bandanas | {quest:153} Red Leather Bandanas",
+  "fa": "{quest:153} را کامل کن"
+ },
+ {
+  "en": "Still short of fifteen? Defias Smugglers and Trappers camp in the fields west of {area:108}, away from Vultros.",
+  "tr": "Hâlâ on beşe ulaşmadın mı? Defias kaçakçıları ve tuzakçıları {area:108} batısındaki tarlalarda, Vultros'tan uzakta kamp kurar.",
+  "comment": "{area:108} Sentinel Hill | plural, as words: Defias Smugglers = {npc:95} Defias Smuggler",
+  "fa": "هنوز به پانزده تا نرسیده‌ای؟ Defias Smugglerها و Trapperها در زمین‌های غرب {area:108}، دور از Vultros، کمپ زده‌اند."
+ },
+ {
+  "en": "For {npc:266} in {area:69}, Redridge",
+  "tr": "Redridge'de, {area:69} kasabasındaki {npc:266} için",
+  "comment": "Step 45: Sentinel Hill | {npc:266} Wiley the Black · {area:69} Lakeshire",
+  "fa": "برای {npc:266} در {area:69}، در Redridge"
+ },
+ {
+  "en": "Back north past {area:918} to the mine.\nCareful: pull the four Kobold Diggers from the mouth of {area:111}, one at a time. There is no need to go deeper.",
+  "tr": "{area:918} çiftliğini geçerek kuzeye, madene dön.\nDikkat: dört Kobold Digger'ı {area:111} madeninin ağzından tek tek çek. Daha derine inmene gerek yok.",
+  "comment": "{area:918} Molsen Farm · {area:111} Jangolode Mine | plural, as words: Kobold Diggers = {npc:1236} Kobold Digger",
+  "fa": "از کنار {area:918} به سمت شمال برگرد تا به معدن برسی.\nمراقب باش: چهار Kobold Digger را از دهانهٔ {area:111} یکی‌یکی پول کن. نیازی نیست عمیق‌تر بروی."
+ },
+ {
+  "en": "Kobold Diggers",
+  "tr": "Kobold Diggers",
+  "comment": "plural, as words: Kobold Diggers = {npc:1236} Kobold Digger",
+  "fa": "Kobold Diggerها"
+ },
+ {
+  "en": "The {area:113}",
+  "tr": "{area:113}",
+  "comment": "Step 47: The Gold Coast Quarry | {area:113} Gold Coast Quarry",
+  "fa": "{area:113}"
+ },
+ {
+  "en": "South-west to the coast, west of {area:918}. Riverpaw Miners work the quarry.\nCareful: pull the Riverpaw Miners away from the quarry mouth. The Defias stand close together inside the cave.",
+  "tr": "Güneybatıya, {area:918} çiftliğinin batısındaki kıyıya git. Taş ocağında Riverpaw Miner'lar çalışır.\nDikkat: Riverpaw Miner'ları taş ocağının ağzından uzağa çek. Mağaranın içinde Defias'lar birbirine yakın durur.",
+  "comment": "{area:918} Molsen Farm | plural, as words: Riverpaw Miners = {npc:1426} Riverpaw Miner",
+  "fa": "به سمت جنوب‌غرب تا ساحل، غرب {area:918} برو. Riverpaw Minerها در معدن سنگ کار می‌کنند.\nمراقب باش: Riverpaw Minerها را از دهانهٔ معدن سنگ دور پول کن. Defiasها داخل غار نزدیک هم ایستاده‌اند."
+ },
+ {
+  "en": "Riverpaw Miners",
+  "tr": "Riverpaw Miners",
+  "comment": "plural, as words: Riverpaw Miners = {npc:1426} Riverpaw Miner",
+  "fa": "Riverpaw Minerها"
+ },
+ {
+  "en": "{area:20}: kill these as you meet them",
+  "tr": "{area:20}: bunları karşılaştıkça öldür",
+  "comment": "Step 48: Moonbrook: kill these as you meet them | {area:20} Moonbrook",
+  "fa": "{area:20}: این‌ها را هر وقت دیدی بکش"
+ },
+ {
+  "en": "Defias Pillagers and Looters hold the farms west of {area:108}, between the coast road and {area:20}. {object:1166} stands in the farmhouse at the {area:219}, among them: {npc:1646}' compass is inside.\nCareful: the Pillagers and Looters crowd the Alexston farm and the quarry entrance. Pull one out into the open before fighting it.",
+  "tr": "Defias Pillager ve Looter'lar {area:108}'in batısında, kıyı yolu ile {area:20} arasındaki çiftlikleri tutar. {object:1166}, onların arasında, {area:219} çiftlik evinde durur: {npc:1646}'un pusulası içinde.\nDikkat: Pillager ve Looter'lar Alexston çiftliğine ve taş ocağı girişine yığılır. Dövüşmeden önce birini açığa çek.",
+  "comment": "{area:108} Sentinel Hill · {area:20} Moonbrook · {object:1166} Alexston's Chest · {area:219} Alexston Farmstead · {npc:1646} Baros Alexston | plural, as words: Defias Pillagers = {npc:589} Defias Pillager",
+  "fa": "Defias Pillagerها و Looterها مزرعه‌های غرب {area:108}، بین جادهٔ ساحلی و {area:20}، را در دست دارند. {object:1166} میان آن‌ها، در خانهٔ مزرعهٔ {area:219} است: قطب‌نمای {npc:1646} داخل آن است.\nمراقب باش: Pillagerها و Looterها در مزرعهٔ Alexston و ورودی معدن سنگ جمع‌اند. قبل از جنگیدن، یکی را به فضای باز پول کن."
+ },
+ {
+  "en": "{item:2998}, from {object:1166}",
+  "tr": "{item:2998}, {object:1166}'ten",
+  "comment": "{item:2998} A Simple Compass · {object:1166} Alexston's Chest",
+  "fa": "{item:2998}، از {object:1166}"
+ },
+ {
+  "en": "{npc:523}, on the south side of the hill",
+  "tr": "{npc:523}, tepenin güney tarafında",
+  "comment": "Step 49: Sentinel Hill | {npc:523} Thor",
+  "fa": "{npc:523}، در سمت جنوب تپه"
+ },
+ {
+  "en": "{npc:376} is in the Cathedral of Light.",
+  "tr": "{npc:376}, Cathedral of Light'ta.",
+  "comment": "Step 51: High Priestess Laurena | {npc:376} High Priestess Laurena",
+  "fa": "{npc:376} در Cathedral of Light است."
+ },
+ {
+  "en": "{npc:6171} and {npc:6173} are in the Cathedral of Light; {npc:6174} stands in the {object:2096} and asks for ten {item:2589} (humanoids drop it; the Auction House sells it).",
+  "tr": "{npc:6171} ve {npc:6173}, Cathedral of Light'ta; {npc:6174} {object:2096} içinde durur ve on {item:2589} ister (insansılar düşürür; Auction House'ta da satılır).",
+  "comment": "Step 53: The Tome of Divinity | {npc:6171} Duthorian Rall · {npc:6173} Gazin Tenorm · {npc:6174} Stephanie Turner · {object:2096} Trade District · {item:2589} Linen Cloth",
+  "fa": "{npc:6171} و {npc:6173} در Cathedral of Light هستند؛ {npc:6174} در {object:2096} ایستاده و ده {item:2589} می‌خواهد (humanoidها آن را دراپ می‌کنند؛ Auction House هم آن را می‌فروشد)."
+ },
+ {
+  "en": "Right-click the {quest:2998} he gives you",
+  "tr": "Sana verdiği {quest:2998} eşyasına sağ tıkla",
+  "comment": "{quest:2998} Tome of Divinity",
+  "fa": "روی {quest:2998} که به تو می‌دهد راست‌کلیک کن"
+ },
+ {
+  "en": "{item:2589}: you have it from {zone:1436}'s Defias; if not, buy it at the Auction House in the {object:2096}",
+  "tr": "",
+  "comment": "{item:2589} Linen Cloth · {zone:1436} Westfall · {object:2096} Trade District",
+  "fa": "{item:2589}: آن را از Defiasهای {zone:1436} داری؛ اگر نه، از Auction House در {object:2096} بخرش"
+ },
+ {
+  "en": "{npc:6172}, by {area:86} in Elwynn, on the road to Redridge",
+  "tr": "{npc:6172}, Elwynn'de {area:86} gölünün yanında, Redridge yolunda",
+  "comment": "{npc:6172} Henze Faulk · {area:86} Stone Cairn Lake",
+  "fa": "{npc:6172}، کنار {area:86} در Elwynn، در جادهٔ Redridge"
+ },
+ {
+  "en": "{zone:1453}'s {object:28027}",
+  "tr": "{zone:1453}'deki {object:28027}",
+  "comment": "Step 54: Stormwind | {zone:1453} Stormwind · {object:28027} Dwarven District",
+  "fa": "{object:28027} در {zone:1453}"
+ },
+ {
+  "en": "Tram to {zone:1455}",
+  "tr": "{zone:1455}'a giden tram",
+  "comment": "Step 55: Tram to Ironforge | {zone:1455} Ironforge",
+  "fa": "ترام به {zone:1455}"
+ },
+ {
+  "en": "Shaman training",
+  "tr": "Shaman eğitimi",
+  "comment": "Step 56: Shaman training",
+  "fa": "آموزش Shaman"
+ },
+ {
+  "en": "Head to {zone:1453}. It has no shaman trainer: take the {area:2257} from the {object:28027} to {area:1537}, learn the {area:1537} flight path from {npc:1573} in the {object:32372}, train with {npc:258098}, then ride the tram back for the boat.",
+  "tr": "",
+  "comment": "{zone:1453} Stormwind · {area:2257} Deeprun Tram · {object:28027} Dwarven District · {area:1537} Ironforge · {npc:1573} Gryth Thurden · {object:32372} Great Forge · {npc:258098} Eldrun Stormbreaker | was: [\"Head to {zone:1453}. It has no shaman trainer: take the {area:2257} from the {object:28027} to {zone:1455}, train with {npc:258098}, then ride the tram back for the boat.\"] = \"{zone:1453}'e git. Orada Shaman eğitmeni yok: {object:28027}'ten {area:2257} ile {zone:1455}'a geç, {npc:258098} ile eğitim al, sonra gemi için tramla geri dön.\"",
+  "fa": "به {zone:1453} برو. آنجا مربی Shaman ندارد: از {object:28027} سوار {area:2257} شو و به {area:1537} برو، مسیر پرواز {area:1537} را از {npc:1573} در {object:32372} یاد بگیر، پیش {npc:258098} آموزش ببین، بعد با ترام برگرد تا به کشتی برسی."
+ },
+ {
+  "en": "{npc:1573}, in the {object:32372}",
+  "tr": "{npc:1573}, {object:32372} içinde",
+  "comment": "{npc:1573} Gryth Thurden · {object:32372} Great Forge",
+  "fa": "{npc:1573}، در {object:32372}"
+ },
+ {
+  "en": "For your {area:16919} run: the {area:2257} from the {object:28027} to {zone:1455}.",
+  "tr": "{area:16919} zindanı için: {object:28027}'ten {area:2257} ile {zone:1455}'a git.",
+  "comment": "Step 57: Tram to Ironforge | {area:16919} Hall of Thanes · {area:2257} Deeprun Tram · {object:28027} Dwarven District · {zone:1455} Ironforge",
+  "fa": "برای ران {area:16919}: از {object:28027} سوار {area:2257} شو و به {zone:1455} برو."
+ },
+ {
+  "en": "{npc:265003} and {npc:264943}",
+  "tr": "{npc:265003} ve {npc:264943}",
+  "comment": "Step 58: Thom Filch and Afadra Dunwall | {npc:265003} Thom Filch · {npc:264943} Afadra Dunwall",
+  "fa": "{npc:265003} و {npc:264943}"
+ },
+ {
+  "en": "For your {area:16919} run: learn the {area:1537} flight path from {npc:1573} in the {object:32372} on the way across town. {npc:265003} and {npc:264943} stand a few steps apart on the city's west side, west of the {object:171709}. The hall's door is a short walk further west.",
+  "tr": "",
+  "comment": "{area:16919} Hall of Thanes · {area:1537} Ironforge · {npc:1573} Gryth Thurden · {object:32372} Great Forge · {npc:265003} Thom Filch · {npc:264943} Afadra Dunwall · {object:171709} High Seat",
+  "fa": "برای ران {area:16919}: در مسیر عبور از شهر، مسیر پرواز {area:1537} را از {npc:1573} در {object:32372} یاد بگیر. {npc:265003} و {npc:264943} در سمت غرب شهر، غرب {object:171709}، چند قدم از هم ایستاده‌اند. درِ تالار کمی غرب‌تر است، با یک پیاده‌روی کوتاه."
+ },
+ {
+  "en": "{area:16919} is a dungeon for a group of five at about level 15 to 16, under {zone:1455}. Its door is on the west side of the city, a short walk west of {npc:264943}.\nInside: the Enraged Apparitions and Tormented Souls are {npc:264943}'s, the Dwarven Heirlooms Thom's, and {npc:261319}, the {object:147516} commander deep in the vaults, carries the head King Magni wants. A {npc:265002} inside gives An Ancient Grudge, for {npc:261306}, and takes it back there; a {item:281030} found inside starts a quest for King Magni.",
+  "tr": "{area:16919}, {zone:1455} altında, yaklaşık 15-16. seviyede beş kişilik bir grup için bir zindandır. Kapısı şehrin batı tarafında, {npc:264943}'un biraz batısında.\nİçeride: Enraged Apparition ve Tormented Soul'lar {npc:264943}'un görevi için, Dwarven Heirloom'lar Thom'un görevi için; mahzenlerin derinlerindeki {object:147516} komutanı {npc:261319} ise King Magni'nin istediği kafayı taşır. İçerideki bir {npc:265002}, {npc:261306} için An Ancient Grudge görevini verir ve teslimini de orada alır; içeride bulunan bir {item:281030} King Magni için bir görev başlatır.",
+  "comment": "{area:16919} Hall of Thanes · {zone:1455} Ironforge · {npc:264943} Afadra Dunwall · {npc:261319} Durgen Dirgehammer · {object:147516} Dark Iron · {npc:265002} Ghostly Attendant · {npc:261306} Faldrim Anvilmar · {item:281030} Treaty of Understanding | plural, as words: Enraged Apparitions = {npc:263389} Enraged Apparition · Tormented Souls = {npc:263390} Tormented Soul · Dwarven Heirlooms = {item:274289} Dwarven Heirloom",
+  "fa": "{area:16919} دانجنی برای گروه پنج‌نفرهٔ حدود لول 15 تا 16، زیر {zone:1455} است. درش در سمت غرب شهر، کمی غرب {npc:264943} است.\nداخل: Enraged Apparitionها و Tormented Soulها مال {npc:264943} هستند، Dwarven Heirloomها مال Thom، و {npc:261319}، فرماندهٔ {object:147516} در اعماق سرداب‌ها، سری را دارد که King Magni می‌خواهد. یک {npc:265002} در داخل، An Ancient Grudge را برای {npc:261306} می‌دهد و همان‌جا هم تحویلش می‌گیرد؛ یک {item:281030} که داخل پیدا می‌شود کوئستی برای King Magni شروع می‌کند."
+ },
+ {
+  "en": "{quest:96403}: the heirlooms, inside",
+  "tr": "{quest:96403}: yadigârlar, içeride",
+  "comment": "{quest:96403} Important Heirlooms",
+  "fa": "{quest:96403}: heirloomها، داخل"
+ },
+ {
+  "en": "{quest:96394}, inside",
+  "tr": "{quest:96394}, içeride",
+  "comment": "{quest:96394} The Restless Dead",
+  "fa": "{quest:96394}، داخل"
+ },
+ {
+  "en": "{quest:96393}: {npc:261319}, inside",
+  "tr": "{quest:96393}: {npc:261319}, içeride",
+  "comment": "{quest:96393} Old Ironforge Incursion · {npc:261319} Durgen Dirgehammer",
+  "fa": "{quest:96393}: {npc:261319}، داخل"
+ },
+ {
+  "en": "{quest:96393}: King Magni sits on the {object:171709}, east of the hall's door.",
+  "tr": "{quest:96393}: King Magni, salonun kapısının doğusundaki {object:171709} üzerinde oturur.",
+  "comment": "Step 62: King Magni Bronzebeard | {quest:96393} Old Ironforge Incursion · {object:171709} High Seat",
+  "fa": "{quest:96393}: King Magni روی {object:171709}، شرق درِ تالار، نشسته است."
+ },
+ {
+  "en": "Back to {zone:1453}",
+  "tr": "{zone:1453}'e dön",
+  "comment": "Step 64: Back to Stormwind | {zone:1453} Stormwind",
+  "fa": "برگرد به {zone:1453}"
+ },
+ {
+  "en": "Ride the tram back from {object:171524} to {zone:1453}'s {object:28027}.",
+  "tr": "{object:171524}'dan tramla {zone:1453}'deki {object:28027}'e dön.",
+  "comment": "{object:171524} Tinker Town · {zone:1453} Stormwind · {object:28027} Dwarven District",
+  "fa": "با ترام از {object:171524} به {object:28027} در {zone:1453} برگرد."
+ },
+ {
+  "en": "Tram to {zone:1453}",
+  "tr": "{zone:1453}'e giden tram",
+  "comment": "{zone:1453} Stormwind",
+  "fa": "ترام به {zone:1453}"
+ },
+ {
+  "en": "Trainers: {object:2100} (Warriors, Rogues), the Cathedral (Paladins, Priests), the {object:2101} (Mages, Warlocks), the {object:28027} (Hunters), the Park (Druids).",
+  "tr": "Eğitmenler: {object:2100} (Warrior, Rogue), Cathedral (Paladin, Priest), {object:2101} (Mage, Warlock), {object:28027} (Hunter), Park (Druid).",
+  "comment": "Step 65: Stormwind | {object:2100} Old Town · {object:2101} Mage Quarter · {object:28027} Dwarven District",
+  "fa": "مربی‌ها: {object:2100} (Warriorها، Rogueها)، Cathedral (Paladinها، Priestها)، {object:2101} (Mageها، Warlockها)، {object:28027} (Hunterها)، Park (Druidها)."
+ },
+ {
+  "en": "In through the main gate (already done if you are in the city)",
+  "tr": "Ana kapıdan içeri gir (şehirdeysen zaten yaptın)",
+  "comment": "",
+  "fa": "از درِ اصلی وارد شو (اگر در شهری، از قبل انجام شده)"
+ },
+ {
+  "en": "Level 12, 14 and 16 spells",
+  "tr": "12, 14 ve 16. seviye büyüleri",
+  "comment": "",
+  "fa": "اسپل‌های لول 12، 14 و 16"
+ },
+ {
+  "en": "Ride the tram back: it comes out in {zone:1453}'s {object:28027}, where the errands below start.",
+  "tr": "Tramla geri dön: {zone:1453}'deki {object:28027}'e çıkar; aşağıdaki işler orada başlar.",
+  "comment": "Step 66: Back to Stormwind | {zone:1453} Stormwind · {object:28027} Dwarven District",
+  "fa": "با ترام برگرد: در {object:28027} در {zone:1453} بیرون می‌آید، جایی که کارهای پایین از آنجا شروع می‌شوند."
+ },
+ {
+  "en": "{item:2449} for Gathering the Cure (6123) in {zone:1439}: {npc:1313}, Alchemy Supplies; herbalists pick it there instead",
+  "tr": "{zone:1439}'daki Gathering the Cure (6123) görevi için {item:2449}: {npc:1313}, Alchemy Supplies; Herbalism yapanlar ise onu orada toplar",
+  "comment": "Step 67: Stormwind | {item:2449} Earthroot · {zone:1439} Darkshore · {npc:1313} Maria Lumere",
+  "fa": "{item:2449} برای Gathering the Cure (6123) در {zone:1439}: {npc:1313}، Alchemy Supplies؛ herbalistها به‌جای آن، آن را همان‌جا می‌چینند"
+ },
+ {
+  "en": "{npc:1416}: his package for {npc:1343} in {zone:1432}, later on the route",
+  "tr": "{npc:1416}: rotanın ilerisinde {zone:1432}'daki {npc:1343} için paketi",
+  "comment": "{npc:1416} Grimand Elmore · {npc:1343} Mountaineer Stormpike · {zone:1432} Loch Modan",
+  "fa": "{npc:1416}: بسته‌اش برای {npc:1343} در {zone:1432}، جلوتر در مسیر"
+ },
+ {
+  "en": "{npc:7232}, {object:28027}: for his brother in {area:442}",
+  "tr": "{npc:7232}, {object:28027}: {area:442}'deki kardeşi için",
+  "comment": "{npc:7232} Borgus Steelhand · {object:28027} Dwarven District · {area:442} Auberdine",
+  "fa": "{npc:7232}، {object:28027}: برای برادرش در {area:442}"
+ },
+ {
+  "en": "{npc:268568}, in the Park: wrapped reading material for the Royal Library",
+  "tr": "",
+  "comment": "{npc:268568} Roy Lewells",
+  "fa": "{npc:268568}، در Park: مطالب خواندنی بسته‌بندی‌شده برای Royal Library"
+ },
+ {
+  "en": "{npc:2504}, in {object:2117}'s Royal Library",
+  "tr": "",
+  "comment": "{npc:2504} Donyal Tovald · {object:2117} Stormwind Keep",
+  "fa": "{npc:2504}، در Royal Library در {object:2117}"
+ },
+ {
+  "en": "talk to the trainer",
+  "tr": "eğitmenle konuş",
+  "comment": "Step 68: Gelman Stonehand",
+  "fa": "با مربی صحبت کن"
+ },
+ {
+  "en": "{npc:5497}, Wizard's Sanctum: {quest:1861}",
+  "tr": "{npc:5497}, Wizard's Sanctum: {quest:1861}",
+  "comment": "Step 71: Jennea Cannon | {npc:5497} Jennea Cannon · {quest:1861} Mirror Lake",
+  "fa": "{npc:5497}، Wizard's Sanctum: {quest:1861}"
+ },
+ {
+  "en": "While you're here: learn {spell:202} from {npc:11867} ({object:2096}, 10 silver); two-handers level a Warrior fastest.",
+  "tr": "Buradayken: {npc:11867}'den {spell:202} öğren ({object:2096}, 10 gümüş); Warrior en hızlı iki elli silahla seviye atlar.",
+  "comment": "Step 73: Woo Ping | {spell:202} Two-Handed Swords · {npc:11867} Woo Ping · {object:2096} Trade District",
+  "fa": "حالا که اینجایی: {spell:202} را از {npc:11867} یاد بگیر ({object:2096}، 10 سیلور)؛ Warrior با سلاح دو دستی سریع‌تر از همه لول می‌گیرد."
+ },
+ {
+  "en": "While you're here: learn {spell:202} from {npc:11867} ({object:2096}, 10 silver); two-handers level a Paladin fastest.",
+  "tr": "Buradayken: {npc:11867}'den {spell:202} öğren ({object:2096}, 10 gümüş); Paladin en hızlı iki elli silahla seviye atlar.",
+  "comment": "Step 74: Woo Ping | {spell:202} Two-Handed Swords · {npc:11867} Woo Ping · {object:2096} Trade District",
+  "fa": "حالا که اینجایی: {spell:202} را از {npc:11867} یاد بگیر ({object:2096}، 10 سیلور)؛ Paladin با سلاح دو دستی سریع‌تر از همه لول می‌گیرد."
+ },
+ {
+  "en": "While you're here: learn Staves from {npc:11867} ({object:2096}, 10 silver); a Hunter's melee weapon is mostly its stats, and two-handers carry the most.",
+  "tr": "Buradayken: {npc:11867}'den Staves öğren ({object:2096}, 10 gümüş); Hunter'ın yakın dövüş silahı çoğunlukla statları için taşınır ve en çok statı iki elli silahlar verir.",
+  "comment": "Step 75: Woo Ping | {npc:11867} Woo Ping · {object:2096} Trade District",
+  "fa": "حالا که اینجایی: Staves را از {npc:11867} یاد بگیر ({object:2096}، 10 سیلور)؛ سلاح میلی Hunter بیشتر به خاطر استت‌هایش است و سلاح‌های دو دستی بیشترین استت را دارند."
+ },
+ {
+  "en": "While you're here: learn Swords from {npc:11867} ({object:2096}, 10 silver); a sword in the main hand levels a Rogue steadily.",
+  "tr": "Buradayken: {npc:11867}'den Swords öğren ({object:2096}, 10 gümüş); ana elde bir kılıçla Rogue istikrarlı biçimde seviye atlar.",
+  "comment": "Step 76: Woo Ping | {npc:11867} Woo Ping · {object:2096} Trade District",
+  "fa": "حالا که اینجایی: Swords را از {npc:11867} یاد بگیر ({object:2096}، 10 سیلور)؛ با شمشیر در دست اصلی، Rogue پیوسته لول می‌گیرد."
+ },
+ {
+  "en": "While you're here: learn Staves from {npc:11867} ({object:2096}, 10 silver); a staff carries more spell stats than a one-hander while you level.",
+  "tr": "Buradayken: {npc:11867}'den Staves öğren ({object:2096}, 10 gümüş); seviye atlarken bir asa, tek elli bir silahtan daha çok büyü statı taşır.",
+  "comment": "Step 77: Woo Ping | {npc:11867} Woo Ping · {object:2096} Trade District",
+  "fa": "حالا که اینجایی: Staves را از {npc:11867} یاد بگیر ({object:2096}، 10 سیلور)؛ وقتی لول می‌گیری، عصا استت اسپل بیشتری از سلاح یک‌دستی دارد."
+ },
+ {
+  "en": "{npc:5494} sells fishing supplies along the canal just west of the {object:2096}; {npc:267118} fishes at the harbor, on the way to the boat.",
+  "tr": "{npc:5494}, {object:2096}'in hemen batısındaki kanal boyunca balıkçılık malzemeleri satar; {npc:267118} gemiye giden yolda, limanda balık tutar.",
+  "comment": "Step 79: Fishin' Time | {npc:5494} Catherine Leland · {object:2096} Trade District · {npc:267118} Gilbert Gray",
+  "fa": "{npc:5494} در امتداد کانال، درست غرب {object:2096}، لوازم ماهی‌گیری می‌فروشد؛ {npc:267118} در مسیر کشتی، در بندر ماهی می‌گیرد."
+ },
+ {
+  "en": "{item:6529}, from {npc:5494}",
+  "tr": "{item:6529}, {npc:5494}'dan",
+  "comment": "{item:6529} Shiny Bauble · {npc:5494} Catherine Leland",
+  "fa": "{item:6529}، از {npc:5494}"
+ }
+]

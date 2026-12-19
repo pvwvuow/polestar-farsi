@@ -1,0 +1,3830 @@
+[
+  {
+    "group": "Core/Commands.lua",
+    "en": "Toggle guide window",
+    "tr": "Rehber penceresini aç/kapat",
+    "fa": "باز/بسته کردن پنجرهٔ راهنمایی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Next step",
+    "tr": "Sonraki adım",
+    "fa": "مرحلهٔ بعد"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Previous step",
+    "tr": "Önceki adım",
+    "fa": "مرحلهٔ قبل"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Use quest item",
+    "tr": "Görev eşyasını kullan",
+    "fa": "استفاده از آیتم کوئست"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Target quest mob",
+    "tr": "Görev yaratığını hedef al",
+    "fa": "هدف گرفتن ماب کوئست"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Target and ping",
+    "tr": "Hedef al ve pingle",
+    "fa": "هدف گرفتن و پینگ"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Use Hearthstone",
+    "tr": "Hearthstone kullan",
+    "fa": "استفاده از Hearthstone"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "No guide selected. Use /polestar guides to pick one.",
+    "tr": "Seçili rehber yok. Bir tane seçmek için /polestar guides kullan.",
+    "fa": "راهنمایی‌ای انتخاب نشده. برای انتخاب یکی از /polestar guides استفاده کن."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Look at the next step (skips nothing)",
+    "tr": "Sonraki adıma bak (hiçbir şeyi atlamaz)",
+    "fa": "نگاه کردن به مرحلهٔ بعد (چیزی رد نمی‌شود)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Look at the step before",
+    "tr": "Önceki adıma bak",
+    "fa": "نگاه کردن به مرحلهٔ قبلی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Skip the step shown, for good (the window offers the undo)",
+    "tr": "Gösterilen adımı kalıcı olarak atla (pencere geri almayı sunar)",
+    "fa": "رد کردن همیشگی مرحلهٔ نمایش‌داده‌شده (پنجره امکان برگرداندن را می‌دهد)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Cleared ticks, skips and the step you were looking at for this guide.",
+    "tr": "Bu rehber için işaretler, atlamalar ve baktığın adım temizlendi.",
+    "fa": "تیک‌ها، ردکردن‌ها و مرحله‌ای که داشتی نگاه می‌کردی برای این راهنمایی پاک شد."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Clear ticks and skips for the current guide",
+    "tr": "Geçerli rehberin işaretlerini ve atlamalarını temizle",
+    "fa": "پاک کردن تیک‌ها و ردکردن‌های راهنمایی فعلی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Current guide: %s (%s)",
+    "tr": "Geçerli rehber: %s (%s)",
+    "fa": "راهنمایی فعلی: %s (%s)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "No guide selected.",
+    "tr": "Seçili rehber yok.",
+    "fa": "راهنمایی‌ای انتخاب نشده."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Unknown guide '%s'.",
+    "tr": "Bilinmeyen rehber: '%s'.",
+    "fa": "راهنمایی ناشناخته «%s»."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Guide: %s",
+    "tr": "Rehber: %s",
+    "fa": "راهنمایی: %s"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Switch to a guide by id",
+    "tr": "ID ile bir rehbere geç",
+    "fa": "رفتن به راهنمایی با شناسه"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "%s: complete (%d/%d steps).",
+    "tr": "%s: tamamlandı (%d/%d adım).",
+    "fa": "%s: کامل شد (%d/%d مرحله)."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "%s: step %d of %d (%d/%d done)",
+    "tr": "%s: adım %d/%d (%d/%d bitti)",
+    "fa": "%s: مرحلهٔ %d از %d (%d/%d انجام شده)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Show the current guide and step",
+    "tr": "Geçerli rehberi ve adımı göster",
+    "fa": "نمایش راهنمایی و مرحلهٔ فعلی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Open guides:",
+    "tr": "Açık rehberler:",
+    "fa": "راهنمایی‌های باز:"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "complete",
+    "tr": "tamamlandı",
+    "fa": "کامل"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "step %d of %d",
+    "tr": "adım %d/%d",
+    "fa": "مرحلهٔ %d از %d"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "List the open guide tabs",
+    "tr": "Açık rehber sekmelerini listele",
+    "fa": "فهرست تب‌های باز راهنمایی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "No tab %s; %d open.",
+    "tr": "%s numaralı sekme yok; %d açık.",
+    "fa": "تب %s وجود ندارد؛ %d تب باز است."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Switch to guide tab <n>",
+    "tr": "<n> numaralı rehber sekmesine geç",
+    "fa": "رفتن به تب راهنمایی <n>"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Close the current guide tab",
+    "tr": "Geçerli rehber sekmesini kapat",
+    "fa": "بستن تب راهنمایی فعلی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "No choice of route here: this guide has one way on.",
+    "tr": "Burada rota seçimi yok: bu rehberin tek bir devamı var.",
+    "fa": "اینجا انتخاب مسیر وجود ندارد: این راهنمایی فقط یک راه ادامه دارد."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Choose (or change) where to level next",
+    "tr": "Sonra nerede seviye atlayacağını seç (ya da değiştir)",
+    "fa": "انتخاب (یا تغییر) محل بعدی لول‌آپ"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "No position here: the game gives none in instances and on some maps.",
+    "tr": "Burada konum yok: oyun zindanlarda ve bazı haritalarda konum vermiyor.",
+    "fa": "اینجا موقعیتی وجود ندارد: بازی در اینستنس‌ها و بعضی نقشه‌ها موقعیت نمی‌دهد."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "For another goal, add %s",
+    "tr": "Başka bir hedef için %s ekle",
+    "fa": "برای هدف دیگری، %s را اضافه کن"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Your position",
+    "tr": "Konumun",
+    "fa": "موقعیت تو"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Print your map and position as guide lines",
+    "tr": "Haritanı ve konumunu rehber satırları olarak yazdır",
+    "fa": "چاپ نقشه و موقعیت تو به‌صورت خط‌های راهنمایی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Report a problem with the step on screen",
+    "tr": "Ekrandaki adımla ilgili bir sorun bildir",
+    "fa": "گزارش مشکل مرحلهٔ روی صفحه"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "The invite to the Polestar Discord",
+    "tr": "Polestar Discord sunucusunun davet bağlantısı",
+    "fa": "دعوت به Discord ‏Polestar"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Community guides",
+    "tr": "Topluluk rehberleri",
+    "fa": "راهنمایی‌های کامیونیتی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Open the Community guides page",
+    "tr": "Topluluk rehberleri sayfasını aç",
+    "fa": "باز کردن صفحهٔ راهنمایی‌های کامیونیتی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Step action: NPC, quest item, mob or Hearthstone",
+    "tr": "Adım eylemi: NPC, görev eşyası, yaratık veya Hearthstone",
+    "fa": "اکشن مرحله: NPC، آیتم کوئست، ماب یا Hearthstone"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Use the route's Hearthstone or teleport",
+    "tr": "Rotanın Hearthstone'unu veya ışınlanmasını kullan",
+    "fa": "استفاده از Hearthstone یا تلپورت مسیر"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Browse the guide with the gamepad",
+    "tr": "Rehberde gamepad ile gezin",
+    "fa": "مرور راهنمایی با گیم‌پد"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Open the guide menu",
+    "tr": "Rehber menüsünü aç",
+    "fa": "باز کردن منوی راهنمایی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Browse guide (gamepad)",
+    "tr": "Rehberde gezin (gamepad)",
+    "fa": "مرور راهنمایی (گیم‌پد)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Delete cheapest junk",
+    "tr": "En ucuz çöp eşyayı sil",
+    "fa": "حذف ارزان‌ترین جانک"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Open the Gamepad page: button names and bindings",
+    "tr": "Gamepad sayfasını aç: düğme adları ve atamalar",
+    "fa": "باز کردن صفحهٔ گیم‌پد: نام دکمه‌ها و بایندها"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Target rare",
+    "tr": "Nadir yaratığı hedef al",
+    "fa": "هدف گرفتن ریر"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Next waypoint",
+    "tr": "Sonraki hedef noktası",
+    "fa": "نقطهٔ مسیر بعدی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Previous waypoint",
+    "tr": "Önceki hedef noktası",
+    "fa": "نقطهٔ مسیر قبلی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "List the quests in your log the route never hands in",
+    "tr": "Görev günlüğünde olup rotada hiç teslim edilmeyen görevleri listele",
+    "fa": "فهرست کوئست‌های لاگ تو که مسیر هیچ‌وقت تحویلشان نمی‌دهد"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Show what's new in this version",
+    "tr": "Bu sürümdeki yenilikleri göster",
+    "fa": "نمایش تازه‌های این نسخه"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Nothing to skip: the guide has no step open.",
+    "tr": "Atlanacak bir şey yok: rehberde açık adım yok.",
+    "fa": "چیزی برای رد کردن نیست: راهنمایی مرحلهٔ بازی ندارد."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Reopen closed tab",
+    "tr": "Kapatılan sekmeyi yeniden aç",
+    "fa": "باز کردن دوبارهٔ تب بسته‌شده"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "No closed tab to reopen.",
+    "tr": "Yeniden açılacak kapalı sekme yok.",
+    "fa": "تب بسته‌شده‌ای برای باز کردن دوباره نیست."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Reopen the last guide tab you closed",
+    "tr": "Kapattığın son rehber sekmesini yeniden aç",
+    "fa": "باز کردن دوبارهٔ آخرین تب راهنمایی‌ای که بستی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Hide/show Polestar",
+    "tr": "Polestar'ı gizle/göster",
+    "fa": "مخفی/نمایش Polestar"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Hiding Polestar keeps the arrow.",
+    "tr": "Polestar gizlenince ok kalır.",
+    "fa": "مخفی کردن Polestar فلش را نگه می‌دارد."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Hiding Polestar hides the arrow too.",
+    "tr": "Polestar gizlenince ok da gizlenir.",
+    "fa": "مخفی کردن Polestar فلش را هم مخفی می‌کند."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Polestar is hidden: /polestar hide or the minimap button shows it again.",
+    "tr": "Polestar gizli: /polestar hide ya da mini harita düğmesi onu yeniden gösterir.",
+    "fa": "Polestar مخفی است: /polestar hide یا دکمهٔ مینی‌مپ دوباره نمایشش می‌دهد."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Hide or show everything Polestar shows (hide arrow: keep the arrow when hidden)",
+    "tr": "Polestar'ın gösterdiği her şeyi gizle ya da göster (hide arrow: gizliyken oku koru)",
+    "fa": "مخفی یا نمایش همهٔ چیزهایی که Polestar نشان می‌دهد (hide arrow: نگه داشتن فلش هنگام مخفی بودن)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Set Polestar up again, a page at a time (Install)",
+    "tr": "Polestar'ı sayfa sayfa yeniden kur (Kurulum)",
+    "fa": "تنظیم دوبارهٔ Polestar، صفحه‌به‌صفحه (Install)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Opens Install, as /polestar install does",
+    "tr": "Kurulumu açar (/polestar install ile aynı)",
+    "fa": "باز کردن Install، مثل کاری که /polestar install می‌کند"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Pause the guide",
+    "tr": "Rehberi duraklat",
+    "fa": "متوقف کردن راهنمایی"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Mark as junk",
+    "tr": "Çöp olarak işaretle",
+    "fa": "علامت‌گذاری به‌عنوان جانک"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Mark to keep",
+    "tr": "Saklanacak olarak işaretle",
+    "fa": "علامت‌گذاری برای نگه داشتن"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Find a setting by asking, such as: how do I hide the arrow?",
+    "tr": "Bir ayarı soru sorarak bul, örneğin: oku nasıl gizlerim?",
+    "fa": "پیدا کردن تنظیم با پرسیدن، مثلاً: چطور فلش را مخفی کنم؟"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Memory before and after a full garbage collection (what is left is what Polestar keeps):",
+    "tr": "Tam bir çöp toplama öncesi ve sonrası bellek (geriye kalan, Polestar'ın tuttuğu kısımdır):",
+    "fa": "حافظه قبل و بعد از جمع‌آوری کامل زباله (آنچه می‌ماند چیزی است که Polestar نگه می‌دارد):"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "All of Polestar: %s -> %s (%s was garbage)",
+    "tr": "Polestar'ın tamamı: %s -> %s (%s çöptü)",
+    "fa": "کل Polestar: %s -> %s (%s زباله بود)"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Show Polestar's memory before and after a full garbage collection",
+    "tr": "Polestar'ın belleğini tam bir çöp toplama öncesinde ve sonrasında göster",
+    "fa": "نمایش حافظهٔ Polestar قبل و بعد از جمع‌آوری کامل زباله"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "List gear upgrades ahead on your route",
+    "tr": "Rotandaki ekipman yükseltmelerini listele",
+    "fa": "فهرست آپگریدهای گیر پیش رو در مسیرت"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Go to a place",
+    "tr": "Bir yere git",
+    "fa": "رفتن به یک مکان"
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Cleared every tick, skip and saved step for this guide. It starts at the first quest you can take.",
+    "tr": "Bu rehberdeki tüm işaretler, atlamalar ve kayıtlı adım temizlendi. Rehber, alabileceğin ilk görevden başlar.",
+    "fa": "همهٔ تیک‌ها، ردکردن‌ها و مرحلهٔ ذخیره‌شدهٔ این راهنمایی پاک شد. از اولین کوئستی که می‌توانی بگیری شروع می‌شود."
+  },
+  {
+    "group": "Core/Commands.lua",
+    "en": "Reset everything: clear every tick and skip for the current guide, also those before your last quest progress",
+    "tr": "Her şeyi sıfırla: geçerli rehberdeki tüm işaretleri ve atlamaları temizle, son görev ilerlemenden öncekiler de dahil",
+    "fa": "ریست همه‌چیز: پاک کردن همهٔ تیک‌ها و ردکردن‌های راهنمایی فعلی، حتی آن‌هایی که قبل از آخرین پیشرفت کوئستت بودند"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Fish here until %d",
+    "tr": "Beceri %d olana kadar burada balık tut",
+    "fa": "اینجا ماهیگیری کن تا %d"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Fish here",
+    "tr": "Burada balık tut",
+    "fa": "اینجا ماهیگیری کن"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Search here",
+    "tr": "Burada ara",
+    "fa": "اینجا جستجو کن"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Stay with her",
+    "tr": "Onun yanında kal",
+    "fa": "پیش او بمان"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Stay with him",
+    "tr": "Onun yanında kal",
+    "fa": "پیش او بمان"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Stay close",
+    "tr": "Yakında kal",
+    "fa": "نزدیک بمان"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "%s to go",
+    "tr": "%s kaldı",
+    "fa": "%s مانده"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Arrived",
+    "tr": "Varıldı",
+    "fa": "رسیدی"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Click the arrow for the next spot",
+    "tr": "Sonraki nokta için oka tıkla",
+    "fa": "برای نقطهٔ بعدی روی فلش کلیک کن"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Unknown zone",
+    "tr": "Bilinmeyen bölge",
+    "fa": "زون ناشناخته"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "On another continent",
+    "tr": "Başka bir kıtada",
+    "fa": "در قاره‌ای دیگر"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "%d:%02d total",
+    "tr": "toplam %d:%02d",
+    "fa": "%d:%02d در مجموع"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Polestar arrow",
+    "tr": "Polestar oku",
+    "fa": "فلش Polestar"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Drag to move.",
+    "tr": "Taşımak için sürükle.",
+    "fa": "برای جابه‌جایی بکش."
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Click for the next spot.",
+    "tr": "Sonraki nokta için tıkla.",
+    "fa": "برای نقطهٔ بعدی کلیک کن."
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Shift-drag to move.",
+    "tr": "Taşımak için Shift ile sürükle.",
+    "fa": "برای جابه‌جایی Shift را نگه دار و بکش."
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "No waypoint",
+    "tr": "Hedef noktası yok",
+    "fa": "نقطهٔ مسیری نیست"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Arrived underwater",
+    "tr": "Su altında varıldı",
+    "fa": "زیر آب رسیدی"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Under water nearby: swim down to it",
+    "tr": "Yakında, su altında: ona doğru aşağı yüz",
+    "fa": "زیر آب در نزدیکی است: به سمتش پایین شنا کن"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "%d yd below you: swim down",
+    "tr": "%d yd aşağıda: aşağı yüz",
+    "fa": "%d یارد پایین‌تر از توست: پایین شنا کن"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam %s for beasts (level %d-%d)",
+    "tr": "%s civarında dolaşıp hayvan avla (seviye %d-%d)",
+    "fa": "در %s برای جانورها بگرد (لول %d-%d)"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam %s for beasts (level %d)",
+    "tr": "%s civarında dolaşıp hayvan avla (seviye %d)",
+    "fa": "در %s برای جانورها بگرد (لول %d)"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam %s for beasts",
+    "tr": "%s civarında dolaşıp hayvan avla",
+    "fa": "در %s برای جانورها بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Loot, then skin them",
+    "tr": "Önce ganimeti topla, sonra derilerini yüz",
+    "fa": "لوت کن، بعد پوستشان را بکن"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam %s for %s",
+    "tr": "%s civarında dolaşıp %s ara",
+    "fa": "در %s برای %s بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam %s for herbs",
+    "tr": "%s civarında dolaşıp bitki topla",
+    "fa": "در %s برای گیاه‌ها بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam %s for ore",
+    "tr": "%s civarında dolaşıp cevher kaz",
+    "fa": "در %s برای سنگ معدن بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam near %s, %s, for beasts (level %d-%d)",
+    "tr": "%s, %s yakınlarında dolaşıp hayvan avla (seviye %d-%d)",
+    "fa": "نزدیک %s، %s، برای جانورها بگرد (لول %d-%d)"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam near %s, %s, for beasts (level %d)",
+    "tr": "%s, %s yakınlarında dolaşıp hayvan avla (seviye %d)",
+    "fa": "نزدیک %s، %s، برای جانورها بگرد (لول %d)"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam near %s, %s, for beasts",
+    "tr": "%s, %s yakınlarında dolaşıp hayvan avla",
+    "fa": "نزدیک %s، %s، برای جانورها بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam near %s, %s, for %s",
+    "tr": "%s, %s yakınlarında dolaşıp %s ara",
+    "fa": "نزدیک %s، %s، برای %s بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam near %s, %s, for herbs",
+    "tr": "%s, %s yakınlarında dolaşıp bitki topla",
+    "fa": "نزدیک %s، %s، برای گیاه‌ها بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Roam near %s, %s, for ore",
+    "tr": "%s, %s yakınlarında dolaşıp cevher kaz",
+    "fa": "نزدیک %s، %s، برای سنگ معدن بگرد"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Herbs show on your minimap",
+    "tr": "Bitkiler mini haritanda görünür",
+    "fa": "گیاه‌ها روی مینی‌مپت نمایش داده می‌شوند"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Veins show on your minimap",
+    "tr": "Maden damarları mini haritanda görünür",
+    "fa": "رگه‌ها روی مینی‌مپت نمایش داده می‌شوند"
+  },
+  {
+    "group": "Nav/Arrow.lua",
+    "en": "Herbs and veins show on your minimap",
+    "tr": "Bitkiler ve maden damarları mini haritanda görünür",
+    "fa": "گیاه‌ها و رگه‌ها روی مینی‌مپت نمایش داده می‌شوند"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Go to %s",
+    "tr": "Git: %s",
+    "fa": "برو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk",
+    "tr": "Yürü",
+    "fa": "پیاده برو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Follow the path",
+    "tr": "Yolu takip et",
+    "fa": "مسیر را دنبال کن"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Follow the path out",
+    "tr": "Yolu takip ederek dışarı çık",
+    "fa": "مسیر خروج را دنبال کن"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the flight master",
+    "tr": "Uçuş ustasına yürü",
+    "fa": "پیاده برو پیش مسئول پرواز"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Fly to %s",
+    "tr": "Uç: %s",
+    "fa": "پرواز کن به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Hearth to %s",
+    "tr": "Hearthstone ile git: %s",
+    "fa": "با Hearthstone برو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "%s: saves %d min",
+    "tr": "%s: %d dk kazandırır",
+    "fa": "%s: %d دقیقه صرفه‌جویی می‌کند"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Finding a walking route",
+    "tr": "Yürüyüş rotası aranıyor",
+    "fa": "در حال پیدا کردن مسیر پیاده"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Show the travel route to the current target",
+    "tr": "Geçerli hedefe giden seyahat rotasını göster",
+    "fa": "نمایش مسیر سفر به هدف فعلی"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the portal",
+    "tr": "Portala yürü",
+    "fa": "پیاده برو تا پورتال"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Take the portal to %s",
+    "tr": "Portaldan geç: %s",
+    "fa": "پورتال را بگیر به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Cast %s",
+    "tr": "%s büyüsünü kullan",
+    "fa": "%s را کست کن"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the gate into %s",
+    "tr": "Kapıdan geç: %s",
+    "fa": "از دروازه رد شو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Cross the bridge to %s",
+    "tr": "Köprüyü geç: %s",
+    "fa": "از پل رد شو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the tunnel to %s",
+    "tr": "Tünelden geç: %s",
+    "fa": "از تونل رد شو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the pass to %s",
+    "tr": "Geçitten geç: %s",
+    "fa": "از گردنه رد شو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the %s cave mouth",
+    "tr": "%s mağarasının girişine yürü",
+    "fa": "پیاده برو تا دهانهٔ غار %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the %s entrance",
+    "tr": "%s girişine yürü",
+    "fa": "پیاده برو تا ورودی %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to %s",
+    "tr": "Yürü: %s",
+    "fa": "پیاده برو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the gate in %s",
+    "tr": "%s içindeki kapıdan geç",
+    "fa": "از دروازهٔ %s رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Cross the bridge in %s",
+    "tr": "%s içindeki köprüyü geç",
+    "fa": "از پل %s رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the tunnel in %s",
+    "tr": "%s içindeki tünelden geç",
+    "fa": "از تونل %s رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the pass in %s",
+    "tr": "%s içindeki geçitten geç",
+    "fa": "از گردنهٔ %s رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the cave mouth in %s",
+    "tr": "%s içindeki mağara girişine yürü",
+    "fa": "پیاده برو تا دهانهٔ غار در %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the entrance in %s",
+    "tr": "%s içindeki girişe yürü",
+    "fa": "پیاده برو تا ورودی در %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the lift in %s",
+    "tr": "%s içindeki asansöre yürü",
+    "fa": "پیاده برو تا آسانسور در %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the gate",
+    "tr": "Kapıdan geç",
+    "fa": "از دروازه رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Cross the bridge",
+    "tr": "Köprüyü geç",
+    "fa": "از پل رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the tunnel",
+    "tr": "Tünelden geç",
+    "fa": "از تونل رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Through the pass",
+    "tr": "Geçitten geç",
+    "fa": "از گردنه رد شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the cave mouth",
+    "tr": "Mağara girişine yürü",
+    "fa": "پیاده برو تا دهانهٔ غار"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the entrance",
+    "tr": "Girişe yürü",
+    "fa": "پیاده برو تا ورودی"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the lift",
+    "tr": "Asansöre yürü",
+    "fa": "پیاده برو تا آسانسور"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "%s, Top",
+    "tr": "%s, üst",
+    "fa": "%s، بالا"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "%s, Bottom",
+    "tr": "%s, alt",
+    "fa": "%s، پایین"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Hostile town: %s",
+    "tr": "Düşman kasabası: %s",
+    "fa": "شهر دشمن: %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride the elevator up",
+    "tr": "Asansörle yukarı çık",
+    "fa": "با آسانسور بالا برو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride the elevator down",
+    "tr": "Asansörle aşağı in",
+    "fa": "با آسانسور پایین برو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride the elevator",
+    "tr": "Asansöre bin",
+    "fa": "سوار آسانسور شو"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "%s Inn",
+    "tr": "%s hanı",
+    "fa": "مسافرخانهٔ %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Detour around %s",
+    "tr": "%s çevresinden dolaş",
+    "fa": "دور %s بچرخ"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Walk to the airship dock",
+    "tr": "Hava gemisi iskelesine yürü",
+    "fa": "پیاده برو تا اسکلهٔ کشتی هوایی"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Take the airship to %s",
+    "tr": "Hava gemisiyle git: %s",
+    "fa": "کشتی هوایی را بگیر به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Learn the flight path at %s, then fly to %s",
+    "tr": "%s konumundaki uçuş noktasını öğren, sonra %s yönüne uç",
+    "fa": "مسیر پرواز در %s را یاد بگیر، بعد پرواز کن به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the boat",
+    "tr": "Binekle gemiye git",
+    "fa": "سواره برو تا قایق"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the zeppelin tower",
+    "tr": "Binekle zeplin kulesine git",
+    "fa": "سواره برو تا برج زپلین"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the airship dock",
+    "tr": "Binekle hava gemisi iskelesine git",
+    "fa": "سواره برو تا اسکلهٔ کشتی هوایی"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the Deeprun Tram",
+    "tr": "Binekle Deeprun Tram'a git",
+    "fa": "سواره برو تا Deeprun Tram"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the portal",
+    "tr": "Binekle portala git",
+    "fa": "سواره برو تا پورتال"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the %s cave mouth",
+    "tr": "Binekle %s mağarasının girişine git",
+    "fa": "سواره برو تا دهانهٔ غار %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the %s entrance",
+    "tr": "Binekle %s girişine git",
+    "fa": "سواره برو تا ورودی %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the cave mouth in %s",
+    "tr": "Binekle %s içindeki mağara girişine git",
+    "fa": "سواره برو تا دهانهٔ غار در %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the entrance in %s",
+    "tr": "Binekle %s içindeki girişe git",
+    "fa": "سواره برو تا ورودی در %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the cave mouth",
+    "tr": "Binekle mağara girişine git",
+    "fa": "سواره برو تا دهانهٔ غار"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ride to the entrance",
+    "tr": "Binekle girişe git",
+    "fa": "سواره برو تا ورودی"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Known flight paths forgotten: open a flight map on each continent to settle them again.",
+    "tr": "Bilinen uçuş noktaları unutuldu: yeniden kaydetmek için her kıtada bir uçuş haritası aç.",
+    "fa": "مسیرهای پرواز شناخته‌شده فراموش شدند: در هر قاره یک نقشهٔ پرواز باز کن تا دوباره ثبت شوند."
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "No flight paths known yet: open a flight map to record them.",
+    "tr": "Henüz bilinen uçuş noktası yok: kaydetmek için bir uçuş haritası aç.",
+    "fa": "هنوز مسیر پروازی شناخته‌شده نیست: برای ثبتشان یک نقشهٔ پرواز باز کن."
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Known flight paths (%d): %s",
+    "tr": "Bilinen uçuş noktaları (%d): %s",
+    "fa": "مسیرهای پرواز شناخته‌شده (%d): %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "List the flight paths Polestar knows you have (reset: forget them)",
+    "tr": "Polestar'ın sende olduğunu bildiği uçuş noktalarını listele (reset: unut)",
+    "fa": "فهرست مسیرهای پروازی که Polestar می‌داند داری (reset: فراموششان کن)"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Faster if you have the flight path at %s",
+    "tr": "%s uçuş noktası sende varsa daha hızlı",
+    "fa": "اگر مسیر پرواز در %s را داشته باشی سریع‌تر است"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Ask %s to teleport you to %s",
+    "tr": "%s adlı NPC'den seni %s konumuna ışınlamasını iste",
+    "fa": "از %s بخواه تو را به %s تلپورت کند"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Riding the boat to %s",
+    "tr": "Gemiyle yolculuk: %s",
+    "fa": "سوار قایق به سمت %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Riding the zeppelin to %s",
+    "tr": "Zeplinle yolculuk: %s",
+    "fa": "سوار زپلین به سمت %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Riding the airship to %s",
+    "tr": "Hava gemisiyle yolculuk: %s",
+    "fa": "سوار کشتی هوایی به سمت %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Riding the tram to %s",
+    "tr": "Tramla yolculuk: %s",
+    "fa": "سوار تراموا به سمت %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Wait %s for your Hearthstone, then hearth to %s",
+    "tr": "Hearthstone için %s bekle, sonra Hearthstone ile dön: %s",
+    "fa": "%s برای Hearthstone صبر کن، بعد با آن برو به %s"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "Wait %s, then cast %s",
+    "tr": "%s bekle, sonra %s kullan",
+    "fa": "%s صبر کن، بعد %s را کست کن"
+  },
+  {
+    "group": "Nav/Travel.lua",
+    "en": "%s ready in %s",
+    "tr": "%s, %s sonra hazır",
+    "fa": "%s تا %s دیگر آماده است"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Location",
+    "tr": "Konum",
+    "fa": "مکان"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Reward",
+    "tr": "Ödül",
+    "fa": "پاداش"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skill",
+    "tr": "Beceri",
+    "fa": "مهارت"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Progress",
+    "tr": "İlerleme",
+    "fa": "پیشرفت"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Spell",
+    "tr": "Büyü",
+    "fa": "اسپل"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Achievement",
+    "tr": "Başarım",
+    "fa": "اچیومنت"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "criterion",
+    "tr": "kriter",
+    "fa": "معیار"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 other nearby; the arrow button switches to it.",
+    "tr": "Yakında 1 tane daha var; ok düğmesi ona geçer.",
+    "fa": "1 مورد دیگر در نزدیکی است؛ دکمهٔ فلش به آن سوییچ می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d others nearby; the arrow button switches to the next.",
+    "tr": "Yakında %d tane daha var; ok düğmesi sıradakine geçer.",
+    "fa": "%d مورد دیگر در نزدیکی است؛ دکمهٔ فلش به بعدی سوییچ می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d spawn spots; the arrow button (or a click on the arrow) moves to the next.",
+    "tr": "%d doğma noktası; ok düğmesi (ya da oka tıklamak) sıradakine geçer.",
+    "fa": "%d نقطهٔ اسپاون؛ دکمهٔ فلش (یا کلیک روی فلش) به بعدی می‌رود."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click to untick",
+    "tr": "İşareti kaldırmak için sağ tıkla",
+    "fa": "برای برداشتن تیک راست‌کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click to tick it done",
+    "tr": "Bitti olarak işaretlemek için sağ tıkla",
+    "fa": "برای تیک زدن به‌عنوان انجام‌شده راست‌کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skipped. Undo brings it back.",
+    "tr": "Atlandı. Geri al ile geri gelir.",
+    "fa": "رد شد. برگرداندن آن را برمی‌گرداند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Optional: not needed for the route. Skip it if you pass on it.",
+    "tr": "İsteğe bağlı: rota için gerekmez. Yapmayacaksan atla.",
+    "fa": "اختیاری: برای مسیر لازم نیست. اگر نمی‌خواهی‌اش ردش کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Untick",
+    "tr": "İşareti kaldır",
+    "fa": "برداشتن تیک"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Tick it done",
+    "tr": "Bitti olarak işaretle",
+    "fa": "تیک بزن انجام شده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The game counts this one itself.",
+    "tr": "Bunu oyun kendisi sayıyor.",
+    "fa": "خود بازی این یکی را حساب می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Bring it back",
+    "tr": "Geri getir",
+    "fa": "برش گردان"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skip this optional goal",
+    "tr": "Bu isteğe bağlı hedefi atla",
+    "fa": "رد کردن این هدف اختیاری"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "It leads the arrow again.",
+    "tr": "Ok yine onu gösterir.",
+    "fa": "دوباره فلش را هدایت می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The arrow moves on; Undo brings it back.",
+    "tr": "Ok devam ediyor; Geri al ile geri gelir.",
+    "fa": "فلش جلو می‌رود؛ برگرداندن آن را برمی‌گرداند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Next spot",
+    "tr": "Sonraki nokta",
+    "fa": "نقطهٔ بعدی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d spots in this area",
+    "tr": "Bu alanda %d nokta",
+    "fa": "%d نقطه در این ناحیه"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Choose another",
+    "tr": "Başkasını seç",
+    "fa": "یکی دیگر انتخاب کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 other nearby",
+    "tr": "Yakında 1 tane daha",
+    "fa": "1 مورد دیگر در نزدیکی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d others nearby",
+    "tr": "Yakında %d tane daha",
+    "fa": "%d مورد دیگر در نزدیکی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Undo",
+    "tr": "Geri al",
+    "fa": "برگردان"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skip",
+    "tr": "Atla",
+    "fa": "رد کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to jump to this step",
+    "tr": "Bu adıma geçmek için tıkla",
+    "fa": "برای پریدن به این مرحله کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Close tab",
+    "tr": "Sekmeyi kapat",
+    "fa": "بستن تب"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Move left",
+    "tr": "Sola taşı",
+    "fa": "انتقال به چپ"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Move right",
+    "tr": "Sağa taşı",
+    "fa": "انتقال به راست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Show fewer",
+    "tr": "Daha az göster",
+    "fa": "کمتر نشان بده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click for tab options",
+    "tr": "Sekme seçenekleri için sağ tıkla",
+    "fa": "برای گزینه‌های تب راست‌کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d of %d steps done",
+    "tr": "%d/%d adım tamamlandı",
+    "fa": "%d از %d مرحله انجام شده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Six tabs is the limit",
+    "tr": "En fazla altı sekme açılabilir",
+    "fa": "سقف شش تب است"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Open a guide in a new tab",
+    "tr": "Yeni sekmede bir rehber aç",
+    "fa": "باز کردن راهنمایی در تب جدید"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skipped %s",
+    "tr": "%s atlandı",
+    "fa": "%s رد شد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Step %d",
+    "tr": "Adım %d",
+    "fa": "مرحلهٔ %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You skipped this step.",
+    "tr": "Bu adımı atladın.",
+    "fa": "این مرحله را رد کردی."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Unskip it",
+    "tr": "Atlamayı geri al",
+    "fa": "از حالت ردشده درش بیاور"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Looking ahead. The guide is at step %d.",
+    "tr": "İleriye bakıyorsun. Rehber %d. adımda.",
+    "fa": "داری جلوتر را نگاه می‌کنی. راهنمایی در مرحلهٔ %d است."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Looking back. The guide is at step %d.",
+    "tr": "Geriye bakıyorsun. Rehber %d. adımda.",
+    "fa": "داری عقب‌تر را نگاه می‌کنی. راهنمایی در مرحلهٔ %d است."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Back to step %d",
+    "tr": "%d. adıma dön",
+    "fa": "برگرد به مرحلهٔ %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You have outlevelled this guide.",
+    "tr": "Bu rehberin seviyesini geçtin.",
+    "fa": "لولت از این راهنمایی بالاتر رفته."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Choose where to level next",
+    "tr": "Sonra nerede seviye atlayacağını seç",
+    "fa": "انتخاب محل بعدی لول‌آپ"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Jump to %s",
+    "tr": "Şuna geç: %s",
+    "fa": "بپر به %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "new %s skills",
+    "tr": "yeni %s becerileri",
+    "fa": "مهارت‌های جدید %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "new class skills",
+    "tr": "yeni sınıf becerileri",
+    "fa": "مهارت‌های جدید کلاس"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Show",
+    "tr": "Göster",
+    "fa": "نشان بده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Later",
+    "tr": "Sonra",
+    "fa": "بعداً"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Class trainer",
+    "tr": "Sınıf eğitmeni",
+    "fa": "مربی کلاس"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "No guides shown",
+    "tr": "Gösterilen rehber yok",
+    "fa": "راهنمایی‌ای نمایش داده نمی‌شود"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The community addons are switched off. Turn one on under Settings, Community guides (/polestar packs).",
+    "tr": "Topluluk eklentileri kapalı. Ayarlar, Topluluk rehberleri altından birini aç (/polestar packs).",
+    "fa": "ادان‌های کامیونیتی خاموش‌اند. یکی را در تنظیمات، راهنمایی‌های کامیونیتی (/polestar packs) روشن کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "No guides installed",
+    "tr": "Yüklü rehber yok",
+    "fa": "راهنمایی‌ای نصب نشده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Enable Polestar Guides or a community addon in the AddOns list on the character screen, then reload.",
+    "tr": "Karakter ekranındaki AddOns listesinde Polestar Guides'ı ya da bir topluluk eklentisini etkinleştir, sonra arayüzü yeniden yükle.",
+    "fa": "Polestar Guides یا یک ادان کامیونیتی را در فهرست AddOns صفحهٔ کاراکتر فعال کن، بعد ریلود کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "No guide open",
+    "tr": "Açık rehber yok",
+    "fa": "راهنمایی‌ای باز نیست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Suggested for you",
+    "tr": "Sana önerilen",
+    "fa": "پیشنهاد برای تو"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Start guide",
+    "tr": "Rehberi başlat",
+    "fa": "شروع راهنمایی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Browse guides",
+    "tr": "Rehberlere göz at",
+    "fa": "مرور راهنمایی‌ها"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Pick a guide to start.",
+    "tr": "Başlamak için bir rehber seç.",
+    "fa": "برای شروع یک راهنمایی انتخاب کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Guide complete",
+    "tr": "Rehber tamamlandı",
+    "fa": "راهنمایی کامل شد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Choose where to level next.",
+    "tr": "Sonra nerede seviye atlayacağını seç.",
+    "fa": "انتخاب کن کجا لول‌آپ بعدی را انجام دهی."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Choose your path",
+    "tr": "Yolunu seç",
+    "fa": "مسیرت را انتخاب کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Up next",
+    "tr": "Sıradaki",
+    "fa": "بعدی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Continue",
+    "tr": "Devam",
+    "fa": "ادامه"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Nice work. Pick your next guide to keep going.",
+    "tr": "Tebrikler. Devam etmek için sonraki rehberini seç.",
+    "fa": "آفرین. برای ادامه راهنمایی بعدی‌ات را انتخاب کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Up next · 1 step",
+    "tr": "Sıradaki · 1 adım",
+    "fa": "بعدی · 1 مرحله"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Up next · %d steps",
+    "tr": "Sıradaki · %d adım",
+    "fa": "بعدی · %d مرحله"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Then:",
+    "tr": "Sonra:",
+    "fa": "بعد:"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Next step:",
+    "tr": "Sonraki adım:",
+    "fa": "مرحلهٔ بعد:"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Person %d of %d",
+    "tr": "Kişi %d/%d",
+    "fa": "نفر %d از %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Choose guide",
+    "tr": "Rehber seç",
+    "fa": "انتخاب راهنمایی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Open in new tab",
+    "tr": "Yeni sekmede aç",
+    "fa": "باز کردن در تب جدید"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skip this step",
+    "tr": "Bu adımı atla",
+    "fa": "رد کردن این مرحله"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Report a problem",
+    "tr": "Sorun bildir",
+    "fa": "گزارش مشکل"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Compact mode",
+    "tr": "Kompakt mod",
+    "fa": "حالت فشرده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Lock window",
+    "tr": "Pencereyi kilitle",
+    "fa": "قفل کردن پنجره"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Reset guide progress",
+    "tr": "Rehber ilerlemesini sıfırla",
+    "fa": "ریست پیشرفت راهنمایی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Reset window size",
+    "tr": "Pencere boyutunu sıfırla",
+    "fa": "ریست اندازهٔ پنجره"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Hide window",
+    "tr": "Pencereyi gizle",
+    "fa": "مخفی کردن پنجره"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Guide window hidden. Type /polestar to bring it back.",
+    "tr": "Rehber penceresi gizlendi. Geri getirmek için /polestar yaz.",
+    "fa": "پنجرهٔ راهنمایی مخفی شد. برای برگرداندنش /polestar را تایپ کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "A look back: nothing changes.",
+    "tr": "Geriye bir bakış: hiçbir şey değişmez.",
+    "fa": "نگاهی به عقب: چیزی تغییر نمی‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "A look ahead: nothing is skipped. Skip moves on for good.",
+    "tr": "İleriye bir bakış: hiçbir şey atlanmaz. Atla ise kalıcı olarak ilerler.",
+    "fa": "نگاهی به جلو: چیزی رد نمی‌شود. رد کردن برای همیشه جلو می‌رود."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Menu",
+    "tr": "Menü",
+    "fa": "منو"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Write what went wrong, copy the report and paste it on the Polestar Discord.",
+    "tr": "Neyin yanlış gittiğini yaz, raporu kopyala ve Polestar Discord sunucusuna yapıştır.",
+    "fa": "بنویس چه مشکلی پیش آمد، گزارش را کپی کن و در Discord ‏Polestar پیست کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The guide moves on and remembers it. Undo in the banner, or go back to the step to unskip it.",
+    "tr": "Rehber ilerler ve bunu hatırlar. Şeritteki Geri al'a bas ya da atlamayı geri almak için o adıma dön.",
+    "fa": "راهنمایی جلو می‌رود و آن را به یاد می‌سپارد. در بنر برگردان، یا به مرحله برگرد تا از حالت ردشده درش بیاوری."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Guide progress",
+    "tr": "Rehber ilerlemesi",
+    "fa": "پیشرفت راهنمایی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "On the way to %s (%s).",
+    "tr": "%s yönüne gidiliyor (%s).",
+    "fa": "در راه %s (%s)."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Back to the guide",
+    "tr": "Rehbere dön",
+    "fa": "برگرد به راهنمایی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s (known)",
+    "tr": "%s (biliniyor)",
+    "fa": "%s (شناخته‌شده)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s (from level %d)",
+    "tr": "%s (%d. seviyeden itibaren)",
+    "fa": "%s (از لول %d)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Points the arrow at the nearest vendor, repair, inn, flight master or trainer.",
+    "tr": "Oku en yakın satıcıya, tamirciye, hana, uçuş ustasına ya da eğitmene yöneltir.",
+    "fa": "فلش را به نزدیک‌ترین فروشنده، تعمیر، مسافرخانه، مسئول پرواز یا مربی نشانه می‌گیرد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Picture of this spot",
+    "tr": "Bu noktanın resmi",
+    "fa": "عکس این نقطه"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Along the way",
+    "tr": "Yol üstünde",
+    "fa": "در طول مسیر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Pin as along the way",
+    "tr": "Yol üstüne sabitle",
+    "fa": "پین کردن به‌عنوان در طول مسیر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Unpin from along the way",
+    "tr": "Yol üstünden kaldır",
+    "fa": "برداشتن پین از در طول مسیر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Pin %s as along the way",
+    "tr": "Yol üstüne sabitle: %s",
+    "fa": "پین کردن %s به‌عنوان در طول مسیر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Unpin %s",
+    "tr": "Sabitlemeyi kaldır: %s",
+    "fa": "برداشتن پین %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Pinned by you. Right-click to unpin.",
+    "tr": "Sen sabitledin. Kaldırmak için sağ tıkla.",
+    "fa": "توسط تو پین شده. برای برداشتن پین راست‌کلیک کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Pinned: its objectives are still open.",
+    "tr": "Sabitlendi: hedefleri hâlâ açık.",
+    "fa": "پین شده: هدف‌هایش هنوز بازند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "pinned, still open",
+    "tr": "sabitlendi, hâlâ açık",
+    "fa": "پین شده، هنوز باز"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Level 40: class mount (Warlock)",
+    "tr": "Seviye 40: sınıf bineği (Warlock)",
+    "fa": "لول 40: مانت کلاس (Warlock)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Summon Felsteed quest chain (Strahad Farsan, Ratchet); riding trainer otherwise.",
+    "tr": "Summon Felsteed görev zinciri (Strahad Farsan, Ratchet); yoksa binicilik eğitmeni.",
+    "fa": "چین کوئست Summon Felsteed (Strahad Farsan، Ratchet)؛ وگرنه مربی سوارکاری."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Level 40: class mount (Paladin)",
+    "tr": "Seviye 40: sınıf bineği (Paladin)",
+    "fa": "لول 40: مانت کلاس (Paladin)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Tome of Nobility quest chain (Lord Grayson Shadowbreaker, Stormwind); riding trainer otherwise.",
+    "tr": "Tome of Nobility görev zinciri (Lord Grayson Shadowbreaker, Stormwind); yoksa binicilik eğitmeni.",
+    "fa": "چین کوئست Tome of Nobility (Lord Grayson Shadowbreaker، Stormwind)؛ وگرنه مربی سوارکاری."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Level 40: you can learn to ride",
+    "tr": "Seviye 40: binicilik öğrenebilirsin",
+    "fa": "لول 40: می‌توانی سوارکاری یاد بگیری"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Level 60: Journeyman Riding",
+    "tr": "Seviye 60: Journeyman Riding",
+    "fa": "لول 60: Journeyman Riding"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Apprentice Riding",
+    "tr": "Apprentice Riding",
+    "fa": "سوارکاری مبتدی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Journeyman Riding",
+    "tr": "Journeyman Riding",
+    "fa": "سوارکاری ماهر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Honored: %s",
+    "tr": "Honored: %s",
+    "fa": "محترم: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "10% off at Honored",
+    "tr": "Honored seviyesinde %10 indirim",
+    "fa": "10% تخفیف در Honored"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You have %s.",
+    "tr": "Sende %s var.",
+    "fa": "تو %s داری."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Take me there",
+    "tr": "Beni oraya götür",
+    "fa": "من را ببر آنجا"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Riding trainer",
+    "tr": "Binicilik eğitmeni",
+    "fa": "مربی سوارکاری"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click to bring this quest back",
+    "tr": "Bu görevi geri getirmek için sağ tıkla",
+    "fa": "برای برگرداندن این کوئست راست‌کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click to tick it done or skip this quest",
+    "tr": "Bitti olarak işaretlemek ya da bu görevi atlamak için sağ tıkla",
+    "fa": "برای تیک زدن انجام‌شده یا رد کردن این کوئست راست‌کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skip this quest",
+    "tr": "Bu görevi atla",
+    "fa": "رد کردن این کوئست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "This quest and the ones that follow from it are skipped, in every guide. Right-click it again to bring it back.",
+    "tr": "Bu görev ve ondan devam eden görevler her rehberde atlanır. Geri getirmek için yeniden sağ tıkla.",
+    "fa": "این کوئست و کوئست‌هایی که از آن می‌آیند، در همهٔ راهنمایی‌ها رد می‌شوند. برای برگرداندنش دوباره رویش راست‌کلیک کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "the quest",
+    "tr": "görev",
+    "fa": "کوئست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "and the quests that follow from it",
+    "tr": "ve ondan devam eden görevler",
+    "fa": "و کوئست‌هایی که از آن می‌آیند"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Group quest: %s",
+    "tr": "Grup görevi: %s",
+    "fa": "کوئست گروهی: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "It needs a group. Skip it and the guide keeps to the solo route.",
+    "tr": "Bir grup gerektirir. Atlarsan rehber tek kişilik rotadan devam eder.",
+    "fa": "به گروه نیاز دارد. ردش کن تا راهنمایی در مسیر سولو بماند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skip it",
+    "tr": "Atla",
+    "fa": "ردش کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Do it with a group",
+    "tr": "Grupla yap",
+    "fa": "با گروه انجامش بده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Class quest ready: %s",
+    "tr": "Sınıf görevi hazır: %s",
+    "fa": "کوئست کلاس آماده است: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Open in a tab",
+    "tr": "Bir sekmede aç",
+    "fa": "باز کردن در تب"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Polestar's own guides are switched off on the Community guides page (/polestar packs).",
+    "tr": "Polestar'ın kendi rehberleri Topluluk rehberleri sayfasında kapatılmış (/polestar packs).",
+    "fa": "راهنمایی‌های خود Polestar در صفحهٔ راهنمایی‌های کامیونیتی خاموش‌اند (/polestar packs)."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Show Polestar's guides",
+    "tr": "Polestar'ın rehberlerini göster",
+    "fa": "نمایش راهنمایی‌های Polestar"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Recorder window",
+    "tr": "Kaydedici penceresi",
+    "fa": "پنجرهٔ رکوردر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Your bags are full.",
+    "tr": "Çantaların dolu.",
+    "fa": "بگ‌هایت پرند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Bags nearly full: %d slot left.",
+    "tr": "Çantalar neredeyse dolu: %d yuva kaldı.",
+    "fa": "بگ‌ها تقریباً پرند: %d اسلات مانده."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Bags nearly full: %d slots left.",
+    "tr": "Çantalar neredeyse dolu: %d yuva kaldı.",
+    "fa": "بگ‌ها تقریباً پرند: %d اسلات مانده."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click again to delete it",
+    "tr": "Silmek için yeniden tıkla",
+    "fa": "برای حذفش دوباره کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Delete it",
+    "tr": "Sil",
+    "fa": "حذفش کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Upgrade: %s",
+    "tr": "Yükseltme: %s",
+    "fa": "آپگرید: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Wear it",
+    "tr": "Kuşan",
+    "fa": "بپوشش"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Not this one",
+    "tr": "Bunu değil",
+    "fa": "نه این یکی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s is no longer in your quest log.",
+    "tr": "%s artık görev günlüğünde yok.",
+    "fa": "%s دیگر در لاگ کوئستت نیست."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The guide stays here until you choose.",
+    "tr": "Sen seçene kadar rehber burada bekler.",
+    "fa": "راهنمایی تا وقتی انتخاب کنی اینجا می‌ماند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Go back for it",
+    "tr": "Onun için geri dön",
+    "fa": "برگرد دنبالش"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Skip it and what follows",
+    "tr": "Onu ve ardından gelenleri atla",
+    "fa": "ردش کن و هرچه بعدش می‌آید"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Quest log full: this step takes %d, and there is room for %d.",
+    "tr": "Görev günlüğü dolu: bu adım %d görev alıyor ve %d görevlik yer var.",
+    "fa": "لاگ کوئست پر است: این مرحله %d می‌گیرد و برای %d جا هست."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Room to make: %s",
+    "tr": "Açılacak yer: %s",
+    "fa": "جایی که باید باز شود: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Make room",
+    "tr": "Yer aç",
+    "fa": "جا باز کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "On pace for level %s by step %d",
+    "tr": "Bu hızla %2$d. adımda %1$s. seviyeye ulaşırsın",
+    "fa": "در مسیر رسیدن به لول %s تا مرحلهٔ %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "next stretch to %d",
+    "tr": "sonraki kısım %d seviyesine kadar",
+    "fa": "بازهٔ بعدی تا %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "step %d needs level %d (%s)",
+    "tr": "%d. adım için %d. seviye gerekir (%s)",
+    "fa": "مرحلهٔ %d به لول %d نیاز دارد (%s)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "step %d needs level %d",
+    "tr": "%d. adım için %d. seviye gerekir",
+    "fa": "مرحلهٔ %d به لول %d نیاز دارد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Nearest %s trainer",
+    "tr": "En yakın %s eğitmeni",
+    "fa": "نزدیک‌ترین مربی %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The guide has no class training ahead.",
+    "tr": "Rehberde ileride sınıf eğitimi yok.",
+    "fa": "راهنمایی جلوتر آموزش کلاس ندارد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The guide trains you in %d steps",
+    "tr": "Rehber seni %d adım sonra eğitmene götürüyor",
+    "fa": "راهنمایی در %d مرحله تو را آموزش می‌دهد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Another race's starting zone",
+    "tr": "Başka bir ırkın başlangıç bölgesi",
+    "fa": "زون شروع نژاد دیگری"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "This is the %s starting zone. Polestar won't guide you there: make your own way to %s, and the guide picks up when you arrive.",
+    "tr": "Burası %s başlangıç bölgesi. Polestar sana orada yol göstermez: %s bölgesine kendi yolunu bul, vardığında rehber devam eder.",
+    "fa": "این زون شروع %s است. Polestar آنجا راهنمایی‌ات نمی‌کند: خودت راهت را به %s پیدا کن و راهنمایی وقتی رسیدی ادامه می‌دهد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Your class trainer may be elsewhere (check your capital).",
+    "tr": "Sınıf eğitmenin başka bir yerde olabilir (başkentine bak).",
+    "fa": "مربی کلاست ممکن است جای دیگری باشد (پایتختت را چک کن)."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s complete — continuing with %s",
+    "tr": "%s tamamlandı — %s ile devam ediliyor",
+    "fa": "%s کامل شد — ادامه با %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Start %s",
+    "tr": "Başlat: %s",
+    "fa": "شروع %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to fold them away",
+    "tr": "Daraltmak için tıkla",
+    "fa": "برای جمع کردنشان کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to list them",
+    "tr": "Listelemek için tıkla",
+    "fa": "برای فهرست کردنشان کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 goal",
+    "tr": "1 hedef",
+    "fa": "1 هدف"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d goals",
+    "tr": "%d hedef",
+    "fa": "%d هدف"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 kill",
+    "tr": "1 öldürme",
+    "fa": "1 کشتن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 item",
+    "tr": "1 eşya",
+    "fa": "1 آیتم"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d items",
+    "tr": "%d eşya",
+    "fa": "%d آیتم"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d kills and items",
+    "tr": "%d öldürme ve eşya",
+    "fa": "%d کشتن و آیتم"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 hand-in",
+    "tr": "1 teslim",
+    "fa": "1 تحویل"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d hand-ins",
+    "tr": "%d teslim",
+    "fa": "%d تحویل"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 task",
+    "tr": "1 iş",
+    "fa": "1 کار"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d tasks",
+    "tr": "%d iş",
+    "fa": "%d کار"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d done",
+    "tr": "%d bitti",
+    "fa": "%d انجام شده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Then out here:",
+    "tr": "Sonra sahada:",
+    "fa": "بعد بیرون اینجا:"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Out here:",
+    "tr": "Sahada:",
+    "fa": "بیرون اینجا:"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "+ %d more people",
+    "tr": "+ %d kişi daha",
+    "fa": "+ %d نفر دیگر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Later in this step",
+    "tr": "Bu adımda daha sonra",
+    "fa": "بعدتر در این مرحله"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Along the way, until step %d",
+    "tr": "Yol üstünde, %d. adıma kadar",
+    "fa": "در طول مسیر، تا مرحلهٔ %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Share with your party",
+    "tr": "Grubunla paylaş",
+    "fa": "با پارتی‌ات به اشتراک بگذار"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Not on it: %s",
+    "tr": "Görevi almamış: %s",
+    "fa": "روی آن نیست: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Its objectives are still open.",
+    "tr": "Hedefleri hâlâ açık.",
+    "fa": "هدف‌هایش هنوز بازند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Share",
+    "tr": "Paylaş",
+    "fa": "اشتراک‌گذاری"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "still open",
+    "tr": "hâlâ açık",
+    "fa": "هنوز باز"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Go on without them",
+    "tr": "Onlarsız devam et",
+    "fa": "بدون آن‌ها ادامه بده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The step stops waiting for the party and moves on as usual.",
+    "tr": "Adım grubu beklemeyi bırakır ve her zamanki gibi ilerler.",
+    "fa": "مرحله دیگر منتظر پارتی نمی‌ماند و مثل همیشه جلو می‌رود."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to show or hide the party panel.",
+    "tr": "Grup panelini göstermek ya da gizlemek için tıkla.",
+    "fa": "برای نمایش یا مخفی کردن پنل پارتی کلیک کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Then out here",
+    "tr": "Sonra sahada",
+    "fa": "بعد بیرون اینجا"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Out here",
+    "tr": "Sahada",
+    "fa": "بیرون اینجا"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s levels",
+    "tr": "%s seviye",
+    "fa": "%s لول"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Behind by %s: step %d grinds to level %s (%s)",
+    "tr": "%s geridesin: %d. adımda %s. seviyeye kadar yaratık keseceksin (%s)",
+    "fa": "%s عقبی: مرحلهٔ %d تا لول %s گرایند می‌کند (%s)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Behind by %s: step %d grinds to level %s",
+    "tr": "%s geridesin: %d. adımda %s. seviyeye kadar yaratık keseceksin",
+    "fa": "%s عقبی: مرحلهٔ %d تا لول %s گرایند می‌کند"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Behind by %s for level %s by step %d: grind %s before then",
+    "tr": "%s geridesin; hedef %s. seviye, %d. adıma kadar: ondan önce %s kadar yaratık kes",
+    "fa": "برای لول %2$s تا مرحلهٔ %3$d، %1$s عقبی: قبل از آن %4$s گرایند کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Behind by %s for level %s by step %d, and no grind step ahead",
+    "tr": "%s geridesin; hedef %s. seviye, %d. adıma kadar ve ileride yaratık kesme adımı yok",
+    "fa": "برای لول %2$s تا مرحلهٔ %3$d، %1$s عقبی و مرحلهٔ گرایندی جلو نیست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "While you're here:",
+    "tr": "Hazır buradayken:",
+    "fa": "حالا که اینجایی:"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Not now (right-click)",
+    "tr": "Şimdi değil (sağ tık)",
+    "fa": "الان نه (راست‌کلیک)"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Step %d does this later; done now, that step is shorter or skipped when you get there.",
+    "tr": "%d. adım bunu daha sonra yapıyor; şimdi yaparsan, oraya vardığında o adım kısalır ya da atlanır.",
+    "fa": "مرحلهٔ %d این را بعداً انجام می‌دهد؛ اگر الان انجام شود، آن مرحله وقتی به آن برسی کوتاه‌تر یا رد می‌شود."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Left out because you skipped %s",
+    "tr": "%s atlandığı için dışarıda bırakıldı",
+    "fa": "کنار گذاشته شد چون %s را رد کردی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Ticked by you, but the game still counts its objectives open: finish them first.",
+    "tr": "Sen işaretledin, ama oyun hedeflerini hâlâ açık sayıyor: önce onları bitir.",
+    "fa": "توسط تو تیک خورد، اما بازی هنوز هدف‌هایش را باز حساب می‌کند: اول تمامشان کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click: not now, around here (twice: for the rest of this zone).",
+    "tr": "Sağ tık: şimdi değil, bu civarda (iki kez: bu bölgenin geri kalanı için).",
+    "fa": "راست‌کلیک: الان نه، در همین حوالی (دوبار: برای بقیهٔ این زون)."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The rest of this guide follows from a skipped step",
+    "tr": "Bu rehberin geri kalanı atlanmış bir adıma bağlı",
+    "fa": "بقیهٔ این راهنمایی از یک مرحلهٔ ردشده می‌آید"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You skipped %s, and the steps after it need its quests. Undo the skip to carry on, or do that step yourself: the guide picks up from there.",
+    "tr": "%s adımını atladın ve sonraki adımlar onun görevlerine ihtiyaç duyuyor. Devam etmek için atlamayı geri al ya da o adımı kendin yap: rehber oradan devam eder.",
+    "fa": "%s را رد کردی و مرحله‌های بعدش به کوئست‌هایش نیاز دارند. رد کردن را برگردان تا ادامه دهی، یا آن مرحله را خودت انجام بده: راهنمایی از آنجا ادامه می‌دهد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Undo the skip",
+    "tr": "Atlamayı geri al",
+    "fa": "برگرداندن رد کردن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Take %s first",
+    "tr": "Önce %s görevini al",
+    "fa": "اول %s را بگیر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Press %s to show it.",
+    "tr": "Göstermek için %s tuşuna bas.",
+    "fa": "برای نمایشش %s را فشار بده."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Turn on the minimap button or bind a key to show it.",
+    "tr": "Göstermek için mini harita düğmesini aç ya da bir tuş ata.",
+    "fa": "دکمهٔ مینی‌مپ را روشن کن یا برای نمایشش کلیدی بایند کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Press %s or type /polestar to show it.",
+    "tr": "Göstermek için %s tuşuna bas ya da /polestar yaz.",
+    "fa": "برای نمایشش %s را فشار بده یا /polestar تایپ کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Type /polestar to show it.",
+    "tr": "Göstermek için /polestar yaz.",
+    "fa": "برای نمایشش /polestar تایپ کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Polestar is hidden here",
+    "tr": "Polestar burada gizli",
+    "fa": "Polestar اینجا مخفی است"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Closed %s",
+    "tr": "%s kapatıldı",
+    "fa": "%s بسته شد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Reopen",
+    "tr": "Yeniden aç",
+    "fa": "باز کردن دوباره"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Needs",
+    "tr": "Gerekli",
+    "fa": "نیاز دارد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You carry this quest; the update moved what is left of it before your place in the guide.",
+    "tr": "Bu görev sende; güncelleme, görevin kalan kısmını rehberde bulunduğun yerden önceye taşıdı.",
+    "fa": "این کوئست را داری؛ آپدیت باقیمانده‌اش را قبل از جای تو در راهنمایی منتقل کرد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click to skip or abandon it.",
+    "tr": "Atlamak ya da iptal etmek için sağ tıkla.",
+    "fa": "برای رد کردن یا رها کردنش راست‌کلیک کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "back in %s, %s",
+    "tr": "dönüşte %s, %s",
+    "fa": "برگرد در %s، %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "back in %s",
+    "tr": "dönüşte %s",
+    "fa": "برگرد در %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Still to do: %s, %s",
+    "tr": "Kalanlar: %s, %s",
+    "fa": "هنوز مانده: %s، %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Still to do: %s",
+    "tr": "Kalanlar: %s",
+    "fa": "هنوز مانده: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Still to do",
+    "tr": "Kalanlar",
+    "fa": "هنوز مانده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Step %d, later in this guide",
+    "tr": "Adım %d, bu rehberde ileride",
+    "fa": "مرحلهٔ %d، بعدتر در این راهنمایی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "How to update",
+    "tr": "Nasıl güncellenir",
+    "fa": "چطور آپدیت کنی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Your guide's current step trains you.",
+    "tr": "Rehberinin şu anki adımında eğitim alıyorsun.",
+    "fa": "مرحلهٔ فعلی راهنمایی‌ات تو را آموزش می‌دهد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Search quests, NPCs, items, mounts and guides.",
+    "tr": "Görev, NPC, eşya, binek ve rehber ara.",
+    "fa": "کوئست‌ها، NPCها، آیتم‌ها، مانت‌ها و راهنمایی‌ها را جستجو کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Polestar Guides is turned off",
+    "tr": "Polestar Guides kapalı",
+    "fa": "Polestar Guides خاموش است"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "It is installed but unticked in the game's AddOns list, so Polestar has no guides to show.",
+    "tr": "Yüklü ama oyunun AddOns listesinde işaretli değil, bu yüzden Polestar'ın gösterecek rehberi yok.",
+    "fa": "نصب شده اما در فهرست AddOns بازی تیک نخورده، پس Polestar راهنمایی‌ای برای نمایش ندارد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Turn on Polestar Guides and reload",
+    "tr": "Polestar Guides'ı aç ve arayüzü yeniden yükle",
+    "fa": "Polestar Guides را روشن کن و ریلود کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Keep these, a later guide hands them in: %s",
+    "tr": "Bunları elinde tut, sonraki bir rehber teslim ediyor: %s",
+    "fa": "این‌ها را نگه دار، راهنمایی بعدی تحویلشان می‌دهد: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Press %s, or right-click the minimap button and pick Guide window, to show it.",
+    "tr": "Göstermek için %s tuşuna bas ya da mini harita düğmesine sağ tıklayıp Rehber penceresi seçeneğini seç.",
+    "fa": "برای نمایشش %s را فشار بده، یا روی دکمهٔ مینی‌مپ راست‌کلیک کن و Guide window را انتخاب کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Right-click the minimap button and pick Guide window to show it.",
+    "tr": "Göstermek için mini harita düğmesine sağ tıkla ve Rehber penceresi seçeneğini seç.",
+    "fa": "برای نمایشش روی دکمهٔ مینی‌مپ راست‌کلیک کن و Guide window را انتخاب کن."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Clears your manual check-offs and skipped steps in this guide from your last quest progress on. The guide stays where your quests put you.",
+    "tr": "Bu rehberde, son görev ilerlemenden itibaren elle yaptığın işaretlemeleri ve atladığın adımları temizler. Rehber, görevlerinin seni getirdiği yerde kalır.",
+    "fa": "تیک‌های دستی و مرحله‌های ردشدهٔ این راهنمایی را از آخرین پیشرفت کوئستت به بعد پاک می‌کند. راهنمایی همان‌جا که کوئست‌هایت تو را گذاشته‌اند می‌ماند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "The route ahead never hands these in. Click to see who takes each, with a guide there.",
+    "tr": "İlerideki rota bunları hiç teslim etmiyor. Her birinin kime teslim edildiğini, oraya götüren bir rehberle birlikte görmek için tıkla.",
+    "fa": "مسیر پیش رو هیچ‌وقت این‌ها را تحویل نمی‌دهد. کلیک کن تا ببینی هرکدام را چه کسی می‌گیرد، با راهنمایی‌ای به آنجا."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 finished quest to hand in elsewhere",
+    "tr": "Başka yerde teslim edilecek 1 bitmiş görev",
+    "fa": "1 کوئست تمام‌شده برای تحویل در جای دیگر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d finished quests to hand in elsewhere",
+    "tr": "Başka yerde teslim edilecek %d bitmiş görev",
+    "fa": "%d کوئست تمام‌شده برای تحویل در جای دیگر"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 quest isn't part of your route",
+    "tr": "1 görev rotanın parçası değil",
+    "fa": "1 کوئست بخشی از مسیرت نیست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d quests aren't part of your route",
+    "tr": "%d görev rotanın parçası değil",
+    "fa": "%d کوئست بخشی از مسیرت نیستند"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "No guide of your route takes, works or hands these in. Click to see them and keep or abandon each.",
+    "tr": "Rotandaki hiçbir rehber bunları almıyor, yapmıyor ya da teslim etmiyor. Görmek ve her birini elinde tutmak ya da iptal etmek için tıkla.",
+    "fa": "هیچ راهنمایی‌ای از مسیرت این‌ها را نمی‌گیرد، انجام نمی‌دهد یا تحویل نمی‌دهد. کلیک کن تا ببینیشان و هرکدام را نگه داری یا رها کنی."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to see its quests in Dungeons",
+    "tr": "Zindanlar sayfasında görevlerini görmek için tıkla",
+    "fa": "کلیک کن تا کوئست‌هایش را در Dungeons ببینی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to open it in Dungeons",
+    "tr": "Zindanlar sayfasında açmak için tıkla",
+    "fa": "کلیک کن تا در Dungeons بازش کنی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click for a guide to it, through what it needs first",
+    "tr": "Önce gerekenleri de yaptıran, oraya giden bir rehber için tıkla",
+    "fa": "برای راهنمایی‌ای به آن، از راه چیزهایی که اول نیاز دارد، کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Brings back the quests it leaves out. Settings, Automation turns it on again.",
+    "tr": "Dışarıda bıraktığı görevleri geri getirir. Ayarlar, Otomasyon'dan yeniden açabilirsin.",
+    "fa": "کوئست‌هایی را که کنار می‌گذارد برمی‌گرداند. تنظیمات، Automation دوباره روشنش می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to see them, each with an Abandon button",
+    "tr": "Her birini yanında bir İptal et düğmesiyle görmek için tıkla",
+    "fa": "کلیک کن تا ببینیشان، هرکدام با دکمهٔ Abandon"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Too far below the next quests: the guide has you grind to the level they need. Or do what's around you first.",
+    "tr": "Sonraki görevlerin çok altındasın: rehber gereken seviyeye kadar sana yaratık kestirir. Ya da önce çevrendekileri yap.",
+    "fa": "خیلی پایین‌تر از کوئست‌های بعدی هستی: راهنمایی تو را تا لولی که نیاز دارند گرایند می‌دهد. یا اول کارهای اطرافت را انجام بده."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to see its step",
+    "tr": "Adımını görmek için tıkla",
+    "fa": "کلیک کن تا مرحله‌اش را ببینی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You're %d: the quests after this are level %s",
+    "tr": "%d. seviyedesin: bundan sonraki görevler %s. seviye",
+    "fa": "تو %d هستی: کوئست‌های بعد از این لول %s هستند"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Worth doing near here: %s",
+    "tr": "Buralarda yapmaya değer: %s",
+    "fa": "ارزش انجام در نزدیکی اینجا را دارد: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d left out here",
+    "tr": "Burada %d tanesi dışarıda bırakıldı",
+    "fa": "%d مورد اینجا کنار گذاشته شده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Left out here",
+    "tr": "Burada dışarıda bırakıldı",
+    "fa": "اینجا کنار گذاشته شده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Turn off Skip grey quests",
+    "tr": "Gri görevleri atla seçeneğini kapat",
+    "fa": "خاموش کردن Skip grey quests"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "This guide stays open in its tab and picks up by itself at that level.",
+    "tr": "Bu rehber sekmesinde açık kalır ve o seviyede kendiliğinden devam eder.",
+    "fa": "این راهنمایی در تب خودش باز می‌ماند و در آن لول خودش ادامه می‌دهد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to switch to its tab",
+    "tr": "Sekmesine geçmek için tıkla",
+    "fa": "کلیک کن تا به تبش بروی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Click to open it in a new tab",
+    "tr": "Yeni sekmede açmak için tıkla",
+    "fa": "کلیک کن تا در تب جدید بازش کنی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Hides this line until more quests are off your route.",
+    "tr": "Rotanın dışında kalan görevler artana kadar bu satırı gizler.",
+    "fa": "این خط را تا وقتی کوئست‌های بیشتری خارج از مسیرت شوند مخفی می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Level with %s meanwhile: this guide picks up at level %d",
+    "tr": "Bu arada %s ile seviye atla: bu rehber %d. seviyede devam eder",
+    "fa": "در این فاصله با %s لول‌آپ کن: این راهنمایی در لول %d ادامه می‌دهد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s is done.",
+    "tr": "%s bitti.",
+    "fa": "%s انجام شد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "All steps",
+    "tr": "Tüm adımlar",
+    "fa": "همهٔ مرحله‌ها"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Every step of the guide in one list. Click one to look at it.",
+    "tr": "Rehberin bütün adımları tek bir listede. Bakmak için birine tıkla.",
+    "fa": "همهٔ مرحله‌های راهنمایی در یک فهرست. روی یکی کلیک کن تا نگاهش کنی."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Or follow your own quests: Free mode",
+    "tr": "Ya da kendi görevlerini takip et: Serbest mod",
+    "fa": "یا کوئست‌های خودت را دنبال کن: حالت آزاد"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "No quests to lead to",
+    "tr": "Gidilecek görev yok",
+    "fa": "کوئستی برای هدایت به آن نیست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Pick up quests and Free mode leads you to them.",
+    "tr": "Görev al, Serbest mod seni onlara götürsün.",
+    "fa": "کوئست بگیر و حالت آزاد تو را به سمتشان هدایت می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Left out: %s",
+    "tr": "Dışarıda bırakıldı: %s",
+    "fa": "کنار گذاشته‌شده: %s"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Points the arrow at every quest ready to hand in.",
+    "tr": "Oku teslime hazır her göreve yöneltir.",
+    "fa": "فلش را به هر کوئست آمادهٔ تحویل نشانه می‌گیرد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Quests picked up",
+    "tr": "Alınan görevler",
+    "fa": "کوئست‌های گرفته‌شده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "After the run: hand them in and take the follow-ups.",
+    "tr": "Zindandan sonra: görevleri teslim et ve devam görevlerini al.",
+    "fa": "بعد از ران: تحویلشان بده و ادامه‌ها را بگیر."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "the same, until %d",
+    "tr": "aynısı, %d seviyesine kadar",
+    "fa": "همان، تا %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s · %d of %d",
+    "tr": "%s · %d/%d",
+    "fa": "%s · %d از %d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%s · %d/%d",
+    "tr": "%s · %d/%d",
+    "fa": "%s · %d/%d"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You're in %s",
+    "tr": "%s bölgesindesin",
+    "fa": "تو در %s هستی"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Unskip the skipped step?",
+    "tr": "Atlanan adım geri getirilsin mi?",
+    "fa": "مرحلهٔ ردشده را از حالت ردشده دربیاوریم؟"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Unskip all %d steps?",
+    "tr": "Atlanan %d adımın hepsi geri getirilsin mi?",
+    "fa": "همهٔ %d مرحله را از حالت ردشده دربیاوریم؟"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Each step comes back where it still applies.",
+    "tr": "Her adım, hâlâ geçerli olduğu yerde geri gelir.",
+    "fa": "هر مرحله هرجا هنوز کاربرد دارد برمی‌گردد."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Unskip all",
+    "tr": "Tüm atlamaları geri al",
+    "fa": "همه را از حالت ردشده دربیاور"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Every step you skipped in this guide comes back, where it still applies.",
+    "tr": "Bu rehberde atladığın her adım, hâlâ geçerli olduğu yerde geri gelir.",
+    "fa": "همهٔ مرحله‌هایی که در این راهنمایی رد کردی، هرجا هنوز کاربرد دارند برمی‌گردند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You're past this guide",
+    "tr": "Bu rehberi geçtin",
+    "fa": "از این راهنمایی گذشته‌ای"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "1 quest not done",
+    "tr": "1 görev yapılmadı",
+    "fa": "1 کوئست انجام‌نشده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "%d quests not done",
+    "tr": "%d görev yapılmadı",
+    "fa": "%d کوئست انجام‌نشده"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Find players on this quest",
+    "tr": "Bu görevi yapan oyuncuları bul",
+    "fa": "پیدا کردن بازیکنان این کوئست"
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "Opens the group finder and searches for players on this quest.",
+    "tr": "Grup bulucuyu açar ve bu görevi yapan oyuncuları arar.",
+    "fa": "گروه‌فایندر را باز می‌کند و بازیکنان این کوئست را جستجو می‌کند."
+  },
+  {
+    "group": "UI/GuideFrame.lua",
+    "en": "You skipped its objectives, and they are still open: finish them first, or skip this too.",
+    "tr": "Hedeflerini atladın ve hâlâ açıklar: önce onları bitir ya da bunu da atla.",
+    "fa": "هدف‌هایش را رد کردی و هنوز بازند: اول تمامشان کن، یا این را هم رد کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Home",
+    "tr": "Ana sayfa",
+    "fa": "خانه"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Browse",
+    "tr": "Göz at",
+    "fa": "مرور"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Current",
+    "tr": "Geçerli",
+    "fa": "فعلی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Recent",
+    "tr": "Son kullanılanlar",
+    "fa": "اخیر"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Professions",
+    "tr": "Meslekler",
+    "fa": "پروفشن‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Exploration",
+    "tr": "Bölge keşfi",
+    "fa": "اکتشاف"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Legacy",
+    "tr": "Legacy",
+    "fa": "لگسی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Collectibles",
+    "tr": "Koleksiyon",
+    "fa": "کلکتیبل‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Favourites",
+    "tr": "Favoriler",
+    "fa": "علاقه‌مندی‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Leveling",
+    "tr": "Seviye atlama",
+    "fa": "لولینگ"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Double-click a guide or press Enter to open it in a new tab.",
+    "tr": "Yeni sekmede açmak için bir rehbere çift tıkla ya da Enter'a bas.",
+    "fa": "روی راهنمایی دوبار کلیک کن یا Enter بزن تا در تب جدید باز شود."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Double-click a guide or press Enter to load it.",
+    "tr": "Yüklemek için bir rehbere çift tıkla ya da Enter'a bas.",
+    "fa": "روی راهنمایی دوبار کلیک کن یا Enter بزن تا لود شود."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Your choice: %s or %s",
+    "tr": "Seçim senin: %s ya da %s",
+    "fa": "انتخاب تو: %s یا %s"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Step %d of %d",
+    "tr": "Adım %d/%d",
+    "fa": "مرحلهٔ %d از %d"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Tab %d",
+    "tr": "Sekme %d",
+    "fa": "تب %d"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Add to favourites",
+    "tr": "Favorilere ekle",
+    "fa": "افزودن به علاقه‌مندی‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Load guide",
+    "tr": "Rehberi yükle",
+    "fa": "لود کردن راهنمایی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Select a guide to see where it goes, then load it.",
+    "tr": "Nereye gittiğini görmek için bir rehber seç, sonra yükle.",
+    "fa": "راهنمایی‌ای انتخاب کن تا ببینی کجا می‌رود، بعد لودش کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "By %s",
+    "tr": "Hazırlayan: %s",
+    "fa": "از %s"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Remove from favourites",
+    "tr": "Favorilerden çıkar",
+    "fa": "حذف از علاقه‌مندی‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Finished",
+    "tr": "Bitti",
+    "fa": "تمام‌شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Open in tab %d  ·  step %d of %d",
+    "tr": "%d. sekmede açık  ·  adım %d/%d",
+    "fa": "باز در تب %d  ·  مرحلهٔ %d از %d"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Open in tab %d",
+    "tr": "%d. sekmede açık",
+    "fa": "باز در تب %d"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Started",
+    "tr": "Başlandı",
+    "fa": "شروع‌شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Not started",
+    "tr": "Başlanmadı",
+    "fa": "شروع‌نشده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Next",
+    "tr": "Sonraki",
+    "fa": "بعدی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Switch to tab %d.",
+    "tr": "%d. sekmeye geç.",
+    "fa": "رفتن به تب %d."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Load into the current tab.",
+    "tr": "Geçerli sekmeye yükle.",
+    "fa": "لود در تب فعلی."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "All guides",
+    "tr": "Tüm rehberler",
+    "fa": "همهٔ راهنمایی‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Search guides, items, NPCs",
+    "tr": "Rehber, eşya, NPC ara",
+    "fa": "جستجوی راهنمایی‌ها، آیتم‌ها، NPCها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Search guides, items",
+    "tr": "Rehber, eşya ara",
+    "fa": "جستجوی راهنمایی‌ها، آیتم‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%d open",
+    "tr": "%d açık",
+    "fa": "%d باز"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Level %d %s",
+    "tr": "%d. seviye %s",
+    "fa": "لول %d %s"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "pick your first guide",
+    "tr": "ilk rehberini seç",
+    "fa": "اولین راهنمایی‌ات را انتخاب کن"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Tab %d  ·  active",
+    "tr": "Sekme %d  ·  etkin",
+    "fa": "تب %d  ·  فعال"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Start here",
+    "tr": "Buradan başla",
+    "fa": "از اینجا شروع کن"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "The leveling guide for your race's starting zone.",
+    "tr": "Irkının başlangıç bölgesi için seviye atlama rehberi.",
+    "fa": "راهنمایی لولینگ زون شروع نژادت."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Also for level %d",
+    "tr": "%d. seviye için de",
+    "fa": "همچنین برای لول %d"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Find more",
+    "tr": "Daha fazlasını bul",
+    "fa": "بیشتر پیدا کن"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Find a guide",
+    "tr": "Rehber bul",
+    "fa": "پیدا کردن راهنمایی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Fits level %d",
+    "tr": "%d. seviyeye uygun",
+    "fa": "مناسب لول %d"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "After %s",
+    "tr": "%s sonrası",
+    "fa": "بعد از %s"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Other tabs",
+    "tr": "Diğer sekmeler",
+    "fa": "تب‌های دیگر"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Tab options",
+    "tr": "Sekme seçenekleri",
+    "fa": "گزینه‌های تب"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "The guides open in your tabs.",
+    "tr": "Sekmelerinde açık olan rehberler.",
+    "fa": "راهنمایی‌های باز در تب‌های تو."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Pick a guide to open in a new tab.",
+    "tr": "Yeni sekmede açmak için bir rehber seç.",
+    "fa": "راهنمایی‌ای برای باز کردن در تب جدید انتخاب کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Tab %d  ·  %d%%",
+    "tr": "Sekme %d  ·  %%%d",
+    "fa": "تب %d  ·  %d%%"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%s  ·  %d in the Codex for “%s”",
+    "tr": "%1$s  ·  “%3$s” için Codex'te %2$d",
+    "fa": "%s  ·  %d در Codex برای «%s»"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guides shown: the community addons are switched off. Turn one on under Settings, Community guides (/polestar packs).",
+    "tr": "Gösterilen rehber yok: topluluk eklentileri kapalı. Ayarlar, Topluluk rehberleri altından birini aç (/polestar packs).",
+    "fa": "راهنمایی‌ای نمایش داده نمی‌شود: ادان‌های کامیونیتی خاموش‌اند. یکی را در تنظیمات، راهنمایی‌های کامیونیتی (/polestar packs) روشن کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guides installed. Enable Polestar Guides or a community addon in the AddOns list on the character screen, then reload.",
+    "tr": "Yüklü rehber yok. Karakter ekranındaki AddOns listesinde Polestar Guides'ı ya da bir topluluk eklentisini etkinleştir, sonra arayüzü yeniden yükle.",
+    "fa": "راهنمایی‌ای نصب نشده. Polestar Guides یا یک ادان کامیونیتی را در فهرست AddOns صفحهٔ کاراکتر فعال کن، بعد ریلود کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guides match “%s”.",
+    "tr": "“%s” ile eşleşen rehber yok.",
+    "fa": "راهنمایی‌ای با «%s» مطابقت ندارد."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No favourites yet. Select a guide and click its star.",
+    "tr": "Henüz favori yok. Bir rehber seç ve yıldızına tıkla.",
+    "fa": "هنوز علاقه‌مندی‌ای نیست. راهنمایی‌ای انتخاب کن و روی ستاره‌اش کلیک کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No %s guides for this faction.",
+    "tr": "Bu taraf için %s rehberi yok.",
+    "fa": "راهنمایی %s برای این فکشن نیست."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guides for this faction.",
+    "tr": "Bu taraf için rehber yok.",
+    "fa": "راهنمایی‌ای برای این فکشن نیست."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Open tabs",
+    "tr": "Açık sekmeler",
+    "fa": "تب‌های باز"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guide is open. Load one and it shows up here.",
+    "tr": "Açık rehber yok. Bir tane yüklersen burada görünür.",
+    "fa": "راهنمایی‌ای باز نیست. یکی لود کن تا اینجا نمایش داده شود."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Recently loaded",
+    "tr": "Son yüklenenler",
+    "fa": "اخیراً لودشده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Guides you load show up here.",
+    "tr": "Yüklediğin rehberler burada görünür.",
+    "fa": "راهنمایی‌هایی که لود می‌کنی اینجا نمایش داده می‌شوند."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "All",
+    "tr": "Tümü",
+    "fa": "همه"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Sections",
+    "tr": "Bölümler",
+    "fa": "بخش‌ها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "guide status: Completed",
+    "tr": "Tamamlandı",
+    "fa": "کامل‌شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Miscellaneous",
+    "tr": "Çeşitli",
+    "fa": "متفرقه"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "If you finish this guide",
+    "tr": "Bu rehberi bitirirsen",
+    "fa": "اگر این راهنمایی را تمام کنی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "You are level %d. Level %d is recommended for this guide; from there:",
+    "tr": "%d. seviyedesin. Bu rehber için %d. seviye öneriliyor; oradan sonra:",
+    "fa": "تو لول %d هستی. لول %d برای این راهنمایی پیشنهاد می‌شود؛ از آنجا:"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guides shown: Polestar's own guides are switched off. Turn them on under Settings, Community guides (/polestar packs).",
+    "tr": "Gösterilen rehber yok: Polestar'ın kendi rehberleri kapalı. Ayarlar, Topluluk rehberleri altından onları aç (/polestar packs).",
+    "fa": "راهنمایی‌ای نمایش داده نمی‌شود: راهنمایی‌های خود Polestar خاموش‌اند. در تنظیمات، راهنمایی‌های کامیونیتی (/polestar packs) روشنشان کن."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Other starting zones",
+    "tr": "Diğer başlangıç bölgeleri",
+    "fa": "زون‌های شروع دیگر"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Heads-up",
+    "tr": "Dikkat",
+    "fa": "توجه"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Expand",
+    "tr": "Genişlet",
+    "fa": "باز کردن"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Collapse",
+    "tr": "Daralt",
+    "fa": "جمع کردن"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "The tabs you closed and the last guides you loaded.",
+    "tr": "Kapattığın sekmeler ve son yüklediğin rehberler.",
+    "fa": "تب‌هایی که بستی و آخرین راهنمایی‌هایی که لود کردی."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Recently closed",
+    "tr": "Son kapatılanlar",
+    "fa": "اخیراً بسته‌شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "No guides: Polestar Guides is installed but unticked in the game's AddOns list.",
+    "tr": "Rehber yok: Polestar Guides yüklü ama oyunun AddOns listesinde işaretli değil.",
+    "fa": "راهنمایی‌ای نیست: Polestar Guides نصب شده اما در فهرست AddOns بازی تیک نخورده."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "1 finished quest in your log is handed in on the route before %s",
+    "tr": "Görev günlüğündeki 1 bitmiş görev rotada %s öncesinde teslim ediliyor",
+    "fa": "1 کوئست تمام‌شده در لاگت در مسیر قبل از %s تحویل داده می‌شود"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%d finished quests in your log are handed in on the route before %s",
+    "tr": "Görev günlüğündeki %d bitmiş görev rotada %s öncesinde teslim ediliyor",
+    "fa": "%d کوئست تمام‌شده در لاگت در مسیر قبل از %s تحویل داده می‌شوند"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%s (%s XP)",
+    "tr": "%s (%s XP)",
+    "fa": "%s (%s XP)"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "They stay in your log, and the guide lists who takes each in.",
+    "tr": "Görev günlüğünde kalırlar ve rehber her birinin kime teslim edileceğini listeler.",
+    "fa": "در لاگت می‌مانند و راهنمایی فهرست می‌کند هرکدام را چه کسی می‌گیرد."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Load it anyway? They stay in your log, and the guide lists who takes each in.",
+    "tr": "Yine de yüklensin mi? Görev günlüğünde kalırlar ve rehber her birinin kime teslim edileceğini listeler.",
+    "fa": "با این حال لودش کنیم؟ در لاگت می‌مانند و راهنمایی فهرست می‌کند هرکدام را چه کسی می‌گیرد."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "This zone is new in Forever. Its guide is experimental and still a work in progress: thanks for trying it.",
+    "tr": "Bu bölge Forever'da yeni. Rehberi deneysel ve hâlâ yapım aşamasında: denediğin için teşekkürler.",
+    "fa": "این زون در Forever جدید است. راهنمایی‌اش آزمایشی و هنوز در حال تکمیل است: ممنون که امتحانش می‌کنی."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "This zone is new in Forever.",
+    "tr": "Bu bölge Forever'da yeni.",
+    "fa": "این زون در Forever جدید است."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Suggested",
+    "tr": "Önerilen",
+    "fa": "پیشنهادی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Quests in",
+    "tr": "Görev bölgeleri",
+    "fa": "کوئست‌ها در"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Passes through",
+    "tr": "Geçtiği yerler",
+    "fa": "رد می‌شود از"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Tools",
+    "tr": "Araçlar",
+    "fa": "ابزارها"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%s: optional class quests",
+    "tr": "%s: isteğe bağlı sınıf görevleri",
+    "fa": "%s: کوئست‌های اختیاری کلاس"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Import a guide",
+    "tr": "Rehber içe aktar",
+    "fa": "ایمپورت کردن راهنمایی"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Choose one per row",
+    "tr": "Her satırdan birini seç",
+    "fa": "در هر ردیف یکی انتخاب کن"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Mark as not finished",
+    "tr": "Bitmedi olarak işaretle",
+    "fa": "علامت‌گذاری به‌عنوان تمام‌نشده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Mark as finished",
+    "tr": "Bitti olarak işaretle",
+    "fa": "علامت‌گذاری به‌عنوان تمام‌شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Open in a tab: its steps say when it is finished.",
+    "tr": "Bir sekmede aç: ne zaman bittiğini adımları söyler.",
+    "fa": "در تب بازش کن: مرحله‌هایش می‌گویند کی تمام شده."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Marked as finished",
+    "tr": "Bitti olarak işaretlendi",
+    "fa": "به‌عنوان تمام‌شده علامت خورد"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%d skipped",
+    "tr": "%d atlandı",
+    "fa": "%d ردشده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%d of %d quests done",
+    "tr": "%d/%d görev bitti",
+    "fa": "%d از %d کوئست انجام شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "%d steps skipped",
+    "tr": "%d adım atlandı",
+    "fa": "%d مرحله رد شده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Takes the guide's check off the list.",
+    "tr": "Rehberin listedeki bitti işaretini kaldırır.",
+    "fa": "تیک راهنمایی را از فهرست برمی‌دارد."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Moved on before its end? The list shows it finished.",
+    "tr": "Sonuna gelmeden mi geçtin? Liste onu bitmiş gösterir.",
+    "fa": "قبل از پایانش جلو رفتی؟ فهرست آن را تمام‌شده نشان می‌دهد."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "The guides window only: its scale and its text size. Right-click resets the scale.",
+    "tr": "Yalnızca rehberler penceresi: ölçeği ve yazı boyutu. Sağ tık ölçeği sıfırlar.",
+    "fa": "فقط پنجرهٔ راهنمایی‌ها: مقیاس و اندازهٔ متنش. راست‌کلیک مقیاس را ریست می‌کند."
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Passed",
+    "tr": "Geçildi",
+    "fa": "گذشته"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Passed: 1 of its quests not done",
+    "tr": "Geçildi: görevlerinden 1'i yapılmadı",
+    "fa": "گذشته: 1 کوئستش انجام نشده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Passed: %d of its quests not done",
+    "tr": "Geçildi: görevlerinden %d tanesi yapılmadı",
+    "fa": "گذشته: %d کوئستش انجام نشده"
+  },
+  {
+    "group": "UI/Picker.lua",
+    "en": "Then: %s",
+    "tr": "Sonra: %s",
+    "fa": "بعد: %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Map %d",
+    "tr": "Harita %d",
+    "fa": "نقشهٔ %d"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Human",
+    "tr": "Human",
+    "fa": "Human"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Dwarf",
+    "tr": "Dwarf",
+    "fa": "Dwarf"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Night Elf",
+    "tr": "Night Elf",
+    "fa": "Night Elf"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Gnome",
+    "tr": "Gnome",
+    "fa": "Gnome"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Orc",
+    "tr": "Orc",
+    "fa": "Orc"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Undead",
+    "tr": "Undead",
+    "fa": "Undead"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Tauren",
+    "tr": "Tauren",
+    "fa": "Tauren"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Troll",
+    "tr": "Troll",
+    "fa": "Troll"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Skyborne",
+    "tr": "Skyborne",
+    "fa": "Skyborne"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "from %s (lvl %s)",
+    "tr": "kaynak: %s (seviye %s)",
+    "fa": "از %s (لول %s)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "from %s",
+    "tr": "kaynak: %s",
+    "fa": "از %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Not offered",
+    "tr": "Sunulmuyor",
+    "fa": "ارائه نمی‌شود"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "optional",
+    "tr": "isteğe bağlı",
+    "fa": "اختیاری"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Optional",
+    "tr": "İsteğe bağlı",
+    "fa": "اختیاری"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Choose: %s",
+    "tr": "Seç: %s",
+    "fa": "انتخاب کن: %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "or",
+    "tr": "ya da",
+    "fa": "یا"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Get: %s",
+    "tr": "Al: %s",
+    "fa": "بگیر: %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "and",
+    "tr": "ve",
+    "fa": "و"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s all over this area: %d spots",
+    "tr": "%s bu alanın her yerinde: %d nokta",
+    "fa": "%s در سراسر این ناحیه: %d نقطه"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Found all over this area: %d spots",
+    "tr": "Bu alanın her yerinde bulunur: %d nokta",
+    "fa": "در سراسر این ناحیه پیدا می‌شود: %d نقطه"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Kill %s",
+    "tr": "%s öldür",
+    "fa": "%s را بکش"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s: in your bags, right-click it",
+    "tr": "%s: çantanda, sağ tıkla",
+    "fa": "%s: در بگ‌هایت است، رویش راست‌کلیک کن"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s: pick it up",
+    "tr": "%s: yerden al",
+    "fa": "%s: برش دار"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s: kill %s",
+    "tr": "%s: %s öldür",
+    "fa": "%s: %s را بکش"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s: from %s",
+    "tr": "%s: %s kaynaklı",
+    "fa": "%s: از %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Starts from %s",
+    "tr": "%s ile başlar",
+    "fa": "از %s شروع می‌شود"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Escort: if the NPC is not there, wait for it to respawn",
+    "tr": "Eskort: NPC orada değilse yeniden doğmasını bekle",
+    "fa": "اسکورت: اگر NPC آنجا نیست، منتظر ریسپاون شدنش بمان"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "If %s isn't there, wait for the respawn",
+    "tr": "%s orada değilse yeniden doğmasını bekle",
+    "fa": "اگر %s آنجا نیست، منتظر ریسپاون بمان"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Need a group? Press %s for the group finder.",
+    "tr": "Grup mu lazım? Grup bulucu için %s tuşuna bas.",
+    "fa": "گروه لازم داری؟ برای گروه‌فایندر %s را فشار بده."
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Need a group? Open the group finder.",
+    "tr": "Grup mu lazım? Grup bulucuyu aç.",
+    "fa": "گروه لازم داری؟ گروه‌فایندر را باز کن."
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s XP to go",
+    "tr": "%s XP kaldı",
+    "fa": "%s XP مانده"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%d:%02d left",
+    "tr": "%d:%02d kaldı",
+    "fa": "%d:%02d مانده"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s and %s",
+    "tr": "%s ve %s",
+    "fa": "%s و %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "The object here",
+    "tr": "Buradaki nesne",
+    "fa": "آبجکت اینجا"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Use %s:",
+    "tr": "%s kullan:",
+    "fa": "استفاده از %s:"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s (part %d of %d)",
+    "tr": "%s (bölüm %d/%d)",
+    "fa": "%s (بخش %d از %d)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s, from %s",
+    "tr": "%s, kaynak: %s",
+    "fa": "%s، از %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "+%d more",
+    "tr": "+%d tane daha",
+    "fa": "+%d مورد دیگر"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Leads to",
+    "tr": "Ardından",
+    "fa": "منجر می‌شود به"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Chain ends with",
+    "tr": "Zincirin son görevi",
+    "fa": "چین تمام می‌شود با"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s (part %d)",
+    "tr": "%s (bölüm %d)",
+    "fa": "%s (بخش %d)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Final reward",
+    "tr": "Son ödül",
+    "fa": "پاداش نهایی"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s (%d parts)",
+    "tr": "%s (%d bölüm)",
+    "fa": "%s (%d بخش)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s and %d more",
+    "tr": "%s ve %d tane daha",
+    "fa": "%s و %d مورد دیگر"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Skipping also skips: %s",
+    "tr": "Atlamak şunları da atlar: %s",
+    "fa": "رد کردن این‌ها را هم رد می‌کند: %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Keep this: you hand it in later in %s",
+    "tr": "Bunu elinde tut: daha sonra teslim ediyorsun (%s)",
+    "fa": "این را نگه دار: بعداً در %s تحویلش می‌دهی"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Keep this: a later guide hands it in",
+    "tr": "Bunu elinde tut: sonraki bir rehber teslim ediyor",
+    "fa": "این را نگه دار: راهنمایی بعدی تحویلش می‌دهد"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%d known places: the arrow leads to each in turn",
+    "tr": "%d bilinen yer: ok sırayla her birine götürür",
+    "fa": "%d مکان شناخته‌شده: فلش به‌ترتیب به هرکدام هدایت می‌کند"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "your finished quests give %s: hand them in first",
+    "tr": "bitmiş görevlerin %s veriyor: önce onları teslim et",
+    "fa": "کوئست‌های تمام‌شده‌ات %s می‌دهند: اول تحویلشان بده"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Hand in first: your finished quests cover it",
+    "tr": "Önce teslim et: bitmiş görevlerin bunu karşılıyor",
+    "fa": "اول تحویل بده: کوئست‌های تمام‌شده‌ات پوششش می‌دهند"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s in your bank",
+    "tr": "Bankanda %s",
+    "fa": "%s در بانک تو"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s in your mail",
+    "tr": "Posta kutunda %s",
+    "fa": "%s در میل تو"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s has %s",
+    "tr": "%s karakterinde %s var",
+    "fa": "%s، %s دارد"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s to buy",
+    "tr": "%s satın alınacak",
+    "fa": "%s برای خرید"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "(only %s listed)",
+    "tr": "(yalnızca %s satışta)",
+    "fa": "(فقط %s فهرست شده)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "(old price)",
+    "tr": "(eski fiyat)",
+    "fa": "(قیمت قدیمی)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Elites nearby",
+    "tr": "Yakında elit yaratıklar",
+    "fa": "الیت‌ها در نزدیکی"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Group, or careful: a group quest, yours to do or skip",
+    "tr": "Grupla git ya da dikkatli ol: bir grup görevi, yapmak ya da atlamak sana kalmış",
+    "fa": "گروه، یا مراقب باش: کوئست گروهی، انجام یا رد کردنش با توست"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Group, or careful: an escort that can go wrong",
+    "tr": "Grupla git ya da dikkatli ol: ters gidebilecek bir eskort",
+    "fa": "گروه، یا مراقب باش: اسکورتی که ممکن است خراب شود"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Group, or careful: elites at your level or above",
+    "tr": "Grupla git ya da dikkatli ol: senin seviyende ya da üstünde elit yaratıklar",
+    "fa": "گروه، یا مراقب باش: الیت‌ها در لول تو یا بالاتر"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Group, or careful: a group is advised",
+    "tr": "Grupla git ya da dikkatli ol: grup önerilir",
+    "fa": "گروه، یا مراقب باش: گروه پیشنهاد می‌شود"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Careful: elites nearby",
+    "tr": "Dikkat: yakında elit yaratıklar var",
+    "fa": "مراقب باش: الیت‌ها در نزدیکی"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Careful: elites, below your level",
+    "tr": "Dikkat: seviyenin altında elit yaratıklar var",
+    "fa": "مراقب باش: الیت‌ها، پایین‌تر از لول تو"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s · kept for %s",
+    "tr": "%s · %s için saklandı",
+    "fa": "%s · نگه داشته‌شده برای %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "No farm at your level: %d levels above you",
+    "tr": "Seviyene uygun farm yeri yok: senden %d seviye yukarıda",
+    "fa": "در لول تو فارمی نیست: %d لول بالاتر از تو"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "1 level above you: careful",
+    "tr": "Senden 1 seviye yukarıda: dikkat",
+    "fa": "1 لول بالاتر از تو: مراقب باش"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "about %d kills, %d min",
+    "tr": "yaklaşık %d öldürme, %d dk",
+    "fa": "حدود %d کشتن، %d دقیقه"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "about %d kills",
+    "tr": "yaklaşık %d öldürme",
+    "fa": "حدود %d کشتن"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "or %s (%s)",
+    "tr": "ya da %s (%s)",
+    "fa": "یا %s (%s)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Most of it drops as you level %s",
+    "tr": "Çoğu seviye atlarken düşer (seviye %s)",
+    "fa": "بیشترش هنگام لول‌آپ %s دراپ می‌شود"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "A long farm: most of it drops as you level",
+    "tr": "Uzun bir farm: çoğu seviye atlarken düşer",
+    "fa": "فارم طولانی: بیشترش هنگام لول‌آپ دراپ می‌شود"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "or the Auction House",
+    "tr": "ya da Auction House",
+    "fa": "یا Auction House"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "or %s",
+    "tr": "ya da %s",
+    "fa": "یا %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Optional: buy at the auction house (/polestar ah)",
+    "tr": "İsteğe bağlı: Auction House'tan satın al (/polestar ah)",
+    "fa": "اختیاری: از Auction House بخر (/polestar ah)"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "%s, outside the instance",
+    "tr": "%s, zindanın dışında",
+    "fa": "%s، بیرون اینستنس"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Starts the quest %s",
+    "tr": "%s görevini başlatır",
+    "fa": "کوئست %s را شروع می‌کند"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Expected from our route model: start around %s, finish around %s.",
+    "tr": "Rota modelimize göre beklenen: %s civarında başla, %s civarında bitir.",
+    "fa": "بر اساس مدل مسیر ما انتظار می‌رود: شروع حدود %s، پایان حدود %s."
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "drops %s",
+    "tr": "%s düşürür",
+    "fa": "%s دراپ می‌کند"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Drop chance %s",
+    "tr": "Düşme şansı %s",
+    "fa": "شانس دراپ %s"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Gathering",
+    "tr": "Toplama",
+    "fa": "گدرینگ"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Crafting",
+    "tr": "Üretim",
+    "fa": "کرفتینگ"
+  },
+  {
+    "group": "UI/UI.lua",
+    "en": "Paired guides",
+    "tr": "Eşleştirilmiş rehberler",
+    "fa": "راهنمایی‌های جفت‌شده"
+  },
+  {
+    "group": "Core/Locale.lua",
+    "en": "Language: %s. Change it with /polestar language <name>, one of: %s.",
+    "tr": "Dil: %s. /polestar language <ad> ile değiştir; seçenekler: %s.",
+    "fa": "زبان: %s. با /polestar language <name> تغییرش بده، یکی از: %s."
+  },
+  {
+    "group": "Core/Locale.lua",
+    "en": "No language '%s'. Choose one of: %s.",
+    "tr": "'%s' adlı bir dil yok. Şunlardan birini seç: %s.",
+    "fa": "زبانی به نام «%s» نیست. یکی از این‌ها را انتخاب کن: %s."
+  },
+  {
+    "group": "Core/Locale.lua",
+    "en": "Language: %s, from the next /reload.",
+    "tr": "Dil: %s, bir sonraki /reload'dan itibaren.",
+    "fa": "زبان: %s، از /reload بعدی."
+  },
+  {
+    "group": "Core/Locale.lua",
+    "en": "Choose Polestar's language (game, enUS, deDE...), from the next /reload",
+    "tr": "Polestar'ın dilini seç (game, enUS, deDE...), bir sonraki /reload'dan itibaren",
+    "fa": "انتخاب زبان Polestar (game، enUS، deDE...)، از /reload بعدی"
+  }
+]

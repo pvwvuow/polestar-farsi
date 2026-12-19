@@ -1,0 +1,3302 @@
+[
+  {
+    "group": "QoL/Keep.lua",
+    "en": "Keep %s: a later step of the guide needs it.",
+    "tr": "%s eşyasını sakla: rehberin ilerideki bir adımında gerekiyor.",
+    "fa": "نگه دار %s: مرحلهٔ بعدی راهنمایی به آن نیاز دارد."
+  },
+  {
+    "group": "QoL/Keep.lua",
+    "en": "Keep %s: later steps of the guide need them.",
+    "tr": "%s eşyalarını sakla: rehberin ilerideki adımlarında gerekiyor.",
+    "fa": "نگه دار %s: مراحل بعدی راهنمایی به آن‌ها نیاز دارند."
+  },
+  {
+    "group": "QoL/BagGlow.lua",
+    "en": "Polestar: kept for the guide",
+    "tr": "Polestar: rehber için saklanıyor",
+    "fa": "Polestar: برای راهنمایی نگه داشته شده"
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "%s is junk now: sold at merchants, and the first to go when your bags are full.",
+    "tr": "%s artık çöp eşya: satıcılarda satılır, çantaların dolunca da ilk o gider.",
+    "fa": "%s حالا جانک است: به فروشنده‌ها فروخته می‌شود و وقتی کیف‌هایت پر شوند اولین چیزی است که می‌رود."
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "%s is kept now: Polestar never sells or deletes it.",
+    "tr": "%s artık saklanıyor: Polestar onu asla satmaz ya da silmez.",
+    "fa": "%s حالا نگه داشته می‌شود: Polestar هرگز آن را نمی‌فروشد یا حذف نمی‌کند."
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "%s: mark cleared.",
+    "tr": "%s: işaret kaldırıldı.",
+    "fa": "%s: مارک پاک شد."
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Marked as junk",
+    "tr": "Çöp eşya olarak işaretli",
+    "fa": "به‌عنوان جانک علامت‌گذاری شد"
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Marked to keep",
+    "tr": "Saklanacak olarak işaretli",
+    "fa": "برای نگه داشتن علامت‌گذاری شد"
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Point at an item to mark it.",
+    "tr": "İşaretlemek için imleci bir eşyanın üzerine getir.",
+    "fa": "روی یک آیتم اشاره کن تا علامت‌گذاری شود."
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Marked as junk (%s clears it)",
+    "tr": "Çöp eşya olarak işaretli (%s işareti kaldırır)",
+    "fa": "به‌عنوان جانک علامت‌گذاری شد (%s پاکش می‌کند)"
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Marked to keep (%s clears it)",
+    "tr": "Saklanacak olarak işaretli (%s işareti kaldırır)",
+    "fa": "برای نگه داشتن علامت‌گذاری شد (%s پاکش می‌کند)"
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Cleared %d marks.",
+    "tr": "%d işaret kaldırıldı.",
+    "fa": "%d مارک پاک شد."
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "Say which marks to clear: /polestar marks clear junk, keep or all.",
+    "tr": "Hangi işaretlerin kaldırılacağını söyle: /polestar marks clear junk, keep ya da all.",
+    "fa": "بگو کدام مارک‌ها پاک شوند: /polestar marks clear junk، keep یا all."
+  },
+  {
+    "group": "QoL/Marks.lua",
+    "en": "The items you marked as junk or to keep",
+    "tr": "Çöp ya da saklanacak olarak işaretlediğin eşyalar",
+    "fa": "آیتم‌هایی که به‌عنوان جانک یا برای نگه داشتن علامت‌گذاری کردی"
+  },
+  {
+    "group": "QoL/Space.lua",
+    "en": "Deleted %s.",
+    "tr": "%s silindi.",
+    "fa": "%s حذف شد."
+  },
+  {
+    "group": "QoL/Space.lua",
+    "en": "Free slots: %d of %d",
+    "tr": "Boş yuvalar: %d/%d",
+    "fa": "اسلات‌های آزاد: %d از %d"
+  },
+  {
+    "group": "QoL/Space.lua",
+    "en": "Cheapest junk: %s (%s)",
+    "tr": "En ucuz çöp eşya: %s (%s)",
+    "fa": "ارزان‌ترین جانک: %s (%s)"
+  },
+  {
+    "group": "QoL/Space.lua",
+    "en": "Free bag slots and the cheapest junk",
+    "tr": "Boş çanta yuvaları ve en ucuz çöp eşya",
+    "fa": "اسلات‌های آزاد کیف و ارزان‌ترین جانک"
+  },
+  {
+    "group": "QoL/Space.lua",
+    "en": "Equipped %s.",
+    "tr": "%s kuşanıldı.",
+    "fa": "%s پوشیده شد."
+  },
+  {
+    "group": "QoL/Space.lua",
+    "en": "Spare bag: %s",
+    "tr": "Yedek çanta: %s",
+    "fa": "کیف یدک: %s"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Restock",
+    "tr": "Stok yenile",
+    "fa": "تأمین مجدد"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Restock (%s)",
+    "tr": "Stok yenile (%s)",
+    "fa": "تأمین مجدد (%s)"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Drinks",
+    "tr": "İçecekler",
+    "fa": "نوشیدنی‌ها"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Food",
+    "tr": "Yiyecekler",
+    "fa": "غذا"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Ammunition",
+    "tr": "Cephane",
+    "fa": "مهمات"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Restock: %s to %d",
+    "tr": "Stok yenileme: %s, %d taneye kadar",
+    "fa": "تأمین مجدد: %s تا %d"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Nothing to restock. Set amounts on the settings page, or: /polestar restock <item> <amount>.",
+    "tr": "Yenilenecek stok yok. Miktarları ayarlar sayfasında belirle ya da: /polestar restock <eşya> <miktar>.",
+    "fa": "چیزی برای Restock نیست. مقدارها را در صفحهٔ تنظیمات مشخص کن، یا: /polestar restock <item> <amount>."
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Usage: /polestar restock [drink|food|ammo|<item>] <amount>",
+    "tr": "Kullanım: /polestar restock [drink|food|ammo|<eşya>] <miktar>",
+    "fa": "کاربرد: /polestar restock [drink|food|ammo|<item>] <amount>"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Restock: %s forgotten",
+    "tr": "Stok yenileme: %s unutuldu",
+    "fa": "Restock: %s فراموش شد"
+  },
+  {
+    "group": "QoL/Restock.lua",
+    "en": "Amounts to restock at merchants: drink, food, ammo or an item",
+    "tr": "Satıcılarda tamamlanacak miktarlar: içecek, yiyecek, cephane ya da bir eşya",
+    "fa": "مقدارهای Restock نزد فروشنده‌ها: نوشیدنی، غذا، مهمات یا یک آیتم"
+  },
+  {
+    "group": "QoL/Flight.lua",
+    "en": "Not enough money to fly to %s: it costs %s.",
+    "tr": "%s uçuşu için yeterli paran yok: ücreti %s.",
+    "fa": "برای پرواز به %s پول کافی نیست: %s هزینه دارد."
+  },
+  {
+    "group": "QoL/Death.lua",
+    "en": "Run back to %s, your corpse is inside: %s (%s).",
+    "tr": "Cesedin %s içinde, oraya geri koş: %s (%s).",
+    "fa": "به %s برگرد، جسدت داخل است: %s (%s)."
+  },
+  {
+    "group": "QoL/Death.lua",
+    "en": "%s (your corpse is inside)",
+    "tr": "%s (cesedin içeride)",
+    "fa": "%s (جسدت داخل است)"
+  },
+  {
+    "group": "QoL/Death.lua",
+    "en": "the dungeon",
+    "tr": "zindan",
+    "fa": "دانجن"
+  },
+  {
+    "group": "QoL/Death.lua",
+    "en": "Your corpse is inside %s: run back in through its entrance.",
+    "tr": "Cesedin %s içinde: girişinden içeri geri koş.",
+    "fa": "جسدت داخل %s است: از ورودی‌اش برگرد داخل."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "The route passed its hand-in",
+    "tr": "Rota bu görevin teslim yerini geçti",
+    "fa": "مسیر از تحویلش گذشت"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "You skipped its hand-in",
+    "tr": "Teslimini atladın",
+    "fa": "تحویلش را رد کردی"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Not handed in on this route",
+    "tr": "Bu rotada teslim edilmiyor",
+    "fa": "در این مسیر تحویل داده نمی‌شود"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Make room in your quest log",
+    "tr": "Görev günlüğünde yer aç",
+    "fa": "در لاگ کوئستت جا باز کن"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Abandon it from your quest log.",
+    "tr": "Görev günlüğünden iptal et.",
+    "fa": "آن را از لاگ کوئستت رها کن."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "The route ahead isn't settled yet (a guide to choose or load), so it can't say which quests it leaves behind.",
+    "tr": "Önündeki rota henüz belli değil (seçilecek ya da yüklenecek bir rehber var), bu yüzden hangi görevleri geride bırakacağı söylenemiyor.",
+    "fa": "مسیر پیش رو هنوز مشخص نیست (راهنمایی‌ای برای انتخاب یا لود کردن)، پس نمی‌تواند بگوید کدام کوئست‌ها را جا می‌گذارد."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "The route hands in every quest in your log.",
+    "tr": "Rota, günlüğündeki tüm görevleri teslim eder.",
+    "fa": "مسیر همهٔ کوئست‌های لاگت را تحویل می‌دهد."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Clean up quest log (%d)",
+    "tr": "Görev günlüğünü temizle (%d)",
+    "fa": "پاک‌سازی لاگ کوئست (%d)"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Hand in finished quests (%d)",
+    "tr": "Biten görevleri teslim et (%d)",
+    "fa": "تحویل کوئست‌های تمام‌شده (%d)"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Clean up quest log",
+    "tr": "Görev günlüğünü temizle",
+    "fa": "پاک‌سازی لاگ کوئست"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Grey: no XP any more",
+    "tr": "Gri: artık XP yok",
+    "fa": "گری: دیگر XP نمی‌دهد"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Where it is turned in is not known",
+    "tr": "Nerede teslim edildiği bilinmiyor",
+    "fa": "معلوم نیست کجا تحویل داده می‌شود"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Finished quests you're still carrying",
+    "tr": "Hâlâ üzerinde taşıdığın biten görevler",
+    "fa": "کوئست‌های تمام‌شده‌ای که هنوز همراهت هستند"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "The route hands in every finished quest in your log.",
+    "tr": "Rota, günlüğündeki tüm biten görevleri teslim eder.",
+    "fa": "مسیر همهٔ کوئست‌های تمام‌شدهٔ لاگت را تحویل می‌دهد."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Finished quests you're still carrying (%d)",
+    "tr": "Hâlâ üzerinde taşıdığın biten görevler (%d)",
+    "fa": "کوئست‌های تمام‌شده‌ای که هنوز همراهت هستند (%d)"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Hand in your finished quests",
+    "tr": "Biten görevlerini teslim et",
+    "fa": "کوئست‌های تمام‌شده‌ات را تحویل بده"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "A later guide hands it in",
+    "tr": "Sonraki bir rehber teslim ediyor",
+    "fa": "یک راهنمایی بعدی آن را تحویل می‌دهد"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "A later guide of your route hands these in: keep them.",
+    "tr": "Rotandaki sonraki bir rehber bunları teslim ediyor: elinde tut.",
+    "fa": "یک راهنمایی بعدی مسیرت این‌ها را تحویل می‌دهد: نگهشان دار."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Every quest in your log is part of your route.",
+    "tr": "Günlüğündeki tüm görevler rotanın parçası.",
+    "fa": "همهٔ کوئست‌های لاگت بخشی از مسیرت هستند."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "No guide of your route takes, works or hands these in. Keep the ones you want; Abandon asks in the game's own window first.",
+    "tr": "Rotandaki hiçbir rehber bunları almıyor, yapmıyor ya da teslim etmiyor. İstediklerini elinde tut; “İptal et” önce oyunun kendi penceresinde onay ister.",
+    "fa": "هیچ راهنمایی‌ای از مسیرت این‌ها را نمی‌گیرد، انجام نمی‌دهد یا تحویل نمی‌دهد. آن‌هایی را که می‌خواهی نگه دار؛ رها کردن اول در پنجرهٔ خود بازی می‌پرسد."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Finished: no guide of your route hands it in",
+    "tr": "Bitti: rotandaki hiçbir rehber teslim etmiyor",
+    "fa": "تمام‌شده: هیچ راهنمایی‌ای از مسیرت آن را تحویل نمی‌دهد"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Not in any guide of your route",
+    "tr": "Rotandaki hiçbir rehberde yok",
+    "fa": "در هیچ راهنمایی‌ای از مسیرت نیست"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Click to open its dungeon page.",
+    "tr": "Zindan sayfasını açmak için tıkla.",
+    "fa": "برای باز کردن صفحهٔ دانجنش کلیک کن."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Guide me to all",
+    "tr": "Hepsine yol göster",
+    "fa": "به همه راهنمایی‌ام کن"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "A travel order for every finished quest in your log, including those kept for a later guide.",
+    "tr": "Görev günlüğündeki tüm bitmiş görevler için, sonraki bir rehbere saklananlar dahil, bir yolculuk sırası.",
+    "fa": "ترتیب سفری برای همهٔ کوئست‌های تمام‌شدهٔ لاگت، از جمله آن‌هایی که برای راهنمایی بعدی نگه داشته شده‌اند."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Guide me to this hand-in",
+    "tr": "Bu teslime yol göster",
+    "fa": "به این تحویل راهنمایی‌ام کن"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Your route leaves these finished quests behind. Pick a quest's arrow for its hand-in. Guide me to all includes every finished quest in your log. Grey quests give almost no XP any more. Abandon them if you won't pass by.",
+    "tr": "Rotan bu bitmiş görevleri geride bırakıyor. Teslimi için bir görevin okunu seç. Hepsine yol göster, görev günlüğündeki tüm bitmiş görevleri kapsar. Gri görevler artık neredeyse hiç XP vermez. Yolun oradan geçmeyecekse onları iptal et.",
+    "fa": "مسیرت این کوئست‌های تمام‌شده را جا می‌گذارد. برای تحویل هر کوئست فلشش را انتخاب کن. «به همه راهنمایی‌ام کن» همهٔ کوئست‌های تمام‌شدهٔ لاگت را شامل می‌شود. کوئست‌های گری دیگر تقریباً XP نمی‌دهند. اگر از کنارشان رد نمی‌شوی رهایشان کن."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Pick a quest's arrow for its hand-in. Guide me to all estimates a travel order for every finished quest in your log. Unknown locations stay listed for manual hand-in. Grey quests give almost no XP any more.",
+    "tr": "Teslimi için bir görevin okunu seç. Hepsine yol göster, görev günlüğündeki tüm bitmiş görevler için bir yolculuk sırası tahmin eder. Yeri bilinmeyenler elle teslim için listede kalır. Gri görevler artık neredeyse hiç XP vermez.",
+    "fa": "برای تحویل هر کوئست فلشش را انتخاب کن. «به همه راهنمایی‌ام کن» ترتیب سفر همهٔ کوئست‌های تمام‌شدهٔ لاگت را تخمین می‌زند. مکان‌های نامعلوم برای تحویل دستی در لیست می‌مانند. کوئست‌های گری دیگر تقریباً XP نمی‌دهند."
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Select all",
+    "tr": "Tümünü seç",
+    "fa": "انتخاب همه"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Abandon selected (%d)",
+    "tr": "Seçilenleri iptal et (%d)",
+    "fa": "رها کردن انتخاب‌شده‌ها (%d)"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Abandon selected",
+    "tr": "Seçilenleri iptal et",
+    "fa": "رها کردن انتخاب‌شده‌ها"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "From %s (guide you left)",
+    "tr": "%s rehberinden (bıraktığın rehber)",
+    "fa": "از %s (راهنمایی‌ای که ترک کردی)"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Behind you (%s)",
+    "tr": "Geride kaldı (%s)",
+    "fa": "پشت سرت (%s)"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "Quests in your log",
+    "tr": "Günlüğündeki görevler",
+    "fa": "کوئست‌های لاگت"
+  },
+  {
+    "group": "UI/QuestRoom.lua",
+    "en": "The route doesn't need these: it never hands them in, or they no longer give XP. Abandon asks in the game's own window first.",
+    "tr": "Rotanın bunlara ihtiyacı yok: hiç teslim etmiyor ya da artık XP vermiyorlar. İptal Et önce oyunun kendi penceresinde onay sorar.",
+    "fa": "مسیر به این‌ها نیاز ندارد: هرگز تحویلشان نمی‌دهد، یا دیگر XP نمی‌دهند. رها کردن اول در پنجرهٔ خود بازی می‌پرسد."
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "NEW ABILITY",
+    "tr": "YENİ BECERİ",
+    "fa": "توانایی جدید"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "NEW PET",
+    "tr": "YENİ PET",
+    "fa": "پت جدید"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "NEW MOUNT",
+    "tr": "YENİ BİNEK",
+    "fa": "مانت جدید"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "NEW WEAPON",
+    "tr": "YENİ SİLAH",
+    "fa": "سلاح جدید"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "NEW ARMOR",
+    "tr": "YENİ ZIRH",
+    "fa": "زره جدید"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Learn %s",
+    "tr": "%s öğren",
+    "fa": "یادگیری %s"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Earn the %s",
+    "tr": "%s kazan",
+    "fa": "به دست آوردن %s"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Earn %s",
+    "tr": "%s kazan",
+    "fa": "به دست آوردن %s"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Only you see this: it's your class's quest.",
+    "tr": "Bunu yalnızca sen görürsün: bu senin sınıfının görevi.",
+    "fa": "فقط تو این را می‌بینی: کوئست کلاست است."
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "%s · LEVEL %d",
+    "tr": "%s · SEVİYE %d",
+    "fa": "%s · لول %d"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Accept from %s, %s",
+    "tr": "Görevi veren: %s, %s",
+    "fa": "قبول از %s، %s"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Accept from %s",
+    "tr": "Görevi veren: %s",
+    "fa": "قبول از %s"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Accept the quest",
+    "tr": "Görevi kabul et",
+    "fa": "قبول کوئست"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "Part of your route: just follow the guide.",
+    "tr": "Rotanın bir parçası: rehberi izlemen yeterli.",
+    "fa": "بخشی از مسیرت: فقط راهنمایی را دنبال کن."
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "%s quest taken: hand it in to %s, later in this guide",
+    "tr": "%s görevi alındı: rehberde daha sonra %s ile konuşarak teslim et",
+    "fa": "کوئست %s گرفته شد: آن را به %s تحویل بده، بعدتر در این راهنمایی"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "%s quest taken: hand it in to %s",
+    "tr": "%s görevi alındı: %s ile konuşarak teslim et",
+    "fa": "کوئست %s گرفته شد: آن را به %s تحویل بده"
+  },
+  {
+    "group": "UI/ClassCard.lua",
+    "en": "%s quest taken",
+    "tr": "%s görevi alındı",
+    "fa": "کوئست %s گرفته شد"
+  },
+  {
+    "group": "UI/ClassToast.lua",
+    "en": "LEVEL %d · %s",
+    "tr": "SEVİYE %d · %s",
+    "fa": "لول %d · %s"
+  },
+  {
+    "group": "UI/ClassToast.lua",
+    "en": "Show me",
+    "tr": "Göster",
+    "fa": "نشانم بده"
+  },
+  {
+    "group": "UI/ClassToast.lua",
+    "en": "More",
+    "tr": "Daha fazla",
+    "fa": "بیشتر"
+  },
+  {
+    "group": "UI/ClassToast.lua",
+    "en": "Level %d · %s",
+    "tr": "Seviye %d · %s",
+    "fa": "لول %d · %s"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "You've completed %s",
+    "tr": "%s rehberini tamamladın",
+    "fa": "%s را تمام کردی"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "Next: %s",
+    "tr": "Sıradaki: %s",
+    "fa": "بعدی: %s"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "Not now",
+    "tr": "Şimdi değil",
+    "fa": "الان نه"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "Not part of your route",
+    "tr": "Rotanın parçası değil",
+    "fa": "بخشی از مسیرت نیست"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "Level %s: right on time",
+    "tr": "%s. seviye: tam zamanında",
+    "fa": "لول %s: درست سر وقت"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "1 level ahead",
+    "tr": "1 seviye önde",
+    "fa": "1 لول جلوتر"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "%s levels ahead",
+    "tr": "%s seviye önde",
+    "fa": "%s لول جلوتر"
+  },
+  {
+    "group": "UI/GuideEnd.lua",
+    "en": "%s levels behind: the next guide's quests will be harder",
+    "tr": "%s seviye geride: sonraki rehberin görevleri daha zor olacak",
+    "fa": "%s لول عقب‌تر: کوئست‌های راهنمایی بعدی سخت‌تر خواهند بود"
+  },
+  {
+    "group": "UI/NameTargets.lua",
+    "en": "Click to target and mark %s (out of combat).",
+    "tr": "%s: hedef almak ve işaretlemek için tıkla (savaş dışında).",
+    "fa": "برای هدف گرفتن و مارک کردن %s کلیک کن (خارج از کامبت)."
+  },
+  {
+    "group": "UI/NameTargets.lua",
+    "en": "Click to target %s (out of combat).",
+    "tr": "%s: hedef almak için tıkla (savaş dışında).",
+    "fa": "برای هدف گرفتن %s کلیک کن (خارج از کامبت)."
+  },
+  {
+    "group": "UI/NameTargets.lua",
+    "en": "%s not found nearby.",
+    "tr": "Yakında %s bulunamadı.",
+    "fa": "%s در نزدیکی پیدا نشد."
+  },
+  {
+    "group": "Quests/Tooltips.lua",
+    "en": "%d/%d (not accepted)",
+    "tr": "%d/%d (kabul edilmedi)",
+    "fa": "%d/%d (قبول نشده)"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Polestar quest items",
+    "tr": "Polestar görev eşyaları",
+    "fa": "آیتم‌های کوئست Polestar"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Polestar quest leftovers",
+    "tr": "Polestar görev artıkları",
+    "fa": "باقی‌مانده‌های کوئست Polestar"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Related quests completed (likely safe to delete)",
+    "tr": "İlgili görevler tamamlandı (büyük olasılıkla silinebilir)",
+    "fa": "کوئست‌های مرتبط تمام شده‌اند (احتمالاً حذفشان امن است)"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Grey",
+    "tr": "Gri",
+    "fa": "گری"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Not in your log",
+    "tr": "Görev kayıtlarında yok",
+    "fa": "در لاگت نیست"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Not for you",
+    "tr": "Sana göre değil",
+    "fa": "برای تو نیست"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "Its quest is grey: abandon it, then this is likely safe to delete",
+    "tr": "Görevi gri: görevi bırak, ardından bu büyük olasılıkla silinebilir",
+    "fa": "کوئستش گری است: رهایش کن، بعد احتمالاً حذف این امن است"
+  },
+  {
+    "group": "Quests/BagMarks.lua",
+    "en": "No quest needs this any more (likely safe to delete)",
+    "tr": "Artık hiçbir görev buna ihtiyaç duymuyor (büyük olasılıkla silinebilir)",
+    "fa": "دیگر هیچ کوئستی به این نیاز ندارد (احتمالاً حذفش امن است)"
+  },
+  {
+    "group": "Quests/DeleteWarning.lua",
+    "en": "Needed for:",
+    "tr": "Şunun için gerekli:",
+    "fa": "لازم برای:"
+  },
+  {
+    "group": "Quests/SellWarning.lua",
+    "en": "It is no longer in the vendor's buyback list.",
+    "tr": "Artık satıcının geri alım listesinde değil.",
+    "fa": "دیگر در لیست خرید مجدد فروشنده نیست."
+  },
+  {
+    "group": "Quests/SellWarning.lua",
+    "en": "Not enough money to buy it back.",
+    "tr": "Geri satın almak için yeterli paran yok.",
+    "fa": "برای پس گرفتنش پول کافی نیست."
+  },
+  {
+    "group": "Quests/SellWarning.lua",
+    "en": "You sold %s, which %s still needs. Buy it back for %s?",
+    "tr": "%s eşyasını sattın, ama %s için hâlâ gerekli. %s karşılığında geri satın alınsın mı?",
+    "fa": "%s را فروختی، که %s هنوز به آن نیاز دارد. با %s پسش می‌گیری؟"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Click to point the arrow at them.",
+    "tr": "Oku ona çevirmek için tıkla.",
+    "fa": "برای اشارهٔ فلش به آن‌ها کلیک کن."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "The game doesn't say where they are (in an instance, or out of reach).",
+    "tr": "Oyun nerede olduğunu söylemiyor (bir zindanda ya da erişim dışında).",
+    "fa": "بازی نمی‌گوید کجا هستند (در یک اینستنس، یا خارج از دسترس)."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "%d%% XP",
+    "tr": "%%%d XP",
+    "fa": "%d%% XP"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Other guide",
+    "tr": "Başka rehber",
+    "fa": "راهنمایی دیگر"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Offline",
+    "tr": "Çevrimdışı",
+    "fa": "آفلاین"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Dead",
+    "tr": "Ölü",
+    "fa": "مرده"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Far away",
+    "tr": "Uzakta",
+    "fa": "خیلی دور"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Still needs: %s",
+    "tr": "Hâlâ gerekenler: %s",
+    "fa": "هنوز لازم است: %s"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Show or hide the party panel",
+    "tr": "Grup panelini göster ya da gizle",
+    "fa": "نمایش یا مخفی کردن پنل پارتی"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Party sync is off: turn it on in Settings > Questing > Quests > Group.",
+    "tr": "Grup eşitlemesi kapalı: Ayarlar > Oynanış > Görevler > Grup altından aç.",
+    "fa": "همگام‌سازی پارتی خاموش است: آن را در تنظیمات > کوئست کردن > کوئست‌ها > گروه روشن کن."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "The party panel shows in a party (not a raid).",
+    "tr": "Grup paneli bir grupta görünür (raid'de değil).",
+    "fa": "پنل پارتی در پارتی نشان داده می‌شود (نه رید)."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "The party panel shows with the guide window.",
+    "tr": "Grup paneli rehber penceresiyle birlikte görünür.",
+    "fa": "پنل پارتی با پنجرهٔ راهنمایی نشان داده می‌شود."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "No one else in your party has been heard running Polestar yet. The panel opens by itself as soon as someone is.",
+    "tr": "Grubunda Polestar kullanan başka biri henüz algılanmadı. Biri algılanır algılanmaz panel kendiliğinden açılır.",
+    "fa": "هنوز از هیچ‌کس دیگری در پارتی‌ات شنیده نشده که Polestar اجرا کند. به‌محض اینکه کسی باشد، پنل خودش باز می‌شود."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "The party panel comes back after combat.",
+    "tr": "Grup paneli savaştan sonra geri gelir.",
+    "fa": "پنل پارتی بعد از کامبت برمی‌گردد."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Sync to my guide",
+    "tr": "Rehberime eşitle",
+    "fa": "همگام‌سازی با راهنمایی من"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Asks your party to move to your step. Each of them gets a prompt; nothing changes for anyone who declines.",
+    "tr": "Grubundan senin adımına geçmelerini ister. Her birine bir soru gelir; reddedenler için hiçbir şey değişmez.",
+    "fa": "از پارتی‌ات می‌خواهد به مرحلهٔ تو بیایند. هر کدامشان یک پیام می‌گیرند؛ برای کسی که رد کند چیزی تغییر نمی‌کند."
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Boosted Rest",
+    "tr": "Boosted Rest",
+    "fa": "استراحت تقویت‌شده"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "Boosted Rest %dm",
+    "tr": "Boosted Rest %d dk",
+    "fa": "استراحت تقویت‌شده %d دقیقه"
+  },
+  {
+    "group": "UI/PartyPanel.lua",
+    "en": "The party panel is hidden inside instances: Settings > Trackers > Party panel.",
+    "tr": "Grup paneli zindanlarda gizlenir: Ayarlar > Takipçiler > Grup paneli.",
+    "fa": "پنل پارتی داخل اینستنس‌ها مخفی است: تنظیمات > ترکرها > پنل پارتی."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "LEVEL %d · DUNGEON",
+    "tr": "SEVİYE %d · ZİNDAN",
+    "fa": "لول %d · دانجن"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "%s is open to you",
+    "tr": "%s artık sana açık",
+    "fa": "%s برایت باز است"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "1 quest to pick up",
+    "tr": "Alınacak 1 görev",
+    "fa": "1 کوئست برای گرفتن"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "%d quests to pick up",
+    "tr": "Alınacak %d görev",
+    "fa": "%d کوئست برای گرفتن"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Open in Dungeons",
+    "tr": "Zindanlar sayfasında aç",
+    "fa": "باز کردن در دانجن‌ها"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Turn these off",
+    "tr": "Bunları kapat",
+    "fa": "این‌ها را خاموش کن"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "No dungeon has opened up for this character.",
+    "tr": "Bu karakter için henüz açılan bir zindan yok.",
+    "fa": "هیچ دانجنی برای این کاراکتر باز نشده است."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Show the dungeon heads-up again (the next one due, or a dungeon)",
+    "tr": "Zindan uyarısını yeniden göster (sıradaki ya da belirli bir zindan)",
+    "fa": "نمایش دوبارهٔ هشدار دانجن (مورد بعدی، یا یک دانجن)"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Dungeon heads-ups are off. Turn them back on under Settings > Discovery > Lookup.",
+    "tr": "Zindan uyarıları kapalı. Ayarlar > Keşif > Arama altından yeniden aç.",
+    "fa": "هشدارهای دانجن خاموش‌اند. آن‌ها را در تنظیمات > کشف > جست‌وجو دوباره روشن کن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Level %d · Dungeon",
+    "tr": "Seviye %d · Zindan",
+    "fa": "لول %d · دانجن"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Or run %s (%s) with a group: 1 quest to pick up first.",
+    "tr": "Ya da bir grupla %s (%s) zindanına gir: önce alınacak 1 görev var.",
+    "fa": "یا %s (%s) را با یک گروه بزن: اول 1 کوئست برای گرفتن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Or run %s (%s) with a group: %d quests to pick up first.",
+    "tr": "Ya da bir grupla %s (%s) zindanına gir: önce alınacak %d görev var.",
+    "fa": "یا %s (%s) را با یک گروه بزن: اول %d کوئست برای گرفتن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Or run %s (%s) with a group for a faster climb.",
+    "tr": "Ya da daha hızlı seviye atlamak için bir grupla %s (%s) zindanına gir.",
+    "fa": "یا %s (%s) را با یک گروه برای صعود سریع‌تر بزن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Run %s (%s) with a group: 1 quest, %s toward level %d.",
+    "tr": "%1$s (%2$s) zindanına grupla gir: 1 görev, %4$d. seviyeye doğru %3$s.",
+    "fa": "%s (%s) را با یک گروه بزن: 1 کوئست، %s تا لول %d."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Run %s (%s) with a group: %d quests, %s toward level %d.",
+    "tr": "%1$s (%2$s) zindanına grupla gir: %3$d görev, %5$d. seviyeye doğru %4$s.",
+    "fa": "%s (%s) را با یک گروه بزن: %d کوئست، %s تا لول %d."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Run %s (%s) with a group: 1 quest to pick up first.",
+    "tr": "%s (%s) zindanına grupla gir: önce alınacak 1 görev var.",
+    "fa": "%s (%s) را با یک گروه بزن: اول 1 کوئست برای گرفتن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Run %s (%s) with a group: %d quests to pick up first.",
+    "tr": "%s (%s) zindanına grupla gir: önce alınacak %d görev var.",
+    "fa": "%s (%s) را با یک گروه بزن: اول %d کوئست برای گرفتن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Run %s (%s) with a group for a faster climb to level %d.",
+    "tr": "%3$d. seviyeye daha hızlı çıkmak için %1$s (%2$s) zindanına grupla gir.",
+    "fa": "%s (%s) را با یک گروه برای صعود سریع‌تر تا لول %d بزن."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "grind %s at your pace",
+    "tr": "kendi hızında %s yaratık kes",
+    "fa": "گرایند %s با سرعت خودت"
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Skip this grind? The next quests are level %d, you are %d.",
+    "tr": "Bu yaratık kesme adımı atlansın mı? Sonraki görevler %d. seviye, sen %d. seviyedesin.",
+    "fa": "این گرایند را رد کنی؟ کوئست‌های بعدی لول %d هستند، تو %d هستی."
+  },
+  {
+    "group": "UI/DungeonToast.lua",
+    "en": "Skip again within %d seconds to skip it.",
+    "tr": "Atlamak için %d saniye içinde yeniden atla'ya bas.",
+    "fa": "برای رد کردنش ظرف %d ثانیه دوباره رد کن."
+  },
+  {
+    "group": "UI/WhileHere.lua",
+    "en": "While you're here",
+    "tr": "Hazır buradayken",
+    "fa": "حالا که اینجایی"
+  },
+  {
+    "group": "Quests/PartyChat.lua",
+    "en": "{rt1} Polestar: ",
+    "tr": "{rt1} Polestar: ",
+    "fa": ""
+  },
+  {
+    "group": "Quests/PartyChat.lua",
+    "en": "party chat: %s %s",
+    "tr": "%s %s",
+    "fa": ""
+  },
+  {
+    "group": "Quests/PartyChat.lua",
+    "en": "party chat: , ",
+    "tr": ", ",
+    "fa": ""
+  },
+  {
+    "group": "Quests/PartyChat.lua",
+    "en": "Polestar told your party about your quest progress in chat (Settings > Questing > Quests > Group to change this).",
+    "tr": "Polestar görev ilerlemeni sohbette grubuna bildirdi (değiştirmek için: Ayarlar > Oynanış > Görevler > Grup).",
+    "fa": "Polestar در چت به پارتی‌ات دربارهٔ پیشرفت کوئستت گفت (برای تغییرش تنظیمات > کوئست کردن > کوئست‌ها > گروه)."
+  },
+  {
+    "group": "Quests/PartyChat.lua",
+    "en": "%s is ready to turn in",
+    "tr": "%s teslime hazır",
+    "fa": ""
+  },
+  {
+    "group": "Quests/PartyChat.lua",
+    "en": "looted %s, which starts %s",
+    "tr": "%s topladım, %s görevini başlatıyor",
+    "fa": ""
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Fixes from your reports",
+    "tr": "Bildirimlerinden gelen düzeltmeler",
+    "fa": "فیکس‌ها از گزارش‌های تو"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Got it",
+    "tr": "Anladım",
+    "fa": "فهمیدم"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Open the guide list",
+    "tr": "Rehber listesini aç",
+    "fa": "باز کردن لیست راهنمایی"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "What's new in Polestar %s",
+    "tr": "Polestar %s sürümünde yenilikler",
+    "fa": "تازه‌های Polestar %s"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Full notes: %s",
+    "tr": "Tüm notlar: %s",
+    "fa": "یادداشت‌های کامل: %s"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Every route reviewed",
+    "tr": "Tüm rotalar gözden geçirildi",
+    "fa": "همهٔ مسیرها بازبینی شدند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "The arrow finds your targets",
+    "tr": "Ok hedeflerini bulur",
+    "fa": "فلش هدف‌هایت را پیدا می‌کند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "More quests and shorter grinds at 40-60, fewer walk-backs, no pointless travel steps.",
+    "tr": "40-60 arasında daha çok görev ve daha kısa yaratık kesme adımları, daha az geri dönüş, gereksiz yolculuk adımı yok.",
+    "fa": "کوئست‌های بیشتر و گرایندهای کوتاه‌تر در 40-60، برگشت‌های کمتر، بدون مرحله‌های سفر بیهوده."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Dynamic Questing saves trips",
+    "tr": "Dinamik görev sistemi yol kazandırır",
+    "fa": "کوئستینگ پویا سفرها را کم می‌کند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Hand in and pick up at NPCs on your way; auto-accept takes the next steps' quests.",
+    "tr": "Yolundaki NPC'lerde görev teslim et ve al; otomatik kabul sonraki adımların görevlerini alır.",
+    "fa": "نزد NPCهای سر راهت تحویل بده و بگیر؛ قبول خودکار کوئست‌های مراحل بعدی را می‌گیرد."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Grinds go to the nearest spawns, past emptied camps; Target shows who, pings, marks.",
+    "tr": "Yaratık kesme adımları boşalmış kampları geçip en yakın doğma noktalarına gider; Hedef düğmesi kim olduğunu gösterir, ping atar, işaretler.",
+    "fa": "گرایندها به نزدیک‌ترین اسپاون‌ها می‌روند، از کنار کمپ‌های خالی‌شده؛ هدف نشان می‌دهد چه کسی، پینگ می‌کند، مارک می‌کند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Route lines your way",
+    "tr": "İstediğin gibi rota çizgileri",
+    "fa": "خط‌های مسیر به سلیقهٔ تو"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Quests only Forever has carry a small ∞ mark.",
+    "tr": "Yalnızca Forever'da olan görevlerde küçük bir ∞ işareti var.",
+    "fa": "کوئست‌هایی که فقط Forever دارد یک مارک کوچک ∞ دارند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Tabs and windows",
+    "tr": "Sekmeler ve pencereler",
+    "fa": "تب‌ها و پنجره‌ها"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Closed tabs reopen where you were; %s backing; floating button; Esc menu.",
+    "tr": "Kapatılan sekmeler kaldığın yerden açılır; %s arka planı; yüzen düğme; Esc menüsü.",
+    "fa": "تب‌های بسته جایی که بودی دوباره باز می‌شوند؛ پس‌زمینهٔ %s؛ دکمهٔ شناور؛ منوی Esc."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Groups and dungeons",
+    "tr": "Gruplar ve zindanlar",
+    "fa": "گروه‌ها و دانجن‌ها"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "%s in a party; Dungeons shows what fits your level, when more unlock.",
+    "tr": "Grupta %s; Zindanlar sayfası seviyene uyanları ve yenilerinin ne zaman açılacağını gösterir.",
+    "fa": "%s در پارتی؛ دانجن‌ها نشان می‌دهند چه چیزی با لولت جور است، کی موارد بیشتری باز می‌شوند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Target and ping a rare right from its card.",
+    "tr": "Bir nadir yaratığı doğrudan kartından hedef al ve ping at.",
+    "fa": "یک ریر را مستقیم از کارتش هدف بگیر و پینگ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Fully translated",
+    "tr": "Tamamen çevrildi",
+    "fa": "کاملاً ترجمه‌شده"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "In 9 languages, with thanks to our translators.",
+    "tr": "Çevirmenlerimize teşekkürlerle, 9 dilde.",
+    "fa": "به 9 زبان، با تشکر از مترجمانمان."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Gear spec, trainers, map spots and more. Found something off? Type %s.",
+    "tr": "Ekipman uzmanlığı, eğitmenler, harita noktaları ve daha fazlası. Yanlış bir şey mi buldun? %s yaz.",
+    "fa": "اسپک گیر، مربی‌ها، نقطه‌های نقشه و بیشتر. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A steadier arrow",
+    "tr": "Daha kararlı bir ok",
+    "fa": "فلشی ثابت‌تر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Keeps up on slopes and ledges, takes the faster flight, and no turning back after you land.",
+    "tr": "Yokuşlarda ve çıkıntılarda şaşmaz, daha hızlı uçuşu seçer ve indikten sonra seni geri döndürmez.",
+    "fa": "در شیب‌ها و لبه‌ها هم‌پا می‌ماند، پرواز سریع‌تر را می‌گیرد و بعد از فرودت برنمی‌گردد."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Smoother indoors",
+    "tr": "Kapalı alanlarda daha akıcı",
+    "fa": "روان‌تر در فضای داخلی"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "No more stutter in the Undercity, buildings and caves; less work in the background.",
+    "tr": "Undercity'de, binalarda ve mağaralarda artık takılma yok; arka planda daha az iş.",
+    "fa": "دیگر در Undercity، ساختمان‌ها و غارها گیر نمی‌کند؛ کار کمتر در پس‌زمینه."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Update notice",
+    "tr": "Güncelleme bildirimi",
+    "fa": "اطلاعیهٔ آپدیت"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "At login, a card says when a newer Polestar is out and how to update.",
+    "tr": "Giriş yaptığında, daha yeni bir Polestar çıktıysa bir kart bunu ve nasıl güncelleyeceğini söyler.",
+    "fa": "هنگام ورود، کارتی می‌گوید کی Polestar جدیدتری آمده و چطور آپدیت کنی."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "New spells",
+    "tr": "Yeni büyüler",
+    "fa": "اسپل‌های جدید"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Quest helpers",
+    "tr": "Görev yardımcıları",
+    "fa": "کمک‌های کوئست"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Loot that starts a quest glows on the quest item button; timed quests count down.",
+    "tr": "Görev başlatan ganimet, görev eşyası düğmesinde parlar; süreli görevlerde geri sayım var.",
+    "fa": "لوتی که کوئستی را شروع می‌کند روی دکمهٔ آیتم کوئست می‌درخشد؛ کوئست‌های زمان‌دار شمارش معکوس دارند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Hide it all",
+    "tr": "Hepsini gizle",
+    "fa": "همه را مخفی کن"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A click on the minimap button hides all of Polestar; another brings it back.",
+    "tr": "Mini harita düğmesine bir tıklama Polestar'ın tamamını gizler; bir tıklama daha geri getirir.",
+    "fa": "یک کلیک روی دکمهٔ مینی‌مپ همهٔ Polestar را مخفی می‌کند؛ کلیک دیگری برش می‌گرداند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Browse all steps",
+    "tr": "Tüm adımlara göz at",
+    "fa": "مرور همهٔ مرحله‌ها"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Click the step number to see every step of the guide (thanks TTik3r and aalejandrofer).",
+    "tr": "Rehberin tüm adımlarını görmek için adım numarasına tıkla (TTik3r ve aalejandrofer'a teşekkürler).",
+    "fa": "برای دیدن همهٔ مرحله‌های راهنمایی روی شمارهٔ مرحله کلیک کن (با تشکر از TTik3r و aalejandrofer)."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Profession guides",
+    "tr": "Meslek rehberleri",
+    "fa": "راهنمایی‌های پروفشن"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Rebuilt on Forever's trainers, and they start where your skill is.",
+    "tr": "Forever'ın eğitmenlerine göre yeniden yapıldı ve beceri seviyen neyse oradan başlar.",
+    "fa": "بر اساس مربی‌های Forever بازسازی شدند و از جایی شروع می‌کنند که اسکیلت هست."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "All of 0.3.7 in 9 languages, with thanks to our translators.",
+    "tr": "Çevirmenlerimize teşekkürlerle, 0.3.7'nin tamamı 9 dilde.",
+    "fa": "همهٔ 0.3.7 به 9 زبان، با تشکر از مترجمانمان."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Routes, trainers, dungeons and more. Found something off? Type %s.",
+    "tr": "Rotalar, eğitmenler, zindanlar ve daha fazlası. Yanlış bir şey mi buldun? %s yaz.",
+    "fa": "مسیرها، مربی‌ها، دانجن‌ها و بیشتر. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Move frames",
+    "tr": "Çerçeveleri taşı",
+    "fa": "جابه‌جایی قاب‌ها"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A level-up card lists what to train; %s updates your bars.",
+    "tr": "Seviye atlama kartı neleri öğreneceğini listeler; %s eylem çubuklarını günceller.",
+    "fa": "کارت لول‌آپ فهرست می‌کند چه چیزی را تمرین کنی؛ %s بارهایت را آپدیت می‌کند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "%s, %s or %s on map and minimap: set in Install or in Settings.",
+    "tr": "Harita ve mini haritada %s, %s ya da %s: Kurulumda ya da Ayarlarda seç.",
+    "fa": "%s، %s یا %s روی نقشه و مینی‌مپ: در نصب یا در تنظیمات مشخص کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Click to open this setting.",
+    "tr": "Bu ayarı açmak için tıkla.",
+    "fa": "برای باز کردن این تنظیم کلیک کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Two new zones in your route",
+    "tr": "Rotanda iki yeni bölge",
+    "fa": "دو زون جدید در مسیرت"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "%s and %s are now part of the 1 to 60 route, for both factions.",
+    "tr": "%s ve %s artık iki taraf için de 1-60 rotasının parçası.",
+    "fa": "%s و %s حالا بخشی از مسیر 1 تا 60 هستند، برای هر دو فکشن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Safer, smoother routes",
+    "tr": "Daha güvenli, daha akıcı rotalar",
+    "fa": "مسیرهای امن‌تر و روان‌تر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Every zone reviewed: less walking back, less grinding, fewer mobs well above your level.",
+    "tr": "Tüm bölgeler gözden geçirildi: daha az geri yürüme, daha az yaratık kesme, seviyenin çok üstünde daha az yaratık.",
+    "fa": "همهٔ زون‌ها بازبینی شدند: پیاده‌روی برگشت کمتر، گرایند کمتر، ماب‌های خیلی بالاتر از لولت کمتر."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A dungeon instead of a grind",
+    "tr": "Yaratık kesmek yerine bir zindan",
+    "fa": "دانجن به‌جای گرایند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Grind steps suggest a dungeon that fits you now, with the game's own level ranges.",
+    "tr": "Yaratık kesme adımları, oyunun kendi seviye aralıklarına göre şu an sana uyan bir zindan önerir.",
+    "fa": "مرحله‌های گرایند دانجنی را پیشنهاد می‌دهند که الان با تو جور است، با بازه‌های لول خود بازی."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Finished quests stay found",
+    "tr": "Biten görevler gözden kaçmaz",
+    "fa": "کوئست‌های تمام‌شده پیدا شده می‌مانند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Handed in where the route passes their NPC; when a guide ends, it says what carries on.",
+    "tr": "Rota NPC'lerinin yanından geçtiğinde teslim edilir; bir rehber bittiğinde neyin devam ettiğini söyler.",
+    "fa": "جایی تحویل داده می‌شوند که مسیر از NPCشان می‌گذرد؛ وقتی راهنمایی‌ای تمام می‌شود، می‌گوید چه چیزی ادامه پیدا می‌کند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A new settings window",
+    "tr": "Yeni bir ayarlar penceresi",
+    "fa": "پنجرهٔ تنظیمات جدید"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Live previews, search that answers questions, Undo, and a short %s for new characters.",
+    "tr": "Canlı önizlemeler, soruları yanıtlayan arama, Geri al ve yeni karakterler için kısa bir %s.",
+    "fa": "پیش‌نمایش‌های زنده، جست‌وجویی که به سؤال‌ها جواب می‌دهد، برگرداندن، و یک %s کوتاه برای کاراکترهای جدید."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "New and rebuilt skins",
+    "tr": "Yeni ve yeniden yapılmış temalar",
+    "fa": "اسکین‌های جدید و بازسازی‌شده"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Nine new skins; %s, %s, %s and %s rebuilt, arrow and all.",
+    "tr": "Dokuz yeni tema; %s, %s, %s ve %s okuyla birlikte baştan yapıldı.",
+    "fa": "نه اسکین جدید؛ %s، %s، %s و %s بازسازی شدند، فلش و همه‌چیز."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A target list",
+    "tr": "Bir hedef listesi",
+    "fa": "لیست هدف"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "The target button lists the step's mobs and what they drop; click one to target it.",
+    "tr": "Hedef düğmesi adımdaki yaratıkları ve düşürdüklerini listeler; hedef almak için birine tıkla.",
+    "fa": "دکمهٔ هدف ماب‌های مرحله و آنچه دراپ می‌کنند را فهرست می‌کند؛ برای هدف گرفتن یکی کلیک کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Small helpers",
+    "tr": "Küçük yardımcılar",
+    "fa": "کمک‌های کوچک"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Sell and repair reminders before you leave town; compact mode now has tabs.",
+    "tr": "Kasabadan ayrılmadan önce satış ve tamir hatırlatmaları; kompakt modda artık sekmeler var.",
+    "fa": "یادآوری فروش و تعمیر قبل از ترک شهر؛ حالت فشرده حالا تب دارد."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "In 9 languages, now with German and Latin American Spanish guides. Thanks, translators!",
+    "tr": "9 dilde; artık Almanca ve Latin Amerika İspanyolcası rehberlerle. Teşekkürler, çevirmenler!",
+    "fa": "به 9 زبان، حالا با راهنمایی‌های آلمانی و اسپانیایی آمریکای لاتین. ممنون، مترجم‌ها!"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Caves, cities, flights and more. Found something off? Type %s.",
+    "tr": "Mağaralar, şehirler, uçuşlar ve daha fazlası. Yanlış bir şey mi buldun? %s yaz.",
+    "fa": "غارها، شهرها، پروازها و بیشتر. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A smarter arrow",
+    "tr": "Daha akıllı bir ok",
+    "fa": "فلشی هوشمندتر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Walks that follow your own trail, boats and lifts it understands, flights it remembers, enemy towns it goes round.",
+    "tr": "Kendi izini takip eden yürüyüşler; gemileri ve asansörleri anlıyor, uçuşları hatırlıyor, düşman kasabalarının etrafından dolaşıyor.",
+    "fa": "پیاده‌روی‌هایی که رد خودت را دنبال می‌کنند، قایق‌ها و آسانسورهایی که می‌فهمد، پروازهایی که به یاد می‌آورد، شهرهای دشمنی که دورشان می‌زند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Guides named for their zones",
+    "tr": "Bölgelerine göre adlandırılan rehberler",
+    "fa": "راهنمایی‌هایی با نام زون‌هایشان"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Titles name the zones you quest in, in walking order. Camping 101 is in for every start-zone profession.",
+    "tr": "Başlıklar, görev yaptığın bölgeleri yürüme sırasına göre sayar. Camping 101 her başlangıç bölgesi mesleği için eklendi.",
+    "fa": "عنوان‌ها زون‌هایی را که در آن‌ها کوئست می‌کنی نام می‌برند، به ترتیب پیاده‌روی. Camping 101 برای پروفشن هر زون شروع هست."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Escorts are your choice",
+    "tr": "Eskort görevleri senin seçimin",
+    "fa": "اسکورت‌ها انتخاب تو هستند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Do it or Skip it, with how long other players' runs take and how often they fail.",
+    "tr": "Yap ya da Atla; diğer oyuncuların ne kadar sürede bitirdiği ve ne sıklıkla başarısız olduğu bilgisiyle.",
+    "fa": "انجامش بده یا ردش کن، با اینکه ران‌های بازیکنان دیگر چقدر طول می‌کشند و چقدر شکست می‌خورند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Windows your way",
+    "tr": "İstediğin gibi pencereler",
+    "fa": "پنجره‌ها به سلیقهٔ تو"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Atlas or Standard layout; Settings and Guides have their own scale; switches for chat messages and the XP line.",
+    "tr": "Atlas ya da Standart yerleşim; Ayarlar ve Rehberler pencerelerinin kendi ölçeği var; sohbet mesajları ve XP satırı için açma-kapama seçenekleri.",
+    "fa": "چیدمان Atlas یا Standard؛ تنظیمات و راهنمایی‌ها مقیاس خودشان را دارند؛ سوییچ‌هایی برای پیام‌های چت و خط XP."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Every attunement and key for your faction in the guide menu, with a progress bar and %s.",
+    "tr": "Tarafına ait tüm attunement'lar ve anahtarlar rehber menüsünde; ilerleme çubuğu ve %s ile.",
+    "fa": "همهٔ Attunementها و کلیدهای فکشنت در منوی راهنمایی، با نوار پیشرفت و %s."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Polestar in your language",
+    "tr": "Polestar senin dilinde",
+    "fa": "Polestar به زبان تو"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Settings > General > Language shows Polestar in another language than the game's.",
+    "tr": "Ayarlar > Genel > Dil, Polestar'ı oyunun dilinden farklı bir dilde gösterir.",
+    "fa": "تنظیمات > عمومی > زبان، Polestar را به زبانی دیگر از زبان بازی نشان می‌دهد."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Fewer folders",
+    "tr": "Daha az klasör",
+    "fa": "پوشه‌های کمتر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Quit the game fully and start it again: Polestar is 22 folders now, not 45.",
+    "tr": "Oyundan tamamen çık ve yeniden başlat: Polestar artık 45 değil, 22 klasör.",
+    "fa": "بازی را کامل ببند و دوباره شروع کن: Polestar حالا 22 پوشه است، نه 45."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Steps fixed in dozens of zones. Found something off? Type %s.",
+    "tr": "Onlarca bölgede adımlar düzeltildi. Yanlış bir şey mi buldun? %s yaz.",
+    "fa": "مرحله‌ها در ده‌ها زون فیکس شدند. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Profession guides rebuilt",
+    "tr": "Meslek rehberleri baştan yapıldı",
+    "fa": "راهنمایی‌های پروفشن بازسازی شدند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "21 guides, 7 of them pairs: simple steps, pick how to get each material, a shopping list, specialisations.",
+    "tr": "21 rehber, 7'si çift: basit adımlar, her malzemeyi nasıl edineceğini seçme, alışveriş listesi, uzmanlıklar.",
+    "fa": "21 راهنمایی، 7 تای آن‌ها جفت: مرحله‌های ساده، انتخاب کن هر متریال را چطور بگیری، لیست خرید، تخصص‌ها."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Where to gather",
+    "tr": "Nerede toplanır",
+    "fa": "کجا گدرینگ کنی"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Spawn points on your map and minimap; the arrow leads into areas safe at your level, or to the water's edge.",
+    "tr": "Haritanda ve mini haritanda doğma noktaları; ok seni seviyene göre güvenli alanlara ya da su kenarına götürür.",
+    "fa": "نقطه‌های اسپاون روی نقشه و مینی‌مپت؛ فلش به ناحیه‌های امن در لولت، یا به لبهٔ آب هدایت می‌کند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Take any quests and Polestar orders them and leads you. Type %s; turn it off to go back to your guide.",
+    "tr": "İstediğin görevleri al, Polestar onları sıraya koyup sana yol göstersin. %s yaz; rehberine dönmek için kapat.",
+    "fa": "هر کوئستی را بگیر و Polestar مرتبشان می‌کند و هدایتت می‌کند. %s را تایپ کن؛ خاموشش کن تا به راهنمایی‌ات برگردی."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Dungeons, inside and out",
+    "tr": "Zindanlar, içeride ve dışarıda",
+    "fa": "دانجن‌ها، داخل و بیرون"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Inside, a tracker shows what your quests need and which boss drops it; pick-up guides lead the work outside.",
+    "tr": "İçeride bir takipçi, görevlerinin neye ihtiyaç duyduğunu ve hangi boss'un düşürdüğünü gösterir; dışarıdaki işler için görev alma rehberleri yol gösterir.",
+    "fa": "داخل، یک ترکر نشان می‌دهد کوئست‌هایت چه لازم دارند و کدام باس آن را دراپ می‌کند؛ راهنمایی‌های گرفتن، کار بیرون را هدایت می‌کنند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Dungeon Set 2",
+    "tr": "Dungeon Set 2",
+    "fa": "ست دانجن 2"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "A Tier 0.5 guide for every class on both sides, in your class quests: what to buy, where each part drops.",
+    "tr": "Her iki tarafta her sınıf için bir Tier 0.5 rehberi, sınıf görevlerinin arasında: ne satın alınacağı, her parçanın nereden düştüğü.",
+    "fa": "راهنمایی Tier 0.5 برای هر کلاس در هر دو طرف، در کوئست‌های کلاست: چه بخری، هر بخش کجا دراپ می‌شود."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Quicker ways there",
+    "tr": "Oraya daha hızlı yollar",
+    "fa": "راه‌های سریع‌تر به آنجا"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "The route takes your Hearthstone or class teleport, one click to cast; flight paths kept per character.",
+    "tr": "Rota Hearthstone'unu ya da sınıf ışınlanmanı kullanır, tek tıkla; uçuş noktaları karakter başına saklanır.",
+    "fa": "مسیر Hearthstone یا تلپورت کلاست را می‌گیرد، یک کلیک برای کست؛ مسیرهای پرواز برای هر کاراکتر نگه داشته می‌شوند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Smoother play",
+    "tr": "Daha akıcı oyun",
+    "fa": "بازی روان‌تر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Switching guide tabs takes about half the time; the minimap route line rests while you stand still.",
+    "tr": "Rehber sekmeleri arasında geçiş yaklaşık yarı sürede; sen dururken mini haritadaki rota çizgisi güncellenmez.",
+    "fa": "عوض کردن تب‌های راهنمایی حدود نصف وقت می‌گیرد؛ خط مسیر مینی‌مپ وقتی بی‌حرکت ایستاده‌ای استراحت می‌کند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Hide quest log notices",
+    "tr": "Görev günlüğü bildirimlerini gizle",
+    "fa": "مخفی کردن اطلاعیه‌های لاگ کوئست"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Turn off the \"quests aren't part of your route\" line and the guide window's other quest log notices.",
+    "tr": "“Görev rotanın parçası değil” satırını ve rehber penceresinin diğer görev günlüğü bildirimlerini kapat.",
+    "fa": "خط «کوئست‌ها بخشی از مسیرت نیستند» و اطلاعیه‌های دیگر لاگ کوئست پنجرهٔ راهنمایی را خاموش کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Steps, floors, cave mouths and flights fixed. Found something off? Type %s.",
+    "tr": "Adımlar, katlar, mağara girişleri ve uçuşlar düzeltildi. Yanlış bir şey mi buldun? %s yaz.",
+    "fa": "مرحله‌ها، طبقه‌ها، دهانه‌های غار و پروازها فیکس شدند. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Ground trail (beta)",
+    "tr": "Zemin izi (beta)",
+    "fa": "رد زمینی (بتا)"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Sparkles on the ground along the guide's walking route. Turn it on in Settings > Guiding > Ground trail, or type %s.",
+    "tr": "Rehberin yürüme rotası boyunca yerde parıltılar. Ayarlar > Rehberlik > Zemin izi bölümünden aç ya da %s yaz.",
+    "fa": "برق‌هایی روی زمین در امتداد مسیر پیاده‌روی راهنمایی. آن را در تنظیمات > هدایت > رد زمینی روشن کن، یا %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Find players on your quests who run Polestar and group in a click. Off until you turn it on in Settings > Group Finder.",
+    "tr": "Görevlerinde Polestar kullanan oyuncuları bul, tek tıkla grup kur. Ayarlar > Grup Bulucu bölümünden açana kadar kapalı.",
+    "fa": "بازیکنان کوئست‌هایت را که Polestar اجرا می‌کنند پیدا کن و با یک کلیک گروه شو. خاموش است تا در تنظیمات > گروه‌فایندر روشنش کنی."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Getting there",
+    "tr": "Oraya varmak",
+    "fa": "رسیدن به آنجا"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "More places reachable on foot; Hearthstone and class teleports where they save the walk; flights only where you've been.",
+    "tr": "Yürüyerek gidilebilen daha çok yer; yolu kısalttığında Hearthstone ve sınıf ışınlanmaları; uçuşlar yalnızca gittiğin yerlere.",
+    "fa": "جاهای بیشتر با پیاده‌روی قابل دسترسی‌اند؛ Hearthstone و تلپورت‌های کلاس جایی که پیاده‌روی را کم می‌کنند؛ پروازها فقط جایی که بوده‌ای."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Free mode, steadier",
+    "tr": "Serbest mod, daha kararlı",
+    "fa": "حالت آزاد، ثابت‌تر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "The quest you pick stays first, skips stay skipped, dungeon drops lead to the entrance, and level 60 works.",
+    "tr": "Seçtiğin görev başta kalır, atlananlar atlanmış kalır, zindan düşüşleri girişe götürür ve 60. seviye çalışır.",
+    "fa": "کوئستی که انتخاب می‌کنی اول می‌ماند، ردشده‌ها ردشده می‌مانند، دراپ‌های دانجن به ورودی هدایت می‌کنند و لول 60 کار می‌کند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Several dungeons, one trip",
+    "tr": "Birkaç zindan, tek yolculuk",
+    "fa": "چند دانجن، یک سفر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Tick more than one in the Dungeons window and Polestar picks up and hands in for all of them.",
+    "tr": "Zindanlar penceresinde birden fazlasını işaretle, Polestar hepsinin görevlerini alıp teslim etsin.",
+    "fa": "در پنجرهٔ دانجن‌ها بیش از یکی را تیک بزن و Polestar برای همه‌شان می‌گیرد و تحویل می‌دهد."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "End of a guide",
+    "tr": "Rehberin sonu",
+    "fa": "پایان یک راهنمایی"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "The window says where you'll stand next and has a Start button for the next guide.",
+    "tr": "Pencere bir sonraki durağını söyler ve sonraki rehber için bir Başlat düğmesi sunar.",
+    "fa": "پنجره می‌گوید بعد کجا خواهی ایستاد و دکمهٔ شروع راهنمایی بعدی را دارد."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Your way",
+    "tr": "Senin tarzın",
+    "fa": "به سلیقهٔ تو"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Size buttons, text from 50 % to 150 %, a switch for every sound; right-click the XP bar to pick which quests count.",
+    "tr": "Boyut düğmeleri, %50 ile %150 arası yazı, her ses için bir anahtar; hangi görevlerin sayılacağını seçmek için XP çubuğuna sağ tıkla.",
+    "fa": "دکمه‌های اندازه، متن از 50 % تا 150 %، سوییچی برای هر صدا؛ برای انتخاب اینکه کدام کوئست‌ها حساب شوند روی نوار XP راست‌کلیک کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Polestar in Turkish",
+    "tr": "Polestar artık Türkçe",
+    "fa": "Polestar به ترکی"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Choose Türkçe in Settings > Setup > General > Language, or type %s, then %s.",
+    "tr": "Ayarlar > Yapılandırma > Genel > Dil bölümünden Türkçe'yi seç ya da %s, ardından %s yaz.",
+    "fa": "Türkçe را در تنظیمات > راه‌اندازی > عمومی > زبان انتخاب کن، یا %s، بعد %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Steps, floors, cave mouths, flights and hand-ins fixed. Found something off? Type %s.",
+    "tr": "Adımlar, katlar, mağara girişleri, uçuşlar ve teslimler düzeltildi. Tuhaf bir şey mi buldun? %s yaz.",
+    "fa": "مرحله‌ها، طبقه‌ها، دهانه‌های غار، پروازها و تحویل‌ها فیکس شدند. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Rebuilt 1-60 leveling routes",
+    "tr": "Yenilenen 1-60 seviye rotaları",
+    "fa": "مسیرهای لولینگ 1-60 بازسازی شدند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Every Alliance and Horde 1-60 leveling guide rebuilt for smoother flow, safer mob levels, and cleaner pacing.",
+    "tr": "Tüm İttifak ve Orda 1-60 seviye rehberleri daha akıcı gidişat ve güvenli yaratık seviyeleri için yeniden kuruldu.",
+    "fa": "همهٔ راهنمایی‌های لولینگ 1-60 Alliance و Horde برای جریان روان‌تر، لول‌های امن‌تر ماب و ریتم تمیزتر بازسازی شدند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Refreshed Settings & Guide Menu",
+    "tr": "Yenilenen Ayarlar ve Rehber Menüsü",
+    "fa": "تنظیمات و منوی راهنمایی تازه شدند"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Reorganised Settings tabs, sharper Guide Menu cards, and native floating tabs in WoW Forever, Blizzard, and Classic.",
+    "tr": "Düzenlenen Ayarlar sekmeleri, daha net Rehber Menüsü kartları ve WoW Forever, Blizzard ile Classic sekmeleri.",
+    "fa": "تب‌های تنظیمات بازسازماندهی شدند، کارت‌های منوی راهنمایی واضح‌تر شدند و تب‌های شناور بومی در WoW Forever، Blizzard و Classic."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Super compact window (alpha)",
+    "tr": "Süper kompakt pencere (alfa)",
+    "fa": "پنجرهٔ فوق‌فشرده (آلفا)"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "One slim bar with your current goals and While you're here. Turn it on in Settings > Guide window > Layout.",
+    "tr": "Yalnızca mevcut hedeflerin ve Hazır buradayken satırı. Ayarlar > Rehber penceresi > Düzen altından açabilirsin.",
+    "fa": "یک نوار باریک با هدف‌های فعلی‌ات و «حالا که اینجایی». آن را در تنظیمات > پنجرهٔ راهنمایی > چیدمان روشن کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Faster, lighter, smaller",
+    "tr": "Daha hızlı, hafif ve küçük",
+    "fa": "سریع‌تر، سبک‌تر، کوچک‌تر"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Lower pathfinder and menu overhead, faster skin switches, and a ~66 MB smaller install (Polestar Arcade is now optional).",
+    "tr": "Daha az yol bulma ve menü yükü, hızlı görünüm geçişleri ve ~66 MB daha küçük kurulum (Polestar Arcade artık isteğe bağlı).",
+    "fa": "سربار کمتر مسیر‌یاب و منو، تعویض سریع‌تر اسکین و نصبی حدود 66 MB کوچک‌تر (Polestar Arcade حالا اختیاری است)."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Quality-of-life upgrades",
+    "tr": "Kullanım kolaylığı yenilikleri",
+    "fa": "آپگریدهای کیفیت زندگی"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Group Finder works before escorts, a keybind opens Free mode > Your quests, and Tooltip toggles hide extras.",
+    "tr": "Eşlik öncesi Grup Bulucu, Serbest mod > Görevlerin tuş ataması ve ipucu fazlalıklarını gizleyen yeni anahtarlar.",
+    "fa": "گروه‌فایندر قبل از اسکورت‌ها کار می‌کند، یک کی‌بایند حالت آزاد > کوئست‌های تو را باز می‌کند و سوییچ‌های تول‌تیپ اضافات را مخفی می‌کنند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Routes, steps, trainers, flights and UI fixes. Found something off? Type %s.",
+    "tr": "Rotalar, adımlar, eğitmenler, uçuşlar ve arayüz düzeltildi. Tuhaf bir şey mi buldun? %s yaz.",
+    "fa": "فیکس‌های مسیرها، مرحله‌ها، مربی‌ها، پروازها و UI. چیزی نادرست پیدا کردی؟ %s را تایپ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Click to wear this look.",
+    "tr": "Bu görünümü kullanmak için tıkla.",
+    "fa": "برای پوشیدن این ظاهر کلیک کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Switch between Full Mode and Lite Mode anytime in Settings.",
+    "tr": "Ayarlar bölümünden istediğin zaman Tam Mod ve Hafif Mod arasında geçebilirsin.",
+    "fa": "هر وقت در تنظیمات بین حالت کامل و حالت سبک سوییچ کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Try the new 0.5 skins",
+    "tr": "Yeni 0.5 görünümlerini dene",
+    "fa": "اسکین‌های جدید 0.5 را امتحان کن"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "See all skins in Settings",
+    "tr": "Ayarlar'da tümünü gör",
+    "fa": "دیدن همهٔ اسکین‌ها در تنظیمات"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "See more",
+    "tr": "Daha fazla",
+    "fa": "بیشتر ببین"
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "18 new looks and matching 3D arrows. Click any card to wear it now, or browse all 21 (including 9 Class looks) in Settings.",
+    "tr": "18 yeni görünüm ve uyumlu 3B oklar. Hemen denemek için bir karta tıkla veya Ayarlar'da 21 görünümün tamamını (9 sınıf dahil) gör.",
+    "fa": "18 ظاهر جدید و فلش‌های 3D هماهنگ. برای پوشیدنش همین حالا روی هر کارت کلیک کن، یا همهٔ 21 تا را (از جمله 9 ظاهر کلاس) در تنظیمات مرور کن."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Existing Polestar, Halo, and Hearth setups upgrade smoothly to Celestial, Halo, and Folio.",
+    "tr": "Mevcut Polestar, Halo ve Hearth kurulumları sorunsuzca Celestial, Halo ve Folio görünümlerine geçer.",
+    "fa": "چیدمان‌های موجود Polestar، Halo و Hearth به‌روانی به Celestial، Halo و Folio آپگرید می‌شوند."
+  },
+  {
+    "group": "UI/WhatsNew.lua",
+    "en": "Also in 0.5.0",
+    "tr": "0.5.0 sürümündeki diğer yenilikler",
+    "fa": "همچنین در 0.5.0"
+  },
+  {
+    "group": "QoL/ClassQuests.lua",
+    "en": "Long chain: %d quests across %d zones on %d continents",
+    "tr": "Uzun zincir: %d görev, %d bölge, %d kıta",
+    "fa": "زنجیرهٔ طولانی: %d کوئست در %d زون در %d قاره"
+  },
+  {
+    "group": "QoL/ClassQuests.lua",
+    "en": "Long chain: %d quests across %d zones",
+    "tr": "Uzun zincir: %d görev, %d bölge",
+    "fa": "زنجیرهٔ طولانی: %d کوئست در %d زون"
+  },
+  {
+    "group": "QoL/ClassQuests.lua",
+    "en": "an escort",
+    "tr": "bir eskort görevi",
+    "fa": "یک اسکورت"
+  },
+  {
+    "group": "QoL/ClassQuests.lua",
+    "en": "elite mobs at %s: bring a group",
+    "tr": "%s civarında elit yaratıklar: grupla git",
+    "fa": "ماب‌های الیت در %s: گروه بیاور"
+  },
+  {
+    "group": "QoL/ClassQuests.lua",
+    "en": "mobs up to level %d",
+    "tr": "%d. seviyeye kadar yaratıklar",
+    "fa": "ماب‌ها تا لول %d"
+  },
+  {
+    "group": "UI/Launcher.lua",
+    "en": "Shift-drag: move it",
+    "tr": "Shift ile sürükle: taşı",
+    "fa": "Shift-درگ: جابه‌جایی آن"
+  },
+  {
+    "group": "UI/Launcher.lua",
+    "en": "Drag: move it",
+    "tr": "Sürükle: taşı",
+    "fa": "درگ: جابه‌جایی آن"
+  },
+  {
+    "group": "Quests/NewQuests.lua",
+    "en": "New in Forever",
+    "tr": "Forever'da yeni",
+    "fa": "جدید در Forever"
+  },
+  {
+    "group": "Maps/RouteLines.lua",
+    "en": "Line",
+    "tr": "Çizgi",
+    "fa": "خط"
+  },
+  {
+    "group": "Maps/RouteLines.lua",
+    "en": "Sparkles",
+    "tr": "Pırıltılar",
+    "fa": "برق‌ها"
+  },
+  {
+    "group": "Maps/RouteLines.lua",
+    "en": "Danger: %s",
+    "tr": "Tehlike: %s",
+    "fa": "خطر: %s"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Pick up the quests from level %d",
+    "tr": "Görevleri %d. seviyeden itibaren al",
+    "fa": "کوئست‌ها را از لول %d بگیر"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Pick up the quests (%d now · %d at level %d)",
+    "tr": "Görevleri al (şimdi %1$d · %3$d. seviyede %2$d)",
+    "fa": "کوئست‌ها را بگیر (%d حالا · %d در لول %d)"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Pick up the quests (%d now · %d from level %d)",
+    "tr": "Görevleri al (şimdi %1$d · %3$d. seviyeden itibaren %2$d)",
+    "fa": "کوئست‌ها را بگیر (%d حالا · %d از لول %d)"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "%s: level %d, needs %s first",
+    "tr": "%s: %d. seviye, önce %s gerekli",
+    "fa": "%s: لول %d، اول %s لازم است"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "%s: level %d",
+    "tr": "%s: %d. seviye",
+    "fa": "%s: لول %d"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Comes back at level %d: %s",
+    "tr": "%d. seviyede geri gelir: %s",
+    "fa": "در لول %d برمی‌گردد: %s"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Level %d: you can take %s now. Its giver is marked on your map; pick up the quests again to add it to the guide.",
+    "tr": "%d. seviye: artık %s görevini alabilirsin. Görevi veren haritanda işaretli; rehbere eklemek için görevleri yeniden al.",
+    "fa": "لول %d: حالا می‌توانی %s را بگیری. دهنده‌اش روی نقشه‌ات مارک شده؛ برای اضافه کردنش به راهنمایی دوباره کوئست‌ها را بگیر."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Leads to %s.",
+    "tr": "Şuna götürür: %s.",
+    "fa": "به %s می‌رسد."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Needed for %s.",
+    "tr": "Şunun için gerekli: %s.",
+    "fa": "برای %s لازم است."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "%s offers one of these a week: take it if it is this week's.",
+    "tr": "%s her hafta bunlardan birini sunar: bu haftanınkiyse al.",
+    "fa": "%s هفته‌ای یکی از این‌ها را پیشنهاد می‌دهد: اگر مال این هفته است بگیرش."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "After the run: Hand in the quests",
+    "tr": "Zindandan sonra: Görevleri teslim et",
+    "fa": "بعد از ران: کوئست‌ها را تحویل بده"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Prerequisite quests first, about %s.",
+    "tr": "Önce ön koşul görevleri, yaklaşık %s.",
+    "fa": "اول کوئست‌های پیش‌نیاز، حدود %s."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Get the %s for the pad to %s",
+    "tr": "Işınlanma platformu (%2$s) için %1$s edin",
+    "fa": "%s را برای پد به %s بگیر"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Unlocks a teleport to %s from %s",
+    "tr": "%2$s noktasından %1$s noktasına ışınlanmayı açar",
+    "fa": "تلپورتی به %s از %s باز می‌کند"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Unlocks a teleport to %s from %s. Saves about %d min.",
+    "tr": "%2$s noktasından %1$s noktasına ışınlanmayı açar. Yaklaşık %3$d dk kazandırır.",
+    "fa": "تلپورتی به %s از %s باز می‌کند. حدود %d دقیقه صرفه‌جویی می‌کند."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Left out because you skipped them: %s",
+    "tr": "Atladığın için dışarıda bırakıldı: %s",
+    "fa": "کنار گذاشته شدند چون ردشان کردی: %s"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "%s needs %s: its page has a guide to it.",
+    "tr": "%s, %s gerektirir: sayfasında ona götüren bir rehber var.",
+    "fa": "%s به %s نیاز دارد: صفحه‌اش راهنمایی‌ای برای آن دارد."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "After the runs: Hand in their quests from the Dungeons window, where they stay chosen.",
+    "tr": "Zindanlardan sonra: Zindanlar penceresinde seçili kalırlar; görevlerini oradan Görevlerini teslim et ile teslim et.",
+    "fa": "بعد از ران‌ها: کوئست‌هایشان را از پنجرهٔ دانجن‌ها تحویل بده، جایی که انتخاب‌شده می‌مانند."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Dungeons: %s.",
+    "tr": "Zindanlar: %s.",
+    "fa": "دانجن‌ها: %s."
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "%s: go inside once",
+    "tr": "%s: bir kez içeri gir",
+    "fa": "%s: یک بار برو داخل"
+  },
+  {
+    "group": "Dungeons/Pickup.lua",
+    "en": "Comes back at %s with %s: %s",
+    "tr": "%s seviyesinde %s ile geri gelir: %s",
+    "fa": "در %s با %s برمی‌گردد: %s"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%d h",
+    "tr": "%d sa",
+    "fa": "%d ساعت"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s left",
+    "tr": "%s kaldı",
+    "fa": "%s مانده"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "Timed: %s once accepted",
+    "tr": "Süreli: kabul edildikten sonra %s",
+    "fa": "زمان‌دار: %s بعد از قبول"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "The way to %s takes about %s, longer than the time left",
+    "tr": "%s konumuna gitmek yaklaşık %s sürüyor, kalan süreden uzun",
+    "fa": "راه تا %s حدود %s طول می‌کشد، بیشتر از زمان باقی‌مانده"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s: %d minutes left",
+    "tr": "%s: %d dakika kaldı",
+    "fa": "%s: %d دقیقه مانده"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s: 1 minute left",
+    "tr": "%s: 1 dakika kaldı",
+    "fa": "%s: 1 دقیقه مانده"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s failed: its time ran out. Abandon it in the quest log and take it again.",
+    "tr": "%s başarısız oldu: süresi doldu. Görev günlüğünden iptal et ve yeniden al.",
+    "fa": "%s شکست خورد: زمانش تمام شد. آن را در لاگ کوئست رها کن و دوباره بگیر."
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s %s · this guide doesn't go there",
+    "tr": "%s %s · bu rehber oraya gitmiyor",
+    "fa": "%s %s · این راهنمایی به آنجا نمی‌رود"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s · this guide doesn't go there",
+    "tr": "%s · bu rehber oraya gitmiyor",
+    "fa": "%s · این راهنمایی به آنجا نمی‌رود"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "Timed quest",
+    "tr": "Süreli görev",
+    "fa": "کوئست زمان‌دار"
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "This guide's route doesn't hand this quest in: go there yourself before the time runs out, or let it go.",
+    "tr": "Bu rehberin rotası bu görevi teslim etmiyor: süre dolmadan oraya kendin git ya da görevi bırak.",
+    "fa": "مسیر این راهنمایی این کوئست را تحویل نمی‌دهد: قبل از تمام شدن زمان خودت برو آنجا، یا رهایش کن."
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "Right-click: hide this until the timer ends.",
+    "tr": "Sağ tık: süre bitene kadar bunu gizle.",
+    "fa": "راست‌کلیک: مخفی کردن این تا پایان تایمر."
+  },
+  {
+    "group": "Quests/Timed.lua",
+    "en": "%s %s · go now, the route gets there too late",
+    "tr": "%s %s · şimdi git, rota oraya çok geç varıyor",
+    "fa": "%s %s · همین حالا برو، مسیر خیلی دیر به آنجا می‌رسد"
+  },
+  {
+    "group": "Core/Update.lua",
+    "en": "(outdated: latest %s)",
+    "tr": "(eski sürüm: en yenisi %s)",
+    "fa": "(قدیمی: آخرین %s)"
+  },
+  {
+    "group": "Core/Update.lua",
+    "en": "You're on an old Polestar (%s): please update first, your problem may already be fixed.",
+    "tr": "Eski bir Polestar kullanıyorsun (%s): önce güncelle, sorunun çoktan düzeltilmiş olabilir.",
+    "fa": "روی Polestar قدیمی هستی (%s): لطفاً اول آپدیت کن، شاید مشکلت همین حالا فیکس شده باشد."
+  },
+  {
+    "group": "Core/Update.lua",
+    "en": "Polestar %s is the newest release.",
+    "tr": "Polestar %s en yeni sürüm.",
+    "fa": "Polestar %s جدیدترین انتشار است."
+  },
+  {
+    "group": "Core/Update.lua",
+    "en": "No newer Polestar is known. Polestar Client, the CurseForge app or the releases page say for sure.",
+    "tr": "Daha yeni bir Polestar bilinmiyor. Kesin bilgiyi Polestar Client, CurseForge uygulaması ya da sürümler sayfası verir.",
+    "fa": "Polestar جدیدتری شناخته‌شده نیست. Polestar Client، اپ CurseForge یا صفحهٔ انتشارها با اطمینان می‌گویند."
+  },
+  {
+    "group": "Core/Update.lua",
+    "en": "Show the update card when a newer Polestar is out",
+    "tr": "Daha yeni bir Polestar çıktığında güncelleme kartını göster",
+    "fa": "نمایش کارت آپدیت وقتی Polestar جدیدتری آمده"
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar Client can update it for you: open it, press Update, then restart the game or /reload.",
+    "tr": "Polestar Client senin için güncelleyebilir: aç, Update'e bas, ardından oyunu yeniden başlat ya da /reload yaz.",
+    "fa": "Polestar Client می‌تواند برایت آپدیتش کند: بازش کن، آپدیت را فشار بده، بعد بازی را ری‌استارت کن یا /reload."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Update it with the CurseForge app or Polestar Client (or the zip from GitHub), then restart the game or /reload.",
+    "tr": "CurseForge uygulamasıyla ya da Polestar Client ile (veya GitHub'daki zip ile) güncelle, ardından oyunu yeniden başlat ya da /reload yaz.",
+    "fa": "آن را با اپ CurseForge یا Polestar Client آپدیت کن (یا زیپ از GitHub)، بعد بازی را ری‌استارت کن یا /reload."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "POLESTAR UPDATE",
+    "tr": "POLESTAR GÜNCELLEMESİ",
+    "fa": "آپدیت POLESTAR"
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Check for a newer Polestar",
+    "tr": "Daha yeni bir Polestar var mı bak",
+    "fa": "بررسی Polestar جدیدتر"
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "This Polestar is %d weeks old: updates come often.",
+    "tr": "Bu Polestar %d haftalık: güncellemeler sık gelir.",
+    "fa": "این Polestar %d هفته قدیمی است: آپدیت‌ها زیاد می‌آیند."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar %s is out",
+    "tr": "Polestar %s çıktı",
+    "fa": "Polestar %s آمده"
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "You're on %s, %d updates behind: fixes for the quests and arrow issues players report are in the newer versions.",
+    "tr": "%s sürümündesin, %d güncelleme gerideysin: oyuncuların bildirdiği görev ve ok sorunlarının düzeltmeleri yeni sürümlerde.",
+    "fa": "روی %s هستی، %d آپدیت عقب‌تر: فیکس‌های مشکلات کوئست و فلش که بازیکنان گزارش می‌کنند در نسخه‌های جدیدتر هستند."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "You're on %s.",
+    "tr": "%s sürümündesin.",
+    "fa": "روی %s هستی."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar %s: what's new",
+    "tr": "Polestar %s: yenilikler",
+    "fa": "Polestar %s: تازه‌ها"
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar releases",
+    "tr": "Polestar sürümleri",
+    "fa": "انتشارهای Polestar"
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "The link is selected for you: copy it with Ctrl+C (Cmd+C on a Mac) and open it in your browser.",
+    "tr": "Bağlantı seçili: Ctrl+C ile (Mac'te Cmd+C) kopyala ve tarayıcında aç.",
+    "fa": "لینک برایت انتخاب شده: با Ctrl+C کپی‌اش کن (Cmd+C در Mac) و در مرورگرت بازش کن."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "This Polestar is %d weeks old: updates come often, check for a newer one.",
+    "tr": "Bu Polestar %d haftalık: güncellemeler sık gelir, daha yenisi var mı bak.",
+    "fa": "این Polestar %d هفته قدیمی است: آپدیت‌ها زیاد می‌آیند، جدیدترش را بررسی کن."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar %s is out: you're on %s, %d updates behind.",
+    "tr": "Polestar %s çıktı: %s sürümündesin, %d güncelleme gerideysin.",
+    "fa": "Polestar %s آمده: روی %s هستی، %d آپدیت عقب‌تر."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar %s is out: you're on %s.",
+    "tr": "Polestar %s çıktı: %s sürümündesin.",
+    "fa": "Polestar %s آمده: روی %s هستی."
+  },
+  {
+    "group": "UI/UpdateCard.lua",
+    "en": "Polestar update",
+    "tr": "Polestar güncellemesi",
+    "fa": "آپدیت Polestar"
+  },
+  {
+    "group": "QoL/Rest.lua",
+    "en": "Boosted Rest: on",
+    "tr": "Boosted Rest: açık",
+    "fa": "Boosted Rest: روشن"
+  },
+  {
+    "group": "QoL/Rest.lua",
+    "en": "Boosted Rest: %s",
+    "tr": "Boosted Rest: %s",
+    "fa": "استراحت تقویت‌شده: %s"
+  },
+  {
+    "group": "QoL/Rest.lua",
+    "en": "Boosted Rest: off",
+    "tr": "Boosted Rest: kapalı",
+    "fa": "Boosted Rest: خاموش"
+  },
+  {
+    "group": "QoL/Rest.lua",
+    "en": "Sleeping bag ready",
+    "tr": "Uyku tulumu hazır",
+    "fa": "کیسه‌خواب آماده است"
+  },
+  {
+    "group": "QoL/Rest.lua",
+    "en": "Sleeping bag: %s",
+    "tr": "Uyku tulumu: %s",
+    "fa": "کیسه‌خواب: %s"
+  },
+  {
+    "group": "QoL/Spells.lua",
+    "en": "Empty the cursor first, then press Upgrade again.",
+    "tr": "Önce imleci boşalt, sonra Yükselt düğmesine yeniden bas.",
+    "fa": "اول کرسر را خالی کن، بعد دوباره آپگرید را فشار بده."
+  },
+  {
+    "group": "QoL/Spells.lua",
+    "en": "Upgraded %d action button to the highest rank.",
+    "tr": "%d eylem düğmesi en yüksek rank'a yükseltildi.",
+    "fa": "%d دکمهٔ اکشن به بالاترین رنک آپگرید شد."
+  },
+  {
+    "group": "QoL/Spells.lua",
+    "en": "Upgraded %d action buttons to the highest rank.",
+    "tr": "%d eylem düğmesi en yüksek rank'a yükseltildi.",
+    "fa": "%d دکمهٔ اکشن به بالاترین رنک آپگرید شدند."
+  },
+  {
+    "group": "QoL/Spells.lua",
+    "en": "Upgrading your action buttons after combat.",
+    "tr": "Eylem düğmelerin savaştan sonra yükseltilecek.",
+    "fa": "در حال آپگرید دکمه‌های اکشنت بعد از کامبت."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "1 new spell to train",
+    "tr": "Öğrenilecek 1 yeni büyü",
+    "fa": "1 اسپل جدید برای تمرین"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "%d new spells to train",
+    "tr": "Öğrenilecek %d yeni büyü",
+    "fa": "%d اسپل جدید برای تمرین"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Cost %s: you can pay for all of them.",
+    "tr": "Maliyet %s: hepsinin parasını ödeyebilirsin.",
+    "fa": "هزینه %s: می‌توانی همه‌شان را بپردازی."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Cost %s: you have %s.",
+    "tr": "Maliyet %s: sende %s var.",
+    "fa": "هزینه %s: %s داری."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Class trainer: %s, %s.",
+    "tr": "Sınıf eğitmeni: %s, %s.",
+    "fa": "مربی کلاس: %s، %s."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Class trainer: %s.",
+    "tr": "Sınıf eğitmeni: %s.",
+    "fa": "مربی کلاس: %s."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Training cost: %s",
+    "tr": "Eğitim ücreti: %s",
+    "fa": "هزینهٔ تمرین: %s"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Level-up spell cards are off. Turn them back on under Settings > Quality of Life > Leveling > Trainers.",
+    "tr": "Seviye atlayınca çıkan büyü kartları kapalı. Ayarlar > Kolaylıklar > Seviye atlama > Eğitmenler altından yeniden aç.",
+    "fa": "کارت‌های اسپل لول‌آپ خاموش‌اند. آن‌ها را در تنظیمات > کیفیت زندگی > لولینگ > مربی‌ها دوباره روشن کن."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "ACTION BARS",
+    "tr": "EYLEM ÇUBUKLARI",
+    "fa": "اکشن‌بارها"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "1 spell on your bars is an old rank",
+    "tr": "Çubuklarındaki 1 büyü eski bir rank'ta",
+    "fa": "1 اسپل روی بارهایت رنک قدیمی است"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "%d spells on your bars are an old rank",
+    "tr": "Çubuklarındaki %d büyü eski bir rank'ta",
+    "fa": "%d اسپل روی بارهایت رنک قدیمی هستند"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "%s: rank %d to %d",
+    "tr": "%s: rank %d → %d",
+    "fa": "%s: رنک %d تا %d"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "%d action buttons in all.",
+    "tr": "Toplam %d eylem düğmesi.",
+    "fa": "در مجموع %d دکمهٔ اکشن."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Upgrade",
+    "tr": "Yükselt",
+    "fa": "آپگرید"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Right-click: keep this rank on your bars",
+    "tr": "Sağ tık: bu rank'ı çubuklarında tut",
+    "fa": "راست‌کلیک: نگه داشتن این رنک روی بارهایت"
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Old rank cards are off. Turn them back on under Settings > Quality of Life > Leveling > Trainers.",
+    "tr": "Eski rank kartları kapalı. Ayarlar > Kolaylıklar > Seviye atlama > Eğitmenler altından yeniden aç.",
+    "fa": "کارت‌های رنک قدیمی خاموش‌اند. آن‌ها را در تنظیمات > کیفیت زندگی > لولینگ > مربی‌ها دوباره روشن کن."
+  },
+  {
+    "group": "UI/SpellCards.lua",
+    "en": "Action bars",
+    "tr": "Eylem çubukları",
+    "fa": "اکشن‌بارها"
+  },
+  {
+    "group": "UI/GearPick.lua",
+    "en": "at turn-in",
+    "tr": "teslimde",
+    "fa": "هنگام تحویل"
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Give the profile a name.",
+    "tr": "Profile bir ad ver.",
+    "fa": "به پروفایل نام بده."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "That name is too long.",
+    "tr": "Bu ad çok uzun.",
+    "fa": "آن نام خیلی طولانی است."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "A profile called %s already exists.",
+    "tr": "%s adlı bir profil zaten var.",
+    "fa": "پروفایلی به نام %s از قبل وجود دارد."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "There is no profile called %s.",
+    "tr": "%s adlı bir profil yok.",
+    "fa": "پروفایلی به نام %s وجود ندارد."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Polestar keeps up to %d profiles. Delete one first.",
+    "tr": "Polestar en fazla %d profil tutar. Önce birini sil.",
+    "fa": "Polestar تا %d پروفایل نگه می‌دارد. اول یکی را حذف کن."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Default stays: it is the profile every character falls back to.",
+    "tr": "Varsayılan profil silinemez: her karakter son çare olarak ona döner.",
+    "fa": "پیش‌فرض می‌ماند: پروفایلی است که هر کاراکتر به آن برمی‌گردد."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "This profile is in use. Switch to another one first.",
+    "tr": "Bu profil kullanımda. Önce başka birine geç.",
+    "fa": "این پروفایل در حال استفاده است. اول به پروفایل دیگری سوییچ کن."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "This profile string is damaged or incomplete. Copy the whole string again.",
+    "tr": "Bu profil kodu bozuk ya da eksik. Kodun tamamını yeniden kopyala.",
+    "fa": "این رشتهٔ پروفایل آسیب دیده یا ناقص است. کل رشته را دوباره کپی کن."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "This profile string holds too much to be a Polestar profile.",
+    "tr": "Bu profil kodu, bir Polestar profili olamayacak kadar çok veri içeriyor.",
+    "fa": "این رشتهٔ پروفایل بیش از آن دارد که پروفایل Polestar باشد."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Paste a profile string.",
+    "tr": "Bir profil kodu yapıştır.",
+    "fa": "یک رشتهٔ پروفایل پیست کن."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "This is not a Polestar profile string.",
+    "tr": "Bu bir Polestar profil kodu değil.",
+    "fa": "این رشتهٔ پروفایل Polestar نیست."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "This profile string needs a newer Polestar.",
+    "tr": "Bu profil kodu için Polestar'ın daha yeni bir sürümü gerekiyor.",
+    "fa": "این رشتهٔ پروفایل به Polestar جدیدتری نیاز دارد."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Nothing to apply: every part of the string is unticked.",
+    "tr": "Uygulanacak bir şey yok: kodun hiçbir bölümü işaretli değil.",
+    "fa": "چیزی برای اعمال نیست: تیک همهٔ بخش‌های رشته برداشته شده."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Profile in use: %s.",
+    "tr": "Kullanılan profil: %s.",
+    "fa": "پروفایل در حال استفاده: %s."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Profiles: %s.",
+    "tr": "Profiller: %s.",
+    "fa": "پروفایل‌ها: %s."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Switch to a settings profile: /polestar profile <name>",
+    "tr": "Bir ayar profiline geç: /polestar profile <ad>",
+    "fa": "سوییچ به پروفایل تنظیمات: /polestar profile <name>"
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "Profiles switch out of combat.",
+    "tr": "Profiller yalnızca savaş dışında değişir.",
+    "fa": "پروفایل‌ها خارج از کامبت سوییچ می‌شوند."
+  },
+  {
+    "group": "Core/Profiles.lua",
+    "en": "That is no key.",
+    "tr": "Bu bir tuş değil.",
+    "fa": "آن کلید نیست."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "On its way",
+    "tr": "Yolda",
+    "fa": "در راه است"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Closing in",
+    "tr": "Yaklaşırken",
+    "fa": "در حال نزدیک شدن"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The innkeeper",
+    "tr": "Hancı",
+    "fa": "مسافرخانه‌دار"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Polestar's text font",
+    "tr": "Polestar'ın metin yazı tipi",
+    "fa": "فونت متن Polestar"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Look",
+    "tr": "Görünüm",
+    "fa": "ظاهر"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The skin's arrow (the default: 3D in Polestar's look, the Halo or Hearth dart in theirs), or one of your choice.",
+    "tr": "Temanın oku (varsayılan: Polestar görünümünde 3D, kendi görünümlerinde Halo ya da Ocak oku) ya da senin seçtiğin bir ok.",
+    "fa": "فلش اسکین (پیش‌فرض: 3D در ظاهر Polestar، دارت Halo یا Hearth در ظاهر آن‌ها)، یا یکی به انتخاب تو."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The arrow and its text together.",
+    "tr": "Ok ve metni birlikte.",
+    "fa": "فلش و متنش با هم."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How solid the arrow and its text are.",
+    "tr": "Okun ve metninin ne kadar opak olduğu.",
+    "fa": "فلش و متنش چقدر توپر هستند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Glow",
+    "tr": "Parıltı",
+    "fa": "درخشش"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The soft light under the flat arrow, behind the arrival ring and behind a travel instruction's sign.",
+    "tr": "Düz okun altındaki, varış halkasının ve bir yolculuk talimatı işaretinin arkasındaki yumuşak ışık.",
+    "fa": "نور ملایم زیر فلش تخت، پشت حلقهٔ رسیدن و پشت تابلوی دستور سفر."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "On arrival the ring breathes, and the skins' check follows the ring. Off: a still ring, the check at once.",
+    "tr": "Varışta halka nefes alır gibi atar, temaların onay işareti de halkayı izler. Kapalı: halka sabit kalır, onay işareti hemen çıkar.",
+    "fa": "هنگام رسیدن حلقه نفس می‌کشد و تیک اسکین‌ها حلقه را دنبال می‌کند. خاموش: حلقهٔ ثابت، تیک فوراً."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How quickly the arrow swings round to a new direction. Only its movement on screen: where it points is the same.",
+    "tr": "Okun yeni bir yöne ne kadar hızlı döndüğü. Yalnızca ekrandaki hareketi değişir: gösterdiği yer aynı kalır.",
+    "fa": "فلش چقدر سریع به جهت جدید می‌چرخد. فقط حرکتش روی صفحه: جایی که اشاره می‌کند همان است."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Snappy",
+    "tr": "Çevik",
+    "fa": "تند"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Smooth",
+    "tr": "Akıcı",
+    "fa": "روان"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Gentle",
+    "tr": "Yumuşak",
+    "fa": "ملایم"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Text",
+    "tr": "Metin",
+    "fa": "متن"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Distance colour",
+    "tr": "Mesafe rengi",
+    "fa": "رنگ فاصله"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The distance on the way. Right-click to go back to the text colour.",
+    "tr": "Yoldayken mesafe. Metin rengine dönmek için sağ tıkla.",
+    "fa": "فاصله در راه. برای برگشت به رنگ متن راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Label colour",
+    "tr": "Etiket rengi",
+    "fa": "رنگ لیبل"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Arrival time colour",
+    "tr": "Varış zamanı rengi",
+    "fa": "رنگ زمان رسیدن"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The arrival time and the arrow's last line. Right-click to go back to the text colour.",
+    "tr": "Varış zamanı ve okun son satırı. Metin rengine dönmek için sağ tıkla.",
+    "fa": "زمان رسیدن و خط آخر فلش. برای برگشت به رنگ متن راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Distance",
+    "tr": "Mesafe",
+    "fa": "فاصله"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The distance on the way. Off hides the number; \"Arrived\" and the other notes still show.",
+    "tr": "Yoldayken mesafe. Kapalıyken sayı gizlenir; “Vardın” ve diğer notlar yine görünür.",
+    "fa": "فاصله در راه. خاموش عدد را مخفی می‌کند؛ «رسیدی» و یادداشت‌های دیگر هنوز نشان داده می‌شوند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Distance size",
+    "tr": "Mesafe boyutu",
+    "fa": "اندازهٔ فاصله"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Label lines",
+    "tr": "Etiket satırları",
+    "fa": "خط‌های لیبل"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How many lines the goal's name or the route's next leg may take. Off hides it.",
+    "tr": "Hedefin adının ya da rotanın sonraki ayağının kaç satır kaplayabileceği. Kapalıyken gizlenir.",
+    "fa": "نام هدف یا بخش بعدی مسیر چند خط می‌تواند بگیرد. خاموش مخفی‌اش می‌کند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Label size",
+    "tr": "Etiket boyutu",
+    "fa": "اندازهٔ لیبل"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How wide the label may run before it wraps to its next line.",
+    "tr": "Etiketin bir sonraki satıra geçmeden önce ne kadar genişleyebileceği.",
+    "fa": "لیبل چقدر می‌تواند پهن شود قبل از اینکه به خط بعدی‌اش بشکند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Time size",
+    "tr": "Süre boyutu",
+    "fa": "اندازهٔ زمان"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The arrow's text: Polestar's text font (the default), or one of its own.",
+    "tr": "Okun metni: Polestar'ın metin yazı tipi (varsayılan) ya da kendine ait bir yazı tipi.",
+    "fa": "متن فلش: فونت متن Polestar (پیش‌فرض)، یا یکی از فونت‌های خودش."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Outline",
+    "tr": "Dış çizgi",
+    "fa": "حاشیه"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The edge round the arrow's text that keeps it readable over bright ground.",
+    "tr": "Okun metnini açık renkli zeminde okunur tutan kenar çizgisi.",
+    "fa": "لبهٔ دور متن فلش که آن را روی زمین روشن خوانا نگه می‌دارد."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "None",
+    "tr": "Yok",
+    "fa": "هیچ‌کدام"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Thin",
+    "tr": "İnce",
+    "fa": "نازک"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Thick",
+    "tr": "Kalın",
+    "fa": "کلفت"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The distance and label under the arrow (the default) or over it.",
+    "tr": "Mesafe ve etiket okun altında (varsayılan) ya da üstünde.",
+    "fa": "فاصله و لیبل زیر فلش (پیش‌فرض) یا بالای آن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Below the arrow",
+    "tr": "Okun altında",
+    "fa": "زیر فلش"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Above the arrow",
+    "tr": "Okun üstünde",
+    "fa": "بالای فلش"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "A dark plate behind the arrow's text, for reading it over bright ground.",
+    "tr": "Okun metninin arkasında, açık renkli zeminde okunabilmesi için koyu bir plaka.",
+    "fa": "صفحهٔ تیره‌ای پشت متن فلش، برای خواندنش روی زمین روشن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How dark the plate is.",
+    "tr": "Plakanın ne kadar koyu olduğu.",
+    "fa": "صفحه چقدر تیره است."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Visibility",
+    "tr": "Görünürlük",
+    "fa": "قابلیت مشاهده"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Points to the current goal.",
+    "tr": "Geçerli hedefi gösterir.",
+    "fa": "به هدف فعلی اشاره می‌کند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Hide the arrow when there is nowhere to go (the default), or keep a faint ring in its place.",
+    "tr": "Gidilecek bir yer yokken oku gizle (varsayılan) ya da yerinde soluk bir halka bırak.",
+    "fa": "مخفی کردن فلش وقتی جایی برای رفتن نیست (پیش‌فرض)، یا نگه داشتن حلقه‌ای کم‌رنگ به‌جای آن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Hide it",
+    "tr": "Gizle",
+    "fa": "مخفی‌اش کن"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Show it dimmed",
+    "tr": "Soluk göster",
+    "fa": "کم‌نورش نشان بده"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How solid the arrow is while you fight, against its opacity. 0% hides it in combat.",
+    "tr": "Savaşırken okun, normal opaklığına göre ne kadar opak olduğu. %0 olunca savaşta gizlenir.",
+    "fa": "فلش وقتی می‌جنگی چقدر توپر است، نسبت به شفافیتش. 0% آن را در کامبت مخفی می‌کند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The waypoint arrow: its style, size, colours, glow, arrival, text and when it shows.",
+    "tr": "Hedef noktası oku: stili, boyutu, renkleri, parıltısı, varışı, metni ve ne zaman göründüğü.",
+    "fa": "فلش وی‌پوینت: استایل، اندازه، رنگ‌ها، درخشش، رسیدن، متن و کی نشان داده می‌شود."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Near colour",
+    "tr": "Yakınlık rengi",
+    "fa": "رنگ نزدیک"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The arrow's colour as it closes on the goal, and the ring when you arrive. Right-click to go back to jade.",
+    "tr": "Okun hedefe yaklaşırken aldığı renk ve vardığında halkanın rengi. Yeşim rengine dönmek için sağ tıkla.",
+    "fa": "رنگ فلش وقتی به هدف نزدیک می‌شود و حلقه وقتی می‌رسی. برای برگشت به سبز یشمی راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Starts at",
+    "tr": "Başlangıç",
+    "fa": "شروع از"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "How far from the goal the arrow starts turning to this colour (the skins' darts change at a sixth of it). Only the colour: arriving is the same.",
+    "tr": "Okun bu renge dönmeye hedeften ne kadar uzakta başladığı (temaların okları bunun altıda birinde değişir). Yalnızca renk değişir: varış aynı kalır.",
+    "fa": "فلش از چقدر دور از هدف شروع به چرخیدن به این رنگ می‌کند (دارت‌های اسکین‌ها در یک‌ششم آن تغییر می‌کنند). فقط رنگ: رسیدن همان است."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Arrival",
+    "tr": "Varış",
+    "fa": "رسیدن"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Ring colour",
+    "tr": "Halka rengi",
+    "fa": "رنگ حلقه"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The ring and the check when you arrive. Right-click to go back to the near colour.",
+    "tr": "Vardığında halka ve onay işareti. Yakınlık rengine dönmek için sağ tıkla.",
+    "fa": "حلقه و تیک وقتی می‌رسی. برای برگشت به رنگ نزدیک راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The soft light under the flat arrow, behind the arrival ring and behind a travel instruction's sign: the switch turns it off, the slider sets how bright it is (100% as it always was).",
+    "tr": "Düz okun altındaki, varış halkasının ve bir yolculuk talimatı işaretinin arkasındaki yumuşak ışık: anahtar onu kapatır, kaydırıcı parlaklığını ayarlar (%100 eskisi gibidir).",
+    "fa": "نور ملایم زیر فلش تخت، پشت حلقهٔ رسیدن و پشت تابلوی دستور سفر: سوییچ خاموشش می‌کند، اسلایدر روشنایی‌اش را مشخص می‌کند (100% همان‌طور که همیشه بود)."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Hide with guide",
+    "tr": "Rehberle birlikte gizle",
+    "fa": "مخفی با راهنمایی"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Combat opacity",
+    "tr": "Savaş opaklığı",
+    "fa": "شفافیت در کامبت"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The distance and the arrow's notes, against the skin's size. The switch hides the distance on the way; \"Arrived\" and the other notes still show.",
+    "tr": "Mesafe ve okun notları, temanın boyutuna göre. Anahtar yoldayken mesafeyi gizler; “Vardın” ve diğer notlar yine görünür.",
+    "fa": "فاصله و یادداشت‌های فلش، نسبت به اندازهٔ اسکین. سوییچ فاصله در راه را مخفی می‌کند؛ «رسیدی» و یادداشت‌های دیگر هنوز نشان داده می‌شوند."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Units",
+    "tr": "Birimler",
+    "fa": "واحدها"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "Yards",
+    "tr": "Yard",
+    "fa": "یارد"
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The goal's name or the route's next leg, against the skin's size.",
+    "tr": "Hedefin adı ya da rotanın sonraki ayağı, temanın boyutuna göre.",
+    "fa": "نام هدف یا بخش بعدی مسیر، نسبت به اندازهٔ اسکین."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The goal's name or the route's next leg. Right-click to go back to the skin's.",
+    "tr": "Hedefin adı ya da rotanın sonraki ayağı. Temanın rengine dönmek için sağ tıkla.",
+    "fa": "نام هدف یا بخش بعدی مسیر. برای برگشت به مال اسکین راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/ArrowOptions.lua",
+    "en": "The estimated time under the distance, and the arrow's last line, against the skin's size. The switch shows or hides the time.",
+    "tr": "Mesafenin altındaki tahmini süre ve okun son satırı, temanın boyutuna göre. Anahtar süreyi gösterir ya da gizler.",
+    "fa": "زمان تخمینی زیر فاصله و خط آخر فلش، نسبت به اندازهٔ اسکین. سوییچ زمان را نشان می‌دهد یا مخفی می‌کند."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Show node spawns for my gathering guides",
+    "tr": "Toplama rehberlerimde kaynakların doğma noktalarını göster",
+    "fa": "نمایش اسپاون نودها برای راهنمایی‌های گدرینگم"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "While a gathering guide is open, its step's ore veins, herbs, fishing pools or beasts show where they spawn: their icons on zone maps, thin rings on the minimap (the game's tracking shows through them where one is up).",
+    "tr": "Bir toplama rehberi açıkken, adımdaki maden damarlarının, bitkilerin, balık sürülerinin ya da hayvanların nerede doğduğu gösterilir: bölge haritalarında simgeleri, mini haritada ince halkalar (birinin gerçekten olduğu yerde oyunun izleme simgesi halkanın içinden görünür).",
+    "fa": "وقتی راهنمایی گدرینگ باز است، رگه‌های معدن، گیاه‌ها، حوض‌های ماهیگیری یا جانوران مرحله‌اش جایی که اسپاون می‌شوند نشان داده می‌شوند: آیکون‌هایشان روی نقشه‌های زون، حلقه‌های نازک روی مینی‌مپ (ترکینگ بازی از میانشان دیده می‌شود جایی که یکی فعال است)."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Map pins",
+    "tr": "Harita işaretleri",
+    "fa": "پین‌های نقشه"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "%.1f s",
+    "tr": "%.1f sn",
+    "fa": "%.1f s"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "World map",
+    "tr": "Dünya haritası",
+    "fa": "نقشهٔ دنیا"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Steps ahead",
+    "tr": "İlerideki adımlar",
+    "fa": "مرحله‌های جلوتر"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Numbered pins",
+    "tr": "Numaralı işaretler",
+    "fa": "پین‌های شماره‌دار"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Pin size",
+    "tr": "İşaret boyutu",
+    "fa": "اندازهٔ پین"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Off: the numbered pins show on the world map only.",
+    "tr": "Kapalı: numaralı işaretler yalnızca dünya haritasında görünür.",
+    "fa": "خاموش: پین‌های شماره‌دار فقط روی نقشهٔ دنیا نشان داده می‌شوند."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Own colour",
+    "tr": "Özel renk",
+    "fa": "رنگ خودت"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Rim colour",
+    "tr": "Kenar rengi",
+    "fa": "رنگ لبه"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The thin ring around each numbered pin. Right-click to go back to the medallion tint, else white.",
+    "tr": "Her numaralı işaretin etrafındaki ince halka. Madalyon tonuna, o yoksa beyaza dönmek için sağ tıkla.",
+    "fa": "حلقهٔ نازک دور هر پین شماره‌دار. برای برگشت به ته‌رنگ مدالیون، وگرنه سفید، راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Numbers",
+    "tr": "Numaralar",
+    "fa": "شماره‌ها"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Off: plain pins without their number.",
+    "tr": "Kapalı: numarasız sade işaretler.",
+    "fa": "خاموش: پین‌های ساده بدون شماره‌شان."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Number colour",
+    "tr": "Numara rengi",
+    "fa": "رنگ شماره"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The dark edge around each number, so it reads on any map.",
+    "tr": "Her haritada okunabilmesi için her numaranın etrafındaki koyu kenar.",
+    "fa": "لبهٔ تیرهٔ دور هر شماره، تا روی هر نقشه‌ای خوانده شود."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Pulse",
+    "tr": "Nabız",
+    "fa": "پالس"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The glow breathes slowly so the target catches the eye. Still with Reduce motion.",
+    "tr": "Parıltı yavaşça nefes alır gibi atar, böylece hedef göze çarpar. Hareketi azalt açıkken sabit kalır.",
+    "fa": "درخشش آرام نفس می‌کشد تا هدف چشم را بگیرد. با کاهش حرکت ثابت است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Pulse speed",
+    "tr": "Nabız hızı",
+    "fa": "سرعت پالس"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Icons",
+    "tr": "Simgeler",
+    "fa": "آیکون‌ها"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "A colour laid over every medallion and the numbered pins' rims. Right-click for none.",
+    "tr": "Her madalyonun ve numaralı işaretlerin kenarlarının üzerine uygulanan bir renk. Rengi kaldırmak için sağ tıkla.",
+    "fa": "رنگی که روی هر مدالیون و لبه‌های پین‌های شماره‌دار گذاشته می‌شود. برای هیچ‌کدام راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The dark disc under the other skins' icons and the rare and death marks. Right-click to go back to the scheme's.",
+    "tr": "Diğer temaların simgelerinin, nadir yaratık ve ölüm işaretlerinin altındaki koyu disk. Renk şemasınınkine dönmek için sağ tıkla.",
+    "fa": "دیسک تیره زیر آیکون‌های اسکین‌های دیگر و مارک‌های ریر و مرگ. برای برگشت به مال طرح راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Scheme",
+    "tr": "Renk şeması",
+    "fa": "طرح"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Spawn areas",
+    "tr": "Doğma alanları",
+    "fa": "ناحیه‌های اسپاون"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Area colour",
+    "tr": "Alan rengi",
+    "fa": "رنگ ناحیه"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Every area in one colour. Right-click to go back to each in its own pin's colour.",
+    "tr": "Tüm alanlar tek renkte. Her birini kendi işaretinin rengine döndürmek için sağ tıkla.",
+    "fa": "هر ناحیه به یک رنگ. برای برگشت به هر کدام به رنگ پین خودش راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The pin's colour",
+    "tr": "İşaretin rengi",
+    "fa": "رنگ پین"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Trail dots",
+    "tr": "İz noktaları",
+    "fa": "نقطه‌های رد"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Dot size",
+    "tr": "Nokta boyutu",
+    "fa": "اندازهٔ نقطه"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Right-click to reset.",
+    "tr": "Sıfırlamak için sağ tıkla.",
+    "fa": "برای ریست راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "A mark over your arrow at the minimap's centre fades so the arrow shows through it. The game draws the arrow under every addon's marks.",
+    "tr": "Mini haritanın ortasındaki okunun üzerine gelen bir işaret soluklaşır, böylece ok içinden görünür. Oyun oku tüm eklentilerin işaretlerinin altına çizer.",
+    "fa": "مارکی روی فلشت در مرکز مینی‌مپ محو می‌شود تا فلش از میانش دیده شود. بازی فلش را زیر مارک‌های هر ادان می‌کشد."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Auto",
+    "tr": "Otomatik",
+    "fa": "خودکار"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Pins",
+    "tr": "İşaretler",
+    "fa": "پین‌ها"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Target pin",
+    "tr": "Hedef işareti",
+    "fa": "پین هدف"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The guide's marks on the world map and the minimap: the target, the numbered steps after it, the areas to search, and every icon.",
+    "tr": "Rehberin dünya haritasındaki ve mini haritadaki işaretleri: hedef, ondan sonraki numaralı adımlar, aranacak alanlar ve tüm simgeler.",
+    "fa": "مارک‌های راهنمایی روی نقشهٔ دنیا و مینی‌مپ: هدف، مرحله‌های شماره‌دار بعد از آن، ناحیه‌های جست‌وجو و هر آیکون."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Target size",
+    "tr": "Hedef boyutu",
+    "fa": "اندازهٔ هدف"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The pin the arrow points to, on the world map and the minimap. It wears the arrow's colour (Arrow page).",
+    "tr": "Okun gösterdiği işaret, dünya haritasında ve mini haritada. Okun rengini taşır (Ok sayfası).",
+    "fa": "پینی که فلش به آن اشاره می‌کند، روی نقشهٔ دنیا و مینی‌مپ. رنگ فلش را دارد (صفحهٔ فلش)."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Target glow",
+    "tr": "Hedef parıltısı",
+    "fa": "درخشش هدف"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The soft halo in the arrow's colour under the target's pin. Its pulse is in the cog.",
+    "tr": "Hedef işaretinin altındaki, okun renginde yumuşak hale. Nabız ayarı dişli simgesinde.",
+    "fa": "هالهٔ ملایم به رنگ فلش زیر پین هدف. پالسش در چرخ‌دنده است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "One breath of the pulse: shorter is faster.",
+    "tr": "Nabzın bir atımı: kısaldıkça hızlanır.",
+    "fa": "یک نفس پالس: کوتاه‌تر یعنی سریع‌تر."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "On the minimap",
+    "tr": "Mini haritada",
+    "fa": "روی مینی‌مپ"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The opacity of the soft tint over the places mobs and objects spawn, on the world map and the minimap, their outlines with it. The swatch gives every area one colour.",
+    "tr": "Dünya haritasında ve mini haritada yaratıkların ve nesnelerin doğduğu yerlerin üzerindeki yumuşak renk tonunun opaklığı, dış çizgileriyle birlikte. Renk kutusu tüm alanlara tek bir renk verir.",
+    "fa": "شفافیت ته‌رنگ ملایم روی جاهایی که ماب‌ها و اشیا اسپاون می‌شوند، روی نقشهٔ دنیا و مینی‌مپ، با حاشیه‌هایشان. نمونه‌رنگ به هر ناحیه یک رنگ می‌دهد."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Spawn spots",
+    "tr": "Doğma noktaları",
+    "fa": "نقطه‌های اسپاون"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Small marks on zone maps where the target also spawns, each numbered in its tooltip. Click one to search there next.",
+    "tr": "Bölge haritalarında hedefin başka doğduğu yerleri gösteren küçük işaretler; her birinin numarası ipucunda yazar. Bir sonraki aramayı orada yapmak için birine tıkla.",
+    "fa": "مارک‌های کوچک روی نقشه‌های زون جایی که هدف هم اسپاون می‌شود، هر کدام در تول‌تیپش شماره‌گذاری شده. برای جست‌وجوی بعدی آنجا روی یکی کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Moving dots from you to the target on both maps while route lines are off; the slider is their size. They wear the arrow's colour; their opacity is in the cog.",
+    "tr": "Rota çizgileri kapalıyken iki haritada da senden hedefe doğru ilerleyen noktalar; kaydırıcı boyutlarını ayarlar. Okun rengini taşırlar; opaklıkları dişli simgesinde.",
+    "fa": "نقطه‌های متحرک از تو تا هدف روی هر دو نقشه وقتی خط‌های مسیر خاموش‌اند؛ اسلایدر اندازه‌شان است. رنگ فلش را دارند؛ شفافیتشان در چرخ‌دنده است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The trail's dots on both maps.",
+    "tr": "İki haritadaki iz noktaları.",
+    "fa": "نقطه‌های رد روی هر دو نقشه."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The numbered pins on the world map and the minimap. Bigger pins also grow past the usual limit on screen. Their rim colour is in the cog.",
+    "tr": "Dünya haritasındaki ve mini haritadaki numaralı işaretler. Daha büyük işaretler ekranda olağan sınırın da ötesine büyür. Kenar renkleri dişli simgesinde.",
+    "fa": "پین‌های شماره‌دار روی نقشهٔ دنیا و مینی‌مپ. پین‌های بزرگ‌تر از حد معمول روی صفحه هم بزرگ‌تر می‌شوند. رنگ لبه‌شان در چرخ‌دنده است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The accent, a colour for each step ahead so they tell apart, or your own colour (the swatch).",
+    "tr": "Vurgu rengi, ilerideki adımlar ayırt edilsin diye her birine ayrı bir renk ya da kendi rengin (renk kutusu).",
+    "fa": "رنگ تأکید، رنگی برای هر مرحلهٔ جلوتر تا از هم تشخیص داده شوند، یا رنگ خودت (نمونه‌رنگ)."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Per step",
+    "tr": "Adım başına",
+    "fa": "برای هر مرحله"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The numbered pins' colour when Colour is Own colour. Right-click to go back to the accent.",
+    "tr": "Renk, Özel renk olarak ayarlıyken numaralı işaretlerin rengi. Vurgu rengine dönmek için sağ tıkla.",
+    "fa": "رنگ پین‌های شماره‌دار وقتی رنگ، رنگ خودت است. برای برگشت به رنگ تأکید راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The step number on each pin: its size, with the pin's own. The switch shows or hides the numbers, the swatch is their colour, their outline is in the cog.",
+    "tr": "Her işaretteki adım numarası: boyutu, işaretin kendi boyutuyla birlikte. Anahtar numaraları gösterir ya da gizler, renk kutusu rengini belirler, dış çizgileri dişli simgesinde.",
+    "fa": "شمارهٔ مرحله روی هر پین: اندازه‌اش، همراه با اندازهٔ خود پین. سوییچ شماره‌ها را نشان می‌دهد یا مخفی می‌کند، نمونه‌رنگ رنگشان است، حاشیه‌شان در چرخ‌دنده است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Show numbers",
+    "tr": "Numaraları göster",
+    "fa": "نمایش شماره‌ها"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The numbers' colour. Right-click to go back to white.",
+    "tr": "Numaraların rengi. Beyaza dönmek için sağ tıkla.",
+    "fa": "رنگ شماره‌ها. برای برگشت به سفید راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "How many of the next steps get a pin. Auto: as many as the guide window's Up next shows, else five.",
+    "tr": "Sonraki adımlardan kaçının işaret alacağı. Otomatik: rehber penceresindeki Sıradaki bölümü kaç tane gösteriyorsa o kadar, yoksa beş.",
+    "fa": "چند مرحلهٔ بعدی پین می‌گیرند. خودکار: به تعداد «بعدی» پنجرهٔ راهنمایی، وگرنه پنج تا."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The pin of the very next step; the later ones fade from here.",
+    "tr": "Hemen sonraki adımın işareti; sonrakiler buradan itibaren soluklaşır.",
+    "fa": "پین مرحلهٔ بلافاصله بعدی؛ بعدی‌ها از اینجا محو می‌شوند."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Fade to",
+    "tr": "Soluklaşma sınırı",
+    "fa": "محو تا"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The farthest step's opacity: the pins fade from Opacity down to this, step by step. The same as Opacity: no fading.",
+    "tr": "En uzak adımın opaklığı: işaretler adım adım Opaklık değerinden buna kadar soluklaşır. Opaklık ile aynı olursa soluklaşma olmaz.",
+    "fa": "شفافیت دورترین مرحله: پین‌ها مرحله‌به‌مرحله از شفافیت تا این محو می‌شوند. همان شفافیت: بدون محو شدن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The numbered pins on the minimap, against their size on the world map.",
+    "tr": "Mini haritadaki numaralı işaretler, dünya haritasındaki boyutlarına göre.",
+    "fa": "پین‌های شماره‌دار روی مینی‌مپ، نسبت به اندازه‌شان روی نقشهٔ دنیا."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "World map size",
+    "tr": "Dünya haritası boyutu",
+    "fa": "اندازهٔ نقشهٔ دنیا"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Every Polestar mark on the world map, the numbered pins too; they also grow past the usual limit on screen.",
+    "tr": "Dünya haritasındaki tüm Polestar işaretleri, numaralı işaretler de dahil; ekranda olağan sınırın da ötesine büyürler.",
+    "fa": "هر مارک Polestar روی نقشهٔ دنیا، پین‌های شماره‌دار هم؛ از حد معمول روی صفحه هم بزرگ‌تر می‌شوند."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Every Polestar mark on the world map.",
+    "tr": "Dünya haritasındaki tüm Polestar işaretleri.",
+    "fa": "هر مارک Polestar روی نقشهٔ دنیا."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Polestar's marks on the minimap; the world map keeps its own.",
+    "tr": "Mini haritadaki Polestar işaretleri; dünya haritası kendi boyutunu korur.",
+    "fa": "مارک‌های Polestar روی مینی‌مپ؛ نقشهٔ دنیا مال خودش را نگه می‌دارد."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Every Polestar mark on the minimap.",
+    "tr": "Mini haritadaki tüm Polestar işaretleri.",
+    "fa": "هر مارک Polestar روی مینی‌مپ."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Fade over arrow",
+    "tr": "Okun üstünde soluklaş",
+    "fa": "محو روی فلش"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Count badge",
+    "tr": "Sayı rozeti",
+    "fa": "نشان شمارش"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The small count on a group of services and the ? on an unknown flight master.",
+    "tr": "Bir hizmet grubunun üzerindeki küçük sayı ve bilinmeyen bir uçuş ustasının üzerindeki ?.",
+    "fa": "شمارش کوچک روی گروهی از خدمات و ? روی مسئول پرواز ناشناخته."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Medallions",
+    "tr": "Madalyonlar",
+    "fa": "مدالیون‌ها"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Tint",
+    "tr": "Ton",
+    "fa": "ته‌رنگ"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Large",
+    "tr": "Büyük",
+    "fa": "بزرگ"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Bigger pins and marks, easier to read and to click.",
+    "tr": "Daha büyük işaretler; okuması ve tıklaması daha kolay.",
+    "fa": "پین‌ها و مارک‌های بزرگ‌تر، خواندن و کلیک کردنشان آسان‌تر است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Smaller, fainter pins that leave the map to the map.",
+    "tr": "Haritayı kalabalıklaştırmayan daha küçük, daha soluk işaretler.",
+    "fa": "پین‌های کوچک‌تر و کم‌رنگ‌تر که نقشه را به نقشه می‌سپارند."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Colour per step",
+    "tr": "Adım başına renk",
+    "fa": "رنگ برای هر مرحله"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Each step ahead in its own colour, none fainter, so the route reads at a glance.",
+    "tr": "İlerideki her adım kendi renginde, hiçbiri daha soluk değil; böylece rota bir bakışta okunur.",
+    "fa": "هر مرحلهٔ جلوتر به رنگ خودش، هیچ‌کدام کم‌رنگ‌تر نیست، تا مسیر در یک نگاه خوانده شود."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Spawn markers",
+    "tr": "Doğma işaretleri",
+    "fa": "مارکرهای اسپاون"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Spawn markers for your quests",
+    "tr": "Görevlerin için doğma işaretleri",
+    "fa": "مارکرهای اسپاون برای کوئست‌هایت"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "A skull on zone maps and the minimap at every spawn of the mobs your quests need, one colour per quest and a ring per mob; the things you pick up or use get the pickup bag. Their size and opacity are on the Icons tab.",
+    "tr": "Görevlerinin istediği yaratıkların doğduğu her yerde, bölge haritalarında ve mini haritada bir kafatası; her görev için bir renk, her yaratık için bir halka. Toplayacağın ya da kullanacağın şeyler toplama çantası simgesi alır. Boyutları ve opaklıkları Simgeler sekmesinde.",
+    "fa": "یک جمجمه روی نقشه‌های زون و مینی‌مپ در هر اسپاون ماب‌هایی که کوئست‌هایت لازم دارند، یک رنگ برای هر کوئست و یک حلقه برای هر ماب؛ چیزهایی که برمی‌داری یا استفاده می‌کنی کیف برداشتن می‌گیرند. اندازه و شفافیتشان در تب آیکون‌ها است."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Off: the spawn markers show on zone maps only.",
+    "tr": "Kapalı: doğma işaretleri yalnızca bölge haritalarında görünür.",
+    "fa": "خاموش: مارکرهای اسپاون فقط روی نقشه‌های زون نشان داده می‌شوند."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Legend on the world map",
+    "tr": "Dünya haritasında lejant",
+    "fa": "راهنما روی نقشهٔ دنیا"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Lists the quests and mobs on the shown map. Hover a row to highlight its markers, click it to turn them off or on.",
+    "tr": "Gösterilen haritadaki görevleri ve yaratıkları listeler. İşaretlerini vurgulamak için imleci bir satırın üzerine getir; kapatmak ya da açmak için satıra tıkla.",
+    "fa": "کوئست‌ها و ماب‌های نقشهٔ نشان‌داده‌شده را فهرست می‌کند. برای برجسته کردن مارکرهای یک ردیف رویش نگه دار، برای خاموش یا روشن کردنشان کلیک کن."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Only the current step's quests",
+    "tr": "Yalnızca geçerli adımın görevleri",
+    "fa": "فقط کوئست‌های مرحلهٔ فعلی"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Marks only the quests the guide step you're on works on, not your whole quest log. With no guide running, the whole log shows.",
+    "tr": "Görev günlüğünün tamamını değil, yalnızca üzerinde olduğun rehber adımının ilgilendiği görevleri işaretler. Çalışan bir rehber yoksa günlüğün tamamı gösterilir.",
+    "fa": "فقط کوئست‌هایی را مارک می‌کند که مرحلهٔ راهنمایی‌ای که رویش هستی رویشان کار می‌کند، نه کل لاگ کوئستت. بدون راهنمایی در حال اجرا، کل لاگ نشان داده می‌شود."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Quest colours",
+    "tr": "Görev renkleri",
+    "fa": "رنگ‌های کوئست"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The colours quests are given, in quest-log order: the skull's colour. The first quest keeps the skull's own colours.",
+    "tr": "Görevlere görev günlüğü sırasıyla verilen renkler: kafatasının rengi. İlk görev kafatasının kendi renklerini korur.",
+    "fa": "رنگ‌هایی که به کوئست‌ها داده می‌شود، به ترتیب لاگ کوئست: رنگ جمجمه. اولین کوئست رنگ‌های خود جمجمه را نگه می‌دارد."
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "Mob colours",
+    "tr": "Yaratık renkleri",
+    "fa": "رنگ‌های ماب"
+  },
+  {
+    "group": "Nav/PinsOptions.lua",
+    "en": "The colours of the rings that tell a quest's mobs apart. A quest with one mob has no ring.",
+    "tr": "Bir görevin yaratıklarını birbirinden ayıran halkaların renkleri. Tek yaratıklı bir görevin halkası olmaz.",
+    "fa": "رنگ‌های حلقه‌هایی که ماب‌های یک کوئست را از هم تشخیص می‌دهند. کوئست با یک ماب حلقه ندارد."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Theme",
+    "tr": "Tasarım",
+    "fa": "تم"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "On the world map",
+    "tr": "Dünya haritasında",
+    "fa": "روی نقشهٔ دنیا"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "The route lines on the world map. Off leaves them on the minimap only.",
+    "tr": "Dünya haritasındaki rota çizgileri. Kapalıyken yalnızca mini haritada kalırlar.",
+    "fa": "خط‌های مسیر روی نقشهٔ دنیا. خاموش آن‌ها را فقط روی مینی‌مپ می‌گذارد."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "The dark edge under the line and dots (the line's soft shadow), so they stand out on bright ground. 0% takes it away.",
+    "tr": "Açık renkli zeminde öne çıksınlar diye çizginin ve noktaların altındaki koyu kenar (çizginin yumuşak gölgesi). %0 onu kaldırır.",
+    "fa": "لبهٔ تیره زیر خط و نقطه‌ها (سایهٔ ملایم خط)، تا روی زمین روشن برجسته شوند. 0% آن را برمی‌دارد."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Dashed flights",
+    "tr": "Kesik çizgili uçuşlar",
+    "fa": "پروازهای خط‌چین"
+  }
+]

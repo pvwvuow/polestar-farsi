@@ -1,0 +1,46 @@
+[
+  {
+    "en": "Armory",
+    "fa": "زرادخانه"
+  },
+  {
+    "en": "Cathedral",
+    "fa": "کلیسای جامع"
+  },
+  {
+    "en": "East",
+    "fa": "شرق"
+  },
+  {
+    "en": "West",
+    "fa": "غرب"
+  },
+  {
+    "en": "North",
+    "fa": "شمال"
+  },
+  {
+    "en": "Graveyard",
+    "fa": "قبرستان"
+  },
+  {
+    "en": "Library",
+    "fa": "کتابخانه"
+  },
+  {
+    "en": "Go down to the Underbelly and follow the sewer pipe in Cantrips & Crows to the portal.",
+    "fa": "به زیرشهر برو و لولهٔ فاضلاب در Cantrips & Crows را تا پورتال دنبال کن."
+  },
+  {
+    "en": "Open the Sewer Grate with the Dalaran Sewer Key, then follow the pipe to the portal. One key opens it for the group.",
+    "fa": "دریچهٔ فاضلاب را با Dalaran Sewer Key باز کن، بعد لوله را تا پورتال دنبال کن. یک کلید آن را برای گروه باز می‌کند."
+  },
+  {
+    "en": "Quest log at start: %d/%d, estimated peak %d.",
+    "fa": "لاگ کوئست در شروع: %d/%d، اوج تخمینی %d."
+  },
+  {
+    "en": "You may need more room at step %d (%s).",
+    "fa": "شاید در مرحلهٔ %d (%s) به جای بیشتری نیاز داشته باشی."
+  }
+]

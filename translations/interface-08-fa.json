@@ -1,0 +1,2690 @@
+[
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "A water opens at Fishing %d",
+    "tr": "Fishing %d olunca yeni bir su açılır",
+    "fa": "در ماهیگیری %d یک آب جدید باز می‌شود"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d made",
+    "tr": "%d üretildi",
+    "fa": "%d ساخته شد"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d ready",
+    "tr": "%d hazır",
+    "fa": "%d آماده است"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s a turn-in",
+    "tr": "teslim başına %s",
+    "fa": "%s برای هر تحویل"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "about %d to go",
+    "tr": "yaklaşık %d kaldı",
+    "fa": "حدود %d مانده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Learn %s first",
+    "tr": "Önce %s öğren",
+    "fa": "اول %s را یاد بگیر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Orange: every craft gives a point",
+    "tr": "Turuncu: her üretim puan verir",
+    "fa": "نارنجی: هر کرفت یک امتیاز می‌دهد"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Yellow: most crafts give a point",
+    "tr": "Sarı: çoğu üretim puan verir",
+    "fa": "زرد: بیشتر کرفت‌ها امتیاز می‌دهند"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Green: few crafts give a point",
+    "tr": "Yeşil: az sayıda üretim puan verir",
+    "fa": "سبز: تعداد کمی از کرفت‌ها امتیاز می‌دهند"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Craft %s",
+    "tr": "%s üret",
+    "fa": "%s را کرفت کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Get %s",
+    "tr": "%s edin",
+    "fa": "%s را بگیر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Mine %s",
+    "tr": "%s kaz",
+    "fa": "%s را بکن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Gather %s",
+    "tr": "%s topla",
+    "fa": "%s را گدر کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Gather and mine",
+    "tr": "Topla ve kaz",
+    "fa": "گدر کن و معدن بکن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s, %s and %d more",
+    "tr": "%s, %s ve %d tane daha",
+    "fa": "%s، %s و %d تای دیگر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Skin %s",
+    "tr": "Derisini yüz: %s",
+    "fa": "پوست %s را بکن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Pick one way",
+    "tr": "Bir yol seç",
+    "fa": "یک راه انتخاب کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "All bought",
+    "tr": "Hepsi alındı",
+    "fa": "همه خریده شد"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d to buy",
+    "tr": "Alınacak: %d",
+    "fa": "%d تا برای خریدن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Step %s",
+    "tr": "Adım %s",
+    "fa": "مرحلهٔ %s"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "needs level %d",
+    "tr": "%d. seviye gerekir",
+    "fa": "لول %d لازم دارد"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "about %s at your last search",
+    "tr": "son aramanda yaklaşık %s",
+    "fa": "حدود %s در آخرین جست‌وجویت"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s more",
+    "tr": "%s tane daha",
+    "fa": "%s تای دیگر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s more, about %s at your last search",
+    "tr": "%s tane daha, son aramanda yaklaşık %s",
+    "fa": "%s تای دیگر، حدود %s در آخرین جست‌وجویت"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Buy it at the Auction House",
+    "tr": "Auction House'tan satın al",
+    "fa": "از Auction House بخرش"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Buy it from %s",
+    "tr": "Şu satıcıdan al: %s",
+    "fa": "از %s بخرش"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Buy it from a vendor",
+    "tr": "Bir satıcıdan satın al",
+    "fa": "از یک فروشنده بخرش"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Buy list",
+    "tr": "Alım listesi",
+    "fa": "لیست خرید"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Buy the whole list",
+    "tr": "Tüm listeyi satın al",
+    "fa": "کل لیست را بخر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Disenchant green armour",
+    "tr": "Yeşil zırhları disenchant et",
+    "fa": "زره‌های سبز را دیس‌انچنت کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Farm it",
+    "tr": "Farm et",
+    "fa": "فارمش کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Fish it",
+    "tr": "Balık tut",
+    "fa": "با ماهیگیری بگیرش"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Make it",
+    "tr": "Kendin üret",
+    "fa": "بسازش"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Mine it",
+    "tr": "Kazarak çıkar",
+    "fa": "استخراجش کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Not learned yet",
+    "tr": "Henüz öğrenilmedi",
+    "fa": "هنوز یاد گرفته نشده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Gather it",
+    "tr": "Topla",
+    "fa": "گدرش کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Requires Level %d-%d",
+    "tr": "Seviye %d-%d gerekir",
+    "fa": "لول %d-%d لازم است"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Shopping list",
+    "tr": "Alışveriş listesi",
+    "fa": "لیست خرید"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "about %d an hour",
+    "tr": "saatte yaklaşık %d",
+    "fa": "حدود %d در ساعت"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "about %d min for the rest",
+    "tr": "kalanı için yaklaşık %d dk",
+    "fa": "حدود %d دقیقه برای بقیه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s reached",
+    "tr": "Ulaşıldı: %s",
+    "fa": "به %s رسیدی"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s to %s",
+    "tr": "%s → %s",
+    "fa": "%s تا %s"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s to %s  ·  about %d turn-ins",
+    "tr": "%s → %s  ·  yaklaşık %d teslim",
+    "fa": "%s تا %s  ·  حدود %d تحویل"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "+%d each",
+    "tr": "her teslimde +%d",
+    "fa": "+%d برای هر کدام"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "+%d once",
+    "tr": "bir kez +%d",
+    "fa": "+%d یک بار"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "+%d reputation",
+    "tr": "+%d itibar",
+    "fa": "+%d شهرت"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "More reputation",
+    "tr": "Daha fazla itibar",
+    "fa": "شهرت بیشتر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Next turn-in: %d more %s",
+    "tr": "Sonraki teslim: %d %s daha",
+    "fa": "تحویل بعدی: %d %s دیگر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Open list",
+    "tr": "Listeyi aç",
+    "fa": "باز کردن لیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Repeatable",
+    "tr": "Tekrarlanabilir",
+    "fa": "تکرارپذیر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Turn in %d now",
+    "tr": "Şimdi %d teslim et",
+    "fa": "الان %d تا تحویل بده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "once",
+    "tr": "bir kez",
+    "fa": "یک بار"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "repeats",
+    "tr": "tekrarlanır",
+    "fa": "تکرار می‌شود"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d more",
+    "tr": "%d tane daha",
+    "fa": "%d تای دیگر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d / %d",
+    "tr": "%d / %d",
+    "fa": "%d / %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Kill and skin it",
+    "tr": "Öldür ve derisini yüz",
+    "fa": "بکش و پوستش را بکن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "safe from %d",
+    "tr": "%d. seviyeden itibaren güvenli",
+    "fa": "از %d امن است"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "you're here",
+    "tr": "buradasın",
+    "fa": "اینجایی"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s is picked clean for now",
+    "tr": "%s şimdilik tamamen toplanmış",
+    "fa": "%s فعلاً کاملاً گدر شده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s is hunted out for now",
+    "tr": "%s şimdilik avlanıp tüketilmiş",
+    "fa": "%s فعلاً شکار و تمام شده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s is mined out for now",
+    "tr": "%s şimdilik kazılıp tükenmiş",
+    "fa": "%s فعلاً معدن‌کاری و تمام شده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Try %s next",
+    "tr": "Sırada şunu dene: %s",
+    "fa": "بعد %s را امتحان کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Best",
+    "tr": "En iyi",
+    "fa": "بهترین"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Near %s, %s, is picked clean for now",
+    "tr": "%s, %s yakınları şimdilik tamamen toplanmış",
+    "fa": "نزدیک %s، %s، فعلاً کاملاً گدر شده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Near %s, %s, is hunted out for now",
+    "tr": "%s, %s yakınları şimdilik avlanıp tüketilmiş",
+    "fa": "نزدیک %s، %s، فعلاً شکار و تمام شده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Near %s, %s, is mined out for now",
+    "tr": "%s, %s yakınları şimdilik kazılıp tükenmiş",
+    "fa": "نزدیک %s، %s، فعلاً معدن‌کاری و تمام شده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Try near %s, %s, next",
+    "tr": "Sırada %s, %s yakınlarını dene",
+    "fa": "بعد، نزدیک %s، %s را امتحان کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Disenchant greens you have",
+    "tr": "Elindeki yeşilleri disenchant et",
+    "fa": "سبزهایی را که داری دیس‌انچنت کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Buy cheap greens at the Auction House",
+    "tr": "Auction House'tan ucuz yeşiller al",
+    "fa": "سبزهای ارزان را از Auction House بخر"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d in your bags",
+    "tr": "Çantalarında %d tane",
+    "fa": "%d تا در کیف‌هایت"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "None in your bags",
+    "tr": "Çantalarında yok",
+    "fa": "هیچ‌کدام در کیف‌هایت نیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Your item button and step key disenchant the first one.",
+    "tr": "Eşya düğmen ve adım tuşun ilkini disenchant eder.",
+    "fa": "دکمهٔ آیتم و کلید مرحله‌ات اولی را دیس‌انچنت می‌کنند."
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Guide me leads the arrow to the nearest auctioneer.",
+    "tr": "Yol göster, oku en yakın müzayedeciye yöneltir.",
+    "fa": "«راهنمایی‌ام کن» فلش را به نزدیک‌ترین حراج‌گذار هدایت می‌کند."
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Click to skip the step.",
+    "tr": "Adımı atlamak için tıkla.",
+    "fa": "برای رد کردن مرحله کلیک کن."
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Next · click its icon on your screen",
+    "tr": "Sonraki · ekrandaki simgesine tıkla",
+    "fa": "بعدی · روی آیکونش در صفحه‌ات کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s, level %d-%d",
+    "tr": "%s, seviye %d-%d",
+    "fa": "%s، لول %d-%d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s, level %d",
+    "tr": "%s, seviye %d",
+    "fa": "%s، لول %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d beasts, level %d-%d",
+    "tr": "%d hayvan, seviye %d-%d",
+    "fa": "%d جانور، لول %d-%d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d beasts, level %d",
+    "tr": "%d hayvan, seviye %d",
+    "fa": "%d جانور، لول %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d beasts",
+    "tr": "%d hayvan",
+    "fa": "%d جانور"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d herbs",
+    "tr": "%d bitki",
+    "fa": "%d گیاه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d pools",
+    "tr": "%d balık sürüsü",
+    "fa": "%d حوضچه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d veins",
+    "tr": "%d maden damarı",
+    "fa": "%d رگه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%d herbs and veins",
+    "tr": "%d bitki ve maden damarı",
+    "fa": "%d گیاه و رگه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "About %s",
+    "tr": "Yaklaşık %s",
+    "fa": "حدود %s"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "1 beast, level %d-%d",
+    "tr": "1 hayvan, seviye %d-%d",
+    "fa": "1 جانور، لول %d-%d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "1 beast, level %d",
+    "tr": "1 hayvan, seviye %d",
+    "fa": "1 جانور، لول %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "1 beast",
+    "tr": "1 hayvan",
+    "fa": "1 جانور"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "1 herb",
+    "tr": "1 bitki",
+    "fa": "1 گیاه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "1 pool",
+    "tr": "1 balık sürüsü",
+    "fa": "1 حوضچه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "1 vein",
+    "tr": "1 maden damarı",
+    "fa": "1 رگه"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "level %d-%d",
+    "tr": "seviye %d-%d",
+    "fa": "لول %d-%d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "No safe water yet",
+    "tr": "Henüz güvenli su yok",
+    "fa": "هنوز آب امنی نیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "No safe herbs yet",
+    "tr": "Henüz güvenli bitki yok",
+    "fa": "هنوز گیاه امنی نیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "No safe beasts yet",
+    "tr": "Henüz güvenli hayvan yok",
+    "fa": "هنوز جانور امنی نیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "No safe veins yet",
+    "tr": "Henüz güvenli maden damarı yok",
+    "fa": "هنوز رگهٔ امنی نیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "No safe herbs or veins yet",
+    "tr": "Henüz güvenli bitki ya da maden damarı yok",
+    "fa": "هنوز گیاه یا رگهٔ امنی نیست"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "%s from level %d",
+    "tr": "%s, %d. seviyeden itibaren",
+    "fa": "%s از لول %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "from level %d",
+    "tr": "%d. seviyeden itibaren",
+    "fa": "از لول %d"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Click to pick it",
+    "tr": "Seçmek için tıkla",
+    "fa": "برای انتخابش کلیک کن"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Off in Settings",
+    "tr": "Ayarlarda kapalı",
+    "fa": "در تنظیمات خاموش است"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Show this guide's node spawns",
+    "tr": "Bu rehberin kaynak doğma noktalarını göster",
+    "fa": "اسپاون نودهای این راهنمایی را نشان بده"
+  },
+  {
+    "group": "UI/GuideFrameKindCraft.lua",
+    "en": "Open the shopping list",
+    "tr": "Alışveriş listesini aç",
+    "fa": "لیست خرید را باز کن"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "Near %s, %s",
+    "tr": "%s, %s yakınları",
+    "fa": "نزدیک %s، %s"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "until",
+    "tr": "kadar",
+    "fa": "تا"
+  },
+  {
+    "group": "Core/KindCraft.lua",
+    "en": "%s, %s and %s",
+    "tr": "%s, %s ve %s",
+    "fa": "%s، %s و %s"
+  },
+  {
+    "group": "QoL/Disenchant.lua",
+    "en": "%s (or %s)",
+    "tr": "%s (ya da %s)",
+    "fa": "%s (یا %s)"
+  },
+  {
+    "group": "QoL/Disenchant.lua",
+    "en": "Disenchants into: %s",
+    "tr": "Disenchant edince çıkan: %s",
+    "fa": "دیس‌انچنت می‌شود به: %s"
+  },
+  {
+    "group": "Quests/QuestGuides.lua",
+    "en": "picks up",
+    "tr": "alır",
+    "fa": "می‌گیرد"
+  },
+  {
+    "group": "Quests/QuestGuides.lua",
+    "en": "works",
+    "tr": "ilerletir",
+    "fa": "پیش می‌برد"
+  },
+  {
+    "group": "Quests/QuestGuides.lua",
+    "en": "hands in",
+    "tr": "teslim eder",
+    "fa": "تحویل می‌دهد"
+  },
+  {
+    "group": "Quests/QuestGuides.lua",
+    "en": "Polestar guides",
+    "tr": "Polestar rehberleri",
+    "fa": "راهنمایی‌های Polestar"
+  },
+  {
+    "group": "Nav/Nodes.lua",
+    "en": "%s spawns on your map and minimap",
+    "tr": "%s: haritanda ve mini haritanda doğma noktaları",
+    "fa": "اسپاون‌های %s روی نقشه و مینی‌مپت"
+  },
+  {
+    "group": "Nav/Nodes.lua",
+    "en": "Ore",
+    "tr": "Cevher",
+    "fa": "سنگ معدن"
+  },
+  {
+    "group": "Nav/Nodes.lua",
+    "en": "Herb",
+    "tr": "Bitki",
+    "fa": "گیاه"
+  },
+  {
+    "group": "Nav/Nodes.lua",
+    "en": "Herb and ore",
+    "tr": "Bitki ve cevher",
+    "fa": "گیاه و سنگ معدن"
+  },
+  {
+    "group": "Nav/Nodes.lua",
+    "en": "Beast",
+    "tr": "Hayvan",
+    "fa": "جانور"
+  },
+  {
+    "group": "Nav/Nodes.lua",
+    "en": "%s spawns on your map",
+    "tr": "%s: haritanda doğma noktaları",
+    "fa": "اسپاون‌های %s روی نقشه‌ات"
+  },
+  {
+    "group": "Core/KindDungeon.lua",
+    "en": "+%s, about %s XP",
+    "tr": "+%s, yaklaşık %s XP",
+    "fa": "+%s، حدود %s XP"
+  },
+  {
+    "group": "Core/KindDungeon.lua",
+    "en": "+%s",
+    "tr": "+%s",
+    "fa": "+%s"
+  },
+  {
+    "group": "Core/KindDungeon.lua",
+    "en": "Run %d of %d: %s is done inside %s.",
+    "tr": "Giriş %d/%d: %s, %s içinde yapılır.",
+    "fa": "ران %d از %d: %s داخل %s انجام می‌شود."
+  },
+  {
+    "group": "Core/KindDungeon.lua",
+    "en": "%s is done inside %s.",
+    "tr": "%s, %s içinde yapılır.",
+    "fa": "%s داخل %s انجام می‌شود."
+  },
+  {
+    "group": "Dungeons/Handin.lua",
+    "en": "Next run: %s in %s.",
+    "tr": "Sonraki giriş: %s, %s içinde.",
+    "fa": "ران بعدی: %s در %s."
+  },
+  {
+    "group": "Dungeons/Handin.lua",
+    "en": "Hand it in to %s.",
+    "tr": "Teslim et: %s.",
+    "fa": "آن را به %s تحویل بده."
+  },
+  {
+    "group": "UI/RowItems.lua",
+    "en": "Click to use it.",
+    "tr": "Kullanmak için tıkla.",
+    "fa": "برای استفاده از آن کلیک کن."
+  },
+  {
+    "group": "Core/Names.lua",
+    "en": "dungeon: The Drowned City",
+    "tr": "The Drowned City",
+    "fa": "شهر غرق‌شده"
+  },
+  {
+    "group": "Core/Names.lua",
+    "en": "dungeon: Blackmaw Hold",
+    "tr": "Blackmaw Hold",
+    "fa": "دژ بلک‌ماو"
+  },
+  {
+    "group": "Core/Names.lua",
+    "en": "dungeon: Alcaz Prison",
+    "tr": "Alcaz Prison",
+    "fa": "زندان آلکاز"
+  },
+  {
+    "group": "Core/Names.lua",
+    "en": "dungeon: The Shaper's Terrace",
+    "tr": "The Shaper's Terrace",
+    "fa": "تراس شکل‌دهنده"
+  },
+  {
+    "group": "Core/Names.lua",
+    "en": "dungeon: Krol'dok Stronghold",
+    "tr": "Krol'dok Stronghold",
+    "fa": "دژ کرول‌دوک"
+  },
+  {
+    "group": "Core/GuideTexts.lua",
+    "en": "Lockpicking",
+    "tr": "Lockpicking",
+    "fa": "قفل‌بازکنی"
+  },
+  {
+    "group": "QoL/TargetAccountMacro.lua",
+    "en": "No free account macro slot for the %s macro: delete one in /macro and it is made then.",
+    "tr": "%s makrosu için boş hesap makrosu yuvası yok: /macro içinde birini sil, makro o zaman oluşturulur.",
+    "fa": "برای ماکروی %s اسلات خالی ماکروی اکانت نیست: یکی را در /macro حذف کن تا آن وقت ساخته شود."
+  },
+  {
+    "group": "QoL/TargetAccountMacro.lua",
+    "en": "Made the %s macro in your account macros (/macro, General): drag it to an action bar.",
+    "tr": "%s makrosu hesap makrolarında oluşturuldu (/macro, General): onu bir eylem çubuğuna sürükle.",
+    "fa": "ماکروی %s در ماکروهای اکانتت ساخته شد (/macro، General): آن را روی یک اکشن‌بار بکش."
+  },
+  {
+    "group": "QoL/Enchant.lua",
+    "en": "Replaced %s with %s.",
+    "tr": "%s, %s ile değiştirildi.",
+    "fa": "%s با %s جایگزین شد."
+  },
+  {
+    "group": "QoL/Enchant.lua",
+    "en": "Replaced the enchant.",
+    "tr": "Enchant değiştirildi.",
+    "fa": "اینچنت جایگزین شد."
+  },
+  {
+    "group": "Lookup/Spotter.lua",
+    "en": "Ctrl+Alt-click: guide me",
+    "tr": "Ctrl+Alt ile tıkla: yol göster",
+    "fa": "Ctrl+Alt-کلیک: راهنمایی‌ام کن"
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "Liminal Passage tips are off. Turn them back on under Settings > Guide > Arrow & routes > Routes.",
+    "tr": "Liminal Passage ipuçları kapalı. Ayarlar > Rehber > Ok ve rotalar > Rotalar altından yeniden aç.",
+    "fa": "نکته‌های Liminal Passage خاموش‌اند. آن‌ها را در تنظیمات > راهنمایی > فلش و مسیرها > مسیرها دوباره روشن کن."
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "LIMINAL PASSAGE",
+    "tr": "LIMINAL PASSAGE",
+    "fa": "LIMINAL PASSAGE"
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "Use a Scroll of Liminal Passage",
+    "tr": "Bir Scroll of Liminal Passage kullan",
+    "fa": "از یک Scroll of Liminal Passage استفاده کن"
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "%s rests at %s. The scroll takes you there and saves about %s on this trip.",
+    "tr": "%s şurada dinleniyor: %s. Parşömen seni oraya götürür ve bu yolculukta yaklaşık %s kazandırır.",
+    "fa": "%s در %s استراحت می‌کند. اسکرول تو را به آنجا می‌برد و در این سفر حدود %s صرفه‌جویی می‌کند."
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "You and your party member must both rest in an inn or a city, out of combat.",
+    "tr": "Sen ve grup üyen, savaş dışında, bir handa ya da şehirde dinleniyor olmalısınız.",
+    "fa": "تو و عضو پارتی‌ات هر دو باید بیرون کامبت در یک مسافرخانه یا شهر استراحت کنید."
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "Buy Scrolls of Liminal Passage",
+    "tr": "Scroll of Liminal Passage satın al",
+    "fa": "چند Scroll of Liminal Passage بخر"
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "A Mage can teleport to a party member who rests in an inn or a city. You carry no scroll, and this trip is long.",
+    "tr": "Bir Mage, bir handa ya da şehirde dinlenen bir grup üyesinin yanına ışınlanabilir. Üzerinde parşömen yok ve bu yolculuk uzun.",
+    "fa": "یک Mage می‌تواند به عضو پارتی‌ای که در مسافرخانه یا شهر استراحت می‌کند تلپورت کند. اسکرولی نداری و این سفر طولانی است."
+  },
+  {
+    "group": "UI/LiminalCard.lua",
+    "en": "The auction house sells them.",
+    "tr": "Auction House'ta satılıyor.",
+    "fa": "Auction House آن‌ها را می‌فروشد."
+  },
+  {
+    "group": "Lookup/Options.lua",
+    "en": "Click an item for a guide",
+    "tr": "Rehber için bir eşyaya tıkla",
+    "fa": "برای راهنمایی روی یک آیتم کلیک کن"
+  },
+  {
+    "group": "Lookup/Options.lua",
+    "en": "Alt-click an item link, bag item or loot to open a guide that gets it. You can require Ctrl as well below.",
+    "tr": "Bir eşya bağlantısına, çanta eşyasına ya da ganimete Alt ile tıklayarak onu elde ettiren bir rehber aç. Aşağıdan Ctrl'yi de zorunlu kılabilirsin.",
+    "fa": "روی لینک آیتم، آیتم کیف یا لوت Alt-کلیک کن تا راهنمایی‌ای باز شود که آن را به دست می‌آورد. پایین می‌توانی Ctrl را هم لازم کنی."
+  },
+  {
+    "group": "Lookup/Options.lua",
+    "en": "Require Ctrl+Alt-click",
+    "tr": "Ctrl+Alt ile tıklamayı zorunlu kıl",
+    "fa": "Ctrl+Alt-کلیک لازم باشد"
+  },
+  {
+    "group": "Lookup/Options.lua",
+    "en": "Use Ctrl+Alt-click for Lookup instead of Alt-click. This replaces Ctrl+Alt-click item marking; the marking keys still work.",
+    "tr": "Arama için Alt ile tıklama yerine Ctrl+Alt ile tıklamayı kullan. Bu, Ctrl+Alt ile tıklayarak eşya işaretlemenin yerini alır; işaretleme tuşları çalışmaya devam eder.",
+    "fa": "برای Lookup به‌جای Alt-کلیک از Ctrl+Alt-کلیک استفاده کن. این جای علامت‌گذاری آیتم با Ctrl+Alt-کلیک را می‌گیرد؛ کلیدهای علامت‌گذاری هنوز کار می‌کنند."
+  },
+  {
+    "group": "Nav/WorldTrail.lua",
+    "en": "The ground trail can't start: its folder Polestar_GroundTrail is missing or turned off.",
+    "tr": "Zemin izi başlayamıyor: Polestar_GroundTrail klasörü eksik ya da kapalı.",
+    "fa": "رد زمینی نمی‌تواند شروع شود: پوشه‌اش Polestar_GroundTrail نیست یا خاموش است."
+  },
+  {
+    "group": "Nav/WorldTrail.lua",
+    "en": "Usage: /polestar trail [on|off|status|intro|probe]",
+    "tr": "Kullanım: /polestar trail [on|off|status|intro|probe]",
+    "fa": "کاربرد: /polestar trail [on|off|status|intro|probe]"
+  },
+  {
+    "group": "Nav/WorldTrail.lua",
+    "en": "World trail: %s",
+    "tr": "Dünya izi: %s",
+    "fa": "رد دنیایی: %s"
+  },
+  {
+    "group": "Nav/WorldTrail.lua",
+    "en": "Open world-trail settings, or turn the trail on or off",
+    "tr": "Dünya izi ayarlarını aç ya da izi açıp kapat",
+    "fa": "تنظیمات رد دنیایی را باز کن، یا رد را روشن یا خاموش کن"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Marked items",
+    "tr": "İşaretli eşyalar",
+    "fa": "آیتم‌های علامت‌خورده"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Clear all",
+    "tr": "Tümünü kaldır",
+    "fa": "پاک کردن همه"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Take the mark off",
+    "tr": "İşareti kaldır",
+    "fa": "علامت را بردار"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Keep",
+    "tr": "Sakla",
+    "fa": "نگه دار"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Mark it to keep instead: never sold or deleted",
+    "tr": "Bunun yerine saklanacak olarak işaretle: asla satılmaz ya da silinmez",
+    "fa": "به‌جایش برای نگه داشتن علامتش بزن: هرگز فروخته یا حذف نمی‌شود"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Junk",
+    "tr": "Çöp",
+    "fa": "جانک"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Mark it as junk instead",
+    "tr": "Bunun yerine çöp olarak işaretle",
+    "fa": "به‌جایش به‌عنوان جانک علامتش بزن"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "kept for now: a later step needs it",
+    "tr": "şimdilik saklanıyor: sonraki bir adımda gerekiyor",
+    "fa": "فعلاً نگه داشته شده: مرحلهٔ بعدی به آن نیاز دارد"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Junk and keep marks are off, so Polestar ignores these. Turn them on again under Settings > Quality of Life > Vendors.",
+    "tr": "Çöp ve saklama işaretleri kapalı, bu yüzden Polestar bunları dikkate almıyor. Ayarlar > Kolaylıklar > Satıcılar altından yeniden aç.",
+    "fa": "علامت‌های جانک و نگه داشتن خاموش‌اند، پس Polestar این‌ها را نادیده می‌گیرد. آن‌ها را در تنظیمات > کیفیت زندگی > فروشنده‌ها دوباره روشن کن."
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "No items are marked. Ctrl+Alt-click an item in your bags to mark it as junk, again to keep it.",
+    "tr": "İşaretli eşya yok. Çantandaki bir eşyayı çöp olarak işaretlemek için Ctrl+Alt ile tıkla, saklamak için yeniden tıkla.",
+    "fa": "هیچ آیتمی علامت نخورده. روی آیتمی در کیف‌هایت Ctrl+Alt-کلیک کن تا به‌عنوان جانک علامت بخورد، دوباره تا نگه داشته شود."
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "No items are marked. Press the Mark as junk or Mark to keep key over an item in your bags.",
+    "tr": "İşaretli eşya yok. Çantandaki bir eşyanın üzerindeyken Çöp olarak işaretle ya da Saklanacak olarak işaretle tuşuna bas.",
+    "fa": "هیچ آیتمی علامت نخورده. روی آیتمی در کیف‌هایت کلید «علامت‌گذاری به‌عنوان جانک» یا «علامت‌گذاری برای نگه داشتن» را فشار بده."
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Junk is sold and cleared from your bags along with your grey items. Items to keep never are.",
+    "tr": "Çöp eşyalar, gri eşyalarınla birlikte satılır ve çantalarından temizlenir. Saklanacak eşyalar ise asla.",
+    "fa": "جانک همراه آیتم‌های گری‌ات فروخته و از کیف‌هایت پاک می‌شود. آیتم‌های نگه‌داشتنی هرگز نمی‌شوند."
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Ctrl+Alt-click an item in your bags to add it here.",
+    "tr": "Buraya eklemek için çantandaki bir eşyaya Ctrl+Alt ile tıkla.",
+    "fa": "برای اضافه کردنش به اینجا روی آیتمی در کیف‌هایت Ctrl+Alt-کلیک کن."
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Junk (%d)",
+    "tr": "Çöp (%d)",
+    "fa": "جانک (%d)"
+  },
+  {
+    "group": "UI/Marks.lua",
+    "en": "Keep (%d)",
+    "tr": "Saklanacak (%d)",
+    "fa": "نگه‌داشتنی (%d)"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Ground trail",
+    "tr": "Zemin izi",
+    "fa": "رد زمینی"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Trail",
+    "tr": "İz",
+    "fa": "رد"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Beta. Optional sparkles on the ground ahead of you, along the current route.",
+    "tr": "Beta. Önünde, geçerli rota boyunca yerde isteğe bağlı pırıltılar.",
+    "fa": "بتا. برق‌های اختیاری روی زمین جلوی تو، در امتداد مسیر فعلی."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Your saved look",
+    "tr": "Kaydettiğin görünüm",
+    "fa": "ظاهر ذخیره‌شده‌ات"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Custom",
+    "tr": "Özel",
+    "fa": "سفارشی"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Use the game's waypoint for the trail",
+    "tr": "İz için oyunun hedef noktasını kullan",
+    "fa": "استفاده از نقطهٔ مسیر بازی برای رد"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "The game does not tell an addon how the camera is tilted, so Polestar sets the game's waypoint where the route leads and reads the angle from its marker. While the trail is on, that marker takes the place of the game's quest marker (the quest is tracked again when the trail goes off), and quests you accept meanwhile are not tracked by the game. A map pin of your own or another addon's is never replaced: the trail is drawn short instead. Switched off, the trail is drawn short once you have moved the camera. On by default.",
+    "tr": "Oyun, kameranın ne kadar eğik olduğunu bir eklentiye söylemez; bu yüzden Polestar oyunun hedef noktasını rotanın gittiği yere koyar ve açıyı onun işaretinden okur. İz açıkken bu işaret oyunun görev işaretinin yerini alır (iz kapanınca görev yeniden takip edilir) ve bu arada kabul ettiğin görevler oyun tarafından takip edilmez. Senin ya da başka bir eklentinin koyduğu harita işareti asla değiştirilmez: onun yerine iz kısa çizilir. Bu seçenek kapalıyken iz, kamerayı oynattığın anda kısa çizilir. Varsayılan olarak açık.",
+    "fa": "بازی به ادان نمی‌گوید دوربین چقدر کج است، پس Polestar نقطهٔ مسیر بازی را جایی می‌گذارد که مسیر می‌رود و زاویه را از مارکرش می‌خواند. وقتی رد روشن است، آن مارکر جای مارکر کوئست بازی را می‌گیرد (وقتی رد خاموش شود کوئست دوباره ترک می‌شود)، و کوئست‌هایی که در این میان قبول می‌کنی توسط بازی ترک نمی‌شوند. پین نقشهٔ خودت یا ادان دیگری هرگز جایگزین نمی‌شود: به‌جایش رد کوتاه کشیده می‌شود. وقتی خاموش باشد، رد به‌محض حرکت دادن دوربین کوتاه کشیده می‌شود. به‌طور پیش‌فرض روشن است."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "A ready-made look in one click. It sets the shape and sparkles below, which stay yours to tune, and never turns the trail on. Right-click for the default look.",
+    "tr": "Tek tıkla hazır bir görünüm. Aşağıdaki şekli ve pırıltıları ayarlar, onlara yine istediğin gibi ince ayar yapabilirsin; izi ise asla açmaz. Varsayılan görünüm için sağ tıkla.",
+    "fa": "ظاهری آماده با یک کلیک. شکل و برق‌های پایین را تنظیم می‌کند، که همچنان می‌توانی تنظیمشان کنی، و هرگز رد را روشن نمی‌کند. برای ظاهر پیش‌فرض راست‌کلیک کن."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Show indoors",
+    "tr": "İç mekanlarda göster",
+    "fa": "نمایش در فضای داخلی"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Also draw inside buildings. Camera collision and stacked floors can make placement less accurate.",
+    "tr": "Binaların içinde de çiz. Kamera çarpışması ve üst üste binen katlar konumu daha az isabetli yapabilir.",
+    "fa": "داخل ساختمان‌ها هم بکش. برخورد دوربین و طبقه‌های روی هم می‌توانند جای‌گذاری را کم‌دقت‌تر کنند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Fit to view",
+    "tr": "Görünüme sığdır",
+    "fa": "متناسب با نما"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Use the walking maps to shorten and grow the trail smoothly near walls and turns. This is an estimate, not true occlusion; unknown terrain keeps the current reach.",
+    "tr": "İzi duvarların ve dönemeçlerin yakınında yumuşakça kısaltıp uzatmak için yürüyüş haritalarını kullan. Bu bir tahmindir, gerçek bir görüş engeli hesabı değil; bilinmeyen arazide iz şimdiki uzunluğunu korur.",
+    "fa": "از نقشه‌های پیاده‌روی استفاده کن تا رد را نزدیک دیوارها و پیچ‌ها به‌نرمی کوتاه و بلند کنی. این یک تخمین است، نه انسداد واقعی دید؛ زمین ناشناخته برد فعلی را نگه می‌دارد."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "An optional sparkle trail ahead of you, following the current route. Beta: camera and terrain placement are estimates, not a guarantee that every surface or wall is exact, and while it is on Polestar sets the game's waypoint to read the camera's angle from. Off by default.",
+    "tr": "Önünde, geçerli rotayı izleyen isteğe bağlı bir pırıltı izi. Beta: kamera ve araziye göre konumu tahmindir, her yüzeyin ya da duvarın tam doğru olacağının garantisi değildir; iz açıkken Polestar kameranın açısını okumak için oyunun hedef noktasını koyar. Varsayılan olarak kapalı.",
+    "fa": "ردی اختیاری از برق جلوی تو، که مسیر فعلی را دنبال می‌کند. بتا: جای‌گذاری دوربین و زمین تخمینی است، تضمینی نیست که هر سطح یا دیواری دقیق باشد، و وقتی روشن است Polestar نقطهٔ مسیر بازی را می‌گذارد تا زاویهٔ دوربین را از آن بخواند. به‌طور پیش‌فرض خاموش است."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "The trail cannot read the camera",
+    "tr": "İz kamerayı okuyamıyor",
+    "fa": "رد نمی‌تواند دوربین را بخواند"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Turn on",
+    "tr": "Aç",
+    "fa": "روشن کن"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "The trail's waypoint is off. The trail reads the camera's angle from it, and without it the trail is drawn short once you have moved the camera.",
+    "tr": "İzin hedef noktası kapalı. İz kameranın açısını ondan okur; o olmadan iz, kamerayı oynattığın anda kısa çizilir.",
+    "fa": "نقطهٔ مسیر رد خاموش است. رد زاویهٔ دوربین را از آن می‌خواند، و بدون آن رد به‌محض حرکت دادن دوربین کوتاه کشیده می‌شود."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Turns on \"Use the game's waypoint for the trail\", above.",
+    "tr": "Yukarıdaki \"İz için oyunun hedef noktasını kullan\" seçeneğini açar.",
+    "fa": "«استفاده از نقطهٔ مسیر بازی برای رد» در بالا را روشن می‌کند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Trail shape",
+    "tr": "İz şekli",
+    "fa": "شکل رد"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Maximum length",
+    "tr": "Azami uzunluk",
+    "fa": "حداکثر طول"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "The farthest the ground trail reaches. Fit to view may make it shorter.",
+    "tr": "Zemin izinin ulaştığı en uzak mesafe. Görünüme sığdır onu kısaltabilir.",
+    "fa": "دورترین جایی که رد زمینی می‌رسد. «متناسب با نما» ممکن است کوتاه‌ترش کند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Sparkle spacing",
+    "tr": "Pırıltı aralığı",
+    "fa": "فاصلهٔ برق‌ها"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Distance between ground sparkles. Lower is denser; map trail density is separate.",
+    "tr": "Yerdeki pırıltılar arasındaki mesafe. Düşük değer daha sık demektir; harita izinin sıklığı ayrıdır.",
+    "fa": "فاصلهٔ بین برق‌های زمینی. کمتر یعنی متراکم‌تر؛ تراکم رد نقشه جداست."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Width at your feet",
+    "tr": "Ayaklarındaki genişlik",
+    "fa": "پهنا جلوی پاهایت"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "How far sparkles spread to either side near you, narrowing into the route.",
+    "tr": "Pırıltıların yakınında iki yana ne kadar yayıldığı; rotaya doğru daralırlar.",
+    "fa": "برق‌ها نزدیک تو چقدر به دو طرف پخش می‌شوند و به سمت مسیر باریک می‌شوند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Starts ahead of you",
+    "tr": "Önünde başlar",
+    "fa": "جلوی تو شروع می‌شود"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Leave this much space before the trail starts, so it does not cover your character.",
+    "tr": "İz başlamadan önce bu kadar boşluk bırak, böylece karakterini örtmez.",
+    "fa": "قبل از شروع رد این‌قدر فضا بگذار تا کاراکترت را نپوشاند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Fades away",
+    "tr": "Solma",
+    "fa": "محو می‌شود"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "How much the trail fades toward its far end. At 100% it is brightest close to you.",
+    "tr": "İzin uzak ucuna doğru ne kadar solduğu. %100'de sana en yakın yerde en parlaktır.",
+    "fa": "رد به سمت انتهای دورش چقدر محو می‌شود. در 100% نزدیک تو روشن‌ترین است."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Height offset",
+    "tr": "Yükseklik kaydırma",
+    "fa": "آفست ارتفاع"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Raise or lower the camera-estimated trail when it floats above or sinks below the ground.",
+    "tr": "Kameradan tahmin edilen iz yerin üstünde süzülüyor ya da altına batıyorsa onu yükselt ya da alçalt.",
+    "fa": "وقتی رد تخمین‌زده‌شده با دوربین بالای زمین شناور است یا زیر آن فرو می‌رود، آن را بالا یا پایین ببر."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "How bright each ground sparkle and its glow are. This does not change map sparkles.",
+    "tr": "Yerdeki her pırıltının ve parıltısının ne kadar parlak olduğu. Haritadaki pırıltıları değiştirmez.",
+    "fa": "هر برق زمینی و درخششش چقدر روشن است. این برق‌های نقشه را تغییر نمی‌دهد."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Ground sparkle size before subtlety and perspective scaling.",
+    "tr": "Yerdeki pırıltının, sadelik ve perspektif ölçeklemesinden önceki boyutu.",
+    "fa": "اندازهٔ برق زمینی قبل از ظرافت و مقیاس پرسپکتیو."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Flow toward goal",
+    "tr": "Hedefe akış",
+    "fa": "جریان به سمت هدف"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Most sparkles shown",
+    "tr": "En fazla pırıltı",
+    "fa": "حداکثر برق نمایش‌داده‌شده"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "A ceiling for the ground trail, whatever the spacing. The map trails have their own ceiling.",
+    "tr": "Aralık ne olursa olsun zemin izi için bir üst sınır. Harita izlerinin kendi üst sınırı vardır.",
+    "fa": "سقفی برای رد زمینی، هر فاصله‌ای که باشد. ردهای نقشه سقف خودشان را دارند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Looks",
+    "tr": "Görünümler",
+    "fa": "ظاهرها"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Save custom look",
+    "tr": "Özel görünümü kaydet",
+    "fa": "ذخیرهٔ ظاهر سفارشی"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Save the current sparkle appearance and trail shape as your own look; Look then lists it as Your saved look. Enable, indoor visibility, Fit to view and the sprite ceiling stay independent.",
+    "tr": "Geçerli pırıltı görünümünü ve iz şeklini kendi görünümün olarak kaydet; Görünüm listesi onu artık Kaydettiğin görünüm olarak gösterir. Açma-kapama, iç mekan görünürlüğü, Görünüme sığdır ve pırıltı üst sınırı bundan bağımsız kalır.",
+    "fa": "ظاهر فعلی برق و شکل رد را به‌عنوان ظاهر خودت ذخیره کن؛ بعد «ظاهر» آن را به‌عنوان «ظاهر ذخیره‌شده‌ات» فهرست می‌کند. فعال‌سازی، نمایش در فضای داخلی، «متناسب با نما» و سقف اسپرایت مستقل می‌مانند."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Introduction",
+    "tr": "Tanıtım",
+    "fa": "معرفی"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "What the ground trail is, with its switch and four looks to try, each previewed.",
+    "tr": "Zemin izinin ne olduğu; açma-kapama anahtarı ve denemen için her biri önizlemeli dört görünüm.",
+    "fa": "رد زمینی چیست، با سوییچش و چهار ظاهر برای امتحان، هر کدام با پیش‌نمایش."
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Reset ground trail",
+    "tr": "Zemin izini sıfırla",
+    "fa": "ریست رد زمینی"
+  },
+  {
+    "group": "Nav/WorldTrailOptions.lua",
+    "en": "Reset only ground-trail settings and the saved custom look. Turns the ground trail off; map trails and other Polestar settings are unchanged.",
+    "tr": "Yalnızca zemin izi ayarlarını ve kaydedilmiş özel görünümü sıfırla. Zemin izini kapatır; harita izleri ve diğer Polestar ayarları değişmez.",
+    "fa": "فقط تنظیمات رد زمینی و ظاهر سفارشی ذخیره‌شده را ریست کن. رد زمینی را خاموش می‌کند؛ ردهای نقشه و تنظیمات دیگر Polestar بدون تغییر می‌مانند."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Stardust",
+    "tr": "Yıldız tozu",
+    "fa": "غبار ستاره‌ای"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "A short, wide drift of gold that starts a few steps ahead of you. The default.",
+    "tr": "Senden birkaç adım önde başlayan, kısa ve geniş bir altın akıntısı. Varsayılan.",
+    "fa": "جریانی کوتاه و پهن از طلا که چند قدم جلوتر از تو شروع می‌شود. پیش‌فرض."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Breadcrumbs",
+    "tr": "Ekmek kırıntıları",
+    "fa": "خرده‌نان‌ها"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Still, sparse gold glints along the way.",
+    "tr": "Yol boyunca kıpırtısız, seyrek altın ışıltılar.",
+    "fa": "برق‌های طلایی ثابت و پراکنده در طول راه."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Whisper",
+    "tr": "Fısıltı",
+    "fa": "زمزمه"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "A faint, short thread.",
+    "tr": "Soluk, kısa bir iplik.",
+    "fa": "نخی کم‌رنگ و کوتاه."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Ribbon",
+    "tr": "Kurdele",
+    "fa": "روبان"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "A long, flowing arcane-blue trail.",
+    "tr": "Uzun, akıp giden, arcane mavisi bir iz.",
+    "fa": "ردی بلند و روان به رنگ آبی آرکین."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Lantern",
+    "tr": "Fener",
+    "fa": "فانوس"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Bright gold, wide near your feet, fading over a short trail.",
+    "tr": "Parlak altın; ayaklarının dibinde geniş, kısa bir iz boyunca solar.",
+    "fa": "طلایی روشن، جلوی پاهایت پهن، که در ردی کوتاه محو می‌شود."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Witcher",
+    "tr": "Witcher",
+    "fa": "ویچر"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "A broad pale scatter close in, fading fast.",
+    "tr": "Yakında geniş, soluk bir saçılma; hızla solar.",
+    "fa": "پخش‌شدگی پهن و کم‌رنگ در نزدیکی، که سریع محو می‌شود."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Fairy",
+    "tr": "Peri",
+    "fa": "پری"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Lively rose sparkles that dance toward the goal.",
+    "tr": "Hedefe doğru dans eden canlı, gül pembesi pırıltılar.",
+    "fa": "برق‌های صورتی سرزنده که به سمت هدف می‌رقصند."
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Fel",
+    "tr": "Fel",
+    "fa": "فل"
+  },
+  {
+    "group": "Looks.lua",
+    "en": "Green sparkles with a short, fading trail.",
+    "tr": "Kısa, solan bir izle yeşil pırıltılar.",
+    "fa": "برق‌های سبز با ردی کوتاه و محوشونده."
+  },
+  {
+    "group": "Intro.lua",
+    "en": "Optional sparkles on the ground ahead of you, along your route.",
+    "tr": "Önünde, rotan boyunca yerde isteğe bağlı pırıltılar.",
+    "fa": "برق‌های اختیاری روی زمین جلوی تو، در امتداد مسیرت."
+  },
+  {
+    "group": "Intro.lua",
+    "en": "Show a ground trail",
+    "tr": "Zemin izini göster",
+    "fa": "نمایش رد زمینی"
+  },
+  {
+    "group": "Intro.lua",
+    "en": "It follows the route the arrow walks you. Where it lies on the ground is an estimate, so now and then it floats or sinks a little. Off until you turn it on.",
+    "tr": "Okun seni yürüttüğü rotayı izler. Yerdeki konumu bir tahmindir, bu yüzden arada bir biraz havada süzülür ya da yere batar. Sen açana kadar kapalıdır.",
+    "fa": "مسیری را که فلش تو را در آن می‌برد دنبال می‌کند. جایی که روی زمین قرار می‌گیرد تخمینی است، پس گاهی کمی شناور می‌شود یا فرو می‌رود. تا وقتی روشنش نکنی خاموش است."
+  },
+  {
+    "group": "Intro.lua",
+    "en": "Beta. The game does not tell an addon how the camera is tilted, so while the trail is on Polestar sets the game's waypoint where the route leads and reads the angle from its marker. That marker takes the place of the game's quest marker until the trail goes off, and quests you accept meanwhile are not tracked by the game. A map pin of your own is never replaced. You can switch that off in Settings, Ground trail; the trail is then drawn short once you have moved the camera.",
+    "tr": "Beta. Oyun, kameranın ne kadar eğik olduğunu bir eklentiye söylemez; bu yüzden iz açıkken Polestar oyunun hedef noktasını rotanın gittiği yere koyar ve açıyı onun işaretinden okur. Bu işaret, iz kapanana kadar oyunun görev işaretinin yerini alır ve bu arada kabul ettiğin görevler oyun tarafından takip edilmez. Kendi koyduğun harita işareti asla değiştirilmez. Bunu Ayarlar, Zemin izi altından kapatabilirsin; o zaman iz, kamerayı oynattığın anda kısa çizilir.",
+    "fa": "بتا. بازی به ادان نمی‌گوید دوربین چقدر کج است، پس وقتی رد روشن است Polestar نقطهٔ مسیر بازی را جایی می‌گذارد که مسیر می‌رود و زاویه را از مارکرش می‌خواند. آن مارکر تا خاموش شدن رد جای مارکر کوئست بازی را می‌گیرد، و کوئست‌هایی که در این میان قبول می‌کنی توسط بازی ترک نمی‌شوند. پین نقشهٔ خودت هرگز جایگزین نمی‌شود. می‌توانی آن را در تنظیمات، رد زمینی خاموش کنی؛ آن وقت رد به‌محض حرکت دادن دوربین کوتاه کشیده می‌شود."
+  },
+  {
+    "group": "Intro.lua",
+    "en": "Four to start from. A click applies one; right-click puts %s back.",
+    "tr": "Başlamak için dört görünüm. Tıklama birini uygular; sağ tık %s görünümünü geri getirir.",
+    "fa": "چهار تا برای شروع. یک کلیک یکی را اعمال می‌کند؛ راست‌کلیک %s را برمی‌گرداند."
+  },
+  {
+    "group": "Intro.lua",
+    "en": "More looks, a look of your own and every slider are in Settings, Ground trail.",
+    "tr": "Daha fazla görünüm, kendi görünümün ve tüm kaydırıcılar Ayarlar, Zemin izi altında.",
+    "fa": "ظاهرهای بیشتر، ظاهر خودت و هر اسلایدر در تنظیمات، رد زمینی هستند."
+  },
+  {
+    "group": "Intro.lua",
+    "en": "Trail settings",
+    "tr": "İz ayarları",
+    "fa": "تنظیمات رد"
+  },
+  {
+    "group": "Intro.lua",
+    "en": "Change it later with %s",
+    "tr": "Sonra %s ile değiştirebilirsin",
+    "fa": "بعداً با %s تغییرش بده"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Empty slot",
+    "tr": "Boş yuva",
+    "fa": "اسلات خالی"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "%s · step %d",
+    "tr": "%s · adım %d",
+    "fa": "%s · مرحلهٔ %d"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Lv %d",
+    "tr": "Sv %d",
+    "fa": "لول %d"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Upgrades within reach",
+    "tr": "Yakındaki yükseltmeler",
+    "fa": "آپگریدهای در دسترس"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "All upgrades on your route",
+    "tr": "Rotandaki tüm yükseltmeler",
+    "fa": "همهٔ آپگریدهای مسیرت"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Open a guide to see the upgrades ahead on your route.",
+    "tr": "Rotandaki yükseltmeleri görmek için bir rehber aç.",
+    "fa": "برای دیدن آپگریدهای پیش رو در مسیرت یک راهنمایی باز کن."
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Loading item data for your route…",
+    "tr": "Rotan için eşya verileri yükleniyor…",
+    "fa": "در حال لود دادهٔ آیتم برای مسیرت…"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Nothing ahead on your route beats what you wear.",
+    "tr": "Rotanda giydiklerinden daha iyi bir şey yok.",
+    "fa": "هیچ‌چیز جلوتر در مسیرت از آنچه پوشیده‌ای بهتر نیست."
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Every reward and open dungeon drop ahead on your route that beats what you wear.",
+    "tr": "Rotanda giydiklerinden daha iyi olan tüm ödüller ve açık zindan düşüşleri.",
+    "fa": "هر جایزه و دراپ دانجن باز جلوتر در مسیرت که از آنچه پوشیده‌ای بهتر است."
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Rewards and drops in your current and next guide (plus open dungeons) that beat what you wear.",
+    "tr": "Mevcut ve sonraki rehberinde (ve açık zindanlarda) giydiklerinden daha iyi olan ödüller ve düşüşler.",
+    "fa": "جایزه‌ها و دراپ‌های راهنمایی فعلی و بعدی‌ات (به‌علاوهٔ دانجن‌های باز) که از آنچه پوشیده‌ای بهترند."
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Within reach (%d)",
+    "tr": "Yakında (%d)",
+    "fa": "در دسترس (%d)"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Show full route (%d)",
+    "tr": "Tüm rotayı göster (%d)",
+    "fa": "نمایش کل مسیر (%d)"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Upgrades within reach (%d)",
+    "tr": "Yakındaki yükseltmeler (%d)",
+    "fa": "آپگریدهای در دسترس (%d)"
+  },
+  {
+    "group": "UI/Upgrades.lua",
+    "en": "Upgrades on your route (%d)",
+    "tr": "Rotandaki yükseltmeler (%d)",
+    "fa": "آپگریدهای مسیرت (%d)"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Mail",
+    "tr": "Posta",
+    "fa": "پست"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Auctioneer",
+    "tr": "Mezatçı",
+    "fa": "حراج‌گذار"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Banker",
+    "tr": "Bankacı",
+    "fa": "بانکدار"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Weapon trainer",
+    "tr": "Silah eğitmeni",
+    "fa": "مربی سلاح"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Drink",
+    "tr": "İçecek",
+    "fa": "نوشیدنی"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Merchant",
+    "tr": "Tüccar",
+    "fa": "تاجر"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Trainer",
+    "tr": "Eğitmen",
+    "fa": "مربی"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Town",
+    "tr": "Kasaba",
+    "fa": "شهر"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Landmark",
+    "tr": "Simge yer",
+    "fa": "نشانهٔ مکانی"
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Go to: %s, %s, about %s away.",
+    "tr": "Git: %s, %s, yaklaşık %s uzakta.",
+    "fa": "برو به: %s، %s، حدود %s دورتر."
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Go to: %s, %s.",
+    "tr": "Git: %s, %s.",
+    "fa": "برو به: %s، %s."
+  },
+  {
+    "group": "Nav/GoTo.lua",
+    "en": "Search a place, service or NPC ranked by travel time and point the arrow there",
+    "tr": "Yolculuk süresine göre sıralanmış bir yer, hizmet veya NPC ara ve oku oraya yönlendir",
+    "fa": "یک مکان، سرویس یا NPC را که بر اساس زمان سفر رتبه‌بندی شده جست‌وجو کن و فلش را به آنجا نشانه بگیر"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Spanish",
+    "tr": "İspanyolca",
+    "fa": "اسپانیایی"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Italian",
+    "tr": "İtalyanca",
+    "fa": "ایتالیایی"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Portuguese",
+    "tr": "Portekizce",
+    "fa": "پرتغالی"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Chinese (Simplified)",
+    "tr": "Çince (Basitleştirilmiş)",
+    "fa": "چینی (ساده‌شده)"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Chinese (Traditional)",
+    "tr": "Çince (Geleneksel)",
+    "fa": "چینی (سنتی)"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Group Finder",
+    "tr": "Grup Bulucu",
+    "fa": "گروه‌فایندر"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Players on your quests: find a group, the players found and their progress.",
+    "tr": "Görevlerindeki oyuncular: grup bul, bulunan oyuncular ve ilerlemeleri.",
+    "fa": "بازیکنان روی کوئست‌هایت: گروه پیدا کن، بازیکنان پیدا‌شده و پیشرفتشان."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Find a group",
+    "tr": "Grup bul",
+    "fa": "گروه پیدا کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Group Finder panel",
+    "tr": "Grup Bulucu paneli",
+    "fa": "پنل گروه‌فایندر"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Announce my search",
+    "tr": "Aramamı duyur",
+    "fa": "جست‌وجویم را اعلام کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Say hello to the group",
+    "tr": "Gruba selam ver",
+    "fa": "به گروه سلام کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Goodbye and leave",
+    "tr": "Hoşça kal de ve ayrıl",
+    "fa": "خداحافظی کن و برو"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Group Finder: the panel; search, stop, announce, test, debug",
+    "tr": "Grup Bulucu: panel; search, stop, announce, test, debug",
+    "fa": "گروه‌فایندر: پنل؛ search, stop, announce, test, debug"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Messages",
+    "tr": "Mesajlar",
+    "fa": "پیام‌ها"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Enable the group finder",
+    "tr": "Grup bulucuyu etkinleştir",
+    "fa": "فعال کردن گروه‌فایندر"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Group automatically (same quest)",
+    "tr": "Otomatik grup kur (aynı görev)",
+    "fa": "گروه‌بندی خودکار (کوئست یکسان)"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Let others find me when they search",
+    "tr": "Başkaları ararken beni bulabilsin",
+    "fa": "بگذار دیگران وقتی جست‌وجو می‌کنند پیدایم کنند"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Show others my distance",
+    "tr": "Mesafemi başkalarına göster",
+    "fa": "فاصله‌ام را به دیگران نشان بده"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Your position on the map, never on the finder's channel (that channel is public: anyone can join it and read what is said there), but whispered to any player who says they are on a quest of your search. Anyone can say so.\n\nOn: those players see how far you are (e.g. 32 yd).\nOff: they only see whether you are in the same zone.\n\nDefault: off.",
+    "tr": "Haritadaki konumun; bulucunun kanalında asla paylaşılmaz (o kanal herkese açıktır: herkes katılıp orada söyleneni okuyabilir), ama aramandaki bir görevde olduğunu söyleyen her oyuncuya fısıldanır. Bunu herkes söyleyebilir.\n\nAçık: bu oyuncular ne kadar uzakta olduğunu görür (ör. 32 yd).\nKapalı: yalnızca aynı bölgede olup olmadığını görürler.\n\nVarsayılan: kapalı.",
+    "fa": "موقعیتت روی نقشه، هرگز در کانال فایندر (آن کانال عمومی است: هر کسی می‌تواند به آن بپیوندد و آنچه آنجا گفته می‌شود را بخواند)، اما به هر بازیکنی که بگوید روی کوئستی از جست‌وجوی توست ویسپر می‌شود. هر کسی می‌تواند این را بگوید.\n\nروشن: آن بازیکنان می‌بینند چقدر دوری (مثلاً 32 yd).\nخاموش: فقط می‌بینند در همان زون هستی یا نه.\n\nپیش‌فرض: خاموش."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Open the finder near my quest",
+    "tr": "Görevime yaklaşınca bulucuyu aç",
+    "fa": "وقتی نزدیک کوئستم هستم فایندر را باز کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "When Polestar's arrow brings you close to an objective of a kill, named, loot or group quest.\n\nOn: the panel opens (once per step), so Find a group is one click away. Nothing is sent.\nOff: you open the panel yourself.\n\nDefault: off.",
+    "tr": "Polestar'ın oku seni öldürme, isimli yaratık, ganimet ya da grup görevinin bir hedefine yaklaştırdığında.\n\nAçık: panel açılır (her adımda bir kez), böylece Grup bul tek tık uzakta olur. Hiçbir şey gönderilmez.\nKapalı: paneli kendin açarsın.\n\nVarsayılan: kapalı.",
+    "fa": "وقتی فلش Polestar تو را نزدیک هدف یک کوئست کشتن، نام‌دار، لوت یا گروهی می‌برد.\n\nروشن: پنل باز می‌شود (یک بار برای هر مرحله)، پس «گروه پیدا کن» یک کلیک فاصله دارد. هیچ‌چیز فرستاده نمی‌شود.\nخاموش: پنل را خودت باز می‌کنی.\n\nپیش‌فرض: خاموش."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Keep searching until someone is found",
+    "tr": "Biri bulunana kadar aramaya devam et",
+    "fa": "تا وقتی کسی پیدا شود به جست‌وجو ادامه بده"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "After your click on Find a group, while nobody is found.\n\nOn: the search is asked again every 10 s, for up to 5 minutes, until someone is found. Stop ends it.\nOff: it is asked once; with nobody found after 10 s, the search is over.\n\nDefault: off.",
+    "tr": "Grup bul'a tıkladıktan sonra, kimse bulunamadığı sürece.\n\nAçık: arama, biri bulunana kadar 5 dakikaya kadar her 10 sn'de yeniden yapılır. Durdur aramayı bitirir.\nKapalı: bir kez yapılır; 10 sn sonra kimse bulunamazsa arama biter.\n\nVarsayılan: kapalı.",
+    "fa": "بعد از کلیکت روی «گروه پیدا کن»، تا وقتی کسی پیدا نشده.\n\nروشن: جست‌وجو هر 10 s دوباره درخواست می‌شود، تا 5 دقیقه، تا وقتی کسی پیدا شود. «توقف» آن را تمام می‌کند.\nخاموش: یک بار درخواست می‌شود؛ اگر بعد از 10 s کسی پیدا نشود، جست‌وجو تمام است.\n\nپیش‌فرض: خاموش."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Opens or closes the group finder's panel.",
+    "tr": "Grup bulucunun panelini açar ya da kapatır.",
+    "fa": "پنل گروه‌فایندر را باز یا بسته می‌کند."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "All languages",
+    "tr": "Tüm diller",
+    "fa": "همهٔ زبان‌ها"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Which players you see, by the language of their game.\n\nOn: everyone, whatever is ticked below.\nOff: only the languages ticked below (your own by default).\n\nDefault: off.",
+    "tr": "Hangi oyuncuları göreceğin, oyunlarının diline göre.\n\nAçık: aşağıda neyin işaretli olduğuna bakılmaksızın herkes.\nKapalı: yalnızca aşağıda işaretli diller (varsayılan olarak kendi dilin).\n\nVarsayılan: kapalı.",
+    "fa": "کدام بازیکنان را می‌بینی، بر اساس زبان بازی‌شان.\n\nروشن: همه، هر چه پایین تیک خورده باشد.\nخاموش: فقط زبان‌های تیک‌خورده در پایین (به‌طور پیش‌فرض زبان خودت).\n\nپیش‌فرض: خاموش."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "On: include players whose game is set to %s.\nOff: leave them out.",
+    "tr": "Açık: oyunu %s diline ayarlı oyuncuları dahil et.\nKapalı: onları dışarıda bırak.",
+    "fa": "روشن: بازیکنانی را که بازی‌شان روی %s تنظیم شده شامل کن.\nخاموش: آن‌ها را بیرون بگذار."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Search languages",
+    "tr": "Arama dilleri",
+    "fa": "زبان‌های جست‌وجو"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Group formed",
+    "tr": "Grup kuruldu",
+    "fa": "گروه تشکیل شد"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Say hello",
+    "tr": "Selam ver",
+    "fa": "سلام کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Message box",
+    "tr": "Mesaj kutusu",
+    "fa": "باکس پیام"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Messages and the message box",
+    "tr": "Mesajlar ve mesaj kutusu",
+    "fa": "پیام‌ها و باکس پیام"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "The messages the finder says for you, each only on your click or key, and the box that offers hello and goodbye.\n\nOn: the messages below are said as each one's switch says; when a group formed through the finder gets together, the box offers to say hello for 5 s, then to say goodbye and leave for 30 s once its quests are done.\nOff: no message is said and no box shows; Announce's button goes, Invite invites without a whisper, Leave leaves without a word.\n\nDefault: on.",
+    "tr": "Bulucunun senin adına söylediği mesajlar (her biri yalnızca senin tıklamanla ya da tuşunla) ve selam ile vedalaşmayı öneren kutu.\n\nAçık: aşağıdaki mesajlar her birinin düğmesine göre söylenir; bulucu aracılığıyla kurulan bir grup bir araya geldiğinde kutu 5 sn boyunca selam vermeyi, görevler bitince de 30 sn boyunca hoşça kal deyip ayrılmayı önerir.\nKapalı: hiçbir mesaj söylenmez ve kutu görünmez; Duyur düğmesi kalkar, Davet et fısıltısız davet eder, Ayrıl tek kelime etmeden ayrılır.\n\nVarsayılan: açık.",
+    "fa": "پیام‌هایی که فایندر برایت می‌گوید، هر کدام فقط با کلیک یا کلید تو، و باکسی که سلام و خداحافظی پیشنهاد می‌دهد.\n\nروشن: پیام‌های پایین همان‌طور که سوییچ هر کدام می‌گوید گفته می‌شوند؛ وقتی گروهی که از طریق فایندر تشکیل شده دور هم جمع شود، باکس 5 s سلام کردن را پیشنهاد می‌دهد، بعد وقتی کوئست‌هایش تمام شد 30 s خداحافظی کردن و رفتن را.\nخاموش: هیچ پیامی گفته نمی‌شود و هیچ باکسی نشان داده نمی‌شود؛ دکمهٔ «اعلام کن» می‌رود، «دعوت کن» بدون ویسپر دعوت می‌کند، «ترک کن» بدون یک کلمه می‌رود.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Polestar: the group's quests and the objectives left, then the message.\nCompact: only the message and the buttons.",
+    "tr": "Polestar: grubun görevleri ve kalan hedefler, ardından mesaj.\nKompakt: yalnızca mesaj ve düğmeler.",
+    "fa": "Polestar: کوئست‌های گروه و هدف‌های باقی‌مانده، بعد پیام.\nفشرده: فقط پیام و دکمه‌ها."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "{quests}: the quest links.\n{progress}: the quest links with what is left, e.g. [The Defias Brotherhood] 4/12 Defias Pillager slain.\nEmpty: never sent.",
+    "tr": "{quests}: görev bağlantıları.\n{progress}: kalanlarla birlikte görev bağlantıları, ör. [The Defias Brotherhood] 4/12 Defias Pillager öldürüldü.\nBoş: asla gönderilmez.",
+    "fa": "{quests}: لینک‌های کوئست.\n{progress}: لینک‌های کوئست با آنچه باقی مانده، مثلاً [The Defias Brotherhood] 4/12 Defias Pillager کشته شد.\nخالی: هرگز فرستاده نمی‌شود."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Will say, with your quests:",
+    "tr": "Görevlerinle şunu söyleyecek:",
+    "fa": "با کوئست‌هایت خواهد گفت:"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Will say, for example:",
+    "tr": "Örneğin şunu söyleyecek:",
+    "fa": "مثلاً خواهد گفت:"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "(not sent)",
+    "tr": "(gönderilmez)",
+    "fa": "(فرستاده نمی‌شود)"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Hello",
+    "tr": "Selam",
+    "fa": "سلام"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Offer to say hello",
+    "tr": "Selam vermeyi öner",
+    "fa": "پیشنهاد سلام کردن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Hello message",
+    "tr": "Selam mesajı",
+    "fa": "پیام سلام"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "On: when a group forms through the finder, the message box offers to say the message in /p (only on your click).\nOff: no hello.\n\nDefault: on.",
+    "tr": "Açık: bulucu aracılığıyla bir grup kurulduğunda mesaj kutusu, mesajı /p'de söylemeyi önerir (yalnızca senin tıklamanla).\nKapalı: selam yok.\n\nVarsayılan: açık.",
+    "fa": "روشن: وقتی گروهی از طریق فایندر تشکیل شود، باکس پیام پیشنهاد می‌دهد پیام را در /p بگویی (فقط با کلیک تو).\nخاموش: سلامی نیست.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Goodbye",
+    "tr": "Hoşça kal",
+    "fa": "خداحافظ"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Say goodbye when I leave",
+    "tr": "Ayrılırken hoşça kal de",
+    "fa": "وقتی می‌روم خداحافظی کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Goodbye message",
+    "tr": "Veda mesajı",
+    "fa": "پیام خداحافظی"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "On: leaving a finder group (from the box, the panel or the key) says the message in /p first.\nOff: you leave without a word.\n\nDefault: on.",
+    "tr": "Açık: bulucu grubundan ayrılırken (kutudan, panelden veya tuşla) önce mesaj /p kanalına yazılır.\nKapalı: hiçbir şey demeden ayrılırsın.\n\nVarsayılan: açık.",
+    "fa": "روشن: رفتن از گروه فایندر (از باکس، پنل یا کلید) اول پیام را در /p می‌گوید.\nخاموش: بدون یک کلمه می‌روی.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Announce",
+    "tr": "Duyur",
+    "fa": "اعلام کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Show Announce",
+    "tr": "Duyur düğmesini göster",
+    "fa": "نمایش «اعلام کن»"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Announce message",
+    "tr": "Duyuru mesajı",
+    "fa": "پیام اعلام"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "On: the Announce button shows; a click says the message in the chosen channel.\nOff: no Announce button.\n\nDefault: on.",
+    "tr": "Açık: Duyur düğmesi görünür; tıklayınca mesaj seçilen kanala yazılır.\nKapalı: Duyur düğmesi yok.\n\nVarsayılan: açık.",
+    "fa": "روشن: دکمهٔ «اعلام کن» نشان داده می‌شود؛ یک کلیک پیام را در کانال انتخاب‌شده می‌گوید.\nخاموش: دکمهٔ «اعلام کن» نیست.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Invite",
+    "tr": "Davet et",
+    "fa": "دعوت کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Whisper when I invite",
+    "tr": "Davet ederken fısılda",
+    "fa": "وقتی دعوت می‌کنم ویسپر کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Invite message",
+    "tr": "Davet mesajı",
+    "fa": "پیام دعوت"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "On: clicking Invite also whispers the message to the player.\nOff: the invitation goes without a whisper.\n\nDefault: on.",
+    "tr": "Açık: Davet et'e tıklayınca oyuncuya mesaj da fısıldanır.\nKapalı: davet fısıltısız gider.\n\nVarsayılan: açık.",
+    "fa": "روشن: کلیک روی «دعوت کن» پیام را به بازیکن هم ویسپر می‌کند.\nخاموش: دعوت بدون ویسپر می‌رود.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Ask to join",
+    "tr": "Katılmak iste",
+    "fa": "درخواست پیوستن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Whisper when I ask to join",
+    "tr": "Katılmak isterken fısılda",
+    "fa": "وقتی درخواست پیوستن می‌کنم ویسپر کن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Ask to join message",
+    "tr": "Katılma isteği mesajı",
+    "fa": "پیام درخواست پیوستن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "On: clicking Ask whispers the message to a player already in a group, asking them to invite you.\nOff: Ask sends nothing.\n\nDefault: on.",
+    "tr": "Açık: İste'ye tıklayınca zaten grupta olan oyuncuya mesaj fısıldanır ve seni davet etmesi istenir.\nKapalı: İste hiçbir şey göndermez.\n\nVarsayılan: açık.",
+    "fa": "روشن: کلیک روی «درخواست» پیام را به بازیکنی که از قبل در گروه است ویسپر می‌کند و از او می‌خواهد دعوتت کند.\nخاموش: «درخواست» هیچ‌چیز نمی‌فرستد.\n\nپیش‌فرض: روشن."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Announce in",
+    "tr": "Duyuru kanalı",
+    "fa": "اعلام در"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "The channel the line goes to.",
+    "tr": "Satırın gönderileceği kanal.",
+    "fa": "کانالی که خط به آن می‌رود."
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "General (zone)",
+    "tr": "General (bölge)",
+    "fa": "General (زون)"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Looking for group",
+    "tr": "LookingForGroup",
+    "fa": "LookingForGroup"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Say",
+    "tr": "Say",
+    "fa": "گفتن"
+  },
+  {
+    "group": "Quests/GroupFinder.lua",
+    "en": "Yell",
+    "tr": "Yell",
+    "fa": "فریاد"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Polestar_Codex is not installed: showing towns and travel hubs only.",
+    "tr": "Polestar_Codex yüklü değil: yalnızca kasabalar ve ulaşım noktaları gösteriliyor.",
+    "fa": "Polestar_Codex نصب نیست: فقط شهرها و هاب‌های سفر نشان داده می‌شوند."
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Polestar_Codex is disabled: showing towns and travel hubs only.",
+    "tr": "Polestar_Codex devre dışı: yalnızca kasabalar ve ulaşım noktaları gösteriliyor.",
+    "fa": "Polestar_Codex غیرفعال است: فقط شهرها و هاب‌های سفر نشان داده می‌شوند."
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Could not read Polestar_Codex: showing towns and travel hubs only.",
+    "tr": "Polestar_Codex okunamadı: yalnızca kasabalar ve ulaşım noktaları gösteriliyor.",
+    "fa": "Polestar_Codex خوانده نشد: فقط شهرها و هاب‌های سفر نشان داده می‌شوند."
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Travel time: %s (uses Hearthstone)",
+    "tr": "Yolculuk süresi: %s (Hearthstone kullanır)",
+    "fa": "زمان سفر: %s (از Hearthstone استفاده می‌کند)"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Travel time: %s",
+    "tr": "Yolculuk süresi: %s",
+    "fa": "زمان سفر: %s"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Click to set the arrow",
+    "tr": "Oku ayarlamak için tıkla",
+    "fa": "برای تنظیم فلش کلیک کن"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Type a service (inn, mailbox, auction house, weapon trainer), a town, a landmark or an NPC's name.",
+    "tr": "Bir hizmet (han, posta kutusu, müzayede evi, silah eğitmeni), kasaba, önemli yer veya NPC adı yaz.",
+    "fa": "یک سرویس (مسافرخانه، صندوق پست، Auction House، مربی سلاح)، یک شهر، یک نشانهٔ مکانی یا نام یک NPC را تایپ کن."
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "No places found for \"%s\".",
+    "tr": "\"%s\" için yer bulunamadı.",
+    "fa": "هیچ مکانی برای «%s» پیدا نشد."
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Hearth · %s",
+    "tr": "Hearth · %s",
+    "fa": "Hearthstone · %s"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "1 place · ranked by travel time",
+    "tr": "1 yer · yolculuk süresine göre sıralı",
+    "fa": "1 مکان · رتبه‌بندی‌شده بر اساس زمان سفر"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "%d places · ranked by travel time",
+    "tr": "%d yer · yolculuk süresine göre sıralı",
+    "fa": "%d مکان · رتبه‌بندی‌شده بر اساس زمان سفر"
+  },
+  {
+    "group": "UI/GoTo.lua",
+    "en": "Search a place, service or NPC...",
+    "tr": "Yer, hizmet veya NPC ara...",
+    "fa": "یک مکان، سرویس یا NPC را جست‌وجو کن..."
+  },
+  {
+    "group": "Session.lua",
+    "en": "Every objective is done: search stopped.",
+    "tr": "Tüm hedefler tamamlandı: arama durduruldu.",
+    "fa": "هر هدفی تمام شده: جست‌وجو متوقف شد."
+  },
+  {
+    "group": "Session.lua",
+    "en": "Objective done: %s. Still searching for %d quest(s).",
+    "tr": "Hedef tamamlandı: %s. Hâlâ %d görev için aranıyor.",
+    "fa": "هدف تمام شد: %s. هنوز برای %d کوئست جست‌وجو می‌شود."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "The group finder could not join its channel %s. If a line above says why (a password, a ban), the finder can't search until that is lifted.",
+    "tr": "Grup bulucu %s kanalına katılamadı. Yukarıdaki bir satır nedenini söylüyorsa (şifre, yasaklama), bu kalkana kadar bulucu arama yapamaz.",
+    "fa": "گروه‌فایندر نتوانست به کانالش %s بپیوندد. اگر خطی در بالا می‌گوید چرا (پسورد، بن)، فایندر تا وقتی آن برداشته نشود نمی‌تواند جست‌وجو کند."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "it has a password: the finder can't join it",
+    "tr": "şifreli: bulucu katılamıyor",
+    "fa": "پسورد دارد: فایندر نمی‌تواند به آن بپیوندد"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "a password was set on it",
+    "tr": "kanala şifre kondu",
+    "fa": "روی آن پسورد گذاشته شد"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "you are banned from it: the finder can't search there",
+    "tr": "bu kanaldan yasaklısın: bulucu orada arama yapamaz",
+    "fa": "از آن بن شده‌ای: فایندر نمی‌تواند آنجا جست‌وجو کند"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "a player was banned",
+    "tr": "bir oyuncu yasaklandı",
+    "fa": "یک بازیکن بن شد"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "a player was kicked",
+    "tr": "bir oyuncu atıldı",
+    "fa": "یک بازیکن کیک شد"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "it has a new owner",
+    "tr": "kanalın yeni bir sahibi var",
+    "fa": "صاحب جدیدی دارد"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "The group finder's channel %s: %s.",
+    "tr": "Grup bulucunun kanalı %s: %s.",
+    "fa": "کانال گروه‌فایندر %s: %s."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "channel not joined",
+    "tr": "kanala katılınmadı",
+    "fa": "به کانال پیوسته نشده"
+  },
+  {
+    "group": "Channels.lua",
+    "en": "The group finder is off. Turn it on in its panel or in Polestar's settings.",
+    "tr": "Grup bulucu kapalı. Kendi panelinden veya Polestar ayarlarından aç.",
+    "fa": "گروه‌فایندر خاموش است. آن را در پنلش یا در تنظیمات Polestar روشن کن."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "Testing the channels, results in %d s...",
+    "tr": "Kanallar test ediliyor, sonuçlar %d sn içinde...",
+    "fa": "در حال تست کانال‌ها، نتیجه‌ها تا %d s..."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "%s: works (message came back).",
+    "tr": "%s: çalışıyor (mesaj geri geldi).",
+    "fa": "%s: کار می‌کند (پیام برگشت)."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "%s: accepted, no echo (unsure).",
+    "tr": "%s: kabul edildi, yankı yok (emin değil).",
+    "fa": "%s: پذیرفته شد، اکویی نیست (نامطمئن)."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "%s: refused (%s).",
+    "tr": "%s: reddedildi (%s).",
+    "fa": "%s: رد شد (%s)."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "%s: not available (%s).",
+    "tr": "%s: kullanılamıyor (%s).",
+    "fa": "%s: در دسترس نیست (%s)."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "Search channel in use: %s.",
+    "tr": "Kullanılan arama kanalı: %s.",
+    "fa": "کانال جست‌وجوی در حال استفاده: %s."
+  },
+  {
+    "group": "Channels.lua",
+    "en": "No channel answered. Only whisper replies will work.",
+    "tr": "Hiçbir kanal yanıt vermedi. Yalnızca fısıltı yanıtları çalışacak.",
+    "fa": "هیچ کانالی جواب نداد. فقط جواب‌های ویسپر کار می‌کنند."
+  },
+  {
+    "group": "Comm.lua",
+    "en": "Searching is off inside an instance.",
+    "tr": "Instance içinde arama kapalı.",
+    "fa": "جست‌وجو داخل اینستنس خاموش است."
+  },
+  {
+    "group": "Comm.lua",
+    "en": "Wait %d s before searching again.",
+    "tr": "Tekrar aramadan önce %d sn bekle.",
+    "fa": "قبل از جست‌وجوی دوباره %d s صبر کن."
+  },
+  {
+    "group": "Comm.lua",
+    "en": "The finder's channel cannot send right now. Try /polestar finder test.",
+    "tr": "Bulucunun kanalı şu anda mesaj gönderemiyor. /polestar finder test komutunu dene.",
+    "fa": "کانال فایندر الان نمی‌تواند بفرستد. /polestar finder test را امتحان کن."
+  },
+  {
+    "group": "Comm.lua",
+    "en": "Search sent on %s for %d quest(s).",
+    "tr": "%2$d görev için %1$s kanalında arama gönderildi.",
+    "fa": "جست‌وجو روی %s برای %d کوئست فرستاده شد."
+  },
+  {
+    "group": "Comm.lua",
+    "en": "No one found in 5 minutes: no more asking. Press Find a group to try again.",
+    "tr": "5 dakikada kimse bulunamadı: artık sorulmuyor. Tekrar denemek için Grup bul'a bas.",
+    "fa": "در 5 دقیقه کسی پیدا نشد: دیگر درخواست نمی‌شود. برای امتحان دوباره «گروه پیدا کن» را فشار بده."
+  },
+  {
+    "group": "Comm.lua",
+    "en": "Search stopped.",
+    "tr": "Arama durduruldu.",
+    "fa": "جست‌وجو متوقف شد."
+  },
+  {
+    "group": "Matcher.lua",
+    "en": "%s is on %s (%s).",
+    "tr": "%s, %s görevinde (%s).",
+    "fa": "%s روی %s است (%s)."
+  },
+  {
+    "group": "Matcher.lua",
+    "en": "is looking too",
+    "tr": "o da arıyor",
+    "fa": "او هم دنبال گروه است"
+  },
+  {
+    "group": "Group.lua",
+    "en": "Invited %s (same quest).",
+    "tr": "%s davet edildi (aynı görev).",
+    "fa": "%s دعوت شد (کوئست یکسان)."
+  },
+  {
+    "group": "Group.lua",
+    "en": "Asked %s to invite me (same quest).",
+    "tr": "%s oyuncusundan beni davet etmesi istendi (aynı görev).",
+    "fa": "از %s درخواست شد دعوتم کند (کوئست یکسان)."
+  },
+  {
+    "group": "Group.lua",
+    "en": "The game asks you to accept %s's invitation by hand.",
+    "tr": "Oyun, %s oyuncusunun davetini elle kabul etmeni istiyor.",
+    "fa": "بازی از تو می‌خواهد دعوت %s را دستی قبول کنی."
+  },
+  {
+    "group": "Group.lua",
+    "en": "Grouped with %s.",
+    "tr": "%s ile grup kuruldu.",
+    "fa": "با %s گروه شدی."
+  },
+  {
+    "group": "Group.lua",
+    "en": "Group full: search stopped.",
+    "tr": "Grup dolu: arama durduruldu.",
+    "fa": "گروه پر است: جست‌وجو متوقف شد."
+  },
+  {
+    "group": "Messages.lua",
+    "en": "this quest",
+    "tr": "bu görev",
+    "fa": ""
+  },
+  {
+    "group": "Leave.lua",
+    "en": "You left the group.",
+    "tr": "Gruptan ayrıldın.",
+    "fa": "گروه را ترک کردی."
+  },
+  {
+    "group": "Announce.lua",
+    "en": "The looking-for-group channel is not joined (join it in the chat options).",
+    "tr": "LookingForGroup kanalına katılınmamış (sohbet seçeneklerinden katıl).",
+    "fa": "به کانال LookingForGroup پیوسته نشده (در گزینه‌های چت به آن بپیوند)."
+  },
+  {
+    "group": "Announce.lua",
+    "en": "The General channel is not joined here.",
+    "tr": "Burada General kanalına katılınmamış.",
+    "fa": "به کانال General اینجا پیوسته نشده."
+  },
+  {
+    "group": "Announce.lua",
+    "en": "Wait %d s before announcing again.",
+    "tr": "Tekrar duyurmadan önce %d sn bekle.",
+    "fa": "قبل از اعلام دوباره %d s صبر کن."
+  },
+  {
+    "group": "Announce.lua",
+    "en": "The announce message is turned off or empty: see Messages.",
+    "tr": "Duyuru mesajı kapalı veya boş: Mesajlar'a bak.",
+    "fa": "پیام اعلام خاموش یا خالی است: پیام‌ها را ببین."
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "You are both in a group: groups do not merge.",
+    "tr": "İkiniz de bir gruptasınız: gruplar birleşmez.",
+    "fa": "هر دوی شما در گروه هستید: گروه‌ها ادغام نمی‌شوند."
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "Only your group leader can invite.",
+    "tr": "Yalnızca grup liderin davet edebilir.",
+    "fa": "فقط لیدر گروهت می‌تواند دعوت کند."
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "Your group is full.",
+    "tr": "Grubun dolu.",
+    "fa": "گروهت پر است."
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "kill",
+    "tr": "öldürme",
+    "fa": "کشتن"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "named",
+    "tr": "isimli",
+    "fa": "نام‌دار"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "loot",
+    "tr": "ganimet",
+    "fa": "لوت"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "group",
+    "tr": "grup",
+    "fa": "گروهی"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "same zone",
+    "tr": "aynı bölge",
+    "fa": "همان زون"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "other zone",
+    "tr": "başka bölge",
+    "fa": "زون دیگر"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "invited",
+    "tr": "davet edildi",
+    "fa": "دعوت‌شده"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "pending",
+    "tr": "beklemede",
+    "fa": "در انتظار"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "in a group",
+    "tr": "grupta",
+    "fa": "در گروه"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "done",
+    "tr": "tamam",
+    "fa": "تمام‌شده"
+  },
+  {
+    "group": "UI/Widgets.lua",
+    "en": "Ask to join (they are in a group: you cannot invite them, so this whispers a request)",
+    "tr": "Katılmak için sor (grupta oldukları için onları davet edemezsin; bu yüzden bir istek fısıldanır)",
+    "fa": "درخواست پیوستن (در گروه‌اند: نمی‌توانی دعوتشان کنی، پس این یک درخواست ویسپر می‌کند)"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Let others find me",
+    "tr": "Başkaları beni bulabilsin",
+    "fa": "بگذار دیگران پیدایم کنند"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Keep searching",
+    "tr": "Aramaya devam et",
+    "fa": "ادامهٔ جست‌وجو"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Asks the search again every 10 s while nobody is found, for up to 5 minutes.",
+    "tr": "Kimse bulunamadığı sürece aramayı 10 sn'de bir tekrarlar, en fazla 5 dakika boyunca.",
+    "fa": "تا وقتی کسی پیدا نشده جست‌وجو را هر 10 s دوباره درخواست می‌کند، تا 5 دقیقه."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Open near my quest",
+    "tr": "Görevimin yakınında aç",
+    "fa": "نزدیک کوئستم باز کن"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Opens this panel near an objective of a quest worth a group.",
+    "tr": "Grupla yapmaya değer bir görevin hedefine yaklaşınca bu paneli açar.",
+    "fa": "این پنل را نزدیک هدف کوئستی که ارزش گروه دارد باز می‌کند."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "The messages said for you, each only on your click or key, and the hello and goodbye box.",
+    "tr": "Senin adına söylenen mesajlar (her biri yalnızca senin tıklamanla ya da tuşunla) ve selamlaşma-vedalaşma kutusu.",
+    "fa": "پیام‌هایی که برایت گفته می‌شوند، هر کدام فقط با کلیک یا کلید تو، و باکس سلام و خداحافظی."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Searching…",
+    "tr": "Aranıyor…",
+    "fa": "در حال جست‌وجو…"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Search again",
+    "tr": "Yeniden ara",
+    "fa": "دوباره جست‌وجو کن"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Searching for %s",
+    "tr": "%s aranıyor",
+    "fa": "در حال جست‌وجو برای %s"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Goodbye & leave",
+    "tr": "Vedalaş ve ayrıl",
+    "fa": "خداحافظی و رفتن"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Leave the group",
+    "tr": "Gruptan ayrıl",
+    "fa": "ترک گروه"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "You lead the group (%d/%d): you can invite more players.",
+    "tr": "Grubun lideri sensin (%d/%d): daha fazla oyuncu davet edebilirsin.",
+    "fa": "تو لیدر گروهی (%d/%d): می‌توانی بازیکنان بیشتری دعوت کنی."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "In a group: only its leader can invite.",
+    "tr": "Gruptasın: yalnızca grup lideri davet edebilir.",
+    "fa": "در گروهی: فقط لیدرش می‌تواند دعوت کند."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Hide the players found (%d)",
+    "tr": "Bulunan oyuncuları gizle (%d)",
+    "fa": "مخفی کردن بازیکنان پیدا‌شده (%d)"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Show the players found (%d)",
+    "tr": "Bulunan oyuncuları göster (%d)",
+    "fa": "نمایش بازیکنان پیدا‌شده (%d)"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Searching… asked again every 10 s until someone is found, for up to 5 minutes.",
+    "tr": "Aranıyor… biri bulunana kadar 10 sn'de bir yeniden soruluyor, en fazla 5 dakika boyunca.",
+    "fa": "در حال جست‌وجو… تا وقتی کسی پیدا شود هر 10 s دوباره درخواست می‌شود، تا 5 دقیقه."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "No one yet. Press Find a group.",
+    "tr": "Henüz kimse yok. Grup bul'a bas.",
+    "fa": "هنوز کسی نیست. «گروه پیدا کن» را فشار بده."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Says this line in %s (at most once a minute, only on your click):",
+    "tr": "Bu satırı %s kanalında söyler (dakikada en fazla bir kez, yalnızca senin tıklamanla):",
+    "fa": "این خط را در %s می‌گوید (حداکثر یک بار در دقیقه، فقط با کلیک تو):"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "No quest to announce.",
+    "tr": "Duyurulacak görev yok.",
+    "fa": "کوئستی برای اعلام نیست."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "The finder is off: it sends nothing and listens to nothing.",
+    "tr": "Grup bulucu kapalı: hiçbir şey göndermez ve hiçbir şey dinlemez.",
+    "fa": "فایندر خاموش است: هیچ‌چیز نمی‌فرستد و به هیچ‌چیز گوش نمی‌دهد."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Stop",
+    "tr": "Durdur",
+    "fa": "توقف"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Leaves the group. For a group formed through the finder, with the goodbye message on, says it first.",
+    "tr": "Gruptan ayrılır. Grup bulucu ile kurulan bir grupta, veda mesajı açıksa önce onu söyler.",
+    "fa": "گروه را ترک می‌کند. برای گروهی که از طریق فایندر تشکیل شده، با روشن بودن پیام خداحافظی، اول آن را می‌گوید."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Leave",
+    "tr": "Ayrıl",
+    "fa": "ترک کن"
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "Leaves the group without a word.",
+    "tr": "Tek kelime etmeden gruptan ayrılır.",
+    "fa": "گروه را بدون یک کلمه ترک می‌کند."
+  },
+  {
+    "group": "UI/Panel.lua",
+    "en": "The finder's channel is not working: type /polestar finder test to check it.",
+    "tr": "Grup bulucunun kanalı çalışmıyor: kontrol etmek için /polestar finder test yaz.",
+    "fa": "کانال فایندر کار نمی‌کند: برای بررسی‌اش /polestar finder test را تایپ کن."
+  },
+  {
+    "group": "UI/PartyBox.lua",
+    "en": "Quests done",
+    "tr": "Görevler tamam",
+    "fa": "کوئست‌ها تمام شدند"
+  },
+  {
+    "group": "UI/PartyBox.lua",
+    "en": "Stay",
+    "tr": "Kal",
+    "fa": "بمان"
+  },
+  {
+    "group": "Nearby.lua",
+    "en": "Near %s: the finder is open, Find a group is one click away.",
+    "tr": "%s yakınında: grup bulucu açık, Grup bul bir tık uzağında.",
+    "fa": "نزدیک %s: فایندر باز است، «گروه پیدا کن» یک کلیک فاصله دارد."
+  },
+  {
+    "group": "Door.lua",
+    "en": "Debug on: the finder's traffic and the hidden chat notices show in chat.",
+    "tr": "Hata ayıklama açık: grup bulucunun trafiği ve gizli sohbet bildirimleri sohbette görünür.",
+    "fa": "دیباگ روشن: ترافیک فایندر و اعلان‌های مخفی چت در چت نشان داده می‌شوند."
+  },
+  {
+    "group": "Door.lua",
+    "en": "Debug off.",
+    "tr": "Hata ayıklama kapalı.",
+    "fa": "دیباگ خاموش."
+  },
+  {
+    "group": "Door.lua",
+    "en": "/polestar finder: the panel. Also: search, stop, announce, on, off, test, reset, debug.",
+    "tr": "/polestar finder: panel. Ayrıca: search, stop, announce, on, off, test, reset, debug.",
+    "fa": "/polestar finder: پنل. همچنین: search, stop, announce, on, off, test, reset, debug."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Polestar sounds",
+    "tr": "Polestar sesleri",
+    "fa": "صداهای Polestar"
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Sounds",
+    "tr": "Sesler",
+    "fa": "صداها"
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Every sound Polestar plays. Off, none of them plays, whatever its own switch below says. The flight arcade's games keep their own sound switch.",
+    "tr": "Polestar'ın çaldığı tüm sesler. Kapalıyken aşağıdaki kendi anahtarı ne derse desin hiçbiri çalmaz. Uçuş oyun salonundaki oyunların kendi ses anahtarı vardır.",
+    "fa": "هر صدایی که Polestar پخش می‌کند. خاموش که باشد، هیچ‌کدام پخش نمی‌شود، هر چه سوییچ خودش در پایین بگوید. بازی‌های آرکید پرواز سوییچ صدای خودشان را نگه می‌دارند."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Rare alert sound",
+    "tr": "Nadir uyarı sesi",
+    "fa": "صدای هشدار ریر"
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "A short chime as a heads-up card comes in, and the first time a class quest chain's card shows. Off while the game's sound effects are off.",
+    "tr": "Bir uyarı kartı gelirken ve bir sınıf görev zincirinin kartı ilk kez göründüğünde kısa bir çan sesi. Oyunun ses efektleri kapalıyken kapalıdır.",
+    "fa": "زنگی کوتاه وقتی کارت هشدار می‌آید، و اولین بار که کارت زنجیرهٔ کوئست کلاس نشان داده می‌شود. وقتی افکت‌های صدای بازی خاموش‌اند خاموش است."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Guide end chime",
+    "tr": "Rehber sonu çan sesi",
+    "fa": "زنگ پایان راهنمایی"
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "A chime as you reach the end of a guide. Off while the game's sound effects are off.",
+    "tr": "Bir rehberin sonuna geldiğinde bir çan sesi. Oyunun ses efektleri kapalıyken kapalıdır.",
+    "fa": "زنگی وقتی به پایان یک راهنمایی می‌رسی. وقتی افکت‌های صدای بازی خاموش‌اند خاموش است."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "The raid warning sound with each timed quest alert: 5 minutes left, 1 minute left, and a failed quest. The chat line stays.",
+    "tr": "Her süreli görev uyarısında raid uyarı sesi: 5 dakika kaldı, 1 dakika kaldı ve başarısız görev. Sohbet satırı kalır.",
+    "fa": "صدای هشدار رید با هر هشدار زمان‌دار کوئست: 5 دقیقه مانده، 1 دقیقه مانده، و یک کوئست ناموفق. خط چت می‌ماند."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Breath warning",
+    "tr": "Nefes uyarısı",
+    "fa": "هشدار نفس"
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "The raid warning sound as your breath runs out, with Warn when out of breath on. The red edge and the taskbar flash stay.",
+    "tr": "Nefesin tükenirken raid uyarı sesi (Nefesin bitince uyar açıkken). Kırmızı kenar ve görev çubuğu yanıp sönmesi kalır.",
+    "fa": "صدای هشدار رید وقتی نفست تمام می‌شود، با روشن بودن «هشدار وقتی نفست تمام می‌شود». لبهٔ قرمز و فلش تسک‌بار می‌مانند."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "The quest log's open and close sounds as Free mode turns on and off.",
+    "tr": "Serbest mod açılıp kapanırken görev günlüğünün açılma ve kapanma sesleri.",
+    "fa": "صداهای باز و بسته شدن لاگ کوئست وقتی حالت Free روشن و خاموش می‌شود."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Game menu click",
+    "tr": "Oyun menüsü tıklaması",
+    "fa": "کلیک منوی بازی"
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "The click of Polestar's button in the game menu, as the menu's own buttons click.",
+    "tr": "Oyun menüsündeki Polestar düğmesinin tıklama sesi, menünün kendi düğmeleri gibi.",
+    "fa": "کلیک دکمهٔ Polestar در منوی بازی، همان‌طور که دکمه‌های خود منو کلیک می‌کنند."
+  },
+  {
+    "group": "UI/Sounds.lua",
+    "en": "Every sound Polestar plays, each with its own switch.",
+    "tr": "Polestar'ın çaldığı tüm sesler, her biri kendi anahtarıyla.",
+    "fa": "هر صدایی که Polestar پخش می‌کند، هر کدام با سوییچ خودش."
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Full Mode",
+    "tr": "Tam Mod",
+    "fa": "حالت Full"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Routes, pathing and every helper Polestar brings.",
+    "tr": "Rotalar, yol tarifi ve Polestar'ın sunduğu tüm yardımcılar.",
+    "fa": "مسیرها، مسیریابی و هر کمکی که Polestar می‌آورد."
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Routes, guide window and step list",
+    "tr": "Rotalar, rehber penceresi ve adım listesi",
+    "fa": "مسیرها، پنجرهٔ راهنمایی و لیست مرحله‌ها"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Arrow, real terrain pathing and map lines",
+    "tr": "Ok, gerçek arazi yol tarifi ve harita çizgileri",
+    "fa": "فلش، مسیریابی واقعی زمین و خط‌های نقشه"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Quest automation and action/target buttons",
+    "tr": "Görev otomasyonu ve eylem/hedef düğmeleri",
+    "fa": "اتوماسیون کوئست و دکمه‌های اکشن/هدف"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Spell rank, trainer, riding and rare alerts",
+    "tr": "Büyü seviyesi, eğitmen, binek ve nadir uyarıları",
+    "fa": "هشدارهای رنک اسپل، مربی، سوارکاری و ریر"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Gear advice, reward scoring and bag helpers",
+    "tr": "Ekipman önerisi, ödül puanlama ve çanta yardımcıları",
+    "fa": "توصیهٔ گیر، امتیازدهی جایزه و کمک‌های کیف"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Lite Mode",
+    "tr": "Hafif Mod",
+    "fa": "حالت Lite"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Routes & pathing",
+    "tr": "Rotalar ve yol tarifi",
+    "fa": "مسیرها و مسیریابی"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "No quest automation or action buttons",
+    "tr": "Görev otomasyonu veya eylem düğmeleri yok",
+    "fa": "بدون اتوماسیون کوئست یا دکمه‌های اکشن"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "No spell rank, trainer, riding or rare alerts",
+    "tr": "Büyü seviyesi, eğitmen, binek veya nadir uyarıları yok",
+    "fa": "بدون هشدار رنک اسپل، مربی، سوارکاری یا ریر"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "No QoL, gear advice, Lookup or extras",
+    "tr": "Yaşam kalitesi, ekipman önerisi, Arama veya ekstralar yok",
+    "fa": "بدون QoL، توصیهٔ گیر، Lookup یا چیزهای اضافه"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Active",
+    "tr": "Etkin",
+    "fa": "فعال"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Lookup, Group Finder and Free mode",
+    "tr": "Arama, Grup Bulucu ve Serbest mod",
+    "fa": "Lookup، گروه‌فایندر و حالت Free"
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Routes, pathing, Dungeons and Attunements.",
+    "tr": "Rotalar, yol tarifi, Zindanlar ve Attunement'lar.",
+    "fa": "مسیرها، مسیریابی، دانجن‌ها و Attunementها."
+  },
+  {
+    "group": "UI/Mode.lua",
+    "en": "Dynamic Questing, Dungeons and Attunements",
+    "tr": "Dinamik görev yapma, Zindanlar ve Attunement'lar",
+    "fa": "کوئستینگ داینامیک، دانجن‌ها و Attunementها"
+  }
+]

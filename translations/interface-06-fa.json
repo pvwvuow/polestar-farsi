@@ -1,0 +1,3302 @@
+[
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Flights drawn as a dashed line, so a walk and a flight never read as one. Off: a solid line in the flight's colour.",
+    "tr": "Uçuşlar kesik çizgiyle çizilir, böylece yürüyüş ve uçuş asla birbirine karışmaz. Kapalı: uçuş renginde düz bir çizgi.",
+    "fa": "پروازها با خط‌چین کشیده می‌شوند، تا پیاده‌روی و پرواز هیچ‌وقت یکی خوانده نشوند. خاموش: خطی توپر به رنگ پرواز."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Direction marks",
+    "tr": "Yön işaretleri",
+    "fa": "نشان‌های جهت"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Small chevrons along the line on the world map pointing the way to the goal.",
+    "tr": "Dünya haritasında çizgi boyunca hedefe giden yönü gösteren küçük ok uçları.",
+    "fa": "شورون‌های کوچکی در طول خط روی نقشهٔ دنیا که راه به‌سوی هدف را نشان می‌دهند."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Walk colour",
+    "tr": "Yürüyüş rengi",
+    "fa": "رنگ پیاده‌روی"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "The walks' colour: the line, the dots, and route-coloured sparkles. Right-click for the route colour again.",
+    "tr": "Yürüyüşlerin rengi: çizgi, noktalar ve rota renkli ışıltılar. Yeniden rota rengi için sağ tıkla.",
+    "fa": "رنگ پیاده‌روی‌ها: خط، نقطه‌ها و برق‌های به رنگ مسیر. برای رنگ مسیر دوباره راست‌کلیک کن."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Flights' colour. Right-click for the theme's.",
+    "tr": "Uçuşların rengi. Tasarımın rengi için sağ tıkla.",
+    "fa": "رنگ پروازها. برای مال تم راست‌کلیک کن."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Boats' colour. Right-click for the theme's.",
+    "tr": "Gemilerin rengi. Tasarımın rengi için sağ tıkla.",
+    "fa": "رنگ قایق‌ها. برای مال تم راست‌کلیک کن."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Zeppelins' colour. Right-click for the theme's.",
+    "tr": "Zeplinlerin rengi. Tasarımın rengi için sağ tıkla.",
+    "fa": "رنگ زپلین‌ها. برای مال تم راست‌کلیک کن."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "The Deeprun Tram's and lifts' colour. Right-click for the theme's.",
+    "tr": "Deeprun Tram'ın ve asansörlerin rengi. Tasarımın rengi için sağ tıkla.",
+    "fa": "رنگ Deeprun Tram و آسانسورها. برای مال تم راست‌کلیک کن."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "World map opacity",
+    "tr": "Dünya haritası opaklığı",
+    "fa": "شفافیت نقشهٔ دنیا"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Later legs",
+    "tr": "Sonraki ayaklar",
+    "fa": "بخش‌های بعدی"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How strongly the legs after this one show, so the way ahead reads first. 0%: only the leg you are on; 100%: as strong as this leg.",
+    "tr": "Önündeki yol önce okunsun diye bundan sonraki ayakların ne kadar belirgin göründüğü. %0: yalnızca üzerinde olduğun ayak; %100: bu ayak kadar belirgin.",
+    "fa": "بخش‌های بعد از این یکی چقدر پررنگ نشان داده شوند، تا راه پیش رو اول خوانده شود. 0%: فقط بخشی که رویش هستی؛ 100%: به همان پررنگی این بخش."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "A short stretch of the line stays behind you, fading out. Off: the line starts where you stand.",
+    "tr": "Çizginin kısa bir parçası arkanda kalır ve yavaşça kaybolur. Kapalı: çizgi durduğun yerden başlar.",
+    "fa": "تکهٔ کوتاهی از خط پشت سرت می‌ماند و محو می‌شود. خاموش: خط از جایی شروع می‌شود که ایستاده‌ای."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "A new goal's route grows from you to the goal over a moment. Never with Reduce motion on.",
+    "tr": "Yeni bir hedefin rotası kısa bir süre içinde senden hedefe doğru uzar. Hareketi azalt açıkken çalışmaz.",
+    "fa": "مسیر هدف جدید در یک لحظه از تو تا هدف رشد می‌کند. هیچ‌وقت با کاهش حرکت روشن نه."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Route on the minimap",
+    "tr": "Mini haritada rota",
+    "fa": "مسیر روی مینی‌مپ"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How big each of the dots is, on both maps (smaller on continent maps).",
+    "tr": "Her bir noktanın iki haritada da ne kadar büyük olduğu (kıta haritalarında daha küçük).",
+    "fa": "هر نقطه چقدر بزرگ است، روی هر دو نقشه (روی نقشه‌های قاره کوچک‌تر)."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Dot spacing",
+    "tr": "Nokta aralığı",
+    "fa": "فاصلهٔ نقطه‌ها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How far apart the dots sit along the way.",
+    "tr": "Yol boyunca noktaların birbirinden ne kadar uzak durduğu.",
+    "fa": "نقطه‌ها در طول راه چقدر از هم فاصله دارند."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Apply",
+    "tr": "Uygula",
+    "fa": "اعمال"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How the way to your goal is drawn on the world map and the minimap.",
+    "tr": "Hedefine giden yolun dünya haritasında ve mini haritada nasıl çizildiği.",
+    "fa": "راه رسیدن به هدفت چطور روی نقشهٔ دنیا و مینی‌مپ کشیده می‌شود."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Route",
+    "tr": "Rota",
+    "fa": "مسیر"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How strongly the route shows on the world map, line, dots or sparkles; the minimap keeps its own. The switch takes the lines off the world map.",
+    "tr": "Rotanın dünya haritasında ne kadar belirgin göründüğü: çizgi, nokta ya da ışıltı; mini haritanın kendi ayarı vardır. Anahtar çizgileri dünya haritasından kaldırır.",
+    "fa": "مسیر روی نقشهٔ دنیا چقدر پررنگ نشان داده می‌شود، خط، نقطه‌ها یا برق‌ها؛ مینی‌مپ مال خودش را نگه می‌دارد. سوییچ خط‌ها را از نقشهٔ دنیا برمی‌دارد."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How strongly the route shows on the minimap, line, dots or sparkles; the world map keeps its own. The switch takes the line off the minimap (the guide pin stays).",
+    "tr": "Rotanın mini haritada ne kadar belirgin göründüğü: çizgi, nokta ya da ışıltı; dünya haritasının kendi ayarı vardır. Anahtar çizgiyi mini haritadan kaldırır (rehber işareti kalır).",
+    "fa": "مسیر روی مینی‌مپ چقدر پررنگ نشان داده می‌شود، خط، نقطه‌ها یا برق‌ها؛ نقشهٔ دنیا مال خودش را نگه می‌دارد. سوییچ خط را از مینی‌مپ برمی‌دارد (پین راهنمایی می‌ماند)."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "The route's line, dots or sparkles on the minimap, each style its own size; the world map keeps its own.",
+    "tr": "Rotanın mini haritadaki çizgisi, noktaları ya da ışıltıları; her stilin kendi boyutu vardır. Dünya haritası kendi boyutunu korur.",
+    "fa": "خط، نقطه‌ها یا برق‌های مسیر روی مینی‌مپ، هر سبک اندازهٔ خودش را دارد؛ نقشهٔ دنیا مال خودش را نگه می‌دارد."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Draw-in",
+    "tr": "Aşamalı çizim",
+    "fa": "کشیده‌شدن"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Route colours tint each leg by how you travel it. Cyan, magenta and white stand apart from the minimap's yellow herb and ore dots and its gold quest marks. A walk colour of your own wins.",
+    "tr": "Rota renkleri her ayağı nasıl yol aldığına göre renklendirir. Camgöbeği, macenta ve beyaz; mini haritanın sarı bitki ve maden noktalarından ve altın renkli görev işaretlerinden ayrışır. Kendi seçtiğin bir yürüyüş rengi önceliklidir.",
+    "fa": "رنگ‌های مسیر هر بخش را بر اساس نحوهٔ سفرت رنگ می‌زنند. فیروزه‌ای، سرخابی و سفید از نقطه‌های زرد گیاه و سنگ معدن مینی‌مپ و نشان‌های طلایی کوئستش جدا می‌ایستند. رنگ پیاده‌روی خودت برنده است."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Thickness",
+    "tr": "Kalınlık",
+    "fa": "ضخامت"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How thick the solid line is on the world map; the minimap's follows it at its own size.",
+    "tr": "Düz çizginin dünya haritasında ne kadar kalın olduğu; mini haritadaki çizgi de kendi boyutunda onu izler.",
+    "fa": "خط توپر روی نقشهٔ دنیا چقدر ضخیم است؛ مال مینی‌مپ با اندازهٔ خودش از آن پیروی می‌کند."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Walked fade",
+    "tr": "Geride solan iz",
+    "fa": "محو بخش پیموده‌شده"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Subtle",
+    "tr": "Sade",
+    "fa": "ملایم"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Dazzling",
+    "tr": "Göz alıcı",
+    "fa": "خیره‌کننده"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Presets",
+    "tr": "Hazır ayarlar",
+    "fa": "پیش‌تنظیم‌ها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Subtle: fewer, smaller, calmer sparkles. Default: as they come. Dazzling: many bright sparkles flowing quickly toward the goal. The settings below fine-tune them.",
+    "tr": "Sade: daha az, daha küçük, daha sakin ışıltılar. Varsayılan: oldukları gibi. Göz alıcı: hedefe doğru hızla akan çok sayıda parlak ışıltı. Aşağıdaki ayarlar onlara ince ayar yapar.",
+    "fa": "ملایم: برق‌های کمتر، کوچک‌تر و آرام‌تر. پیش‌فرض: همان‌طور که می‌آیند. خیره‌کننده: برق‌های روشن زیاد که سریع به‌سوی هدف جریان دارند. تنظیمات پایین آن‌ها را دقیق تنظیم می‌کنند."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How bright each sparkle and its glow are. The cog holds Subtlety: smaller, dimmer, calmer twinkles.",
+    "tr": "Her ışıltının ve parıltısının ne kadar parlak olduğu. Dişli simgesinde Sadelik var: daha küçük, daha sönük, daha sakin pırıltılar.",
+    "fa": "هر برق و درخششش چقدر روشن هستند. چرخ‌دنده ملایمت را دارد: چشمک‌های کوچک‌تر، کم‌نورتر و آرام‌تر."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "How close together the sparkles sit, the same at any zoom. The cog sets a ceiling on how many show.",
+    "tr": "Işıltıların birbirine ne kadar yakın durduğu; her yakınlaştırmada aynıdır. Dişli simgesi kaç tanesinin görüneceğine bir üst sınır koyar.",
+    "fa": "برق‌ها چقدر نزدیک هم می‌نشینند، در هر زومی یکسان. چرخ‌دنده سقفی برای تعداد نشان‌داده‌شده تعیین می‌کند."
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Most shown",
+    "tr": "En fazla gösterilen",
+    "fa": "بیشترین تعداد نشان‌داده‌شده"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Flow",
+    "tr": "Akış",
+    "fa": "جریان"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Flights & rides",
+    "tr": "Uçuşlar ve yolculuklar",
+    "fa": "پروازها و سواری‌ها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Flights",
+    "tr": "Uçuşlar",
+    "fa": "پروازها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Boats",
+    "tr": "Gemiler",
+    "fa": "قایق‌ها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Zeppelins",
+    "tr": "Zeplinler",
+    "fa": "زپلین‌ها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Trams & lifts",
+    "tr": "Tramlar ve asansörler",
+    "fa": "ترام‌ها و آسانسورها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Sparkle subtlety",
+    "tr": "Işıltı sadeliği",
+    "fa": "ملایمت برق‌ها"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "Danger lines",
+    "tr": "Tehlike çizgileri",
+    "fa": "خط‌های خطر"
+  },
+  {
+    "group": "Maps/RouteOptions.lua",
+    "en": "On the world map and the minimap, draw the straight way through the other faction's town that a walk goes round as a red dotted line with a cross at its middle, and on the world map name it: \"Danger: Southshore\". It only shows it: the route and the arrow stay as they are. Needs route lines.",
+    "tr": "Dünya haritasında ve mini haritada, bir yürüyüşün çevresinden dolaştığı karşı taraf kasabasının içinden geçen düz yolu, ortasında bir çarpı olan kırmızı noktalı bir çizgi olarak çiz ve dünya haritasında adını yaz: \"Tehlike: Southshore\". Yalnızca gösterir: rota ve ok olduğu gibi kalır. Rota çizgileri gerekir.",
+    "fa": "روی نقشهٔ دنیا و مینی‌مپ، راه مستقیمی را که پیاده‌روی از شهر فکشن دیگر دورش می‌زند به‌صورت خط نقطه‌چین قرمز با ضربدری در وسطش بکش، و روی نقشهٔ دنیا نامش را بنویس: «خطر: Southshore». فقط آن را نشان می‌دهد: مسیر و فلش همان‌طور که هستند می‌مانند. به خط‌های مسیر نیاز دارد."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Out of combat",
+    "tr": "Savaş dışında",
+    "fa": "بیرون از کامبت"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Scarlet Warrior",
+    "tr": "Scarlet Warrior",
+    "fa": "Scarlet Warrior"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Executor Zygand",
+    "tr": "Executor Zygand",
+    "fa": "Executor Zygand"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Launcher & minimap",
+    "tr": "Başlatıcı ve mini harita",
+    "fa": "لانچر و مینی‌مپ"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Polestar logo",
+    "tr": "Polestar logosu",
+    "fa": "لوگوی Polestar"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Emblem in the accent",
+    "tr": "Vurgu renginde amblem",
+    "fa": "نشان به رنگ تأکید"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "White emblem",
+    "tr": "Beyaz amblem",
+    "fa": "نشان سفید"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Spacing",
+    "tr": "Aralık",
+    "fa": "فاصله‌گذاری"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The gap between two buttons of the set.",
+    "tr": "Gruptaki iki düğme arasındaki boşluk.",
+    "fa": "فاصلهٔ بین دو دکمهٔ مجموعه."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Icon inset",
+    "tr": "Simge iç boşluğu",
+    "fa": "تورفتگی آیکون"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How far the icon sits in from the button's edge.",
+    "tr": "Simgenin düğmenin kenarından ne kadar içeride durduğu.",
+    "fa": "آیکون چقدر از لبهٔ دکمه به داخل می‌نشیند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Panel",
+    "tr": "Panel",
+    "fa": "پنل"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Border",
+    "tr": "Kenarlık",
+    "fa": "حاشیه"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Right-click to go back to the theme's hairline.",
+    "tr": "Tasarımın ince çizgisine dönmek için sağ tıkla.",
+    "fa": "برای برگشت به خط باریک تم راست‌کلیک کن."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How thick the border is, the hover's too.",
+    "tr": "Kenarlığın ne kadar kalın olduğu; fare üzerindeyken görünen kenarlık da dahil.",
+    "fa": "حاشیه چقدر ضخیم است، مال هاور هم همین‌طور."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The border under the mouse. Right-click to go back to the accent.",
+    "tr": "Fare üzerindeyken kenarlık. Vurgu rengine dönmek için sağ tıkla.",
+    "fa": "حاشیه زیر موس. برای برگشت به رنگ تأکید راست‌کلیک کن."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Name size",
+    "tr": "Ad boyutu",
+    "fa": "اندازهٔ نام"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Automatic outlines the target's name while it shows who it targets, over the game world; the theme's follows your text outline.",
+    "tr": "Otomatik, hedefin adı oyun dünyasının üzerinde kimi hedef aldığını gösterirken ada dış çizgi ekler; Tasarımdaki gibi ise metin dış çizgini izler.",
+    "fa": "خودکار نام هدف را وقتی نشان می‌دهد چه کسی را هدف گرفته دورخط می‌کشد، روی دنیای بازی؛ مال تم از دورخط متن تو پیروی می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The theme's",
+    "tr": "Tasarımdaki gibi",
+    "fa": "مال تم"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Thick outline",
+    "tr": "Kalın dış çizgi",
+    "fa": "دورخط ضخیم"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Next names' icons",
+    "tr": "Sonraki adların simgeleri",
+    "fa": "آیکون‌های نام‌های بعدی"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The small icons for the names after the next one, under the target's name, and the action badge on a face.",
+    "tr": "Hedefin adının altında, bir sonrakinden sonraki adlar için küçük simgeler ve bir yüzün üzerindeki eylem rozeti.",
+    "fa": "آیکون‌های کوچک نام‌های بعد از نام بعدی، زیر نام هدف، و نشان اکشن روی یک چهره."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The size of the key binding text, against the theme's.",
+    "tr": "Tuş ataması metninin boyutu, tasarımınkine göre.",
+    "fa": "اندازهٔ متن بایند کلید، نسبت به مال تم."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Item count",
+    "tr": "Eşya sayısı",
+    "fa": "تعداد آیتم"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How many of the item you carry, in the bottom corner.",
+    "tr": "Alt köşede, o eşyadan üzerinde kaç tane olduğu.",
+    "fa": "چند تا از آیتم را حمل می‌کنی، در گوشهٔ پایین."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Cooldown numbers",
+    "tr": "Bekleme süresi sayıları",
+    "fa": "عددهای کول‌داون"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The time left on the item's cooldown, over the sweep. Off hides the game's numbers and those of cooldown addons such as OmniCC.",
+    "tr": "Eşyanın bekleme süresinden kalan zaman, dönen animasyonun üzerinde. Kapalıyken oyunun sayılarını ve OmniCC gibi bekleme süresi eklentilerinin sayılarını gizler.",
+    "fa": "زمان باقی‌مانده از کول‌داون آیتم، روی جاروب. خاموش عددهای بازی و مال ادان‌های کول‌داون مثل OmniCC را مخفی می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How solid the buttons are outside a fight. Under the mouse they are always solid; at 0% they still work.",
+    "tr": "Savaş dışında düğmelerin ne kadar opak olduğu. Fare üzerindeyken her zaman tam opaktırlar; %0'da da çalışırlar.",
+    "fa": "دکمه‌ها بیرون از مبارزه چقدر توپر هستند. زیر موس همیشه توپرند؛ در 0% هنوز کار می‌کنند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How solid the buttons are while you fight.",
+    "tr": "Savaşırken düğmelerin ne kadar opak olduğu.",
+    "fa": "دکمه‌ها وقتی می‌جنگی چقدر توپر هستند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Glow when ready",
+    "tr": "Hazır olunca parılda",
+    "fa": "درخشش هنگام آماده بودن"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Glow colour",
+    "tr": "Parıltı rengi",
+    "fa": "رنگ درخشش"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Right-click to go back to the accent.",
+    "tr": "Vurgu rengine dönmek için sağ tıkla.",
+    "fa": "برای برگشت به رنگ تأکید راست‌کلیک کن."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Size",
+    "tr": "Boyut",
+    "fa": "اندازه"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How solid the floating button is.",
+    "tr": "Yüzen düğmenin ne kadar opak olduğu.",
+    "fa": "دکمهٔ شناور چقدر توپر است."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Icon",
+    "tr": "Simge",
+    "fa": "آیکون"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Button set",
+    "tr": "Düğme grubu",
+    "fa": "مجموعهٔ دکمه‌ها"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Scale of the quest item, Hearthstone, target and rare buttons. Drag one to move them all. Sizes and layout change once a fight ends.",
+    "tr": "Görev eşyası, Hearthstone, hedef ve nadir yaratık düğmelerinin ölçeği. Hepsini taşımak için birini sürükle. Boyutlar ve yerleşim savaş bitince değişir.",
+    "fa": "مقیاس دکمه‌های آیتم کوئست، Hearthstone، هدف و ریر. یکی را بکش تا همه جابه‌جا شوند. اندازه‌ها و چیدمان وقتی مبارزه تمام شود عوض می‌شوند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Direction",
+    "tr": "Yön",
+    "fa": "جهت"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "How the set lines up from the quest item button: a column (Hearthstone above, target below) or a row either way. In a row, names read best above or below.",
+    "tr": "Grubun görev eşyası düğmesinden itibaren nasıl dizildiği: bir sütun (Hearthstone üstte, hedef altta) ya da iki yönden birine doğru bir satır. Satırda adlar en iyi üstte ya da altta okunur.",
+    "fa": "مجموعه چطور از دکمهٔ آیتم کوئست ردیف می‌شود: یک ستون (Hearthstone بالا، هدف پایین) یا یک ردیف به هر طرف. در ردیف، نام‌ها بالا یا پایین بهترین خوانده می‌شوند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Target list upward",
+    "tr": "Hedef listesi yukarı doğru",
+    "fa": "لیست هدف رو به بالا"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The target list's names go up from the target button instead of down, for buttons near the bottom of the screen.",
+    "tr": "Ekranın altına yakın düğmeler için hedef listesindeki adlar hedef düğmesinden aşağı değil yukarı doğru dizilir.",
+    "fa": "نام‌های لیست هدف به‌جای پایین، از دکمهٔ هدف رو به بالا می‌روند، برای دکمه‌های نزدیک پایین صفحه."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Column",
+    "tr": "Sütun",
+    "fa": "ستون"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Row",
+    "tr": "Satır",
+    "fa": "ردیف"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Row, reversed",
+    "tr": "Satır, ters",
+    "fa": "ردیف، برعکس"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Put the buttons back in their default spot. Drag any of them to move the set.",
+    "tr": "Düğmeleri varsayılan yerlerine geri koy. Grubu taşımak için herhangi birini sürükle.",
+    "fa": "دکمه‌ها را به جای پیش‌فرضشان برگردان. هر کدام را بکش تا مجموعه جابه‌جا شود."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Quest item",
+    "tr": "Görev eşyası",
+    "fa": "آیتم کوئست"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The quest item button's size, before the scale. The switch beside it shows or hides the button.",
+    "tr": "Görev eşyası düğmesinin ölçek uygulanmadan önceki boyutu. Yanındaki anahtar düğmeyi gösterir ya da gizler.",
+    "fa": "اندازهٔ دکمهٔ آیتم کوئست، قبل از مقیاس. سوییچ کنارش دکمه را نشان می‌دهد یا مخفی می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The Hearthstone button's size, before the scale. The switch beside it shows or hides the button.",
+    "tr": "Hearthstone düğmesinin ölçek uygulanmadan önceki boyutu. Yanındaki anahtar düğmeyi gösterir ya da gizler.",
+    "fa": "اندازهٔ دکمهٔ Hearthstone، قبل از مقیاس. سوییچ کنارش دکمه را نشان می‌دهد یا مخفی می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The target button's size, before the scale. The switch beside it shows or hides the button.",
+    "tr": "Hedef düğmesinin ölçek uygulanmadan önceki boyutu. Yanındaki anahtar düğmeyi gösterir ya da gizler.",
+    "fa": "اندازهٔ دکمهٔ هدف، قبل از مقیاس. سوییچ کنارش دکمه را نشان می‌دهد یا مخفی می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The rare button's size, before the scale. The switch beside it shows or hides the button.",
+    "tr": "Nadir yaratık düğmesinin ölçek uygulanmadan önceki boyutu. Yanındaki anahtar düğmeyi gösterir ya da gizler.",
+    "fa": "اندازهٔ دکمهٔ ریر، قبل از مقیاس. سوییچ کنارش دکمه را نشان می‌دهد یا مخفی می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Bag",
+    "tr": "Çanta",
+    "fa": "کیف"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The bag space button's size (the cheapest junk, when your bags are nearly full), before the scale.",
+    "tr": "Çanta alanı düğmesinin (çantaların neredeyse dolduğunda en ucuz çöp eşya) ölçek uygulanmadan önceki boyutu.",
+    "fa": "اندازهٔ دکمهٔ فضای کیف (ارزان‌ترین آشغال، وقتی کیف‌هایت تقریباً پرند)، قبل از مقیاس."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Plate",
+    "tr": "Plaka",
+    "fa": "صفحه"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The plate behind each icon: the panel colour, a darker one, or none (the icon alone). The swatch sets your own colour and opacity.",
+    "tr": "Her simgenin arkasındaki plaka: panel rengi, daha koyu bir renk ya da hiçbiri (yalnızca simge). Renk kutusu kendi rengini ve opaklığını belirler.",
+    "fa": "صفحهٔ پشت هر آیکون: رنگ پنل، یکی تیره‌تر، یا هیچ‌کدام (فقط آیکون). نمونه‌رنگ رنگ و شفافیت خودت را تعیین می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Your own colour and opacity for the plate. Right-click to go back to the background's.",
+    "tr": "Plaka için kendi rengin ve opaklığın. Arka planınkine dönmek için sağ tıkla.",
+    "fa": "رنگ و شفافیت خودت برای صفحه. برای برگشت به مال پس‌زمینه راست‌کلیک کن."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The hairline round each button. Under the mouse it lights up either way. The swatch sets its colour, the cog its thickness.",
+    "tr": "Her düğmenin etrafındaki ince çizgi. Fare üzerindeyken her durumda parlar. Renk kutusu rengini, dişli simgesi kalınlığını belirler.",
+    "fa": "خط باریک دور هر دکمه. زیر موس در هر صورت روشن می‌شود. نمونه‌رنگ رنگش را تعیین می‌کند، چرخ‌دنده ضخامتش را."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Hover",
+    "tr": "Üzerine gelince",
+    "fa": "هاور"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "A glow round the quest item or Hearthstone button while it can be used now (in range, off cooldown), and round the rare button while a rare is up. It breathes unless Reduce motion is on. The swatch sets its colour.",
+    "tr": "Görev eşyası ya da Hearthstone düğmesi o an kullanılabilirken (menzilde, bekleme süresi dolmuş) etrafında, bir nadir yaratık ortaya çıkmışken de nadir yaratık düğmesinin etrafında bir parıltı. Hareketi azalt açık değilse nefes alır gibi atar. Renk kutusu rengini belirler.",
+    "fa": "درخششی دور دکمهٔ آیتم کوئست یا Hearthstone وقتی الان می‌شود از آن استفاده کرد (در برد، بیرون از کول‌داون)، و دور دکمهٔ ریر وقتی ریری هست. نفس می‌کشد مگر کاهش حرکت روشن باشد. نمونه‌رنگ رنگش را تعیین می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Name position",
+    "tr": "Ad konumu",
+    "fa": "جای نام"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The size of the names beside the target and rare buttons, against the theme's. The cog sets their outline.",
+    "tr": "Hedef ve nadir yaratık düğmelerinin yanındaki adların boyutu, tasarımınkine göre. Dış çizgilerini dişli simgesi belirler.",
+    "fa": "اندازهٔ نام‌های کنار دکمه‌های هدف و ریر، نسبت به مال تم. چرخ‌دنده دورخطشان را تعیین می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Who it targets",
+    "tr": "Kimi hedef aldığı",
+    "fa": "چه کسی را هدف گرفته"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Key binding",
+    "tr": "Tuş ataması",
+    "fa": "بایند کلید"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The key a button is bound to, in its top corner. The cog sets its size.",
+    "tr": "Bir düğmeye atanmış tuş, düğmenin üst köşesinde. Boyutunu dişli simgesi belirler.",
+    "fa": "کلیدی که دکمه به آن بایند شده، در گوشهٔ بالایش. چرخ‌دنده اندازه‌اش را تعیین می‌کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Floating & minimap",
+    "tr": "Yüzen düğme ve mini harita",
+    "fa": "شناور و مینی‌مپ"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The floating button's mark: Polestar's logo, or its emblem alone in your accent colour or in white.",
+    "tr": "Yüzen düğmenin işareti: Polestar'ın logosu ya da vurgu renginde veya beyaz renkte yalnızca amblemi.",
+    "fa": "نشان دکمهٔ شناور: لوگوی Polestar، یا فقط نشانش به رنگ تأکید تو یا سفید."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Disc",
+    "tr": "Disk",
+    "fa": "دیسک"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The round plate behind the floating button's icon. Off, the icon stands alone.",
+    "tr": "Yüzen düğmenin simgesinin arkasındaki yuvarlak plaka. Kapalıyken simge tek başına durur.",
+    "fa": "صفحهٔ گرد پشت آیکون دکمهٔ شناور. خاموش، آیکون تنها می‌ایستد."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The minimap button's size. The switch beside it shows it on the edge of the minimap. A minimap addon that gathers buttons may size it its own way.",
+    "tr": "Mini harita düğmesinin boyutu. Yanındaki anahtar onu mini haritanın kenarında gösterir. Düğmeleri bir araya toplayan bir mini harita eklentisi onu kendi bildiği gibi boyutlandırabilir.",
+    "fa": "اندازهٔ دکمهٔ مینی‌مپ. سوییچ کنارش آن را روی لبهٔ مینی‌مپ نشان می‌دهد. ادان مینی‌مپی که دکمه‌ها را جمع می‌کند ممکن است آن را به روش خودش اندازه کند."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Minimap icon",
+    "tr": "Mini harita simgesi",
+    "fa": "آیکون مینی‌مپ"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The minimap button's mark: Polestar's logo, or its emblem alone in your accent colour or in white.",
+    "tr": "Mini harita düğmesinin işareti: Polestar'ın logosu ya da vurgu renginde veya beyaz renkte yalnızca amblemi.",
+    "fa": "نشان دکمهٔ مینی‌مپ: لوگوی Polestar، یا فقط نشانش به رنگ تأکید تو یا سفید."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Bigger buttons with bigger names and key bindings.",
+    "tr": "Daha büyük adlar ve tuş atamalarıyla daha büyük düğmeler.",
+    "fa": "دکمه‌های بزرگ‌تر با نام‌ها و بایندهای کلید بزرگ‌تر."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The buttons side by side, their names below them.",
+    "tr": "Düğmeler yan yana, adları altlarında.",
+    "fa": "دکمه‌ها کنار هم، نام‌هایشان زیرشان."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Quiet",
+    "tr": "Sakin",
+    "fa": "آرام"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Half seen out of combat, no glow and no background plate.",
+    "tr": "Savaş dışında yarı görünür, parıltı ve arka plan plakası yok.",
+    "fa": "نیمه‌دیده بیرون از کامبت، بدون درخشش و بدون صفحهٔ پس‌زمینه."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The floating button's size. The switch beside it shows it: a small Polestar button you can put anywhere on the screen. Click to hide or show Polestar, right-click for a menu, drag to move it.",
+    "tr": "Yüzen düğmenin boyutu. Yanındaki anahtar onu gösterir: ekranda istediğin yere koyabileceğin küçük bir Polestar düğmesi. Polestar'ı gizlemek ya da göstermek için tıkla, menü için sağ tıkla, taşımak için sürükle.",
+    "fa": "اندازهٔ دکمهٔ شناور. سوییچ کنارش آن را نشان می‌دهد: دکمهٔ کوچک Polestar که می‌توانی هر جای صفحه بگذاری‌اش. کلیک کن تا Polestar مخفی یا نشان داده شود، برای منو راست‌کلیک کن، برای جابه‌جایی بکش."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The quest item, Hearthstone, target and rare buttons, the travel button on the arrow, the floating button and the minimap button.",
+    "tr": "Görev eşyası, Hearthstone, hedef ve nadir yaratık düğmeleri, oktaki yolculuk düğmesi, yüzen düğme ve mini harita düğmesi.",
+    "fa": "دکمه‌های آیتم کوئست، Hearthstone، هدف و ریر، دکمهٔ سفر روی فلش، دکمهٔ شناور و دکمهٔ مینی‌مپ."
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "Dock to window",
+    "tr": "Pencereye sabitle",
+    "fa": "چسبیدن به پنجره"
+  },
+  {
+    "group": "QoL/ButtonsOptions.lua",
+    "en": "The buttons sit in a row along the bottom of the guide window and move with it. While the window is hidden they float where you last put them.",
+    "tr": "Düğmeler rehber penceresinin altında bir sıra hâlinde durur ve pencereyle birlikte hareket eder. Pencere gizliyken en son bıraktığın yerde durur.",
+    "fa": "دکمه‌ها در ردیفی در امتداد پایین پنجرهٔ راهنمایی می‌نشینند و با آن جابه‌جا می‌شوند. وقتی پنجره مخفی است، جایی شناورند که آخرین بار گذاشتی‌شان."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Imported as %s, now in use.",
+    "tr": "%s olarak içe aktarıldı, şimdi kullanımda.",
+    "fa": "به‌صورت %s وارد شد، حالا در حال استفاده است."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Apply to the profile in use?",
+    "tr": "Kullanılan profile uygulansın mı?",
+    "fa": "روی پروفایل در حال استفاده اعمال شود؟"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "1 setting",
+    "tr": "1 ayar",
+    "fa": "1 تنظیم"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%d settings",
+    "tr": "%d ayar",
+    "fa": "%d تنظیم"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Paste a profile string here (Ctrl+V)",
+    "tr": "Bir profil kodunu buraya yapıştır (Ctrl+V)",
+    "fa": "رشتهٔ پروفایل را اینجا پیست کن (Ctrl+V)"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Copy",
+    "tr": "Kopyala",
+    "fa": "کپی"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Guiding",
+    "tr": "Rehberlik",
+    "fa": "راهنمایی کردن"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "This character keeps its own choice of profile. Off: it follows its class's profile, else the account's.",
+    "tr": "Bu karakter kendi profil seçimini korur. Kapalı: sınıfının profilini, o yoksa hesabın profilini izler.",
+    "fa": "این کاراکتر انتخاب پروفایل خودش را نگه می‌دارد. خاموش: از پروفایل کلاسش پیروی می‌کند، وگرنه مال اکانت."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every character of this class uses the profile in use, unless one has its own.",
+    "tr": "Kendi profili olanlar dışında bu sınıftaki her karakter kullanılan profili kullanır.",
+    "fa": "هر کاراکتر این کلاس از پروفایل در حال استفاده استفاده می‌کند، مگر یکی مال خودش را داشته باشد."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "New profile",
+    "tr": "Yeni profil",
+    "fa": "پروفایل جدید"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Name",
+    "tr": "Ad",
+    "fa": "نام"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Only this character uses it.",
+    "tr": "Yalnızca bu karakter kullanır.",
+    "fa": "فقط این کاراکتر از آن استفاده می‌کند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every %s uses it (the class's profile).",
+    "tr": "Her %s bunu kullanır (sınıfın profili).",
+    "fa": "هر %s از آن استفاده می‌کند (پروفایل کلاس)."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every character on this account uses it, unless one has its own.",
+    "tr": "Kendi profili olanlar dışında bu hesaptaki her karakter bunu kullanır.",
+    "fa": "هر کاراکتر روی این اکانت از آن استفاده می‌کند، مگر یکی مال خودش را داشته باشد."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Profiles",
+    "tr": "Profiller",
+    "fa": "پروفایل‌ها"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Create",
+    "tr": "Oluştur",
+    "fa": "ساختن"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%s of %s. Selected for you: copy it with Ctrl+C, then share it anywhere.",
+    "tr": "%s, %s profilinden. Kod senin için seçildi: Ctrl+C ile kopyala, sonra istediğin yerde paylaş.",
+    "fa": "%s از %s. برایت انتخاب شده: با Ctrl+C کپی‌اش کن، بعد هر جا به اشتراک بگذارش."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "and %d more",
+    "tr": "ve %d tane daha",
+    "fa": "و %d تای دیگر"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "A profile",
+    "tr": "Bir profil",
+    "fa": "یک پروفایل"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "the same as yours",
+    "tr": "seninkiyle aynı",
+    "fa": "همان مال تو"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "1 differs from %s",
+    "tr": "1 tanesi %s ile aynı değil",
+    "fa": "1 مورد با %s فرق دارد"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%d differ from %s",
+    "tr": "%d tanesi %s ile aynı değil",
+    "fa": "%d مورد با %s فرق دارند"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Left out, as this Polestar has no such setting or the value does not fit: %s",
+    "tr": "Bu Polestar sürümünde böyle bir ayar olmadığı ya da değer uymadığı için dışarıda bırakıldı: %s",
+    "fa": "کنار گذاشته شد، چون این Polestar چنین تنظیمی ندارد یا مقدار جور درنمی‌آید: %s"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Named sets of settings: one per character, class or the whole account, and strings to share them.",
+    "tr": "Adlandırılmış ayar setleri: karakter, sınıf ya da tüm hesap başına bir tane; ayrıca bunları paylaşmak için kodlar.",
+    "fa": "مجموعه‌های نام‌دار تنظیمات: یکی برای هر کاراکتر، کلاس یا کل اکانت، و رشته‌هایی برای به اشتراک گذاشتنشان."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "profile, profiles, export, import, share, string, copy settings, backup, per character, alts, class, switch, rename, delete",
+    "tr": "profil, profiller, dışa aktar, içe aktar, paylaş, kod, ayarları kopyala, yedek, karakter başına, diğer karakterler, sınıf, değiştir, yeniden adlandır, sil",
+    "fa": "پروفایل، پروفایل‌ها، خروجی گرفتن، وارد کردن، اشتراک‌گذاری، رشته، کپی تنظیمات، بکاپ، برای هر کاراکتر، آلت‌ها، کلاس، سوییچ، تغییر نام، حذف"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Delete this profile (asks first).",
+    "tr": "Bu profili sil (önce sorar).",
+    "fa": "این پروفایل را حذف کن (اول می‌پرسد)."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Give this profile another name.",
+    "tr": "Bu profile başka bir ad ver.",
+    "fa": "به این پروفایل نام دیگری بده."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Make a new profile from this one and use it.",
+    "tr": "Bundan yeni bir profil oluştur ve onu kullan.",
+    "fa": "از این یکی پروفایل جدیدی بساز و از آن استفاده کن."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Use this profile now.",
+    "tr": "Bu profili şimdi kullan.",
+    "fa": "حالا از این پروفایل استفاده کن."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Profile",
+    "tr": "Profil",
+    "fa": "پروفایل"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "The profile this character uses now.",
+    "tr": "Bu karakterin şu an kullandığı profil.",
+    "fa": "پروفایلی که این کاراکتر حالا از آن استفاده می‌کند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Pick another to switch to it.",
+    "tr": "Geçmek için başka birini seç.",
+    "fa": "یکی دیگر را انتخاب کن تا به آن سوییچ کنی."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "This character only",
+    "tr": "Yalnızca bu karakter",
+    "fa": "فقط این کاراکتر"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Whole class",
+    "tr": "Tüm sınıf",
+    "fa": "کل کلاس"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every %s uses the profile in use, unless one has its own.",
+    "tr": "Kendi profili olanlar dışında her %s kullanılan profili kullanır.",
+    "fa": "هر %s از پروفایل در حال استفاده استفاده می‌کند، مگر یکی مال خودش را داشته باشد."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Make a string",
+    "tr": "Kod oluştur",
+    "fa": "ساختن رشته"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Import as new",
+    "tr": "Yeni olarak içe aktar",
+    "fa": "وارد کردن به‌صورت جدید"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Apply to current",
+    "tr": "Geçerli profile uygula",
+    "fa": "اعمال روی فعلی"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Rename %s",
+    "tr": "Yeniden adlandır: %s",
+    "fa": "تغییر نام %s"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Copy of %s",
+    "tr": "%s kopyası",
+    "fa": "کپی %s"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every setting at its default",
+    "tr": "Tüm ayarlar varsayılan değerinde",
+    "fa": "هر تنظیم در پیش‌فرضش"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "1 setting off its default",
+    "tr": "Varsayılandan farklı 1 ayar",
+    "fa": "1 تنظیم بیرون از پیش‌فرضش"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%d settings off their defaults",
+    "tr": "Varsayılandan farklı %d ayar",
+    "fa": "%d تنظیم بیرون از پیش‌فرض‌هایشان"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every %s",
+    "tr": "Her %s",
+    "fa": "هر %s"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%d classes",
+    "tr": "%d sınıf",
+    "fa": "%d کلاس"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Whole account",
+    "tr": "Tüm hesap",
+    "fa": "کل اکانت"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "This character",
+    "tr": "Bu karakter",
+    "fa": "این کاراکتر"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Used by",
+    "tr": "Kullanan",
+    "fa": "استفاده‌شده توسط"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Click to see it below; Use switches to it.",
+    "tr": "Aşağıda görmek için tıkla; Kullan düğmesiyle ona geçersin.",
+    "fa": "کلیک کن تا پایین ببینی‌اش؛ استفاده به آن سوییچ می‌کند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Make a string of this profile to share it.",
+    "tr": "Paylaşmak için bu profilden bir kod oluştur.",
+    "fa": "از این پروفایل رشته‌ای بساز تا به اشتراک بگذاری‌اش."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Click a profile to see it below: Use switches to it. The last card makes a new one.",
+    "tr": "Aşağıda görmek için bir profile tıkla; Kullan düğmesiyle ona geçersin. Son kart yeni bir profil oluşturur.",
+    "fa": "روی یک پروفایل کلیک کن تا پایین ببینی‌اش: استفاده به آن سوییچ می‌کند. آخرین کارت یکی جدید می‌سازد."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Who uses this profile: this character, a class (Whole class) or the whole account (every character without a profile of its own or its class's). Another character's own choice shows on that character.",
+    "tr": "Bu profili kimin kullandığı: bu karakter, bir sınıf (Tüm sınıf) ya da tüm hesap (kendine ait ya da sınıfına ait profili olmayan her karakter). Başka bir karakterin kendi seçimi o karakterde görünür.",
+    "fa": "چه کسی از این پروفایل استفاده می‌کند: این کاراکتر، یک کلاس (کل کلاس) یا کل اکانت (هر کاراکتر بدون پروفایل خودش یا مال کلاسش). انتخاب خود کاراکتر دیگری روی آن کاراکتر نشان داده می‌شود."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Settings changed",
+    "tr": "Değiştirilen ayarlar",
+    "fa": "تنظیمات تغییرکرده"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "The settings of this profile that are off their defaults.",
+    "tr": "Bu profilin varsayılandan farklı ayarları.",
+    "fa": "تنظیمات این پروفایل که بیرون از پیش‌فرض‌هایشان هستند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "The profile the string is made of.",
+    "tr": "Kodun oluşturulduğu profil.",
+    "fa": "پروفایلی که رشته از آن ساخته می‌شود."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Empty the box.",
+    "tr": "Kutuyu boşalt.",
+    "fa": "جعبه را خالی کن."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "One key or button, not two.",
+    "tr": "İki değil, tek bir tuş ya da düğme.",
+    "fa": "یک کلید یا دکمه، نه دو تا."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "The game's gamepad setup holds the gamepad's buttons: press a keyboard key.",
+    "tr": "Oyunun kumanda ayarı kumandanın düğmelerini kullanıyor: klavyeden bir tuşa bas.",
+    "fa": "تنظیمات گیم‌پد بازی دکمه‌های گیم‌پد را نگه می‌دارد: یک کلید کیبورد را فشار بده."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%s is taken (%s): press another key, or Escape.",
+    "tr": "%s kullanımda (%s): başka bir tuşa ya da Escape'e bas.",
+    "fa": "%s گرفته شده (%s): کلید دیگری را فشار بده، یا Escape."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Its key",
+    "tr": "Profil tuşu",
+    "fa": "کلیدش"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Click, then press the key (or gamepad button) that switches to this profile; right-click takes it away. It works out of combat.",
+    "tr": "Tıkla, sonra bu profile geçiren tuşa (ya da kumanda düğmesine) bas; sağ tık onu kaldırır. Savaş dışında çalışır.",
+    "fa": "کلیک کن، بعد کلیدی (یا دکمهٔ گیم‌پدی) را فشار بده که به این پروفایل سوییچ می‌کند؛ راست‌کلیک آن را برمی‌دارد. بیرون از کامبت کار می‌کند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Press a key...",
+    "tr": "Bir tuşa bas...",
+    "fa": "کلیدی را فشار بده..."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Set a key",
+    "tr": "Tuş ata",
+    "fa": "تعیین کلید"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%s takes the string's settings in the parts ticked: %s. The rest stays as it is, and Undo puts it back.",
+    "tr": "%s, kodun işaretli bölümlerindeki ayarları alır: %s. Geri kalanı olduğu gibi kalır; Geri al da eski haline getirir.",
+    "fa": "%s تنظیمات رشته را در بخش‌های تیک‌خورده می‌گیرد: %s. بقیه همان‌طور که هست می‌ماند، و برگرداندن آن را برمی‌گرداند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Applied to %s: %s.",
+    "tr": "%s profiline uygulandı: %s.",
+    "fa": "روی %s اعمال شد: %s."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "1 setting changed",
+    "tr": "1 ayar değişti",
+    "fa": "1 تنظیم تغییر کرد"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%d settings changed",
+    "tr": "%d ayar değişti",
+    "fa": "%d تنظیم تغییر کردند"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Undone: %s is gone and %s is in use again.",
+    "tr": "Geri alındı: %s kaldırıldı, %s yeniden kullanımda.",
+    "fa": "برگردانده شد: %s رفته و %s دوباره در حال استفاده است."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Undone: %s is as it was.",
+    "tr": "Geri alındı: %s eskisi gibi.",
+    "fa": "برگردانده شد: %s همان‌طور است که بود."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Tick every part.",
+    "tr": "Tüm bölümleri işaretle.",
+    "fa": "همهٔ بخش‌ها را تیک بزن."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Untick every part.",
+    "tr": "Tüm bölümlerin işaretini kaldır.",
+    "fa": "تیک همهٔ بخش‌ها را بردار."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Skin only",
+    "tr": "Yalnızca tema",
+    "fa": "فقط اسکین"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Only Skin & colours.",
+    "tr": "Yalnızca Tema ve renkler.",
+    "fa": "فقط اسکین و رنگ‌ها."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Skin & fonts",
+    "tr": "Tema ve yazı tipleri",
+    "fa": "اسکین و فونت‌ها"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Skin & colours and Fonts & text size.",
+    "tr": "Tema ve renkler ile Yazı tipleri ve metin boyutu.",
+    "fa": "اسکین و رنگ‌ها و فونت‌ها و اندازهٔ متن."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "A line of text holding the parts ticked above, from the profile chosen, to paste anywhere.",
+    "tr": "Seçilen profilden, yukarıda işaretli bölümleri içeren ve istediğin yere yapıştırabileceğin tek satırlık bir metin.",
+    "fa": "خطی از متن که بخش‌های تیک‌خوردهٔ بالا را نگه می‌دارد، از پروفایل انتخاب‌شده، تا هر جا پیست شود."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "A new profile with the string's settings in the parts ticked, every other setting at its default. Polestar switches to it.",
+    "tr": "İşaretli bölümlerde kodun ayarlarını taşıyan, diğer tüm ayarları varsayılan olan yeni bir profil. Polestar ona geçer.",
+    "fa": "پروفایل جدیدی با تنظیمات رشته در بخش‌های تیک‌خورده، هر تنظیم دیگر در پیش‌فرضش. Polestar به آن سوییچ می‌کند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "The string's settings in the parts ticked into the profile in use; everything else stays as it is. Asks first.",
+    "tr": "Kodun işaretli bölümlerdeki ayarlarını kullanılan profile aktarır; geri kalan her şey olduğu gibi kalır. Önce sorar.",
+    "fa": "تنظیمات رشته در بخش‌های تیک‌خورده به پروفایل در حال استفاده؛ همه‌چیز دیگر همان‌طور که هست می‌ماند. اول می‌پرسد."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Puts back what that import changed.",
+    "tr": "O içe aktarmanın değiştirdiklerini geri alır.",
+    "fa": "آنچه آن وارد کردن تغییر داد را برمی‌گرداند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "At defaults",
+    "tr": "Varsayılanda",
+    "fa": "در پیش‌فرض‌ها"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Every setting here is at its default, so taking this part puts the defaults back.",
+    "tr": "Buradaki tüm ayarlar varsayılan değerinde, bu yüzden bu bölümü almak varsayılanları geri getirir.",
+    "fa": "هر تنظیم اینجا در پیش‌فرضش است، پس گرفتن این بخش پیش‌فرض‌ها را برمی‌گرداند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Window positions stay out unless you tick them: on another screen, frames you dragged can land in odd places.",
+    "tr": "Pencere konumları sen işaretlemedikçe dışarıda kalır: başka bir ekranda, sürüklediğin çerçeveler tuhaf yerlere düşebilir.",
+    "fa": "جای پنجره‌ها بیرون می‌ماند مگر تیکشان بزنی: روی صفحهٔ دیگر، فریم‌هایی که کشیدی می‌توانند در جاهای عجیب فرود بیایند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "No settings in it: the parts ticked are at their defaults, so taking it puts the defaults back.",
+    "tr": "İçinde ayar yok: işaretli bölümler varsayılan değerlerinde, bu yüzden onu almak varsayılanları geri getirir.",
+    "fa": "تنظیمی در آن نیست: بخش‌های تیک‌خورده در پیش‌فرض‌هایشان هستند، پس گرفتنش پیش‌فرض‌ها را برمی‌گرداند."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Tick the parts to share and pick the profile, then make the string.",
+    "tr": "Paylaşılacak bölümleri işaretle ve profili seç, sonra kodu oluştur.",
+    "fa": "بخش‌هایی را که می‌خواهی به اشتراک بگذاری تیک بزن و پروفایل را انتخاب کن، بعد رشته را بساز."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "1 change",
+    "tr": "1 değişiklik",
+    "fa": "1 تغییر"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "%d changes",
+    "tr": "%d değişiklik",
+    "fa": "%d تغییر"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Same as yours",
+    "tr": "Seninkiyle aynı",
+    "fa": "همان مال تو"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Nothing here differs from yours.",
+    "tr": "Buradaki hiçbir şey seninkinden farklı değil.",
+    "fa": "هیچ‌چیز اینجا با مال تو فرق ندارد."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "The positions were made on another screen or UI scale, so Window positions starts unticked: tick it to take them anyway.",
+    "tr": "Konumlar başka bir ekranda ya da arayüz ölçeğinde oluşturulmuş, bu yüzden Pencere konumları işaretsiz başlar: yine de almak için işaretle.",
+    "fa": "جای‌ها روی صفحه یا مقیاس UI دیگری ساخته شده‌اند، پس جای پنجره‌ها بدون تیک شروع می‌شود: تیکش بزن تا به هر حال آن‌ها را بگیری."
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Start from",
+    "tr": "Temel al",
+    "fa": "شروع از"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Your current settings",
+    "tr": "Şu anki ayarların",
+    "fa": "تنظیمات فعلی تو"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Defaults",
+    "tr": "Varsayılanlar",
+    "fa": "پیش‌فرض‌ها"
+  },
+  {
+    "group": "UI/Profiles.lua",
+    "en": "Your current settings: the new profile is a copy of the one in use, window positions, skin and all. Defaults: every setting at its default.",
+    "tr": "Şu anki ayarların: yeni profil, pencere konumları ve tema dahil her şeyiyle kullanılan profilin bir kopyasıdır. Varsayılanlar: tüm ayarlar varsayılan değerinde.",
+    "fa": "تنظیمات فعلی تو: پروفایل جدید کپی مال در حال استفاده است، جای پنجره‌ها، اسکین و همه‌چیز. پیش‌فرض‌ها: هر تنظیم در پیش‌فرضش."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Turn in %s",
+    "tr": "%s görevini teslim et",
+    "fa": "تحویل %s"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Areas",
+    "tr": "Alanlar",
+    "fa": "منطقه‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Factions",
+    "tr": "Fraksiyonlar",
+    "fa": "فکشن‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Achievements",
+    "tr": "Başarımlar",
+    "fa": "اچیومنت‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Warnings",
+    "tr": "Uyarılar",
+    "fa": "هشدارها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Colour",
+    "tr": "Renk",
+    "fa": "رنگ"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Names & status",
+    "tr": "Adlar ve durum",
+    "fa": "نام‌ها و وضعیت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Heading font",
+    "tr": "Başlık yazı tipi",
+    "fa": "فونت عنوان"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Window titles, step titles and section headings: the text's font (the default), or one of their own.",
+    "tr": "Pencere başlıkları, adım başlıkları ve bölüm başlıkları: metnin yazı tipi (varsayılan) ya da kendilerine ait bir yazı tipi.",
+    "fa": "عنوان‌های پنجره، عنوان‌های مرحله و سرتیترهای بخش: فونت متن (پیش‌فرض)، یا یکی مال خودشان."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Same as the text",
+    "tr": "Metinle aynı",
+    "fa": "همان متن"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Heading size",
+    "tr": "Başlık boyutu",
+    "fa": "اندازهٔ عنوان"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "A dark outline round every Polestar letter, for text that holds over any background.",
+    "tr": "Her Polestar harfinin etrafında koyu bir dış çizgi; metin her arka planda okunur kalsın diye.",
+    "fa": "دورخط تیره دور هر حرف Polestar، برای متنی که روی هر پس‌زمینه‌ای نگه داشته شود."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The shadow under every Polestar letter: the skin's, a soft one, the game's hard one, or none.",
+    "tr": "Her Polestar harfinin altındaki gölge: temanınki, yumuşak bir gölge, oyunun sert gölgesi ya da hiçbiri.",
+    "fa": "سایه زیر هر حرف Polestar: مال اسکین، یکی ملایم، مال سخت بازی، یا هیچ‌کدام."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The skin's",
+    "tr": "Temadaki gibi",
+    "fa": "مال اسکین"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Hard",
+    "tr": "Sert",
+    "fa": "سخت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Frames",
+    "tr": "Çerçeveler",
+    "fa": "فریم‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Hairlines",
+    "tr": "İnce çizgiler",
+    "fa": "خط‌های باریک"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The faint blue light under the top of each window's band.",
+    "tr": "Her pencerenin üst bandının altındaki soluk mavi ışık.",
+    "fa": "نور آبی کم‌رنگ زیر بالای نوار هر پنجره."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Accent rim",
+    "tr": "Vurgu kenarı",
+    "fa": "لبهٔ رنگ تأکید"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The lit accent line along the top edge of Polestar's windows, and the light it throws.",
+    "tr": "Polestar pencerelerinin üst kenarı boyunca uzanan ışıklı vurgu çizgisi ve yaydığı ışık.",
+    "fa": "خط روشن رنگ تأکید در امتداد لبهٔ بالای پنجره‌های Polestar، و نوری که می‌اندازد."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Objects",
+    "tr": "Nesneler",
+    "fa": "ابجکت‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Skills",
+    "tr": "Beceriler",
+    "fa": "اسکیل‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Spells",
+    "tr": "Büyüler",
+    "fa": "اسپل‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Success",
+    "tr": "Başarı",
+    "fa": "موفقیت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Danger",
+    "tr": "Tehlike",
+    "fa": "خطر"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The colour these are drawn in, everywhere Polestar names them. A colour too dark to read is lifted until it does.",
+    "tr": "Polestar'ın bunları andığı her yerde çizildikleri renk. Okunamayacak kadar koyu bir renk, okunur hale gelene kadar açılır.",
+    "fa": "رنگی که این‌ها با آن کشیده می‌شوند، هر جا Polestar نامشان را می‌برد. رنگی که برای خواندن زیادی تیره است بلند می‌شود تا خوانده شود."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The look every Polestar window shares: skin, colours, type, frames and motion.",
+    "tr": "Tüm Polestar pencerelerinin paylaştığı görünüm: tema, renkler, yazı, çerçeveler ve hareket.",
+    "fa": "ظاهری که هر پنجرهٔ Polestar به اشتراک می‌گذارد: اسکین، رنگ‌ها، تایپ، فریم‌ها و حرکت."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Apply %s's layout",
+    "tr": "%s yerleşimini uygula",
+    "fa": "اعمال چیدمان %s"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Changes the settings this skin recommends; Undo puts them back.",
+    "tr": "Bu temanın önerdiği ayarları değiştirir; Geri al onları eski haline getirir.",
+    "fa": "تنظیماتی را که این اسکین توصیه می‌کند عوض می‌کند؛ برگرداندن آن‌ها را برمی‌گرداند."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Undo layout",
+    "tr": "Yerleşimi geri al",
+    "fa": "برگرداندن چیدمان"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Puts back every setting the skin's layout changed.",
+    "tr": "Temanın yerleşiminin değiştirdiği tüm ayarları eski haline getirir.",
+    "fa": "هر تنظیمی را که چیدمان اسکین عوض کرد برمی‌گرداند."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Panels",
+    "tr": "Paneller",
+    "fa": "پنل‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The raised panels inside a window: setting groups, menus, cards and toasts, with their opacity.",
+    "tr": "Bir pencerenin içindeki kabarık paneller: ayar grupları, menüler, kartlar ve bildirimler, opaklıklarıyla birlikte.",
+    "fa": "پنل‌های برجسته داخل یک پنجره: گروه‌های تنظیم، منوها، کارت‌ها و کارت‌های هشدار، با شفافیتشان."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Sidebar",
+    "tr": "Kenar çubuğu",
+    "fa": "سایدبار"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The sidebar of the settings window and the guide menu, with its opacity.",
+    "tr": "Ayarlar penceresinin ve rehber menüsünün kenar çubuğu, opaklığıyla birlikte.",
+    "fa": "سایدبار پنجرهٔ تنظیمات و منوی راهنمایی، با شفافیتش."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Titles and headings, against the text size.",
+    "tr": "Başlıklar ve ara başlıklar, metin boyutuna göre.",
+    "fa": "عنوان‌ها و سرتیترها، نسبت به اندازهٔ متن."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Small print",
+    "tr": "Küçük yazılar",
+    "fa": "چاپ ریز"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Secondary lines, captions, chips and counters, against the text size.",
+    "tr": "İkincil satırlar, alt yazılar, etiketler ve sayaçlar, metin boyutuna göre.",
+    "fa": "خط‌های ثانویه، کپشن‌ها، چیپ‌ها و شمارنده‌ها، نسبت به اندازهٔ متن."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Text colour",
+    "tr": "Metin rengi",
+    "fa": "رنگ متن"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Titles, goals and labels. Text always stays legible: a colour too dark to read is lifted until it does.",
+    "tr": "Başlıklar, hedefler ve etiketler. Metin her zaman okunur kalır: okunamayacak kadar koyu bir renk, okunur hale gelene kadar açılır.",
+    "fa": "عنوان‌ها، هدف‌ها و لیبل‌ها. متن همیشه خوانا می‌ماند: رنگی که برای خواندن زیادی تیره است بلند می‌شود تا خوانده شود."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Secondary",
+    "tr": "İkincil",
+    "fa": "ثانویه"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Descriptions, zone names and secondary lines.",
+    "tr": "Açıklamalar, bölge adları ve ikincil satırlar.",
+    "fa": "توضیح‌ها، نام‌های زون و خط‌های ثانویه."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Muted",
+    "tr": "Soluk",
+    "fa": "کم‌رنگ"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Finished goals, hints and counts.",
+    "tr": "Tamamlanan hedefler, ipuçları ve sayılar.",
+    "fa": "هدف‌های تمام‌شده، راهنمایی‌ها و شمارش‌ها."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Names",
+    "tr": "Adlar",
+    "fa": "نام‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Frame & motion",
+    "tr": "Çerçeve ve hareket",
+    "fa": "فریم و حرکت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "How dark the window shadow falls, against the skin's.",
+    "tr": "Pencere gölgesinin ne kadar koyu düştüğü, temanınkine göre.",
+    "fa": "سایهٔ پنجره چقدر تیره می‌افتد، نسبت به مال اسکین."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "How bright the stars in the band shine; at 0% the sky alone.",
+    "tr": "Banttaki yıldızların ne kadar parlak ışıldadığı; %0'da yalnızca gökyüzü.",
+    "fa": "ستاره‌های نوار چقدر روشن می‌درخشند؛ در 0% فقط آسمان."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Haze",
+    "tr": "Pus",
+    "fa": "مه"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "How strongly the thin lines between rows and round panels show, against the skin's.",
+    "tr": "Satırlar arasındaki ve panellerin etrafındaki ince çizgilerin ne kadar belirgin göründüğü, temanınkine göre.",
+    "fa": "خط‌های باریک بین ردیف‌ها و دور پنل‌ها چقدر پررنگ نشان داده می‌شوند، نسبت به مال اسکین."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Game menu button",
+    "tr": "Oyun menüsü düğmesi",
+    "fa": "دکمهٔ منوی بازی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Speed",
+    "tr": "Hız",
+    "fa": "سرعت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "How fast Polestar's windows slide, fade and pop: 2x takes half the time.",
+    "tr": "Polestar pencerelerinin ne kadar hızlı kaydığı, solduğu ve belirdiği: 2x yarı sürede yapar.",
+    "fa": "پنجره‌های Polestar چقدر سریع می‌لغزند، محو می‌شوند و می‌پرند: 2x نصف زمان را می‌گیرد."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Variant",
+    "tr": "Varyant",
+    "fa": "نسخه"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "This skin comes in several versions: pick yours. Each skin keeps its own.",
+    "tr": "Bu temanın birkaç sürümü var: kendininkini seç. Her tema kendi seçimini hatırlar.",
+    "fa": "این اسکین در چند نسخه می‌آید: مال خودت را انتخاب کن. هر اسکین مال خودش را نگه می‌دارد."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "From the addon %s",
+    "tr": "%s adlı eklentiden",
+    "fa": "از ادان %s"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Quest log",
+    "tr": "Görev günlüğü",
+    "fa": "لاگ کوئست"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Quest items",
+    "tr": "Görev eşyaları",
+    "fa": "آیتم‌های کوئست"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Quest data",
+    "tr": "Görev verileri",
+    "fa": "دادهٔ کوئست"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Install & updates",
+    "tr": "Kurulum ve güncellemeler",
+    "fa": "نصب و آپدیت‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "All alerts",
+    "tr": "Tüm uyarılar",
+    "fa": "همهٔ هشدارها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Step text",
+    "tr": "Adım metni",
+    "fa": "متن مرحله"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Step spacing",
+    "tr": "Adım aralığı",
+    "fa": "فاصلهٔ مرحله"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Progress & pace",
+    "tr": "İlerleme ve tempo",
+    "fa": "پیشرفت و سرعت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Dynamic Questing and pause:",
+    "tr": "Dinamik görev yapma ve duraklatma:",
+    "fa": "Dynamic Questing و توقف:"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Compact instance tracker",
+    "tr": "Kompakt zindan takipçisi",
+    "fa": "ترکر فشردهٔ اینستنس"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Quest data for markers and tooltips",
+    "tr": "İşaretler ve ipuçları için görev verileri",
+    "fa": "دادهٔ کوئست برای مارکرها و تول‌تیپ‌ها"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Which way to walk",
+    "tr": "Yürüme yönü",
+    "fa": "کدام طرف راه بروی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Stars in the band",
+    "tr": "Banttaki yıldızlar",
+    "fa": "ستاره‌ها در نوار"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Boosted Rest timer",
+    "tr": "Boosted Rest sayacı",
+    "fa": "تایمر استراحت تقویت‌شده"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Suggestion stays for",
+    "tr": "Önerinin kalma süresi",
+    "fa": "پیشنهاد می‌ماند برای"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Check my party's Polestar version",
+    "tr": "Grubumun Polestar sürümünü kontrol et",
+    "fa": "نسخهٔ Polestar پارتی‌ام را چک کن"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Compact card",
+    "tr": "Kompakt kart",
+    "fa": "کارت فشرده"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Skipped quests line",
+    "tr": "Atlanan görevler satırı",
+    "fa": "خط کوئست‌های ردشده"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Whole window opacity",
+    "tr": "Tüm pencerenin opaklığı",
+    "fa": "شفافیت کل پنجره"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Opacity when not pointed at",
+    "tr": "İmleç üzerinde değilken opaklık",
+    "fa": "شفافیت وقتی به آن اشاره نشده"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Your other characters",
+    "tr": "Diğer karakterlerin",
+    "fa": "کاراکترهای دیگرت"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "With nowhere to go",
+    "tr": "Gidilecek yer yokken",
+    "fa": "بدون جایی برای رفتن"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Animation speed",
+    "tr": "Animasyon hızı",
+    "fa": "سرعت انیمیشن"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Where it shows",
+    "tr": "Nerede göründüğü",
+    "fa": "کجا نشان داده می‌شود"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Quest items to buy at the auction house",
+    "tr": "Auction House'tan alınacak görev eşyaları",
+    "fa": "آیتم‌های کوئست برای خریدن در Auction House"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The way to the goal on the minimap. Off keeps the guide pin there and the line on the world map.",
+    "tr": "Mini haritada hedefe giden yol. Kapalıyken rehber işareti orada, çizgi de dünya haritasında kalır.",
+    "fa": "راه رسیدن به هدف روی مینی‌مپ. خاموش پین راهنمایی را آنجا و خط را روی نقشهٔ دنیا نگه می‌دارد."
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Text shadow",
+    "tr": "Metin gölgesi",
+    "fa": "سایهٔ متن"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Shadow strength",
+    "tr": "Gölge gücü",
+    "fa": "قدرت سایه"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "More looks",
+    "tr": "Diğer görünümler",
+    "fa": "ظاهرهای بیشتر"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Game looks",
+    "tr": "Oyun görünümleri",
+    "fa": "ظاهرهای بازی"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "Polestar looks",
+    "tr": "Polestar görünümleri",
+    "fa": "ظاهرهای Polestar"
+  },
+  {
+    "group": "UI/Looks/Theme.lua",
+    "en": "The size of Polestar's text, apart from the window scale. The guide window has its own, on its page. Changes at once. Right-click to reset.",
+    "tr": "Polestar metninin boyutu, pencere ölçeğinden bağımsız. Rehber penceresinin kendi ayarı kendi sayfasında. Hemen değişir. Sıfırlamak için sağ tıkla.",
+    "fa": "اندازهٔ متن Polestar، جدا از مقیاس پنجره. پنجرهٔ راهنمایی مال خودش را دارد، در صفحه‌اش. فوراً عوض می‌شود. برای ریست راست‌کلیک کن."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Marshal Dughan",
+    "tr": "Marshal Dughan",
+    "fa": "Marshal Dughan"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Kobolds drop Gold Dust too: keep what you loot on the way.",
+    "tr": "Kobold'lar da Gold Dust düşürür: yolda topladığın ganimeti sakla.",
+    "fa": "Koboldها Gold Dust هم دراپ می‌کنند: هر چه در راه لوت می‌کنی نگه دار."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Kobold Camp Cleanup",
+    "tr": "Kobold Camp Cleanup",
+    "fa": "Kobold Camp Cleanup"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "With Transparent, how the text stands out from the world: a thin outline, a thick one, or the drop shadow alone.",
+    "tr": "Saydam seçiliyken metnin dünyadan nasıl ayrıştığı: ince bir dış çizgi, kalın bir dış çizgi ya da yalnızca alt gölge.",
+    "fa": "با شفاف، متن چطور از دنیا جدا می‌ایستد: دورخط باریک، یکی ضخیم، یا فقط سایهٔ افتاده."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Shadow only",
+    "tr": "Yalnızca gölge",
+    "fa": "فقط سایه"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How wide the guide window is. You can also drag its bottom-right corner.",
+    "tr": "Rehber penceresinin genişliği. Sağ alt köşesini sürükleyerek de değiştirebilirsin.",
+    "fa": "پنجرهٔ راهنمایی چقدر پهن است. می‌توانی گوشهٔ پایین‌راستش را هم بکشی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Every window's",
+    "tr": "Tüm pencerelerdeki gibi",
+    "fa": "مال هر پنجره"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Dividers",
+    "tr": "Ayırıcılar",
+    "fa": "جداکننده‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The thin lines between the tabs, the step bar and the window's sections.",
+    "tr": "Sekmeler, adım çubuğu ve pencerenin bölümleri arasındaki ince çizgiler.",
+    "fa": "خط‌های باریک بین تب‌ها، نوار مرحله و بخش‌های پنجره."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The window fades to this while the cursor is away from it, and comes back in full when you point at it. 100% keeps it as it is.",
+    "tr": "İmleç pencereden uzaktayken pencere bu değere kadar soluklaşır, imleci üzerine getirince tamamen geri gelir. %100 onu olduğu gibi bırakır.",
+    "fa": "پنجره وقتی کرسر از آن دور است تا این محو می‌شود، و وقتی به آن اشاره می‌کنی کامل برمی‌گردد. 100% آن را همان‌طور که هست نگه می‌دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The window hides on a flight path and comes back when you land.",
+    "tr": "Pencere uçuş sırasında gizlenir, indiğinde geri gelir.",
+    "fa": "پنجره روی مسیر پرواز مخفی می‌شود و وقتی فرود می‌آیی برمی‌گردد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The name of the person to talk to now, or the step's place, at the top of the card.",
+    "tr": "Kartın üstünde, şimdi konuşulacak kişinin adı ya da adımın yeri.",
+    "fa": "نام کسی که حالا باید با او حرف بزنی، یا جای مرحله، در بالای کارت."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The goal lines of the step and of While you're here.",
+    "tr": "Adımın ve Hazır buradayken bölümünün hedef satırları.",
+    "fa": "خط‌های هدف مرحله و حالا که اینجایی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The lines under a goal, where the person is, the summary lines and Then:.",
+    "tr": "Bir hedefin altındaki satırlar, kişinin nerede olduğu, özet satırları ve Sonra:.",
+    "fa": "خط‌های زیر یک هدف، جایی که شخص هست، خط‌های خلاصه و سپس:."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The tabs, the step number, the guide's title, Skip and the percent.",
+    "tr": "Sekmeler, adım numarası, rehberin başlığı, Atla ve yüzde.",
+    "fa": "تب‌ها، شمارهٔ مرحله، عنوان راهنمایی، رد کردن و درصد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Line spacing",
+    "tr": "Satır aralığı",
+    "fa": "فاصلهٔ خط‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Extra room between the wrapped lines of a goal, its details and the tip.",
+    "tr": "Bir hedefin kaydırılan satırları, ayrıntıları ve tavsiye arasındaki ek boşluk.",
+    "fa": "فضای اضافه بین خط‌های پیچیدهٔ یک هدف، جزئیاتش و نکته."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Goal spacing",
+    "tr": "Hedef aralığı",
+    "fa": "فاصلهٔ هدف‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Extra room above and below each goal.",
+    "tr": "Her hedefin üstünde ve altında ek boşluk.",
+    "fa": "فضای اضافه بالا و پایین هر هدف."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Room between the window's edges and its text, on top of the skin's.",
+    "tr": "Pencerenin kenarlarıyla metni arasındaki boşluk, temanınkine ek olarak.",
+    "fa": "فضای بین لبه‌های پنجره و متنش، روی مال اسکین."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Glyphs",
+    "tr": "Glifler",
+    "fa": "گلیف‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Tick boxes",
+    "tr": "Onay kutuları",
+    "fa": "جعبه‌های تیک"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The tick box at the right of each goal.",
+    "tr": "Her hedefin sağındaki onay kutusu.",
+    "fa": "جعبهٔ تیک سمت راست هر هدف."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Parts",
+    "tr": "Öğeler",
+    "fa": "بخش‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The tabs of the open guides above the step bar. Off: the step bar names the guide, and the guide menu switches guides.",
+    "tr": "Adım çubuğunun üstündeki açık rehberlerin sekmeleri. Kapalı: adım çubuğu rehberin adını gösterir, rehberler arasında rehber menüsünden geçilir.",
+    "fa": "تب‌های راهنمایی‌های باز بالای نوار مرحله. خاموش: نوار مرحله راهنمایی را نام می‌برد، و منوی راهنمایی راهنمایی‌ها را سوییچ می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Tab height",
+    "tr": "Sekme yüksekliği",
+    "fa": "ارتفاع تب"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How tall the tab bar is.",
+    "tr": "Sekme çubuğunun yüksekliği.",
+    "fa": "نوار تب چقدر بلند است."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Step bar height",
+    "tr": "Adım çubuğu yüksekliği",
+    "fa": "ارتفاع نوار مرحله"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How tall the bar with the step number, Skip and the menu is.",
+    "tr": "Adım numarası, Atla ve menünün bulunduğu çubuğun yüksekliği.",
+    "fa": "نواری که شمارهٔ مرحله، رد کردن و منو را دارد چقدر بلند است."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Step number",
+    "tr": "Adım numarası",
+    "fa": "شمارهٔ مرحله"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The step number with its previous and next arrows.",
+    "tr": "Önceki ve sonraki oklarıyla birlikte adım numarası.",
+    "fa": "شمارهٔ مرحله با فلش‌های قبلی و بعدی‌اش."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Guide title",
+    "tr": "Rehber başlığı",
+    "fa": "عنوان راهنمایی"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The guide's name in the step bar, shown when no tab names it.",
+    "tr": "Adım çubuğundaki rehber adı; hiçbir sekme onu göstermediğinde görünür.",
+    "fa": "نام راهنمایی در نوار مرحله، وقتی هیچ تبی نامش را نمی‌برد نشان داده می‌شود."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Skip in the step bar. The guide menu still skips a step.",
+    "tr": "Adım çubuğundaki Atla. Rehber menüsünden yine de adım atlanabilir.",
+    "fa": "رد کردن در نوار مرحله. منوی راهنمایی هنوز مرحله‌ای را رد می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The bug button that reports a problem with the step. The guide menu still has it.",
+    "tr": "Adımla ilgili bir sorunu bildiren böcek düğmesi. Rehber menüsünde yine bulunur.",
+    "fa": "دکمهٔ باگی که مشکلی در مرحله را گزارش می‌کند. منوی راهنمایی هنوز آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Target bar",
+    "tr": "Hedef çubuğu",
+    "fa": "نوار هدف"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The bar at the left edge of the goal or person the arrow points to.",
+    "tr": "Okun gösterdiği hedefin ya da kişinin sol kenarındaki çubuk.",
+    "fa": "نوار لبهٔ چپ هدف یا شخصی که فلش به آن اشاره می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Progress bar",
+    "tr": "İlerleme çubuğu",
+    "fa": "نوار پیشرفت"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The guide's progress at the bottom of the window.",
+    "tr": "Pencerenin altında rehberin ilerlemesi.",
+    "fa": "پیشرفت راهنمایی در پایین پنجره."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Percent",
+    "tr": "Yüzde",
+    "fa": "درصد"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The percent beside the progress bar.",
+    "tr": "İlerleme çubuğunun yanındaki yüzde.",
+    "fa": "درصد کنار نوار پیشرفت."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Pace line",
+    "tr": "Tempo satırı",
+    "fa": "خط سرعت"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The line above the progress bar: on pace for a level by a step, or how far behind the route you are.",
+    "tr": "İlerleme çubuğunun üstündeki satır: bir seviyeye belirli bir adımda ulaşma temposunda olup olmadığın ya da rotanın ne kadar gerisinde kaldığın.",
+    "fa": "خط بالای نوار پیشرفت: در سرعت رسیدن به یک لول تا یک مرحله، یا چقدر از مسیر عقب هستی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The next person or step slides up into place as it fades in. Off: it is simply there.",
+    "tr": "Sonraki kişi ya da adım belirirken yukarı kayarak yerine oturur. Kapalı: doğrudan belirir.",
+    "fa": "شخص یا مرحلهٔ بعدی همان‌طور که محو می‌شود سر جایش می‌لغزد. خاموش: فقط آنجاست."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A goal you finish shuts like a drawer into the done line. Off: it fades and goes.",
+    "tr": "Tamamladığın bir hedef çekmece gibi kapanıp tamamlananlar satırına girer. Kapalı: solup kaybolur.",
+    "fa": "هدفی که تمام می‌کنی مثل کشو به خط انجام‌شده بسته می‌شود. خاموش: محو می‌شود و می‌رود."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The guide window's frame, bars, step card, tips and progress bar.",
+    "tr": "Rehber penceresinin çerçevesi, çubukları, adım kartı, tavsiyeleri ve ilerleme çubuğu.",
+    "fa": "فریم، نوارها، کارت مرحله، نکته‌ها و نوار پیشرفت پنجرهٔ راهنمایی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Dark strength",
+    "tr": "Koyu yoğunluğu",
+    "fa": "قدرت تیره"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How dark the Dark backing is behind the transparent window.",
+    "tr": "Saydam pencerenin arkasındaki Koyu zeminin ne kadar koyu olduğu.",
+    "fa": "پشتوانهٔ تیره پشت پنجرهٔ شفاف چقدر تیره است."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Soft strength",
+    "tr": "Hafif yoğunluğu",
+    "fa": "قدرت ملایم"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How dark the light shade behind each line of the transparent window is.",
+    "tr": "Saydam pencerede her satırın arkasındaki hafif gölgenin ne kadar koyu olduğu.",
+    "fa": "سایهٔ روشن پشت هر خط پنجرهٔ شفاف چقدر تیره است."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Keep bars shown",
+    "tr": "Çubukları görünür tut",
+    "fa": "نوارها نشان داده بمانند"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The whole guide window, text and all.",
+    "tr": "Metni ve her şeyiyle tüm rehber penceresi.",
+    "fa": "کل پنجرهٔ راهنمایی، متن و همه‌چیز."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Padding",
+    "tr": "İç boşluk",
+    "fa": "پدینگ"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Compact",
+    "tr": "Kompakt",
+    "fa": "فشرده"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "This window's own background opacity: how much of the world shows through. Its own colour is the swatch. Unset, both follow every Polestar window's.",
+    "tr": "Bu pencerenin kendi arka plan opaklığı: dünyanın ne kadarının arkadan göründüğü. Kendi rengi renk kutusundadır. Ayarlanmamışsa ikisi de tüm Polestar pencerelerinin ayarını izler.",
+    "fa": "شفافیت پس‌زمینهٔ خود این پنجره: چقدر از دنیا از پشتش دیده شود. رنگ خودش نمونه‌رنگ است. تنظیم‌نشده، هر دو از مال هر پنجرهٔ Polestar پیروی می‌کنند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "This window's own background colour. Unset, it follows every Polestar window's.",
+    "tr": "Bu pencerenin kendi arka plan rengi. Ayarlanmamışsa tüm Polestar pencerelerinin ayarını izler.",
+    "fa": "رنگ پس‌زمینهٔ خود این پنجره. تنظیم‌نشده، از مال هر پنجرهٔ Polestar پیروی می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The whole guide window, text included.",
+    "tr": "Metin dahil tüm rehber penceresi.",
+    "fa": "کل پنجرهٔ راهنمایی، متن هم شامل."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The line around this window, while every window has one. Its colour and thickness, and whether windows have one, are on the Theme page.",
+    "tr": "Tüm pencerelerde kenar çizgisi varken bu pencerenin etrafındaki çizgi. Rengi, kalınlığı ve pencerelerde olup olmayacağı Tasarım sayfasında.",
+    "fa": "خط دور این پنجره، وقتی هر پنجره یکی دارد. رنگ و ضخامتش، و اینکه پنجره‌ها یکی دارند یا نه، در صفحهٔ Theme هستند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Behaviour",
+    "tr": "Davranış",
+    "fa": "رفتار"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How far the window fades in a fight with In combat set to Fade out.",
+    "tr": "Savaşta ayarı Soldur olduğunda pencerenin savaşta ne kadar soluklaştığı.",
+    "fa": "پنجره در مبارزه با در کامبت روی محو شدن چقدر محو می‌شود."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Hide on flights",
+    "tr": "Uçuşlarda gizle",
+    "fa": "مخفی در پروازها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Bars at bottom",
+    "tr": "Çubuklar altta",
+    "fa": "نوارها در پایین"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Step slide",
+    "tr": "Adım kayması",
+    "fa": "لغزش مرحله"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How fast the step change and finished goals move: 2x takes half the time.",
+    "tr": "Adım değişiminin ve tamamlanan hedeflerin ne kadar hızlı hareket ettiği: 2x yarı sürede yapar.",
+    "fa": "تغییر مرحله و هدف‌های تمام‌شده چقدر سریع حرکت می‌کنند: 2x نصف زمان را می‌گیرد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Fold done goals",
+    "tr": "Tamamlanan hedefleri katla",
+    "fa": "تا کردن هدف‌های انجام‌شده"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Bars",
+    "tr": "Çubuklar",
+    "fa": "نوارها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Bar text",
+    "tr": "Çubuk metni",
+    "fa": "متن نوار"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Report",
+    "tr": "Bildir",
+    "fa": "گزارش"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Goal size",
+    "tr": "Hedef boyutu",
+    "fa": "اندازهٔ هدف"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The icons before the person and each goal: talk, kill, collect, the check of a goal done.",
+    "tr": "Kişinin ve her hedefin önündeki simgeler: konuş, öldür, topla, tamamlanan hedefin onay işareti.",
+    "fa": "آیکون‌های قبل از شخص و هر هدف: حرف زدن، کشتن، جمع کردن، تیک هدف انجام‌شده."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The bar at the left edge of the goal or person the arrow points to: its width.",
+    "tr": "Okun gösterdiği hedefin ya da kişinin sol kenarındaki çubuk: genişliği.",
+    "fa": "نوار لبهٔ چپ هدف یا شخصی که فلش به آن اشاره می‌کند: پهنایش."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Its own colour; unset, the accent.",
+    "tr": "Kendi rengi; ayarlanmamışsa vurgu rengi.",
+    "fa": "رنگ خودش؛ تنظیم‌نشده، رنگ تأکید."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Tip size",
+    "tr": "Tavsiye boyutu",
+    "fa": "اندازهٔ نکته"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The author's tip under the goals, one line until clicked: its text size.",
+    "tr": "Hedeflerin altındaki, tıklanana kadar tek satır olan yazar tavsiyesi: metin boyutu.",
+    "fa": "نکتهٔ نویسنده زیر هدف‌ها، یک خط تا کلیک شود: اندازهٔ متنش."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Up next size",
+    "tr": "Sıradaki boyutu",
+    "fa": "اندازهٔ بعدی"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Up next and Along the way: their rows and their headers; the rows grow with the text.",
+    "tr": "Sıradaki ve Yol üstünde: satırları ve başlıkları; satırlar metinle birlikte büyür.",
+    "fa": "بعدی و در طول مسیر: ردیف‌ها و سرتیترهایشان؛ ردیف‌ها با متن رشد می‌کنند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The guide's progress at the bottom of the window: its thickness. The game's looks keep their own bar.",
+    "tr": "Pencerenin altındaki rehber ilerlemesi: kalınlığı. Oyun görünümleri kendi çubuklarını korur.",
+    "fa": "پیشرفت راهنمایی در پایین پنجره: ضخامتش. ظاهرهای بازی نوار خودشان را نگه می‌دارند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Fargodeep Mine",
+    "tr": "Fargodeep Mine",
+    "fa": "Fargodeep Mine"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Lion's Pride Inn",
+    "tr": "Lion's Pride Inn",
+    "fa": "Lion's Pride Inn"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Stonefield Farm",
+    "tr": "Stonefield Farm",
+    "fa": "Stonefield Farm"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Jasperlode Mine",
+    "tr": "Jasperlode Mine",
+    "fa": "Jasperlode Mine"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A dim line where the guide passes over quests: open it to see each one and why, with a way to bring it back. Grind steps say what else is worth doing, and a line offers to clean up quests that aren't part of your route.",
+    "tr": "Rehberin görevleri atladığı yerde soluk bir satır: her birini ve nedenini görmek için aç; geri getirme seçeneği de var. Yaratık kesme adımları başka nelerin yapmaya değer olduğunu söyler; bir satır da rotanın parçası olmayan görevleri temizlemeyi önerir.",
+    "fa": "خط کم‌رنگی جایی که راهنمایی از روی کوئست‌ها رد می‌شود: بازش کن تا هر کدام و دلیلش را ببینی، با راهی برای برگرداندنش. مرحله‌های گرایند می‌گویند دیگر چه چیزی ارزش انجام دادن دارد، و خطی پیشنهاد می‌دهد کوئست‌هایی را که بخشی از مسیرت نیستند پاک‌سازی کنی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The size of the guide window's text, apart from its scale and the rest of Polestar's text (Theme > Text). The class quest card keeps that general size. Changes at once. Right-click to reset.",
+    "tr": "Rehber penceresindeki metnin boyutu; pencerenin ölçeğinden ve Polestar'ın geri kalan metninden (Tasarım > Metin) bağımsız. Sınıf görevi kartı o genel boyutu korur. Hemen değişir. Sıfırlamak için sağ tıkla.",
+    "fa": "اندازهٔ متن پنجرهٔ راهنمایی، جدا از مقیاسش و بقیهٔ متن Polestar (Theme > Text). کارت کوئست کلاس آن اندازهٔ کلی را نگه می‌دارد. فوراً عوض می‌شود. برای ریست راست‌کلیک کن."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Northshire Abbey",
+    "tr": "Northshire Abbey",
+    "fa": "Northshire Abbey"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Echo Ridge Mine",
+    "tr": "Echo Ridge Mine",
+    "fa": "Echo Ridge Mine"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Northshire Vineyards",
+    "tr": "Northshire Vineyards",
+    "fa": "Northshire Vineyards"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Brother Paxton",
+    "tr": "Brother Paxton",
+    "fa": "Brother Paxton"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Goldshire",
+    "tr": "Goldshire",
+    "fa": "Goldshire"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Tab style",
+    "tr": "Sekme stili",
+    "fa": "سبک تب"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How the tabs of the open guides show: a strip above the step bar, a menu on the guide's title, small tabs on the window's top edge, or a column down its left or right side. Default follows the layout.",
+    "tr": "Açık rehberlerin sekmelerinin nasıl göründüğü: adım çubuğunun üstünde bir şerit, rehber başlığında bir menü, pencerenin üst kenarında küçük sekmeler ya da sol veya sağ yanında bir sütun. Varsayılan, yerleşimi izler.",
+    "fa": "تب‌های راهنمایی‌های باز چطور نشان داده می‌شوند: نوار باریکی بالای نوار مرحله، منویی روی عنوان راهنمایی، تب‌های کوچکی روی لبهٔ بالای پنجره، یا ستونی پایین سمت چپ یا راستش. پیش‌فرض از چیدمان پیروی می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Above the step bar",
+    "tr": "Adım çubuğunun üstünde",
+    "fa": "بالای نوار مرحله"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Title menu",
+    "tr": "Başlık menüsü",
+    "fa": "منوی عنوان"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "On the top edge",
+    "tr": "Üst kenarda",
+    "fa": "روی لبهٔ بالا"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Down the left side",
+    "tr": "Sol yanda",
+    "fa": "پایین سمت چپ"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Down the right side",
+    "tr": "Sağ yanda",
+    "fa": "پایین سمت راست"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Default (%s)",
+    "tr": "Varsayılan (%s)",
+    "fa": "پیش‌فرض (%s)"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Steps before",
+    "tr": "Önceki adımlar",
+    "fa": "مرحله‌های قبل"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "How many of the steps before this one show over it, one dimmed line each, done or skipped; 0 turns them off. Click one to go back to it.",
+    "tr": "Bundan önceki adımlardan kaçının üstünde gösterileceği; tamamlanmış ya da atlanmış her biri için soluk bir satır. 0 onları kapatır. Geri dönmek için birine tıkla.",
+    "fa": "چند تا از مرحله‌های قبل از این یکی بالای آن نشان داده می‌شوند، هر کدام یک خط کم‌رنگ، انجام‌شده یا ردشده؛ 0 آن‌ها را خاموش می‌کند. روی یکی کلیک کن تا به آن برگردی."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Journey style",
+    "tr": "Yolculuk stili",
+    "fa": "سبک سفر"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Where the travel route shows while you travel: under the step, in a card under the window, folded to the leg you are on, as nodes on the timeline, or as chips in the window's foot.",
+    "tr": "Yolculuk yaparken yolculuk rotasının nerede göründüğü: adımın altında, pencerenin altındaki bir kartta, üzerinde olduğun ayağa katlanmış olarak, zaman çizelgesinde düğümler halinde ya da pencerenin alt kısmında etiketler halinde.",
+    "fa": "مسیر سفر وقتی سفر می‌کنی کجا نشان داده می‌شود: زیر مرحله، در کارتی زیر پنجره، تاخورده تا بخشی که رویش هستی، به‌صورت گره‌هایی روی خط زمان، یا به‌صورت چیپ‌هایی در پای پنجره."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Under the step",
+    "tr": "Adımın altında",
+    "fa": "زیر مرحله"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Under the window",
+    "tr": "Pencerenin altında",
+    "fa": "زیر پنجره"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Under the window, folded",
+    "tr": "Pencerenin altında, katlanmış",
+    "fa": "زیر پنجره، تاخورده"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "On the timeline",
+    "tr": "Zaman çizelgesinde",
+    "fa": "روی خط زمان"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "In the foot",
+    "tr": "Alt kısımda",
+    "fa": "در پا"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Window height",
+    "tr": "Pencere yüksekliği",
+    "fa": "ارتفاع پنجره"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Fixed: the window is always the height below; drag its grip to resize it like any window. Follows the step: it grows with the step up to that height. Automatic: it grows into all the free room on screen.",
+    "tr": "Sabit: pencere her zaman aşağıdaki yükseklikte olur; her pencere gibi boyutlandırmak için tutamacını sürükle. Adımı izler: adımla birlikte o yüksekliğe kadar büyür. Otomatik: ekrandaki tüm boş alana doğru büyür.",
+    "fa": "ثابت: پنجره همیشه ارتفاع پایین است؛ دستگیره‌اش را بکش تا مثل هر پنجره‌ای اندازه‌اش را عوض کنی. از مرحله پیروی می‌کند: با مرحله تا آن ارتفاع رشد می‌کند. خودکار: به همهٔ فضای آزاد روی صفحه رشد می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Fixed",
+    "tr": "Sabit",
+    "fa": "ثابت"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Follows the step",
+    "tr": "Adımı izler",
+    "fa": "از مرحله پیروی می‌کند"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Height",
+    "tr": "Yükseklik",
+    "fa": "ارتفاع"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "With a Fixed height: right under the last goal, the free room past it (above the goals with Grow upward), or on the window's edge.",
+    "tr": "Sabit yükseklikteyken: son hedefin hemen altında, ondan sonraki boş alanda (Yukarı doğru büyü seçiliyse hedeflerin üstünde) ya da pencerenin kenarında.",
+    "fa": "با ارتفاع ثابت: درست زیر آخرین هدف، فضای آزاد بعد از آن (بالای هدف‌ها با رشد رو به بالا)، یا روی لبهٔ پنجره."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Under the last goal",
+    "tr": "Son hedefin altında",
+    "fa": "زیر آخرین هدف"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "On the window's edge",
+    "tr": "Pencerenin kenarında",
+    "fa": "روی لبهٔ پنجره"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Rows under the step for quests you still have to finish or hand in off the route: ones a guide update left behind you, and finished quests no guide ahead takes in. Off, the guide window's menu still lists the finished ones under Hand in finished quests.",
+    "tr": "Adımın altında, rota dışında hâlâ bitirmen ya da teslim etmen gereken görevler için satırlar: bir rehber güncellemesinin geride bıraktıkları ve ilerideki hiçbir rehberin teslim etmediği tamamlanmış görevler. Kapalıyken rehber penceresinin menüsü tamamlananları yine Tamamlanan görevleri teslim et altında listeler.",
+    "fa": "ردیف‌های زیر مرحله برای کوئست‌هایی که هنوز باید بیرون از مسیر تمام یا تحویلشان بدهی: آن‌هایی که آپدیت راهنمایی پشت سرت گذاشت، و کوئست‌های تمام‌شده‌ای که هیچ راهنمایی جلوتری نمی‌گیردشان. خاموش، منوی پنجرهٔ راهنمایی هنوز تمام‌شده‌ها را زیر تحویل کوئست‌های تمام‌شده لیست می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "XP line",
+    "tr": "XP satırı",
+    "fa": "خط XP"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The line under the steps: XP per hour, time to level and your pace. Boosted Rest keeps its own line.",
+    "tr": "Adımların altındaki satır: saatlik XP, seviye atlamaya kalan süre ve temposun. Boosted Rest kendi satırını korur.",
+    "fa": "خط زیر مرحله‌ها: XP در ساعت، زمان تا لول و سرعتت. استراحت تقویت‌شده خط خودش را نگه می‌دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Quest log notices",
+    "tr": "Görev günlüğü bildirimleri",
+    "fa": "اطلاعیه‌های لاگ کوئست"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The lines about your quest log: quests that aren't part of your route, on the step and when a guide is complete, and finished quests no guide ahead takes in. Off, the guide window's menu still has Clean up quest log and Hand in finished quests.",
+    "tr": "Görev günlüğünle ilgili satırlar: adımda ve bir rehber bittiğinde rotanın parçası olmayan görevler, ilerideki hiçbir rehberin teslim etmediği bitmiş görevler. Kapalıyken de rehber penceresinin menüsünde Görev günlüğünü temizle ve Biten görevleri teslim et bulunur.",
+    "fa": "خط‌های مربوط به لاگ کوئستت: کوئست‌هایی که بخشی از مسیرت نیستند، روی مرحله و وقتی راهنمایی‌ای کامل است، و کوئست‌های تمام‌شده‌ای که هیچ راهنمایی جلوتری نمی‌گیردشان. خاموش، منوی پنجرهٔ راهنمایی هنوز پاک‌سازی لاگ کوئست و تحویل کوئست‌های تمام‌شده را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The game's looks keep their own bar.",
+    "tr": "Oyun görünümleri kendi çubuklarını korur.",
+    "fa": "ظاهرهای بازی نوار خودشان را نگه می‌دارند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A button in the step bar that opens every step of the guide in one list. Off, the guide menu has it; the step number opens it too.",
+    "tr": "Adım çubuğunda, rehberin tüm adımlarını tek bir listede açan düğme. Kapalıyken rehber menüsünde bulunur; adım numarası da onu açar.",
+    "fa": "دکمه‌ای در نوار مرحله که هر مرحلهٔ راهنمایی را در یک لیست باز می‌کند. خاموش، منوی راهنمایی آن را دارد؛ شمارهٔ مرحله هم آن را باز می‌کند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The search button in the step bar. Off, the guide menu has it.",
+    "tr": "Adım çubuğundaki arama düğmesi. Kapalıyken rehber menüsünde bulunur.",
+    "fa": "دکمهٔ جستجو در نوار مرحله. خاموش، منوی راهنمایی آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "The Nearby services button in the step bar. Off, the guide menu has it.",
+    "tr": "Adım çubuğundaki Yakındaki hizmetler düğmesi. Kapalıyken rehber menüsünde bulunur.",
+    "fa": "دکمهٔ خدمات نزدیک در نوار مرحله. خاموش، منوی راهنمایی آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A Settings button in the step bar. Off, the guide menu has it.",
+    "tr": "Adım çubuğunda bir Ayarlar düğmesi. Kapalıyken rehber menüsünde bulunur.",
+    "fa": "دکمهٔ تنظیمات در نوار مرحله. خاموش، منوی راهنمایی آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A Quick settings button in the step bar. Off, the guide menu has it.",
+    "tr": "Adım çubuğunda bir Hızlı ayarlar düğmesi. Kapalıyken rehber menüsünde bulunur.",
+    "fa": "دکمهٔ تنظیمات سریع در نوار مرحله. خاموش، منوی راهنمایی آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A Hand in button in the step bar. Off, the guide menu has it.",
+    "tr": "Adım çubuğunda bir Teslim et düğmesi. Kapalıyken rehber menüsünde bulunur.",
+    "fa": "دکمهٔ تحویل در نوار مرحله. خاموش، منوی راهنمایی آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A Choose guide button in the step bar. Off, the guide menu has it.",
+    "tr": "Adım çubuğunda bir Rehber seç düğmesi. Kapalıyken rehber menüsünde bulunur.",
+    "fa": "دکمهٔ انتخاب راهنمایی در نوار مرحله. خاموش، منوی راهنمایی آن را دارد."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Fold finished goals",
+    "tr": "Tamamlanan hedefleri katla",
+    "fa": "تا کردن هدف‌های تمام‌شده"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Count dungeon quests",
+    "tr": "Zindan görevlerini say",
+    "fa": "شمردن کوئست‌های دانجن"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Dungeon quests, and the quests that lead to them, count among the quests that aren't part of your route. Off, they are left out of that line and its list: kept for a later run.",
+    "tr": "Zindan görevleri ve onlara götüren görevler, rotanın parçası olmayan görevler arasında sayılır. Kapalıyken o satırın ve listesinin dışında kalırlar: sonraki bir zindan girişi için tutulur.",
+    "fa": "کوئست‌های دانجن، و کوئست‌هایی که به آن‌ها می‌رسند، جزو کوئست‌هایی شمرده می‌شوند که بخشی از مسیرت نیستند. خاموش، از آن خط و لیستش بیرون گذاشته می‌شوند: برای اجرای بعدی نگه داشته می‌شوند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Cards",
+    "tr": "Kartlar",
+    "fa": "کارت‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Where the cards round the window stand (Optional, While you're here, Along the way, notices): above the window or below it.",
+    "tr": "Pencerenin çevresindeki kartların (İsteğe bağlı, Hazır buradayken, Yol üstünde, bildirimler) duracağı yer: pencerenin üstü ya da altı.",
+    "fa": "کارت‌های دور پنجره کجا می‌ایستند (اختیاری، حالا که اینجایی، در طول مسیر، اطلاعیه‌ها): بالای پنجره یا زیر آن."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Drop chance on goals",
+    "tr": "Hedeflerde düşme şansı",
+    "fa": "شانس دراپ روی هدف‌ها"
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "A goal to collect a quest item says how often the item drops, on the line under it: \"Found all over this area: 39 spots · drops 20%\".",
+    "tr": "Görev eşyası toplama hedefi, eşyanın ne sıklıkla düştüğünü altındaki satırda gösterir: \"Bu bölgenin her yerinde bulunur: 39 nokta · %%20 düşer\".",
+    "fa": "هدف جمع کردن آیتم کوئست می‌گوید آیتم چقدر وقت‌ها دراپ می‌شود، در خط زیرش: «در همهٔ این منطقه پیدا می‌شود: 39 نقطه · دراپ 20%»."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "Finished goals fold into one \"N done\" line, as in compact mode, instead of staying in place.",
+    "tr": "Tamamlanan hedefler yerinde kalmak yerine, kompakt moddaki gibi tek bir \"N tamamlandı\" satırında toplanır.",
+    "fa": "هدف‌های تمام‌شده به یک خط «N انجام‌شده» تا می‌شوند، مثل حالت فشرده، به‌جای اینکه سر جایشان بمانند."
+  },
+  {
+    "group": "UI/Looks/GuideWindow.lua",
+    "en": "In pixels and as a share of the screen: click the number to type the pixels, or drag the grip at the window's corner. Changing it under Automatic switches to Fixed. The whole window stays within it: a longer step scrolls.",
+    "tr": "Piksel olarak ve ekranın oranı olarak: pikseli yazmak için sayıya tıkla ya da pencerenin köşesindeki tutamağı sürükle. Otomatik seçiliyken değiştirmek Sabit'e geçirir. Pencerenin tamamı bu sınırda kalır: daha uzun bir adım kaydırılır.",
+    "fa": "به پیکسل و به‌صورت سهمی از صفحه: روی عدد کلیک کن تا پیکسل‌ها را تایپ کنی، یا دستگیرهٔ گوشهٔ پنجره را بکش. عوض کردنش زیر خودکار به ثابت سوییچ می‌کند. کل پنجره داخل آن می‌ماند: مرحلهٔ طولانی‌تر اسکرول می‌شود."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Alert line",
+    "tr": "Uyarı sırası",
+    "fa": "خط هشدار"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The Binding",
+    "tr": "The Binding",
+    "fa": "The Binding"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Summon Voidwalker",
+    "tr": "Summon Voidwalker",
+    "fa": "Summon Voidwalker"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Shown at %d%% to fit",
+    "tr": "Sığması için %%%d boyutunda gösteriliyor",
+    "fa": "در %d%% نشان داده شده تا جا شود"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Not loaded",
+    "tr": "Yüklenmedi",
+    "fa": "لود نشده"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Play",
+    "tr": "Oynat",
+    "fa": "پخش"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Alerts & toasts",
+    "tr": "Uyarılar ve bildirimler",
+    "fa": "هشدارها و کارت‌های هشدار"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Scale",
+    "tr": "Ölçek",
+    "fa": "مقیاس"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "How solid the %s is, text and all.",
+    "tr": "Metniyle birlikte %s ne kadar opak olduğu.",
+    "fa": "%s چقدر توپر است، متن و همه‌چیز."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Title size",
+    "tr": "Başlık boyutu",
+    "fa": "اندازهٔ عنوان"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The size of its title against Polestar's text size.",
+    "tr": "Başlığının boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ عنوانش نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The size of its other lines against Polestar's text size.",
+    "tr": "Diğer satırlarının boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ خط‌های دیگرش نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "How it comes in: slides into place as it fades in, only fades in, or simply appears. Reduce motion (Theme) keeps slides to a fade.",
+    "tr": "Nasıl geldiği: yavaşça belirirken kayarak yerine oturur, yalnızca yavaşça belirir ya da anında çıkar. Hareketi azalt (Tasarım) kaymaları yavaşça belirmeye çevirir.",
+    "fa": "چطور وارد می‌شود: همان‌طور که محو می‌شود سر جایش می‌لغزد، فقط محو می‌شود، یا فقط ظاهر می‌شود. کاهش حرکت (Theme) لغزش‌ها را به محو شدن نگه می‌دارد."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Slide in",
+    "tr": "Kayarak gir",
+    "fa": "لغزیدن به داخل"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Fade in",
+    "tr": "Yavaşça belir",
+    "fa": "محو شدن به داخل"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Appear",
+    "tr": "Anında çık",
+    "fa": "ظاهر شدن"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Rare alert",
+    "tr": "Nadir yaratık uyarısı",
+    "fa": "هشدار ریر"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "rare alert",
+    "tr": "nadir yaratık uyarısının",
+    "fa": "هشدار ریر"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Transport alert",
+    "tr": "Ulaşım uyarısı",
+    "fa": "هشدار حمل‌ونقل"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "How long the banner stays once the boat, zeppelin or tram is in. Click it to dismiss it sooner.",
+    "tr": "Gemi, zeplin ya da tram geldikten sonra afişin ne kadar kaldığı. Daha erken kapatmak için ona tıkla.",
+    "fa": "بنر وقتی قایق، زپلین یا ترام رسیده چقدر می‌ماند. رویش کلیک کن تا زودتر ردش کنی."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "transport banner",
+    "tr": "ulaşım afişinin",
+    "fa": "بنر حمل‌ونقل"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Stays for",
+    "tr": "Kalma süresi",
+    "fa": "می‌ماند برای"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "How long the toast stays while the guide window is hidden. Hovering it holds it.",
+    "tr": "Rehber penceresi gizliyken bildirimin ne kadar kaldığı. İmleci üzerine getirmek onu tutar.",
+    "fa": "کارت هشدار وقتی پنجرهٔ راهنمایی مخفی است چقدر می‌ماند. هاور کردنش آن را نگه می‌دارد."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Heads-up card",
+    "tr": "Dikkat kartı",
+    "fa": "کارت توجه"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Never",
+    "tr": "Asla",
+    "fa": "هرگز"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The card for a class quest or a dungeon that opened up stays on the guide window until you answer it; set a time and it goes by itself, as Later does.",
+    "tr": "Açılan bir sınıf görevi ya da zindan için çıkan kart, sen yanıtlayana kadar rehber penceresinde kalır; bir süre ayarlarsan Sonra düğmesinde olduğu gibi kendiliğinden gider.",
+    "fa": "کارت کوئست کلاس یا دانجنی که باز شده روی پنجرهٔ راهنمایی می‌ماند تا جوابش بدهی؛ زمانی تعیین کن و خودش می‌رود، مثل بعداً."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "heads-up card",
+    "tr": "dikkat kartının",
+    "fa": "کارت توجه"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "It sits on the guide window, at the window's scale times this.",
+    "tr": "Rehber penceresinin üzerinde durur; ölçeği, pencerenin ölçeğinin bu değerle çarpımıdır.",
+    "fa": "روی پنجرهٔ راهنمایی می‌نشیند، در مقیاس پنجره ضربدر این."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Class quest card",
+    "tr": "Sınıf görevi kartı",
+    "fa": "کارت کوئست کلاس"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The class colour's soft glow across the card.",
+    "tr": "Kartın üzerine yayılan sınıf renginin yumuşak parıltısı.",
+    "fa": "درخشش ملایم رنگ کلاس در سراسر کارت."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Stripe",
+    "tr": "Şerit",
+    "fa": "نوار"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The class colour's stripe down its left edge.",
+    "tr": "Sol kenarı boyunca uzanan sınıf rengindeki şerit.",
+    "fa": "نوار رنگ کلاس پایین لبهٔ چپش."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "A band of light crosses the card the first time a chain's card shows.",
+    "tr": "Bir zincirin kartı ilk kez göründüğünde kartın üzerinden bir ışık bandı geçer.",
+    "fa": "نواری از نور اولین بار که کارت یک زنجیره نشان داده می‌شود از کارت رد می‌شود."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The line under the trip: only you see the card, and the guide carries the quest.",
+    "tr": "Yolculuğun altındaki satır: kartı yalnızca sen görürsün ve görev rehberde yer alır.",
+    "fa": "خط زیر سفر: فقط تو کارت را می‌بینی، و راهنمایی کوئست را حمل می‌کند."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "class quest card",
+    "tr": "sınıf görevi kartının",
+    "fa": "کارت کوئست کلاس"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "New alerts go",
+    "tr": "Yeni uyarıların yönü",
+    "fa": "هشدارهای جدید می‌روند"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The gap between two alerts in the line.",
+    "tr": "Uyarı sırasındaki iki uyarı arasındaki boşluk.",
+    "fa": "فاصلهٔ بین دو هشدار در خط."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "At most",
+    "tr": "En fazla",
+    "fa": "حداکثر"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "How many alerts the line shows at once; a new one sends the oldest away.",
+    "tr": "Sıranın aynı anda kaç uyarı gösterdiği; yenisi gelince en eskisi kalkar.",
+    "fa": "خط چند هشدار را هم‌زمان نشان می‌دهد؛ یکی جدید قدیمی‌ترین را می‌فرستد برود."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The whole %s, larger or smaller.",
+    "tr": "%s tamamını büyütür ya da küçültür.",
+    "fa": "کل %s، بزرگ‌تر یا کوچک‌تر."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Its background's opacity against every Polestar window's (Theme), and its own colour (the swatch). 0 leaves the text on the world.",
+    "tr": "Arka planının opaklığı, tüm Polestar pencerelerininkine göre (Tasarım), ve kendi rengi (renk kutusu). 0 metni dünyanın üzerinde yalnız bırakır.",
+    "fa": "شفافیت پس‌زمینه‌اش نسبت به مال هر پنجرهٔ Polestar (Theme)، و رنگ خودش (نمونه‌رنگ). 0 متن را روی دنیا می‌گذارد."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Its own background colour; the theme's when reset.",
+    "tr": "Kendi arka plan rengi; sıfırlanınca tasarımınki.",
+    "fa": "رنگ پس‌زمینهٔ خودش؛ هنگام ریست مال تم."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Its border's thickness in screen pixels (Theme: the windows' own), and its own colour (the swatch), shown even with the windows' border off.",
+    "tr": "Kenarlığının ekran pikseli cinsinden kalınlığı (Tasarım: pencerelerinki) ve kendi rengi (renk kutusu); pencerelerin kenarlığı kapalıyken bile görünür.",
+    "fa": "ضخامت حاشیه‌اش به پیکسل صفحه (Theme: مال خود پنجره‌ها)، و رنگ خودش (نمونه‌رنگ)، حتی با حاشیهٔ پنجره‌ها خاموش نشان داده می‌شود."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "A border of its own colour, even with the windows' border off; the theme's when reset.",
+    "tr": "Pencerelerin kenarlığı kapalıyken bile kendi renginde bir kenarlık; sıfırlanınca tasarımınki.",
+    "fa": "حاشیه‌ای به رنگ خودش، حتی با حاشیهٔ پنجره‌ها خاموش؛ هنگام ریست مال تم."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "How fast it comes in and goes, against Polestar's own pace.",
+    "tr": "Ne kadar hızlı gelip gittiği, Polestar'ın kendi temposuna göre.",
+    "fa": "چقدر سریع وارد می‌شود و می‌رود، نسبت به سرعت خود Polestar."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Card",
+    "tr": "Kart",
+    "fa": "کارت"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Alert in combat",
+    "tr": "Savaşta uyar",
+    "fa": "هشدار در کامبت"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Line up alerts",
+    "tr": "Uyarıları sırala",
+    "fa": "ردیف کردن هشدارها"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The rare alert, the transport banner and While you're here line up one under the other from one place, instead of each at its own place where they can overlap. Which way they grow, the gap and how many: the cog.",
+    "tr": "Nadir yaratık uyarısı, ulaşım afişi ve Hazır buradayken, üst üste binebilecekleri ayrı yerlerde durmak yerine tek bir yerden alt alta dizilir. Büyüme yönü, aralarındaki boşluk ve sayısı dişli simgesinde.",
+    "fa": "هشدار ریر، بنر حمل‌ونقل و حالا که اینجایی از یک جا یکی زیر دیگری ردیف می‌شوند، به‌جای هر کدام در جای خودش که می‌توانند روی هم بیفتند. کدام طرف رشد می‌کنند، فاصله و چند تا: چرخ‌دنده."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Below: the line hangs from its top and grows down. Above: it stands on its bottom and grows up.",
+    "tr": "Altta: sıra üst ucundan asılır ve aşağı doğru büyür. Üstte: alt ucunun üzerinde durur ve yukarı doğru büyür.",
+    "fa": "زیر: خط از بالایش آویزان می‌شود و رو به پایین رشد می‌کند. بالا: روی پایینش می‌ایستد و رو به بالا رشد می‌کند."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Placement",
+    "tr": "Konum",
+    "fa": "جای‌گذاری"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Move the alerts (or their line) on the screen in unlock mode, as /polestar unlock does.",
+    "tr": "Uyarıları (ya da sıralarını) kilit açma modunda ekranda taşı, /polestar unlock komutunun yaptığı gibi.",
+    "fa": "هشدارها (یا خطشان) را در حالت باز کردن روی صفحه جابه‌جا کن، همان‌طور که /polestar unlock انجام می‌دهد."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Banner",
+    "tr": "Afiş",
+    "fa": "بنر"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Stays after",
+    "tr": "Sonrasında kalma süresi",
+    "fa": "می‌ماند بعد از"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Flash taskbar",
+    "tr": "Görev çubuğunda yanıp sön",
+    "fa": "فلش نوار وظیفه"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Shine",
+    "tr": "Parlama",
+    "fa": "درخشش"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Note",
+    "tr": "Not",
+    "fa": "یادداشت"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Full",
+    "tr": "Tam",
+    "fa": "کامل"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The whole card, a smaller one with no trip or note, or none: the quest's accept is then a row like any other. Full turns compact with the window.",
+    "tr": "Kartın tamamı, yolculuk ya da not içermeyen daha küçük bir kart ya da hiç kart: bu durumda görevi kabul etmek diğerleri gibi bir satır olur. Tam, pencereyle birlikte kompakt hale gelir.",
+    "fa": "کل کارت، یکی کوچک‌تر بدون سفر یا یادداشت، یا هیچ‌کدام: قبول کوئست آن‌وقت ردیفی مثل هر ردیف دیگر است. کامل با پنجره فشرده می‌شود."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Where the card goes: on the guide window's top edge (under the window when the screen has no room above), under its bottom edge (over it when there is no room below), or on a spot of its own that you move with Move frames.",
+    "tr": "Kartın nereye gittiği: rehber penceresinin üst kenarına (ekranda üstte yer yoksa pencerenin altına), alt kenarının altına (altta yer yoksa üstüne) ya da Çerçeveleri taşı ile taşıyacağın kendine ait bir yere.",
+    "fa": "کارت کجا می‌رود: روی لبهٔ بالای پنجرهٔ راهنمایی (زیر پنجره وقتی صفحه بالای آن جا ندارد)، زیر لبهٔ پایینش (روی آن وقتی پایین جا نیست)، یا در جای خودش که با جابه‌جایی فریم‌ها حرکتش می‌دهی."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Above the window",
+    "tr": "Pencerenin üstünde",
+    "fa": "بالای پنجره"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Below the window",
+    "tr": "Pencerenin altında",
+    "fa": "زیر پنجره"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Its own spot",
+    "tr": "Kendi yeri",
+    "fa": "جای خودش"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "One line: its icon, its title and its button. Hover it for the rest; its other choices are in its menu.",
+    "tr": "Tek satır: simgesi, başlığı ve düğmesi. Geri kalanı için imleci üzerine getir; diğer seçenekleri menüsünde.",
+    "fa": "یک خط: آیکونش، عنوانش و دکمه‌اش. برای بقیه هاورش کن؛ انتخاب‌های دیگرش در منویش هستند."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Its spot",
+    "tr": "Yeri",
+    "fa": "جایش"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Move the card in unlock mode, as /polestar unlock does. With Place on Its own spot.",
+    "tr": "Kartı kilit açma modunda taşı, /polestar unlock komutunun yaptığı gibi. Konum, Kendi yeri olarak ayarlıyken.",
+    "fa": "کارت را در حالت باز کردن جابه‌جا کن، همان‌طور که /polestar unlock انجام می‌دهد. با جای‌گذاری روی جای خودش."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Silent",
+    "tr": "Sessiz",
+    "fa": "بی‌صدا"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "No sounds and no taskbar flash; the alerts fade in instead of sliding.",
+    "tr": "Ses yok, görev çubuğu yanıp sönmez; uyarılar kaymak yerine yavaşça belirir.",
+    "fa": "بدون صدا و بدون فلش نوار وظیفه؛ هشدارها به‌جای لغزیدن محو می‌شوند."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Every alert and card bigger, its text with it.",
+    "tr": "Tüm uyarılar ve kartlar, metinleriyle birlikte daha büyük.",
+    "fa": "هر هشدار و کارت بزرگ‌تر، متنش هم با آن."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Lined up",
+    "tr": "Sıralı",
+    "fa": "ردیف‌شده"
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The rare alert, the transport banner and While you're here line up one under the other.",
+    "tr": "Nadir yaratık uyarısı, ulaşım afişi ve Hazır buradayken alt alta dizilir.",
+    "fa": "هشدار ریر، بنر حمل‌ونقل و حالا که اینجایی یکی زیر دیگری ردیف می‌شوند."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "The rare alert, the transport banner, the heads-up card and the class quest card: their size, look, motion, sound and time on screen.",
+    "tr": "Nadir yaratık uyarısı, ulaşım afişi, dikkat kartı ve sınıf görevi kartı: boyutları, görünümleri, hareketleri, sesleri ve ekranda kalma süreleri.",
+    "fa": "هشدار ریر، بنر حمل‌ونقل، کارت توجه و کارت کوئست کلاس: اندازه، ظاهر، حرکت، صدا و زمانشان روی صفحه."
+  },
+  {
+    "group": "UI/Looks/Toasts.lua",
+    "en": "Card chime",
+    "tr": "Kart çan sesi",
+    "fa": "زنگ کارت"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Dungeon tracker",
+    "tr": "Zindan takipçisi",
+    "fa": "ترکر دانجن"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Only what's left",
+    "tr": "Yalnızca kalanlar",
+    "fa": "فقط آنچه مانده"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The size of the dungeon's name and the headings against Polestar's text size.",
+    "tr": "Zindan adının ve başlıkların boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ نام دانجن و سرتیترها نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "dungeon tracker",
+    "tr": "zindan takipçisi",
+    "fa": "ترکر دانجن"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Aelindra",
+    "tr": "Aelindra",
+    "fa": "Aelindra"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The Defias Brotherhood",
+    "tr": "The Defias Brotherhood",
+    "fa": "The Defias Brotherhood"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Brogan",
+    "tr": "Brogan",
+    "fa": "Brogan"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Defias Bandana",
+    "tr": "Defias Bandana",
+    "fa": "Defias Bandana"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Kesh",
+    "tr": "Kesh",
+    "fa": "Kesh"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Sentinel Hill",
+    "tr": "Sentinel Hill",
+    "fa": "Sentinel Hill"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "In a fight",
+    "tr": "Savaşta",
+    "fa": "در مبارزه"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "How wide the %s is; longer names fit on one line.",
+    "tr": "Daha uzun adlar tek satıra sığsın diye %s ne kadar geniş olacağı.",
+    "fa": "%s چقدر پهن است؛ نام‌های طولانی‌تر در یک خط جا می‌شوند."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The line along its bottom that fills as the flight goes.",
+    "tr": "Alt kenarı boyunca uçuş ilerledikçe dolan çizgi.",
+    "fa": "خط در امتداد پایینش که همان‌طور که پرواز پیش می‌رود پر می‌شود."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Bar colour",
+    "tr": "Çubuk rengi",
+    "fa": "رنگ نوار"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The size of its main line against Polestar's text size.",
+    "tr": "Ana satırının boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ خط اصلی‌اش نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "A dark outline round the letters, legible over the world with the background off.",
+    "tr": "Harflerin etrafında koyu bir dış çizgi; arka plan kapalıyken dünyanın üzerinde okunur kalır.",
+    "fa": "دورخط تیره دور حروف، خوانا روی دنیا با پس‌زمینه خاموش."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "As the guide window",
+    "tr": "Rehber penceresi gibi",
+    "fa": "مثل پنجرهٔ راهنمایی"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "What the %s does while you fight.",
+    "tr": "Savaşırken %s ne yaptığı.",
+    "fa": "%s وقتی می‌جنگی چه کار می‌کند."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Whether the %s shows inside dungeons, raids, battlegrounds and arenas.",
+    "tr": "Zindanlarda, raidlerde, savaş alanlarında ve arenalarda %s görünüp görünmediği.",
+    "fa": "آیا %s داخل دانجن‌ها، ریدها، بتل‌گراندها و آرناها نشان داده می‌شود."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "flight timer",
+    "tr": "uçuş sayacının",
+    "fa": "تایمر پرواز"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The size of the time against Polestar's text size.",
+    "tr": "Sürenin boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ زمان نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Time shows",
+    "tr": "Gösterilen süre",
+    "fa": "زمان نشان می‌دهد"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Time left",
+    "tr": "Kalan süre",
+    "fa": "زمان باقی‌مانده"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "How far along",
+    "tr": "İlerleme",
+    "fa": "چقدر پیش رفته"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Both",
+    "tr": "İkisi de",
+    "fa": "هر دو"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Instance tracker",
+    "tr": "Zindan takipçisi",
+    "fa": "ترکر اینستنس"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "instance tracker",
+    "tr": "zindan takipçisinin",
+    "fa": "ترکر اینستنس"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Count size",
+    "tr": "Sayı boyutu",
+    "fa": "اندازهٔ شمارش"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The size of the instance count against Polestar's text size.",
+    "tr": "Zindan sayacının boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ شمارش اینستنس نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "party panel",
+    "tr": "grup panelinin",
+    "fa": "پنل پارتی"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The size of the members' names and the panel's title against Polestar's text size.",
+    "tr": "Üyelerin adlarının ve panel başlığının boyutu, Polestar'ın metin boyutuna göre.",
+    "fa": "اندازهٔ نام‌های اعضا و عنوان پنل نسبت به اندازهٔ متن Polestar."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Mark width",
+    "tr": "İşaret genişliği",
+    "fa": "پهنای نشان"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Mark colour",
+    "tr": "İşaret rengi",
+    "fa": "رنگ نشان"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Show the level",
+    "tr": "Seviyeyi göster",
+    "fa": "نشان دادن لول"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "The guide's level beside the mark (\"Guide: 14 (2 levels)\"). Off: the mark alone.",
+    "tr": "İşaretin yanında rehberin seviyesi (“Rehber: 14 (2 seviye)”). Kapalı: yalnızca işaret.",
+    "fa": "لول راهنمایی کنار نشان («راهنمایی: 14 (2 لول)»). خاموش: فقط نشان."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "A dark outline round the letters, legible over the bar's art.",
+    "tr": "Harflerin etrafında koyu bir dış çizgi; çubuğun görselinin üzerinde okunur kalır.",
+    "fa": "دورخط تیره دور حروف، خوانا روی هنر نوار."
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "Steps listed",
+    "tr": "Listelenen adımlar",
+    "fa": "مرحله‌های لیست‌شده"
+  },
+  {
+    "group": "UI/Looks/Trackers.lua",
+    "en": "How many of the route's steps the journey lists; the rest are counted on one line.",
+    "tr": "Yolculuğun rotanın adımlarından kaçını listelediği; geri kalanlar tek satırda sayılır.",
+    "fa": "سفر چند تا از مرحله‌های مسیر را لیست می‌کند؛ بقیه در یک خط شمرده می‌شوند."
+  }
+]
