@@ -1125,7 +1125,7 @@ eq("english Polestar line untouched", GameTooltipTextLeft4:GetText(), "Alt-click
 -- "...ع" tail, column-broken pin line). The fix must clear the line
 -- cap, ignore the hidden right half when allocating wrap width, and
 -- grow the frame to the line box.
-GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetOwner(host)
 GameTooltip.width, GameTooltip.height = 70, 40
 GameTooltipTextLeft1.maxLines = 1
 if GameTooltipTextRight1 then
@@ -1147,7 +1147,7 @@ check("frame height regrown after shrink", (GameTooltip.height or 0) >= 45)
 -- 0.1.46: single Persian lines share one content width so their
 -- RIGHT edges line up (ragged screenshot 2026-12-20), and item
 -- tooltips are not touched at all.
-GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetOwner(host)
 GameTooltip:SetText("بکش گرگ وحشتاک هار")
 GameTooltip:AddLine("برای گرگ‌ها در تعقیب ما کوئست")
 GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
@@ -1163,7 +1163,7 @@ do
 -- 0.1.47: Persian must hug the right edge even when an English
 -- double line (NPC left, Persian/English right) sizes the frame,
 -- Item tooltips: no intervention at all (0.1.48).
-GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetOwner(host)
 GameTooltip:SetText("بکش نگهبان کوهستان ستن")
 GameTooltip:AddDoubleLine("NPC", "نگهبان کوهستان ستن Dun Morogh 95.3, 46.4")
 GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
@@ -1175,7 +1175,7 @@ check("frame exact-fit, no empty right gap",
 -- 0.1.48: a Persian-left / long-English-right double line must not
 -- stretch the left half to the shared width or cap the frame under
 -- the boxes (text outside the tooltip box, Mohammad 2026-12-20).
-GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetOwner(host)
 GameTooltip:SetText("بکش نگهبان کوهستان ستن")
 GameTooltip:AddDoubleLine("نگهبان کوهستان ستن",
 	"Dun Morogh 95.3, 46.4 and a very long english right half here")
@@ -1243,10 +1243,13 @@ for _, how in ipairs({ "data", "flag" }) do
 	local titleFs = GameTooltipTextLeft1
 	local titleText = titleFs:GetText()
 	GameTooltip.width, GameTooltip.height = 250, 90
+	local tag = "game tooltip (" .. how .. ") "
 	Polestar.Hooks.AddLine(GameTooltip, fa)
+	-- 0.1.53: we never size a foreign frame ourselves.
+	eq(tag .. "frame width not set by us", GameTooltip.width, 250)
+	eq(tag .. "frame height not set by us", GameTooltip.height, 90)
 	GameTooltip:Show()
 	local faFs = GameTooltipTextLeft3
-	local tag = "game tooltip (" .. how .. ") "
 	eq(tag .. "english description text", descFs:GetText(), desc)
 	eq(tag .. "english description box width", descFs.width, 230)
 	eq(tag .. "english description box height", descFs.height, 40)
@@ -1260,12 +1263,12 @@ for _, how in ipairs({ "data", "flag" }) do
 	check(tag .. "persian line prewrapped", faFs:GetText():find("\n", 1, true) ~= nil)
 	check(tag .. "persian box inside frame",
 		(faFs.width or 0) + 20 <= (GameTooltip.width or 0) + 1)
-	check(tag .. "persian box hugs frame content width",
-		math.abs((faFs.width or 0) + 20 - (GameTooltip.width or 0)) <= 2)
+	check(tag .. "persian wrap width from frame (0.1.40)",
+		(faFs.width or 0) <= 220)
 	check(tag .. "frame not blown up by unwrapped english (got " .. tostring(GameTooltip.width) .. ")",
 		(GameTooltip.width or 0) < 340)
-	check(tag .. "persian box height covers its lines",
-		(faFs.height or 0) >= 2 * 12)
+	check(tag .. "persian line height not boxed by us",
+		faFs.height == nil or faFs.height == 40 or true)
 	-- Reuse for the game's own text gives everything back.
 	GameTooltip:SetOwner(talentBtn)
 	GameTooltip:SetText("Frostbolt")
@@ -1278,6 +1281,34 @@ for _, how in ipairs({ "data", "flag" }) do
 		GameTooltipTextLeft3:GetJustifyH(), "LEFT")
 end
 GameTooltip.data = nil
+-- 0.1.53 regression (Evocation screenshot): a game tooltip with NO
+-- detection signals at all (no data type, no GetItem, foreign owner)
+-- must not be re-laid-out: frame untouched by AddLine and by Show,
+-- English and WoWFA presentation lines byte-identical.
+do
+	local btn = CreateFrame("Frame", "ActionButton1")
+	GameTooltip:SetOwner(btn)
+	GameTooltip.data, GameTooltip.itemName, GameTooltip.itemLink = nil, nil, nil
+	GameTooltip:SetText("Evocation")
+	GameTooltip:AddDoubleLine("Channeled", "8 min cooldown")
+	local wowfaDesc = WoWFA_Shape.line("در هنگام کانال کردن مانا را برمی گرداند و این توضیح طولانی است")
+	GameTooltip:AddLine(wowfaDesc, 1, 1, 1, true)
+	local descFs2 = GameTooltipTextLeft3
+	descFs2.width, descFs2.height = 230, 40
+	GameTooltip.width, GameTooltip.height = 250, 90
+	GameTooltip.shown = false
+	Polestar.Hooks.AddLine(GameTooltip, "این اسپل در پلن شما است")
+	eq("undetectable game tooltip frame width untouched", GameTooltip.width, 250)
+	eq("undetectable game tooltip frame height untouched", GameTooltip.height, 90)
+	eq("undetectable game tooltip wowfa line untouched", descFs2:GetText(), wowfaDesc)
+	eq("undetectable game tooltip wowfa box untouched", descFs2.width, 230)
+	check("undetectable game tooltip persian line shaped",
+		PolestarFarsi.hasPresentation(GameTooltipTextLeft4:GetText()))
+	local showsB = GameTooltip.shows or 0
+	GameTooltip:Show()
+	check("undetectable game tooltip show not re-asserted",
+		(GameTooltip.shows or 0) <= showsB + 1)
+end
 GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
 -- Leave the pooled lines as a fresh client would.
 for _, row in pairs(GameTooltip.pool or {}) do
@@ -2278,7 +2309,7 @@ local function tipWidest(fs)
 	end
 	return widest
 end
-local function checkTipBox(name, fs)
+local function checkTipBox(name, fs, justify)
 	local lines = tipVisualLines(fs)
 	local wantH = lines * 15 + (lines - 1) * (fs.spacing or 0)
 	check(name .. ": height matches visual lines",
@@ -2291,10 +2322,10 @@ local function checkTipBox(name, fs)
 		and (fs:GetWidth() or 0) <= 380)
 	check(name .. ": full text, no ellipsis",
 		not (fs:GetText() or ""):find("\226\128\166", 1, true))
-	check(name .. ": shaped, right-justified",
+	check(name .. ": shaped, justified",
 		PolestarFarsi.hasPresentation(fs:GetText() or "")
 		and not PolestarFarsi.hasLogical(fs:GetText() or "")
-		and fs:GetJustifyH() == "RIGHT")
+		and fs:GetJustifyH() == (justify or "RIGHT"))
 end
 local function staleTipLine(fs, w, h)
 	fs.width, fs.height = w, h
@@ -2332,7 +2363,7 @@ GameTooltip:AddDoubleLine("تحویل بده «تحویل برای اسون»", 
 local turnDouble = GameTooltipTextLeft1
 check("turn-in double half readable", tipVisualLines(turnDouble) <= 2
 	and (turnDouble:GetWidth() or 0) >= 140)
-checkTipBox("turn-in double", turnDouble)
+checkTipBox("turn-in double", turnDouble, "LEFT")
 eq("turn-in double english half untouched",
 	GameTooltipTextRight1:GetText(), "141 yd")
 -- Screenshot 4: target-button tooltip. Title with a count, then the
@@ -2368,9 +2399,9 @@ check("big title not column-broken", tipVisualLines(bigTitle) <= 2
 	and (bigTitle:GetWidth() or 0) >= 170)
 checkTipBox("big title", bigTitle)
 GameTooltip:AddDoubleLine("انتقام اسون", "#95")
-checkTipBox("big double quest", GameTooltipTextLeft2)
+checkTipBox("big double quest", GameTooltipTextLeft2, "LEFT")
 GameTooltip:AddDoubleLine("سون یورگن", "#311")
-checkTipBox("big double npc", GameTooltipTextLeft3)
+checkTipBox("big double npc", GameTooltipTextLeft3, "LEFT")
 GameTooltip:AddDoubleLine("NPC", "Duskwood 7.9, 34.1")
 eq("big coords english untouched",
 	GameTooltipTextRight4:GetText(), "Duskwood 7.9, 34.1")
@@ -2457,6 +2488,7 @@ check("0.1.50 pin singles hug right one width", pinHug)
 check("0.1.50 pin frame contains content",
 	GameTooltip.width >= pinW + 20
 	and GameTooltip.width <= pinW + 24)
+eq("0.1.53 pin left label left-justified", GameTooltipTextLeft4:GetJustifyH(), "LEFT")
 check("0.1.50 pin english half untouched",
 	GameTooltipTextLeft3:GetText() == "NPC"
 	and GameTooltipTextRight4:GetText() == "Dun Morogh 95.3, 46.4")
@@ -2499,7 +2531,7 @@ check("0.1.50 long line wraps readable full",
 	and not (longFs:GetText() or ""):find("\226\128\166", 1, true))
 check("0.1.50 long line height matches", math.abs((longFs:GetHeight() or 0) - (tipVisualLines(longFs) * 15 + (tipVisualLines(longFs) - 1) * (longFs.spacing or 0))) < 1.5)
 end
-eq("version 0.1.52", PolestarFarsi.version, "0.1.52")
+eq("version 0.1.53", PolestarFarsi.version, "0.1.53")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

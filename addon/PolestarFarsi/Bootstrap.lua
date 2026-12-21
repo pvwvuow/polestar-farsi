@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.52"
+local VERSION = "0.1.53"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1502,6 +1502,9 @@ tipOrigLayout.layout = setmetatable({}, { __mode = "k" })
 -- through the FontString hook, so onSetText wraps at our width, not
 -- at the pooled line's stale client width.
 tipOrigLayout.pending = setmetatable({}, { __mode = "k" })
+-- fs -> true for a single-line left half of a double line (a label):
+-- LEFT-justified, and adjustJustify/reflow must not flip it RIGHT.
+tipOrigLayout.leftLabel = setmetatable({}, { __mode = "k" })
 -- True when fs sits in an item tooltip: hands-off completely
 -- (Mohammad 2026-12-20), every hook path checks this first.
 -- Is this tooltip showing an item? Every signal the client offers:
@@ -1582,8 +1585,9 @@ local function adjustJustify(fs, text)
 	local ok, current = pcall(fs.GetJustifyH, fs)
 	if not ok or type(current) ~= "string" then return end
 	if rtlBase(text) then
-		local want = buttonLabelFs[fs] and "CENTER" or "RIGHT"
-		if current ~= want and (want == "CENTER" or current ~= "CENTER") then
+		local want = tipOrigLayout.leftLabel[fs] and "LEFT"
+			or buttonLabelFs[fs] and "CENTER" or "RIGHT"
+		if current ~= want and (want ~= "RIGHT" or current ~= "CENTER") then
 			if origJustify[fs] == nil then origJustify[fs] = current end
 			pcall(fs.SetJustifyH, fs, want)
 		end
@@ -1781,6 +1785,7 @@ end
 local function restoreLayout(fs)
 	tipOrigLayout.layout[fs] = nil
 	tipOrigLayout.pending[fs] = nil
+	tipOrigLayout.leftLabel[fs] = nil
 	local origLayout = tipOrigLayout[fs]
 	if origLayout then
 		if fs.SetWidth and origLayout[1] then pcall(fs.SetWidth, fs, origLayout[1]) end
@@ -2702,19 +2707,17 @@ local function tipLineHeight(fs, size, visual)
 end
 
 -- Shape one logical half at wrapW and box it at boxW. Returns height.
-local function tipShapeHalf(tip, half, wrapW, boxW)
+local function tipShapeHalf(tip, half, wrapW, boxW, leftDouble)
 	local fs = half.fs
 	tooltipFs[fs] = true
 	touchedTooltipFs[fs] = tip
 	tipSaveOrig(fs)
 	ensureFont(fs, half.text)
-	if fs.GetJustifyH and fs.SetJustifyH then
-		local ok, cur = pcall(fs.GetJustifyH, fs)
-		if ok and cur ~= "RIGHT" then
-			if origJustify[fs] == nil then origJustify[fs] = cur end
-			pcall(fs.SetJustifyH, fs, "RIGHT")
-		end
-	end
+	-- Justify is decided after shaping (below): a single-line left
+	-- half of a double line is a label (کوئست / مکان / لول) and must
+	-- hug the frame's LEFT edge like the English NPC label, or the
+	-- labels start at a different x on every row (Mohammad
+	-- 2026-12-21 screenshot). Everything else hugs RIGHT.
 	-- Full text always: no pooled maxLines cap, word wrap on,
 	-- non-space wrap off (a long English name inside the Persian
 	-- line must not break mid-word).
@@ -2730,6 +2733,16 @@ local function tipShapeHalf(tip, half, wrapW, boxW)
 	pcall(fs.SetText, fs, half.text)
 	tipOrigLayout.pending[fs] = nil
 	local visual = tipText(fs) or half.text
+	if fs.GetJustifyH and fs.SetJustifyH then
+		local want = (leftDouble and not visual:find("\n", 1, true))
+			and "LEFT" or "RIGHT"
+		tipOrigLayout.leftLabel[fs] = want == "LEFT" or nil
+		local ok, cur = pcall(fs.GetJustifyH, fs)
+		if ok and cur ~= want then
+			if origJustify[fs] == nil then origJustify[fs] = cur end
+			pcall(fs.SetJustifyH, fs, want)
+		end
+	end
 	-- The box must hold the widest visual line even when it beats
 	-- the allocation (unbreakable word, item name, icon): widen,
 	-- never spill past the frame edge.
@@ -2756,7 +2769,7 @@ end
 -- An already-shaped half that is ours: keep its box, stretched to
 -- the shared content width when it is a single line. Foreign
 -- presentation text (WoWFA) is left completely alone.
-local function tipPresentationHalf(tip, half, boxW)
+local function tipPresentationHalf(tip, half, boxW, leftDouble)
 	local fs = half.fs
 	local lay = tipOrigLayout.layout[fs]
 	if not lay and not touchedTooltipFs[fs] then
@@ -2773,8 +2786,14 @@ local function tipPresentationHalf(tip, half, boxW)
 	touchedTooltipFs[fs] = tip
 	ensureFont(fs, half.text)
 	if fs.GetJustifyH and fs.SetJustifyH then
+		local want = (leftDouble and not half.text:find("\n", 1, true))
+			and "LEFT" or "RIGHT"
+		tipOrigLayout.leftLabel[fs] = want == "LEFT" or nil
 		local ok, cur = pcall(fs.GetJustifyH, fs)
-		if ok and cur ~= "RIGHT" then pcall(fs.SetJustifyH, fs, "RIGHT") end
+		if ok and cur ~= want then
+			if origJustify[fs] == nil then origJustify[fs] = cur end
+			pcall(fs.SetJustifyH, fs, want)
+		end
 	end
 	if not lay then
 		local h = tipLineHeight(fs, half.size, half.text)
@@ -2970,7 +2989,7 @@ local function fixGameTip(tip, name, n)
 					end
 					-- Minimal box (widest visual line); widened to the
 					-- frame's content width once the client has sized it.
-					tipShapeHalf(tip, half, wrapW, 1)
+					tipShapeHalf(tip, half, wrapW, 1, half == l and other ~= nil)
 					local lay = tipOrigLayout.layout[half.fs]
 					if lay then
 						lay.single = not other
@@ -3003,11 +3022,214 @@ local function fixGameTip(tip, name, n)
 	end
 end
 
+
+-- ---------------------------------------------------------------------
+-- Foreign tooltips (0.1.53 regression fix, Mohammad 2026-12-21:
+-- "it still affects item tooltips, makes everything disappear, spell
+-- and talent tooltips are all broken; the last CurseForge release
+-- does not do this"). The 0.1.50 whole-tooltip engine and the 0.1.52
+-- game-tooltip pass both resized frames / boxed pooled lines on
+-- tooltips the game owns, and tooltip-type detection cannot be
+-- trusted on this client to keep them out. So the engine now runs
+-- ONLY on tooltips Polestar itself owns/builds. Every other tooltip
+-- (item, spell, talent, aura, unit, action -- whoever owns it) gets
+-- exactly the 0.1.40 CurseForge behaviour below: logical-Persian
+-- lines shaped in place, English and WoWFA presentation lines
+-- untouched, no frame width/height ever set by us, no line box
+-- height, no Show hook. Item tooltips additionally return first
+-- whenever they can be detected, and Polestar's own lines never
+-- land on them (patchTooltipEntryPoints).
+-- ---------------------------------------------------------------------
+local function legacyWrapWidth(tip, rightFs)
+	local w = 220
+	if tip.GetWidth then
+		local ok, tw = pcall(tip.GetWidth, tip)
+		if ok and type(tw) == "number" and not isSecret(tw) and tw >= 80 then
+			w = tw - 30
+		end
+	end
+	if rightFs and rightFs.GetUnboundedStringWidth then
+		local ok, rw = pcall(rightFs.GetUnboundedStringWidth, rightFs)
+		if ok and type(rw) == "number" and not isSecret(rw) and rw > 0 then
+			w = w - rw - 24
+		end
+	end
+	if w < 24 then w = 24 end
+	if w > 300 then w = 300 end
+	return w
+end
+
+local function legacyTipLine(tip, fs, rightFs, leftDouble)
+	if not fs then return false end
+	if fs.IsForbidden then
+		local ok, forbidden = pcall(fs.IsForbidden, fs)
+		if ok and forbidden then return false end
+	end
+	if not fs.GetText then return false end
+	local ok, text = pcall(fs.GetText, fs)
+	if not ok or type(text) ~= "string" or isSecret(text) then return false end
+	if mode ~= "off" and text ~= "" and not hasArabicScript(text)
+		and tip.GetOwner then
+		local ook, owner = pcall(tip.GetOwner, tip)
+		if ook and owner and inRecorderPanel(owner) then
+			local rec = translateKnown(text, RECORDER_KEYS)
+			if rec ~= text then
+				pcall(fs.SetText, fs, rec)
+				return true
+			end
+		end
+	end
+	if text == "" or mode == "off" or not hasArabicScript(text) then
+		local had = shapedByFs[fs] or origJustify[fs] ~= nil or origFont[fs]
+			or faSpacing[fs] ~= nil or tipOrigLayout[fs] or buttonOrigWidth[fs]
+		if had then restorePooled(fs) end
+		return had and true or false
+	end
+	tooltipFs[fs] = true
+	if hasPresentation(text) and not hasLogical(text) then
+		local entry = shapedByFs[fs]
+		if entry and entry.visual ~= text
+			and not (entry.visual and entry.visual:find(text, 1, true)) then
+			shapedByFs[fs] = nil
+			restoreLayout(fs)
+			ensureFont(fs, text)
+			touchedTooltipFs[fs] = tip
+			return true
+		end
+		local ours = entry ~= nil or touchedTooltipFs[fs] ~= nil
+		if not ours and tip.GetOwner then
+			local ook, owner = pcall(tip.GetOwner, tip)
+			ours = ook and owner ~= nil and isOwned(owner)
+		end
+		if ours then
+			ensureFont(fs, text)
+			touchedTooltipFs[fs] = tip
+			if leftDouble and not text:find("\n", 1, true)
+				and fs.GetJustifyH and fs.SetJustifyH then
+				tipOrigLayout.leftLabel[fs] = true
+				local jok, cur = pcall(fs.GetJustifyH, fs)
+				if jok and cur ~= "LEFT" then
+					if origJustify[fs] == nil then origJustify[fs] = cur end
+					pcall(fs.SetJustifyH, fs, "LEFT")
+				end
+			end
+		end
+		return false
+	end
+	if not hasLogical(text) then return false end
+	text = normalizeText(text)
+	ensureFont(fs, text)
+	touchedTooltipFs[fs] = tip
+	local wrapW = legacyWrapWidth(tip, rightFs)
+	local fkey, size = fontKeyOf(fs)
+	local pendingW
+	if measureWidth(fs, text, fkey, size) > wrapW then
+		if tipOrigLayout[fs] == nil then
+			local ow, owr, oh, onsw, oml
+			if fs.GetWidth then
+				local wok, w = pcall(fs.GetWidth, fs)
+				if wok and type(w) == "number" and not isSecret(w) then ow = w end
+			end
+			if fs.GetHeight then
+				local hok, h = pcall(fs.GetHeight, fs)
+				if hok and type(h) == "number" and not isSecret(h) then oh = h end
+			end
+			owr, oml, onsw = readWrapState(fs)
+			tipOrigLayout[fs] = { ow, owr, oh, onsw, oml }
+		end
+		if fs.SetWidth then pcall(fs.SetWidth, fs, wrapW) end
+		if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, true) end
+		if fs.SetMaxLines then pcall(fs.SetMaxLines, fs, 0) end
+		pendingW = wrapW
+	end
+	-- Shape at the width we chose, never the pooled line's stale box.
+	tipOrigLayout.pending[fs] = pendingW
+	pcall(fs.SetText, fs, text)
+	tipOrigLayout.pending[fs] = nil
+	if leftDouble and fs.GetJustifyH and fs.SetJustifyH then
+		local visual = tipText(fs) or ""
+		if not visual:find("\n", 1, true) then
+			tipOrigLayout.leftLabel[fs] = true
+			local jok, cur = pcall(fs.GetJustifyH, fs)
+			if jok and cur ~= "LEFT" then
+				if origJustify[fs] == nil then origJustify[fs] = cur end
+				pcall(fs.SetJustifyH, fs, "LEFT")
+			end
+		end
+	end
+	return true
+end
+
+local function legacyFixTooltip(tip, fromLine)
+	if tipBusy[tip] then return end
+	tipBusy[tip] = true
+	local changed = false
+	local name, n
+	pcall(function()
+		if tip.IsForbidden then
+			local ok, forbidden = pcall(tip.IsForbidden, tip)
+			if ok and forbidden then return end
+		end
+		name, n = tipNameLines(tip)
+		if name and n then
+			for i = fromLine or 1, n do
+				local left = _G[name .. "TextLeft" .. i]
+				local right = _G[name .. "TextRight" .. i]
+				local double = false
+				if right and tipShown(right) then
+					local rt = tipText(right)
+					double = rt ~= nil and rt ~= ""
+				end
+				if legacyTipLine(tip, right, nil, false) then changed = true end
+				if legacyTipLine(tip, left, double and right or nil, double) then
+					changed = true
+				end
+			end
+		elseif tip.GetRegions then
+			local ok, regions = pcall(function() return { tip:GetRegions() } end)
+			if ok and regions then
+				for _, region in ipairs(regions) do
+					local rok, kind = pcall(function()
+						return region.GetObjectType and region:GetObjectType()
+					end)
+					if rok and kind == "FontString"
+						and legacyTipLine(tip, region, nil, false) then
+						changed = true
+					end
+				end
+			end
+		end
+	end)
+	tipBusy[tip] = nil
+	-- 0.1.40: one re-Show of a shown tooltip whose lines we changed,
+	-- so the client re-sizes it itself; at most once per line set.
+	-- We never set the frame size ourselves here.
+	local sig
+	if changed and name and n then
+		local parts = { n }
+		for i = 1, n do
+			local l = _G[name .. "TextLeft" .. i]
+			parts[#parts + 1] = (l and l.GetText and select(2, pcall(l.GetText, l))) or ""
+		end
+		sig = table.concat(parts, "\0")
+	end
+	if changed and sig and tip._faIRShownSig == sig then changed = false end
+	if changed and sig then tip._faIRShownSig = sig end
+	if changed and tip.IsShown and tip.Show and tip.GetOwner then
+		local sok, shown = pcall(tip.IsShown, tip)
+		local ook, owner = pcall(tip.GetOwner, tip)
+		if sok and shown and ook and owner ~= nil
+			and not (tip.IsForbidden and tip:IsForbidden()) then
+			pcall(tip.Show, tip)
+		end
+	end
+end
+
 -- Lay out the whole tooltip in one pass. fromLine is accepted for
 -- the entry-point wrappers but layout always covers every line:
 -- content width is a property of the whole tooltip, and earlier
 -- English lines count toward it without being touched.
-local function fixTooltip(tip, fromLine)
+local function fixTooltip(tip, fromLine, ownScope)
 	if type(tip) ~= "table" and type(tip) ~= "userdata" then return end
 	if tipBusy[tip] then return end
 	if tipOrigLayout.isItemTip(tip) then return end
@@ -3025,10 +3247,13 @@ local function fixTooltip(tip, fromLine)
 		local ok, forbidden = pcall(tip.IsForbidden, tip)
 		if ok and forbidden then return end
 	end
-	-- Spell / talent / aura / action tooltips are the game's own:
-	-- minimal involvement, never a whole-tooltip re-layout.
-	if tipGameMode(tip) then
-		fixGameTip(tip, name, n)
+	-- The whole-tooltip engine runs ONLY on Polestar's own tooltips
+	-- (owner is a Polestar frame, or an entry point that builds one).
+	-- Everything else -- item, spell, talent, aura, unit, action --
+	-- gets the 0.1.40 line shaping above, whatever the tooltip-type
+	-- detection says: that detection is exactly what failed in game.
+	if not ownScope and not tipOwnedByUs(tip) then
+		legacyFixTooltip(tip, fromLine)
 		return
 	end
 	tipBusy[tip] = true
@@ -3127,9 +3352,9 @@ local function fixTooltip(tip, fromLine)
 			if l and l.kind == "logical" then
 				local room = alloc(l, r)
 				tipShapeHalf(tip, l, wrapFor(l, room),
-					r and math.min(room, contentW) or contentW)
+					r and math.min(room, contentW) or contentW, r ~= nil)
 			elseif l and l.kind == "presentation" then
-				tipPresentationHalf(tip, l, not r and contentW or nil)
+				tipPresentationHalf(tip, l, not r and contentW or nil, r ~= nil)
 			end
 			if r and r.kind == "logical" then
 				local room = alloc(r, l)
@@ -3196,16 +3421,11 @@ end
 -- only; if lines were added since, lay out again instead.
 local function fixTooltipShow(tip)
 	if tipBusy[tip] or tipOrigLayout.isItemTip(tip) then return end
-	if tipGameMode(tip) then
-		local gname, gn = tipNameLines(tip)
-		fixGameTip(tip, gname, gn)
-		return
-	end
+	-- Foreign tooltips: Show is the client's, untouched (0.1.40 had
+	-- no Show hook; adding one is what shrank/clipped game tooltips).
+	-- Only a tooltip our engine sized gets its size re-asserted.
 	local state = tipState[tip]
-	if not state then
-		fixTooltip(tip)
-		return
-	end
+	if not state then return end
 	local n
 	if tip.NumLines then
 		local ok, got = pcall(tip.NumLines, tip)
@@ -3271,7 +3491,8 @@ installTooltipHook = function()
 	-- line of ours needs restoring. Item tooltips return first.
 	for _, method in ipairs({ "AddLine", "AddDoubleLine", "SetText", "AppendText" }) do
 		if type(index[method]) == "function" then
-			pcall(hooksecurefunc, index, method, fixTooltip)
+			-- Discard the original args: the line text is not fromLine.
+			pcall(hooksecurefunc, index, method, function(t) fixTooltip(t) end)
 		end
 	end
 	if type(index.Show) == "function" then
@@ -3331,7 +3552,7 @@ patchTooltipEntryPoints = function()
 			W._faIRTooltip = true
 			function W.Tooltip(...)
 				local a, b, c = orig(...)
-				if GameTooltip then fixTooltip(GameTooltip, 1) end
+				if GameTooltip then fixTooltip(GameTooltip, 1, true) end
 				return a, b, c
 			end
 		end
@@ -3340,8 +3561,10 @@ patchTooltipEntryPoints = function()
 			W._faIRTooltipLines = true
 			function W.TooltipLines(tip, lines)
 				if tipOrigLayout.isItemTip(tip) then return end
+				local before = tip.NumLines and select(2, pcall(tip.NumLines, tip)) or 0
 				local a, b, c = orig(tip, lines)
-				fixTooltip(tip)
+				if tipOwnedByUs(tip) then fixTooltip(tip, nil, true)
+				else fixTooltip(tip, (before or 0) + 1) end
 				return a, b, c
 			end
 		end
@@ -3354,8 +3577,12 @@ patchTooltipEntryPoints = function()
 		function Hooks.AddLine(tooltip, ...)
 			-- Polestar lines never land on an item tooltip.
 			if tipOrigLayout.isItemTip(tooltip) then return end
+			local before = tooltip.NumLines
+				and select(2, pcall(tooltip.NumLines, tooltip)) or 0
 			local a, b, c = orig(tooltip, ...)
-			fixTooltip(tooltip)
+			-- Only the line just added, and only in place: this lands
+			-- on game tooltips (spell/talent/unit) as often as ours.
+			fixTooltip(tooltip, (before or 0) + 1)
 			return a, b, c
 		end
 	end
@@ -3368,7 +3595,7 @@ patchTooltipEntryPoints = function()
 		function Hooks.PinTooltip(tooltip, ...)
 			local a, b, c = orig(tooltip, ...)
 			if tooltip and not tipOrigLayout.isItemTip(tooltip) then
-				fixTooltip(tooltip)
+				fixTooltip(tooltip, nil, true)
 			end
 			return a, b, c
 		end
