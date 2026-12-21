@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.40"
+local VERSION = "0.1.41"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -2444,12 +2444,30 @@ end
 
 local tipBusy = setmetatable({}, { __mode = "k" })
 
-local function tooltipWrapWidth(tip, rightFs)
+local function tooltipWrapWidth(tip, rightFs, size)
 	-- The real box: tip width minus padding and the right half. No
 	-- 150px floor above a narrower box (that floor itself overflowed
-	-- small/double-line tooltips); unknown tip width keeps 220.
-	local w = 220
-	if tip.GetWidth then
+	-- small/double-line tooltips).
+	--
+	-- The client only resizes a tooltip in Show(), so while its lines are
+	-- still being added GetWidth() is the width of whatever tooltip was
+	-- on this frame LAST (a 90px "Hearthstone" tip, a 400px quest tip).
+	-- Trusting that made the same Persian sentence wrap at 60px one time
+	-- and at 300px the next, depending on what was hovered before. Only a
+	-- tooltip that is on screen right now has a real width; one that is
+	-- still being built wraps at a width derived from its font size, and
+	-- the client sizes the frame to our lines afterwards.
+	local w = 12
+	if type(size) == "number" and size > 0 then w = size end
+	w = math.floor(w * 20)
+	if w < 200 then w = 200 end
+	if w > 280 then w = 280 end
+	local shown = false
+	if tip.IsShown then
+		local sok, isShown = pcall(tip.IsShown, tip)
+		shown = sok and isShown and true or false
+	end
+	if shown and tip.GetWidth then
 		local ok, tw = pcall(tip.GetWidth, tip)
 		if ok and type(tw) == "number" and not isSecret(tw) and tw >= 80 then
 			w = tw - 30
@@ -2538,8 +2556,8 @@ local function fixTooltipLine(tip, fs, rightFs)
 	-- Measure the SHAPED candidate, not the logical text still on
 	-- the string: presentation-form advance differs, and deciding
 	-- "fits" from logical width left long lines unwrapped.
-	local wrapW = tooltipWrapWidth(tip, rightFs)
 	local fkey, size = fontKeyOf(fs)
+	local wrapW = tooltipWrapWidth(tip, rightFs, size)
 	if measureWidth(fs, text, fkey, size) > wrapW then
 		if tipOrigLayout[fs] == nil then
 			local ow, owr

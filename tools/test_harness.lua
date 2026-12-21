@@ -1181,6 +1181,38 @@ check("tooltip step count shaped", PolestarFarsi.hasPresentation(GameTooltipText
 check("tooltip hint shaped no ZWNJ", PolestarFarsi.hasPresentation(GameTooltipTextLeft4:GetText())
 	and GameTooltipTextLeft4:GetText():find("\226\128\140", 1, true) == nil)
 
+-- 0.1.41 tooltip/sentence order: menu paths, quotes and parenthesised
+-- English lists inside a Persian sentence keep their reading order.
+do
+	local function at(visual, needle) return visual:find(needle, 1, true) end
+	-- "تنظیمات > Discovery > Lookup": read right to left it is Settings,
+	-- Discovery, Lookup, and each arrow points the way the line reads.
+	local crumb = PolestarFarsi.shapeText("آن را در تنظیمات > Discovery > Lookup روشن کن.")
+	local pSettings = at(crumb, PolestarFarsi.shapeText("تنظیمات"))
+	local pDiscovery, pLookup = at(crumb, "Discovery"), at(crumb, "Lookup")
+	check("breadcrumb keeps Settings > Discovery > Lookup order",
+		pSettings and pDiscovery and pLookup and pLookup < pDiscovery and pDiscovery < pSettings)
+	check("breadcrumb arrows mirrored for RTL", at(crumb, "Lookup < Discovery < ") ~= nil
+		and at(crumb, " > ") == nil)
+	local crumb2 = PolestarFarsi.shapeText("ترکر XP خاموش است (تنظیمات > Quality of Life > لولینگ).")
+	check("breadcrumb inside parentheses keeps its order",
+		at(crumb2, "Quality of Life") ~= nil and at(crumb2, "< Quality of Life <") ~= nil)
+	-- A comparison arrow glued to its operand is not a path separator.
+	check("x > 5 is not a breadcrumb", at(PolestarFarsi.shapeText("اگر x > 5 باشد"), "5 < x") ~= nil)
+	-- Guillemets and straight quotes around English stay with the English.
+	local guillemets = PolestarFarsi.shapeText("«Sea Wolf» MacKinley در Elwynn: مسیر")
+	check("guillemet pair around English stays intact", at(guillemets, "«Sea Wolf» MacKinley") ~= nil)
+	local quoted = PolestarFarsi.shapeText("کلید \"Elwynn Forest\" (Key Bindings، Polestar) همان")
+	check("quoted English + bracketed list stay intact",
+		at(quoted, "\"Elwynn Forest\" (Key Bindings، Polestar)") ~= nil)
+	local rage = PolestarFarsi.shapeText("پیام‌های \"Not enough rage\"، \"Out of range\" و کول‌داون")
+	check("two quoted English messages keep reading order",
+		at(rage, "\"Out of range\" ،\"Not enough rage\"") ~= nil)
+	-- Persian quotes around Persian text still mirror as a pair.
+	local fa = PolestarFarsi.shapeText("«خاک زهرآلود (بخش ۴)» را بگیر")
+	check("Persian guillemets around Persian still pair", at(fa, "«(۴") ~= nil or at(fa, "»(۴") ~= nil)
+end
+
 
 -- 0.1.8 screenshot regression: "برو به Algaz Station" on the arrow label
 -- read reversed. Letter-count base direction made the Persian sentence
@@ -1739,6 +1771,7 @@ check("upstream rows still full after recheck timers",
 	and upTip:GetText():find("\226\128\166", 1, true) == nil
 	and upCard:GetText():find("\226\128\166", 1, true) == nil)
 GameTooltip.width = 180
+GameTooltip.shown = true -- a tooltip on screen has a real width
 GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت", "12")
 local tipLeft = GameTooltipTextLeft1
 -- AddDoubleLine appended after earlier lines; find the Persian left line
@@ -1747,6 +1780,22 @@ for i = 1, GameTooltip:NumLines() do
 	if fs and PolestarFarsi.hasPresentation(fs:GetText() or "") then tipLeft = fs end
 end
 check("tooltip double-line left fits box", lineWidthsFit(tipLeft, 120))
+-- 0.1.41: a tooltip still being built reports the width of the tooltip
+-- that was on this frame before. A 90px leftover must not squeeze the
+-- next Persian sentence into 60px columns (nor a 500px one stretch it).
+for _, staleWidth in ipairs({ 90, 500 }) do
+	GameTooltip:Hide()
+	GameTooltip.width = staleWidth
+	GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+	GameTooltip:SetText("عنوان")
+	GameTooltip:AddLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و دان مورو و بسیاری جاهای دیگر")
+	local built = GameTooltipTextLeft2
+	local firstLine = (built:GetText() or ""):match("^[^\n]*")
+	check("fresh tooltip wraps at a stable width (stale " .. staleWidth .. ")",
+		firstLine ~= nil and lineWidthsFit(built, 300) and not lineWidthsFit(built, 150))
+end
+GameTooltip.width = 180
+GameTooltip.shown = true
 local boxBtn = CreateFrame("Button", nil, host)
 boxBtn.width = 80
 boxBtn:SetText("راهنمای لول‌گیری برای همه نژادها")
@@ -1962,7 +2011,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.40", PolestarFarsi.version, "0.1.40")
+eq("version 0.1.41", PolestarFarsi.version, "0.1.41")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

@@ -1,3 +1,11 @@
+# Polestar Farsi 0.1.41
+
+- Fix: menu paths no longer scramble inside a Persian sentence. "در تنظیمات > Discovery > Lookup" merged the two English names (and the arrow between them) into one left-to-right block, so the path read Settings, Lookup, Discovery. A " > " / " < " / " › " / " → " between names is now a segment boundary like the middle dot: each name keeps its own place, and the arrows mirror and point the way the line reads (Settings > Discovery > Lookup from the right).
+- Fix: quotation marks around English text stay with that text. Persian guillemets (« ») and straight double quotes that hold only Latin text now pair up and stay in the Latin run, so «Sea Wolf» MacKinley and "Not enough rage" keep both quotes around the right words instead of one quote ending up on the far side of the sentence. Quotes around Persian text still mirror as before.
+- Fix: a Persian comma inside a bracket pair of English words ("(Key Bindings، Polestar)") belongs to the English list. It used to split the pair, so the brackets, the quote before them and both names swapped places.
+- Fix (tooltips): the pre-wrap width of a Persian tooltip line no longer comes from a stale tooltip width. The client only resizes a tooltip in Show(), so while lines are being added GetWidth() is the width of the previous tooltip on that frame; a small "Hearthstone" tip made the next Persian sentence wrap at ~60px and a wide quest tip stretched it, so the same text wrapped differently depending on what was hovered before. Only a tooltip that is on screen uses its real width; one still being built wraps at a width from its font size (200-280px) and the client then sizes the frame to the lines.
+- Tests: the headless suite covers the menu-path order and arrow mirroring, quotes/guillemets around English, the bracketed English list, and the stale-width tooltip wrap (fails on 0.1.40).
+
 # Polestar Farsi 0.1.40
 
 - Urgent fix: 0.1.39 could hang the game on the loading screen. The new Persian leading bump called SetSpacing, which was hooked into reflow, so bump -> hook -> reflow -> ensureFont -> bump ping-ponged against upstream layout resetting spacing to 0/3. Spacing changes no longer drive reflow at all, and our own SetSpacing calls are busy-guarded so they can never re-enter the hooks. The leading floor itself is unchanged and is re-raised on the next text/layout pass.
