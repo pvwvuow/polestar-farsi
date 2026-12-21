@@ -1,3 +1,47 @@
+# Polestar Farsi 0.1.51 (test, unpublished)
+
+- Fix (from draft PR #1 by the cloud agent, applied on the 0.1.50 tooltip engine; its tooltip wrap-width part was NOT taken, the 0.1.50 whole-tooltip pass already measures shaped text alone and item tooltips stay untouched): menu paths no longer scramble inside a Persian sentence ("در تنظیمات > Discovery > Lookup" merged the two English names and the arrow into one left-to-right block, reading Settings, Lookup, Discovery). A " > " / " < " / " › " / " → " between names is now a segment boundary like the middle dot, each name keeps its place and the arrows mirror. Quotation marks around English text stay with that text: « » and straight double quotes holding only Latin pair up and stay in the Latin run («Sea Wolf» MacKinley, "Not enough rage"), quotes around Persian still mirror. A Persian comma inside a bracket pair of English words ("(Key Bindings، Polestar)") belongs to the English list instead of splitting the pair. Headless tests for all three added; not yet tested in game.
+
+# Polestar Farsi 0.1.50 (test, unpublished)
+
+- Rework (Mohammad 2026-12-20: work on the addon properly from the start, fix every defect): the tooltip layout engine is rewritten from scratch as one deterministic whole-tooltip pass instead of the per-line patches of 0.1.41-0.1.49. Every half is classified and measured shaped from its text alone (never the stale client box), one content width is decided for the whole tooltip like upstream (widest line total, Persian wrapping at a readable cap, English widening the frame), every single Persian line gets that full width and RIGHT justify so all right edges hug the frame's right edge inside the box, double-line halves keep upstream's places, and the frame is sized exactly once to content plus padding. Show() only re-asserts that size, so no overflow, no column, no empty space, no flicker loop. Item tooltips: zero involvement -- upstream item additions deregistered, no translation, font, shaping, sizing or restore ever touches an item tooltip, full description exactly as the game shows it. English and WoWFA lines are never modified; pooled lines give font, justify, spacing, box and wrap state back on ClearLines/SetOwner.
+
+# Polestar Farsi 0.1.49 (test, unpublished)
+
+- Fix (Mohammad 2026-12-20, 0.1.48 item tooltip still interfered, description clipped, squares): item tooltips now get NO Polestar involvement at all. Upstream Polestar's own item additions (Gear, lookup, disenchant, keep, marks, quest leftovers, quest item lines) are deregistered and future registrations are no-ops, so no Persian line lands on an item tooltip to draw as squares; Hooks.AddLine/TooltipLines also refuse item tooltips. Item detection uses every client signal (frame names, tooltip-data type, displayed item, GetItem), the next-frame recheck skips item lines, and ClearLines/SetOwner no longer restores stale pooled width/height/font onto an item tooltip. The game's own item tooltip, full description included, is left exactly as-is.
+
+# Polestar Farsi 0.1.48 (test, unpublished)
+
+- Fix (Mohammad 2026-12-20, 0.1.47 text outside the tooltip box): frame/content widths no longer cap English halves or double-line totals under the actual line boxes, and a Persian left half beside an English right half is no longer stretched like a single line. Single Persian lines still hug the right edge inside the frame. Item tooltips: no intervention at all anymore -- no translation, font or shaping; exactly as upstream/other addons leave them.
+
+# Polestar Farsi 0.1.47 (test, unpublished)
+
+- Fix (screenshots 2026-12-20, 0.1.46): Persian single lines now hug the tooltip's right edge even when an English double line (NPC left, Persian/English right) sizes the frame -- every line's total, English halves included (capped), counts toward the shared content width, and the frame is exact-fit to it instead of grow-only, so no empty space beside the Persian. Item tooltips: layout, justify and English lines untouched, but Persian lines already in them (Polestar's own guide additions) get only Vazirmatn + shaping in place, left-justified as upstream put them -- leaving them completely alone in 0.1.46 drew them as squares.
+
+# Polestar Farsi 0.1.46 (test, unpublished)
+
+- Fix (Mohammad 2026-12-20, 0.1.45 fits but ragged): single Persian tooltip lines now share one content width, so their right edges line up on the frame's right edge, orderly right-aligned as Persian writing, mirroring how upstream's left edges line up for English. Item tooltips are not touched at all anymore (detected via the client's item state / item-tooltip frames), Polestar's own additions included.
+
+# Polestar Farsi 0.1.45 (test, unpublished)
+
+- Fix (Mohammad 2026-12-20, 0.1.44 column fixed): tooltip text sometimes overflowed the frame. The client re-sizes the frame at Show from game-face widths, shrinking it under our line boxes, and a later pass with no line change never regrew it. Frame sizing now always applies, Show re-runs the fix, and a visual line wider than the wrap cap widens its box instead of spilling past the frame edge.
+
+# Polestar Farsi 0.1.44 (test, unpublished)
+
+- Fix (screenshots 2026-12-20, 0.1.43 still broken): clear any pooled maxLines=1 cap on Persian tooltip lines (client drew one ellipsised line inside a tall empty box), ignore a hidden stale right half when allocating wrap width (it shrank lines to the 130px floor), add a safety margin to the line box, and grow the tooltip frame to fit the line boxes (client sized it narrow from game-face widths, clipping the right-justified text to its tail).
+
+# Polestar Farsi 0.1.43 (test, unpublished)
+
+- Fix (screenshots 2026-12-20, 0.1.41/0.1.42 still broken): Persian tooltip layout no longer reads the client box. Before Show the tooltip frame width is the previous tooltip's, and a pooled line's width/height are whatever the client last gave it (logical Persian in the game face measures narrow), so lines column-broke at ~60-110px, double lines got the stale frame width minus their right half, and the never-reset height left the next line floating under a tall empty box or overlapping a one-line box. Now the wrap width comes from the shaped text alone (single lines up to 280px like the English wrap lines, double-line halves sharing 320px with a 130px floor each), tooltip lines always show their full text (no truncation branch, no narrowing retries against the stale box), and each shaped line's width/height are set to its widest visual line / visual line count and re-asserted on later passes. Original width/height/wrap are restored on ClearLines/SetOwner.
+
+# Polestar Farsi 0.1.42
+
+- Fix (screenshot 2026-12-20, 0.1.41 still column): Persian tooltip lines always take the computed wrap width and RIGHT justify. A line measuring under the 240px floor previously kept the pooled string stale narrow width, so it pre-wrapped into a left column while a later wider line sized the tooltip.
+
+# Polestar Farsi 0.1.41
+
+- Fix (screenshot 2026-12-20): a single Persian tooltip line no longer draws as a narrow tall column (map pin: "حالا که اینجایی: جمع کن Vial of Spider Venom، ۴ تای دیگر"). The wrap width was read from the tooltip frame before Show, which is the previous tooltip's width or the client minimum, so the line pre-wrapped at ~80px and the client kept the tooltip that narrow. Single lines now floor at a readable 240px and the client widens the frame as it does for the unwrapped English line; double lines still fit the real box beside their right half.
+
 # Polestar Farsi 0.1.40
 
 - Urgent fix: 0.1.39 could hang the game on the loading screen. The new Persian leading bump called SetSpacing, which was hooked into reflow, so bump -> hook -> reflow -> ensureFont -> bump ping-ponged against upstream layout resetting spacing to 0/3. Spacing changes no longer drive reflow at all, and our own SetSpacing calls are busy-guarded so they can never re-enter the hooks. The leading floor itself is unchanged and is re-raised on the next text/layout pass.

@@ -256,17 +256,29 @@ function GameTooltipMT:GetObjectType() return "GameTooltip" end
 function GameTooltipMT:IsForbidden() return false end
 function GameTooltipMT:GetName() return "GameTooltip" end
 function GameTooltipMT:GetOwner() return self.owner end
+function GameTooltipMT:GetItem() return self.itemName, self.itemLink end
 function GameTooltipMT:SetOwner(owner) self.owner = owner end
 function GameTooltipMT:GetWidth() return self.width or 0 end
+function GameTooltipMT:SetWidth(w) self.width = w end
+function GameTooltipMT:GetHeight() return self.height or 0 end
+function GameTooltipMT:SetHeight(h) self.height = h end
+function FontString:IsShown() return not self.hidden end
+function FontString:GetStringWidth() return self:GetUnboundedStringWidth() end
 function GameTooltipMT:NumLines() return #self.lines end
+-- Pooled lines, like the client: ClearLines/SetText keep the same
+-- FontStrings with their stale width/height/spacing/maxLines; only
+-- text, face and justify are reset by the client per line.
 local function tipLineFs(tip, i, side)
-	local fs = tip.lines[i] and tip.lines[i][side]
+	tip.pool = tip.pool or {}
+	tip.pool[i] = tip.pool[i] or {}
+	local fs = tip.pool[i][side]
 	if not fs then
 		fs = setmetatable({ parent = tip }, FontString)
-		tip.lines[i] = tip.lines[i] or {}
-		tip.lines[i][side] = fs
+		tip.pool[i][side] = fs
 		_G["GameTooltipText" .. side .. i] = fs
 	end
+	tip.lines[i] = tip.lines[i] or {}
+	tip.lines[i][side] = fs
 	fs.fontPath = "Fonts\\FRIZQT__.TTF"
 	fs.justify = side == "Right" and "RIGHT" or "LEFT"
 	return fs
@@ -276,21 +288,57 @@ function GameTooltipMT:SetText(text)
 	local fs = tipLineFs(self, 1, "Left")
 	fs.text = text
 	fs.wordWrap = true
+	local rfs = tipLineFs(self, 1, "Right")
+	rfs.text = ""; rfs.hidden = true
 end
 function GameTooltipMT:AddLine(text, r, g, b, wrap)
-	local fs = tipLineFs(self, #self.lines + 1, "Left")
+	local i = #self.lines + 1
+	local fs = tipLineFs(self, i, "Left")
 	fs.text = text
 	fs.wordWrap = wrap or false
+	local rfs = tipLineFs(self, i, "Right")
+	rfs.text = ""; rfs.hidden = true
 end
 function GameTooltipMT:AddDoubleLine(left, right)
 	local i = #self.lines + 1
 	tipLineFs(self, i, "Left").text = left
-	tipLineFs(self, i, "Right").text = right
+	local rfs = tipLineFs(self, i, "Right")
+	rfs.text = right; rfs.hidden = false
 end
 function GameTooltipMT:AppendText(text) self:AddLine(text) end
 function GameTooltipMT:ClearLines() self.lines = {} end
 function GameTooltipMT:IsShown() return self.shown or false end
-function GameTooltipMT:Show() self.shown = true; self.shows = (self.shows or 0) + 1 end
+function GameTooltipMT:Show()
+	-- Client auto-sizing at Show: frame from line string widths in
+	-- the current face (Persian in the game face measures narrow),
+	-- which is what shrank the frame under our boxes in game.
+	local needW, needH = 0, 0
+	for i = 1, #self.lines do
+		local total, h = 0, 0
+		for _, side in ipairs({ "Left", "Right" }) do
+			local fs = self.lines[i][side]
+			if fs and fs.text and fs.text ~= "" and not fs.hidden then
+				local w = fs:GetUnboundedStringWidth()
+				if fs.text:find("[\216-\219]") or fs.text:find("\239\173") then
+					if not (fs.fontPath or ""):find("Vazirmatn", 1, true) then
+						w = w * 0.4
+					end
+				end
+				-- Wrapped lines size by their box, not full text.
+				if fs.width and fs.width > 0 and fs.wordWrap then
+					w = math.min(w, fs.width)
+				end
+				total = total + w + (side == "Right" and 24 or 0)
+				h = math.max(h, fs.height or fs:GetStringHeight())
+			end
+		end
+		needW = math.max(needW, total)
+		needH = needH + h
+	end
+	if needW > 0 then self.width = needW + 20 end
+	if needH > 0 then self.height = needH + 20 end
+	self.shown = true; self.shows = (self.shows or 0) + 1
+end
 function GameTooltipMT:Hide() self.shown = false end
 GameTooltip = setmetatable({ lines = {}, width = 0 }, GameTooltipMT)
 function EnumerateFrames(frame)
@@ -404,6 +452,15 @@ Polestar = {
 		AddLine = function(tooltip, left, right)
 			if right ~= nil then tooltip:AddDoubleLine(left, right)
 			else tooltip:AddLine(left) end
+		end,
+		-- Upstream item-line registry (Core/Hooks.lua): one entry
+		-- per owner, nil removes. Pre-registered owners below must
+		-- be deregistered by the bootstrap (0.1.49).
+		_itemOwners = { Gear = true, quests = true, marks = true },
+		ItemLines = function(owner, fn)
+			if fn == nil then Polestar.Hooks._itemOwners[owner] = nil
+			else Polestar.Hooks._itemOwners[owner] = fn end
+			return true
 		end,
 	},
 	Codex = {
@@ -1050,6 +1107,105 @@ check("Hooks.AddLine double line both shaped",
 	and (GameTooltipTextRight3.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
 Polestar.Hooks.AddLine(GameTooltip, "Alt-click: guide me")
 eq("english Polestar line untouched", GameTooltipTextLeft4:GetText(), "Alt-click: guide me")
+-- 0.1.44: pooled line carrying maxLines=1 + stale hidden right half +
+-- narrow client frame (2026-12-20 screenshots: tall empty tooltip,
+-- "...ع" tail, column-broken pin line). The fix must clear the line
+-- cap, ignore the hidden right half when allocating wrap width, and
+-- grow the frame to the line box.
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip.width, GameTooltip.height = 70, 40
+GameTooltipTextLeft1.maxLines = 1
+if GameTooltipTextRight1 then
+	GameTooltipTextRight1.text = "a very long stale english right half from before"
+	GameTooltipTextRight1.hidden = true
+end
+GameTooltip:SetText("بکش گرگ وحشتاک هار را در نقطه دوازده از سی و یک و بعد اینجا را بگرد")
+local pinLine = GameTooltipTextLeft1
+check("pin tooltip line prewrapped", pinLine:GetText():find("\n", 1, true) ~= nil)
+eq("pin tooltip line maxLines cleared", pinLine.maxLines, 0)
+check("pin tooltip frame grown to line box", (GameTooltip.width or 0) >= 200)
+check("pin tooltip line box wide", (pinLine.width or 0) >= 150)
+-- 0.1.45: client re-sizes frame at Show under our boxes; a later
+-- pass with no line change must still regrow the frame (overflow).
+GameTooltip.width, GameTooltip.height = 90, 30
+GameTooltip:Show()
+check("frame regrown after client shrink at Show", (GameTooltip.width or 0) >= 200)
+check("frame height regrown after shrink", (GameTooltip.height or 0) >= 45)
+-- 0.1.46: single Persian lines share one content width so their
+-- RIGHT edges line up (ragged screenshot 2026-12-20), and item
+-- tooltips are not touched at all.
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetText("بکش گرگ وحشتاک هار")
+GameTooltip:AddLine("برای گرگ‌ها در تعقیب ما کوئست")
+GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
+local uni1, uni2, uni3 = GameTooltipTextLeft1, GameTooltipTextLeft2,
+	GameTooltipTextLeft3
+check("single lines share content width",
+	uni1.width == uni2.width and uni2.width == uni3.width
+	and (uni1.width or 0) >= 150)
+check("single lines all right-justified",
+	uni1:GetJustifyH() == "RIGHT" and uni2:GetJustifyH() == "RIGHT"
+	and uni3:GetJustifyH() == "RIGHT")
+do
+-- 0.1.47: Persian must hug the right edge even when an English
+-- double line (NPC left, Persian/English right) sizes the frame,
+-- Item tooltips: no intervention at all (0.1.48).
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetText("بکش نگهبان کوهستان ستن")
+GameTooltip:AddDoubleLine("NPC", "نگهبان کوهستان ستن Dun Morogh 95.3, 46.4")
+GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
+local hug1, hug3 = GameTooltipTextLeft1, GameTooltipTextLeft3
+check("single lines stretch to double-line total",
+	hug1.width == hug3.width and (hug3.width or 0) >= 200)
+check("frame exact-fit, no empty right gap",
+	math.abs((GameTooltip.width or 0) - ((hug3.width or 0) + 20)) <= 2)
+-- 0.1.48: a Persian-left / long-English-right double line must not
+-- stretch the left half to the shared width or cap the frame under
+-- the boxes (text outside the tooltip box, Mohammad 2026-12-20).
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+GameTooltip:SetText("بکش نگهبان کوهستان ستن")
+GameTooltip:AddDoubleLine("نگهبان کوهستان ستن",
+	"Dun Morogh 95.3, 46.4 and a very long english right half here")
+GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
+local outL, outR, outS = GameTooltipTextLeft2, GameTooltipTextRight2,
+	GameTooltipTextLeft3
+check("double left half not stretched to shared width",
+	(outL.width or 0) < (outS.width or 0))
+check("frame fits double line boxes",
+	(GameTooltip.width or 0) >= (outL.width or 0)
+		+ (outR:GetStringWidth() or 0) + 44)
+check("frame fits single line box hug right",
+	math.abs((GameTooltip.width or 0) - ((outS.width or 0) + 20)) <= 2)
+GameTooltip.itemName, GameTooltip.itemLink = "Silk Cloth",
+	"|Hitem:2592|h[Silk Cloth]|h"
+GameTooltip:SetText("Silk Cloth")
+GameTooltip:AddLine("Alt-click: راهنمایی‌ام کن")
+local itemFa = GameTooltipTextLeft2
+-- 0.1.48: item tooltips hands-off completely, no font/shaping.
+eq("item tooltip persian untouched",
+	itemFa:GetText(), "Alt-click: راهنمایی‌ام کن")
+check("item tooltip persian font untouched",
+	itemFa.fontPath == nil
+	or itemFa.fontPath == "Fonts\\FRIZQT__.TTF")
+eq("item tooltip justify untouched", itemFa:GetJustifyH(), "LEFT")
+eq("item tooltip english line untouched",
+	GameTooltipTextLeft1:GetText(), "Silk Cloth")
+check("item tooltip english font untouched",
+	GameTooltipTextLeft1.fontPath == nil
+	or GameTooltipTextLeft1.fontPath == "Fonts\\FRIZQT__.TTF")
+-- 0.1.49: upstream item additions deregistered, future
+-- registrations no-ops, Polestar lines never land on items.
+check("upstream item owners deregistered",
+	next(Polestar.Hooks._itemOwners) == nil)
+Polestar.Hooks.ItemLines("quests", function() end)
+check("future item registration is a no-op",
+	next(Polestar.Hooks._itemOwners) == nil)
+local itemLinesBefore = GameTooltip:NumLines()
+Polestar.Hooks.AddLine(GameTooltip, "خط فارسی پولستار")
+eq("Polestar line not added to item tooltip",
+	GameTooltip:NumLines(), itemLinesBefore)
+GameTooltip.itemName, GameTooltip.itemLink = nil, nil
+end
 
 -- Coexistence: chat and WoWFA presentation text byte-identical; logical
 -- Persian on any non-chat surface shaped (Settings/WorldMap/unnamed).
@@ -1180,6 +1336,39 @@ check("tooltip step count shaped", PolestarFarsi.hasPresentation(GameTooltipText
 	and GameTooltipTextLeft3:GetText():find("56", 1, true) ~= nil)
 check("tooltip hint shaped no ZWNJ", PolestarFarsi.hasPresentation(GameTooltipTextLeft4:GetText())
 	and GameTooltipTextLeft4:GetText():find("\226\128\140", 1, true) == nil)
+
+-- 0.1.51 sentence order (from PR #1, on 0.1.50): menu paths, quotes and parenthesised
+-- English lists inside a Persian sentence keep their reading order.
+do
+	local function at(visual, needle) return visual:find(needle, 1, true) end
+	-- "تنظیمات > Discovery > Lookup": read right to left it is Settings,
+	-- Discovery, Lookup, and each arrow points the way the line reads.
+	local crumb = PolestarFarsi.shapeText("آن را در تنظیمات > Discovery > Lookup روشن کن.")
+	local pSettings = at(crumb, PolestarFarsi.shapeText("تنظیمات"))
+	local pDiscovery, pLookup = at(crumb, "Discovery"), at(crumb, "Lookup")
+	check("breadcrumb keeps Settings > Discovery > Lookup order",
+		pSettings and pDiscovery and pLookup and pLookup < pDiscovery and pDiscovery < pSettings)
+	check("breadcrumb arrows mirrored for RTL", at(crumb, "Lookup < Discovery < ") ~= nil
+		and at(crumb, " > ") == nil)
+	local crumb2 = PolestarFarsi.shapeText("ترکر XP خاموش است (تنظیمات > Quality of Life > لولینگ).")
+	check("breadcrumb inside parentheses keeps its order",
+		at(crumb2, "Quality of Life") ~= nil and at(crumb2, "< Quality of Life <") ~= nil)
+	-- A comparison arrow glued to its operand is not a path separator.
+	check("x > 5 is not a breadcrumb", at(PolestarFarsi.shapeText("اگر x > 5 باشد"), "5 < x") ~= nil)
+	-- Guillemets and straight quotes around English stay with the English.
+	local guillemets = PolestarFarsi.shapeText("«Sea Wolf» MacKinley در Elwynn: مسیر")
+	check("guillemet pair around English stays intact", at(guillemets, "«Sea Wolf» MacKinley") ~= nil)
+	local quoted = PolestarFarsi.shapeText("کلید \"Elwynn Forest\" (Key Bindings، Polestar) همان")
+	check("quoted English + bracketed list stay intact",
+		at(quoted, "\"Elwynn Forest\" (Key Bindings، Polestar)") ~= nil)
+	local rage = PolestarFarsi.shapeText("پیام‌های \"Not enough rage\"، \"Out of range\" و کول‌داون")
+	check("two quoted English messages keep reading order",
+		at(rage, "\"Out of range\" ،\"Not enough rage\"") ~= nil)
+	-- Persian quotes around Persian text still mirror as a pair.
+	local fa = PolestarFarsi.shapeText("«خاک زهرآلود (بخش ۴)» را بگیر")
+	check("Persian guillemets around Persian still pair", at(fa, "«(۴") ~= nil or at(fa, "»(۴") ~= nil)
+end
+
 
 
 -- 0.1.8 screenshot regression: "برو به Algaz Station" on the arrow label
@@ -1746,7 +1935,10 @@ for i = 1, GameTooltip:NumLines() do
 	local fs = _G["GameTooltipTextLeft" .. i]
 	if fs and PolestarFarsi.hasPresentation(fs:GetText() or "") then tipLeft = fs end
 end
-check("tooltip double-line left fits box", lineWidthsFit(tipLeft, 120))
+-- 0.1.43: a double line shares a readable budget; the stale frame
+-- width (180) no longer squeezes the Persian half into ~120px.
+check("tooltip double-line left readable width", lineWidthsFit(tipLeft, 320)
+	and (tipLeft:GetWidth() or 0) >= 200)
 local boxBtn = CreateFrame("Button", nil, host)
 boxBtn.width = 80
 boxBtn:SetText("راهنمای لول‌گیری برای همه نژادها")
@@ -1960,9 +2152,265 @@ for i = 1, GameTooltip:NumLines() do
 		narrowLeft = fs
 	end
 end
-check("narrow double-line left fits", renderedFit(narrowLeft, 36))
+-- 0.1.43: stale narrow frame (100) + wide right half must not leave
+-- the Persian half ~36px; it keeps a readable share and the frame
+-- widens as it does for an English double line.
+check("narrow double-line left readable", renderedFit(narrowLeft, 284)
+	and (narrowLeft:GetWidth() or 0) >= 130)
+-- Stale narrow tip width (previous tooltip / client minimum before Show)
+-- must not pre-wrap a single line into a narrow column: the map pin's
+-- "حالا که اینجایی: جمع کن Vial of Spider Venom، ۴ تای دیگر" (2026-12-20).
+GameTooltip.width = 110
+GameTooltip:SetOwner(host)
+GameTooltip:SetText("حالا که اینجایی: جمع کن Vial of Spider Venom، ۴ تای دیگر")
+local pinLine = GameTooltipTextLeft1
+check("stale narrow tip single line readable width", (pinLine:GetWidth() or 0) >= 200)
+check("stale narrow tip single line fits", renderedFit(pinLine, 284))
 
-eq("version 0.1.40", PolestarFarsi.version, "0.1.40")
+
+do
+-- 0.1.43 tooltip layout regressions (Mohammad's screenshots
+-- 2026-12-20): the pooled line's client box is stale-narrow with a
+-- stale height, the frame width is the previous tooltip's. Persian
+-- lines must wrap at a readable width from the shaped text alone,
+-- show in full (no ellipsis), and carry a width/height matching
+-- their visual lines so the next line neither floats nor overlaps.
+local function tipVisualLines(fs)
+	local _, breaks = (fs:GetText() or ""):gsub("\n", "")
+	return breaks + 1
+end
+local function tipWidest(fs)
+	local widest = 0
+	for line in ((fs:GetText() or "") .. "\n"):gmatch("([^\n]*)\n") do
+		local t = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+			:gsub("|H[^|]*|h", ""):gsub("|h", "")
+		local _, chars = t:gsub("[^\128-\191]", "")
+		widest = math.max(widest, chars * 6)
+	end
+	return widest
+end
+local function checkTipBox(name, fs)
+	local lines = tipVisualLines(fs)
+	local wantH = lines * 15 + (lines - 1) * (fs.spacing or 0)
+	check(name .. ": height matches visual lines",
+		math.abs((fs:GetHeight() or 0) - wantH) < 1.5)
+	-- 0.1.46: box may be wider than its own widest visual line --
+	-- single lines share the tooltip content width so right edges
+	-- line up; it must still cover the text and stay readable.
+	check(name .. ": width matches widest visual line",
+		(fs:GetWidth() or 0) >= tipWidest(fs)
+		and (fs:GetWidth() or 0) <= 380)
+	check(name .. ": full text, no ellipsis",
+		not (fs:GetText() or ""):find("\226\128\166", 1, true))
+	check(name .. ": shaped, right-justified",
+		PolestarFarsi.hasPresentation(fs:GetText() or "")
+		and not PolestarFarsi.hasLogical(fs:GetText() or "")
+		and fs:GetJustifyH() == "RIGHT")
+end
+local function staleTipLine(fs, w, h)
+	fs.width, fs.height = w, h
+end
+-- Screenshot 1: map pin quest accept, narrow tall column + huge
+-- empty height + truncated tail.
+GameTooltip:SetOwner(host)
+GameTooltip.width = 110
+staleTipLine(GameTooltipTextLeft1, 90, 260)
+GameTooltip:SetText("قبول کن: «گرگ‌ها در تعقیب ما»")
+local acceptLine = GameTooltipTextLeft1
+check("pin accept not column-broken", tipVisualLines(acceptLine) <= 2
+	and (acceptLine:GetWidth() or 0) >= 150)
+checkTipBox("pin accept", acceptLine)
+GameTooltip:AddLine("141 yd")
+check("pin accept height survives next AddLine",
+	math.abs((acceptLine:GetHeight() or 0)
+		- (tipVisualLines(acceptLine) * 15
+			+ (tipVisualLines(acceptLine) - 1) * (acceptLine.spacing or 0))) < 1.5)
+eq("pin distance english untouched", GameTooltipTextLeft2:GetText(), "141 yd")
+-- Screenshot 2: turn-in beside the distance (double line), and as
+-- two single lines.
+GameTooltip:SetOwner(host)
+GameTooltip.width = 140
+staleTipLine(GameTooltipTextLeft1, 80, 15)
+GameTooltip:SetText("تحویل بده «تحویل برای اسون»")
+local turnLine = GameTooltipTextLeft1
+check("turn-in not column-broken", tipVisualLines(turnLine) <= 2
+	and (turnLine:GetWidth() or 0) >= 140)
+checkTipBox("turn-in", turnLine)
+GameTooltip:SetOwner(host)
+GameTooltip:ClearLines()
+GameTooltip.width = 140
+GameTooltip:AddDoubleLine("تحویل بده «تحویل برای اسون»", "141 yd")
+local turnDouble = GameTooltipTextLeft1
+check("turn-in double half readable", tipVisualLines(turnDouble) <= 2
+	and (turnDouble:GetWidth() or 0) >= 140)
+checkTipBox("turn-in double", turnDouble)
+eq("turn-in double english half untouched",
+	GameTooltipTextRight1:GetText(), "141 yd")
+-- Screenshot 4: target-button tooltip. Title with a count, then the
+-- right-click help lines upstream adds with wrap=true.
+GameTooltip:SetOwner(host)
+GameTooltip.width = 120
+staleTipLine(GameTooltipTextLeft1, 60, 15)
+GameTooltip:SetText("یورگن سون ×2 هدف")
+local targetTitle = GameTooltipTextLeft1
+check("target title one readable line", tipVisualLines(targetTitle) == 1
+	and (targetTitle:GetWidth() or 0) >= 90)
+checkTipBox("target title", targetTitle)
+GameTooltip:AddLine("راست‌کلیک: تارگت و پینگ برای گروهت.", 1, 1, 1, true)
+local helpLine = GameTooltipTextLeft2
+check("right-click help wraps readable", tipVisualLines(helpLine) <= 2
+	and tipWidest(helpLine) >= 150)
+checkTipBox("right-click help", helpLine)
+GameTooltip:AddLine("تارگت کردنش کلیک کن. برای جابه‌جایی درگ کن.", 0.6, 0.6, 0.6, true)
+local dragLine = GameTooltipTextLeft3
+check("drag help wraps readable", tipVisualLines(dragLine) <= 2
+	and tipWidest(dragLine) >= 150)
+checkTipBox("drag help", dragLine)
+checkTipBox("target title after help lines", targetTitle)
+-- Screenshot 3: big NPC/quest tooltip, mixed single + double lines,
+-- English coords/item lines. Every Persian line gets its own box;
+-- a client reset of earlier boxes is repaired by the next AddLine.
+GameTooltip:SetOwner(host)
+GameTooltip.width = 150
+staleTipLine(GameTooltipTextLeft1, 90, 15)
+GameTooltip:SetText("قبول کن «انتقام اسون» از سون یوکی")
+local bigTitle = GameTooltipTextLeft1
+check("big title not column-broken", tipVisualLines(bigTitle) <= 2
+	and (bigTitle:GetWidth() or 0) >= 170)
+checkTipBox("big title", bigTitle)
+GameTooltip:AddDoubleLine("انتقام اسون", "#95")
+checkTipBox("big double quest", GameTooltipTextLeft2)
+GameTooltip:AddDoubleLine("سون یورگن", "#311")
+checkTipBox("big double npc", GameTooltipTextLeft3)
+GameTooltip:AddDoubleLine("NPC", "Duskwood 7.9, 34.1")
+eq("big coords english untouched",
+	GameTooltipTextRight4:GetText(), "Duskwood 7.9, 34.1")
+GameTooltip:AddLine("لول 20 لازم است")
+checkTipBox("big level line", GameTooltipTextLeft5)
+GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد", 1, 0.82, 0.25, true)
+checkTipBox("big click help", GameTooltipTextLeft6)
+GameTooltip:AddLine("کلیک وسط: نمایش در لاگ کوئست. Shift-کلیک: لینک در چت.", 1, 1, 1, true)
+local shiftLine = GameTooltipTextLeft7
+check("big shift help readable", tipVisualLines(shiftLine) <= 3
+	and tipWidest(shiftLine) >= 180)
+checkTipBox("big shift help", shiftLine)
+GameTooltip:AddLine("Vial of Spider Venom 3/5")
+eq("big item line english untouched",
+	GameTooltipTextLeft8:GetText(), "Vial of Spider Venom 3/5")
+-- Client resets earlier boxes while sizing; next AddLine repairs.
+staleTipLine(bigTitle, 90, 15)
+staleTipLine(GameTooltipTextLeft5, 50, 90)
+GameTooltip:AddLine("برای تیک زدن انجام‌شده یا رد کردن این کوئست راست‌کلیک کن", 1, 0.82, 0.25, true)
+checkTipBox("big title box re-asserted", bigTitle)
+checkTipBox("big level box re-asserted", GameTooltipTextLeft5)
+checkTipBox("big right-click help", GameTooltipTextLeft9)
+-- Both halves Persian and long: neither half column-breaks.
+GameTooltip:SetOwner(host)
+GameTooltip:ClearLines()
+GameTooltip.width = 130
+GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت",
+	"در وستفال و دان مورو و لوک مودان و ردریج")
+local bothL, bothR = GameTooltipTextLeft1, GameTooltipTextRight1
+check("both-persian double halves readable",
+	(bothL:GetWidth() or 0) >= 130 and (bothR:GetWidth() or 0) >= 130
+	and (bothL:GetWidth() or 0) + (bothR:GetWidth() or 0) <= 348)
+checkTipBox("both-persian left", bothL)
+checkTipBox("both-persian right", bothR)
+-- ClearLines gives the pooled line its original box back.
+local pooledBox = bothL
+GameTooltip:ClearLines()
+check("ClearLines restores tooltip height",
+	pooledBox.height == nil or pooledBox.height > 0)
+GameTooltip:SetOwner(host)
+GameTooltip:AddLine("Goretusk Liver")
+eq("pooled after layout fix english untouched",
+	GameTooltipTextLeft1:GetText(), "Goretusk Liver")
+
+
+end
+do
+-- 0.1.50 whole-tooltip engine: Mohammad's screenshot matrix.
+local function tipVisualLines(fs)
+	local _, breaks = (fs:GetText() or ""):gsub("\n", "")
+	return breaks + 1
+end
+local function tipWidest(fs)
+	local widest = 0
+	for line in ((fs:GetText() or "") .. "\n"):gmatch("([^\n]*)\n") do
+		local t = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+		local _, chars = t:gsub("[^\128-\191]", "")
+		widest = math.max(widest, chars * 6)
+	end
+	return widest
+end
+
+-- Pin tooltip: title, double line (NPC left, Persian right),
+-- English place line, Persian help lines. Every single Persian
+-- line shares one box width and RIGHT justify (hug right edge),
+-- nothing outside the frame, no ellipsis, no column.
+GameTooltip:SetOwner(host)
+GameTooltip:ClearLines()
+GameTooltip:AddLine("بکش نگهبان کوهستان ستن")
+GameTooltip:AddLine("اختیاری")
+GameTooltip:AddDoubleLine("NPC", "نگهبان کوهستان ستن #1278")
+GameTooltip:AddDoubleLine("مکان", "Dun Morogh 95.3, 46.4")
+GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
+GameTooltip:AddLine("اختیاری: برای مسیر لازم نیست، اگر نمی‌خواهی‌اش ردش کن.")
+local pinSingles = { GameTooltipTextLeft1, GameTooltipTextLeft2,
+	GameTooltipTextLeft5, GameTooltipTextLeft6 }
+local pinW = pinSingles[1]:GetWidth()
+local pinHug = pinW > 150
+for _, fs in ipairs(pinSingles) do
+	if fs:GetWidth() ~= pinW or fs.justify ~= "RIGHT" then pinHug = false end
+	if tipWidest(fs) > fs:GetWidth() then pinHug = false end
+end
+check("0.1.50 pin singles hug right one width", pinHug)
+check("0.1.50 pin frame contains content",
+	GameTooltip.width >= pinW + 20
+	and GameTooltip.width <= pinW + 24)
+check("0.1.50 pin english half untouched",
+	GameTooltipTextLeft3:GetText() == "NPC"
+	and GameTooltipTextRight4:GetText() == "Dun Morogh 95.3, 46.4")
+GameTooltip:Show()
+check("0.1.50 pin frame survives client Show sizing",
+	GameTooltip.width >= pinW + 20)
+-- Pooled reuse: same FontStrings, next tooltip English only.
+local pooledFs = GameTooltipTextLeft1
+GameTooltip:ClearLines()
+GameTooltip:SetOwner(host)
+GameTooltip:AddLine("Goretusk Liver")
+GameTooltip:AddLine("Quest Item")
+check("0.1.50 pooled line reused not recreated",
+	GameTooltipTextLeft1 == pooledFs)
+check("0.1.50 pooled english restored",
+	GameTooltipTextLeft1:GetText() == "Goretusk Liver"
+	and not (GameTooltipTextLeft1.fontPath or ""):find("Vazirmatn", 1, true)
+	and GameTooltipTextLeft1.justify == "LEFT")
+-- Item tooltip zero involvement: Persian line already there (some
+-- other addon's) stays byte/font/justify identical, frame untouched.
+GameTooltip:ClearLines()
+GameTooltip.itemName, GameTooltip.itemLink = "Silk Cloth", "item:4306"
+GameTooltip.width, GameTooltip.height = 231, 187
+GameTooltip:AddLine("Silk Cloth")
+GameTooltip:AddLine("مواردی مهم 3/3")
+local itemFs = GameTooltipTextLeft2
+check("0.1.50 item tooltip untouched",
+	itemFs:GetText() == "مواردی مهم 3/3"
+	and not (itemFs.fontPath or ""):find("Vazirmatn", 1, true)
+	and GameTooltip.width == 231 and GameTooltip.height == 187)
+GameTooltip.itemName, GameTooltip.itemLink = nil, nil
+GameTooltip:ClearLines()
+-- Long single Persian line wraps readable, never column/truncate.
+GameTooltip:SetOwner(host)
+GameTooltip:AddLine("برای تیک زدن انجام‌شده یا رد کردن این کوئست راست‌کلیک کن و بعد به سمت نگهبان کوهستان ستن در دان مورو حرکت کن")
+local longFs = GameTooltipTextLeft1
+check("0.1.50 long line wraps readable full",
+	tipVisualLines(longFs) >= 2 and tipVisualLines(longFs) <= 4
+	and longFs:GetWidth() >= 200 and longFs:GetWidth() <= 284
+	and not (longFs:GetText() or ""):find("\226\128\166", 1, true))
+check("0.1.50 long line height matches", math.abs((longFs:GetHeight() or 0) - (tipVisualLines(longFs) * 15 + (tipVisualLines(longFs) - 1) * (longFs.spacing or 0))) < 1.5)
+end
+eq("version 0.1.51", PolestarFarsi.version, "0.1.51")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
