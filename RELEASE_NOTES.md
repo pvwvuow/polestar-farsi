@@ -1,4 +1,7 @@
-# Polestar Farsi 0.1.54 (test, unpublished)
+# Polestar Farsi 0.1.54
+
+Cumulative release since 0.1.40: rewritten tooltip engine for Polestar's own pin/guide tooltips (Persian flush right, inside the box), Shape fixes for menu paths, quotes around English names and Persian commas in English parentheses, left-hand double-line labels (quest/location/level) left-justified, and the game-tooltip fixes below. Item tooltips remain completely untouched.
+
 
 - Root-cause fix (Mohammad 2026-12-21: "spell description eats text, one word then ..., also the quest short description on the map and many other places"): Persian text was cut to ONE line with an ellipsis where English wraps in full. The addon tracks word wrap only from SetWordWrap/SetMaxLines calls it saw, and a string nobody had called a setter on read as "unknown", which the layout code treated as a single-line string and truncated. The client's default is wrap ON, and the Forever client does answer, just under other names (CanWordWrap, CanNonSpaceWrap, GetMaxLines; 1.60.1 dump). Wrap state is now read from those getters when no setter was seen, and when nothing answers it defaults to wrapping like the client. A string the client really reports as single-line (or with a maxLines) still truncates like English.
 - Fix: a pinned one-line height on a shared tooltip line. When a Persian line of ours was handed back to the game, its MEASURED height was written back with SetHeight, which gives the pooled line an explicit one-line box; the next spell/talent/quest description drawn in that line was clipped to "one word ...". Restoring now sets height 0 (auto), the legacy tooltip path no longer records a height at all, and the test model treats SetHeight(0) like the client does.
