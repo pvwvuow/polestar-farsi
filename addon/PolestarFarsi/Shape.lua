@@ -270,6 +270,80 @@ local function latin_number_before(cps, idx)
     return false
 end
 
+-- Bracket pairs the reorder keeps with their content: ( ) [ ] and the
+-- Persian quotation marks « ». A pair that holds only Latin/numbers
+-- stays inside that Latin run; a pair that holds Persian letters is a
+-- neutral that resolves RTL (and mirrors).
+local BRACKET_PAIR = {
+    [0x28] = { 0x28, 0x29 }, [0x29] = { 0x28, 0x29 },
+    [0x5B] = { 0x5B, 0x5D }, [0x5D] = { 0x5B, 0x5D },
+    [0xAB] = { 0xAB, 0xBB }, [0xBB] = { 0xAB, 0xBB },
+}
+
+-- Arabic-script LETTERS only: the Persian comma/semicolon/question
+-- mark, percent and decimal separators, digits and combining marks are
+-- not Persian text for the "does this pair hold Persian" decision.
+local function is_persian_letter(c)
+    if not is_arabic(c) then return false end
+    if (c >= 0x6F0 and c <= 0x6F9) or (c >= 0x660 and c <= 0x669) then return false end
+    if c == 0x60C or c == 0x61B or c == 0x61F or c == 0x6D4 then return false end
+    if c >= 0x66A and c <= 0x66D then return false end
+    if is_mark(c) then return false end
+    return true
+end
+
+-- Content span (lo, hi) of the bracket pair the character at idx belongs
+-- to, or nil when it has no partner.
+local function bracket_span(cps, idx, open_cp, close_cp)
+    local cp = cps[idx]
+    local depth = 0
+    if cp == open_cp then
+        for j = idx, #cps do
+            if cps[j] == open_cp then depth = depth + 1
+            elseif cps[j] == close_cp then
+                depth = depth - 1
+                if depth == 0 then return idx + 1, j - 1 end
+            end
+        end
+    else
+        for j = idx, 1, -1 do
+            if cps[j] == close_cp then depth = depth + 1
+            elseif cps[j] == open_cp then
+                depth = depth - 1
+                if depth == 0 then return j + 1, idx - 1 end
+            end
+        end
+    end
+    return nil
+end
+
+-- true when idx sits inside a bracket pair whose content is Latin only
+local function inside_latin_pair(cps, idx)
+    for _, pair in ipairs({ { 0x28, 0x29 }, { 0x5B, 0x5D }, { 0xAB, 0xBB } }) do
+        local open_cp, close_cp = pair[1], pair[2]
+        local depth = 0
+        for j = idx - 1, 1, -1 do
+            if cps[j] == close_cp then depth = depth + 1
+            elseif cps[j] == open_cp then
+                if depth == 0 then
+                    local lo, hi = bracket_span(cps, j, open_cp, close_cp)
+                    if lo and hi >= idx then
+                        local latin = false
+                        for x = lo, hi do
+                            if is_persian_letter(cps[x]) then return false end
+                            if is_alnum(cps[x]) then latin = true end
+                        end
+                        return latin
+                    end
+                    break
+                end
+                depth = depth - 1
+            end
+        end
+    end
+    return false
+end
+
 local function classify(cps, idx)
     local cp = cps[idx]
     if is_alnum(cp) then
@@ -289,37 +363,44 @@ local function classify(cps, idx)
     -- Persian letter inside -> neutral (RTL, mirrored); only
     -- Latin/digits inside -> L. { } < > « » need no rule here: as
     -- neutrals they resolve RTL and their glyphs mirror in M.bidi.
-    if cp == 0x28 or cp == 0x5B or cp == 0x29 or cp == 0x5D then
-        local open_cp = (cp == 0x28 or cp == 0x29) and 0x28 or 0x5B
-        local close_cp = open_cp + 1
-        if open_cp == 0x5B then close_cp = 0x5D end
+    if cp == 0x22 then
+        -- Straight double quotes pair up in order of appearance. A pair
+        -- holding only Latin text stays glued to it ("کلید "Not
+        -- enough rage" را ..."); an unpaired quote or one around Persian
+        -- text is a plain neutral.
+        local n_before = 0
+        for j = 1, idx - 1 do
+            if cps[j] == 0x22 then n_before = n_before + 1 end
+        end
         local lo, hi
-        if cp == open_cp then
-            local depth = 0
-            for j = idx, #cps do
-                if cps[j] == open_cp then depth = depth + 1
-                elseif cps[j] == close_cp then
-                    depth = depth - 1
-                    if depth == 0 then lo, hi = idx + 1, j - 1 break end
-                end
+        if n_before % 2 == 0 then
+            for j = idx + 1, #cps do
+                if cps[j] == 0x22 then lo, hi = idx + 1, j - 1 break end
             end
         else
-            local depth = 0
-            for j = idx, 1, -1 do
-                if cps[j] == close_cp then depth = depth + 1
-                elseif cps[j] == open_cp then
-                    depth = depth - 1
-                    if depth == 0 then lo, hi = j + 1, idx - 1 break end
-                end
+            for j = idx - 1, 1, -1 do
+                if cps[j] == 0x22 then lo, hi = j + 1, idx - 1 break end
             end
         end
         if lo then
             local has_latin = false
             for j = lo, hi do
+                if is_persian_letter(cps[j]) then return "N" end
+                if is_alnum(cps[j]) then has_latin = true end
+            end
+            if has_latin then return "L" end
+        end
+        return "N"
+    end
+    local pair = BRACKET_PAIR[cp]
+    if pair then
+        local open_cp, close_cp = pair[1], pair[2]
+        local lo, hi = bracket_span(cps, idx, open_cp, close_cp)
+        if lo then
+            local has_latin = false
+            for j = lo, hi do
                 local c = cps[j]
-                local digit = (c >= 0x6F0 and c <= 0x6F9)
-                    or (c >= 0x660 and c <= 0x669)
-                if is_arabic(c) and not digit and c ~= 0x66A then
+                if is_persian_letter(c) then
                     return "N"
                 end
                 if is_alnum(c) then has_latin = true end
@@ -327,16 +408,43 @@ local function classify(cps, idx)
             if has_latin then return "L" end
             return "N"
         end
-        -- Unmatched bracket: keep the old adjacent-character rule,
-        -- except a Persian digit neighbour is not Latin.
-        local adj = (cp == open_cp) and cps[idx + 1] or cps[idx - 1]
-        if adj and ((adj >= 0x41 and adj <= 0x5A)
-            or (adj >= 0x61 and adj <= 0x7A)
-            or (adj >= 0x30 and adj <= 0x39)
-            or adj == 0x2B or adj == 0x2D or adj == 0x25) then
-            return "L"
+        -- Unmatched ( or [: keep the old adjacent-character rule,
+        -- except a Persian digit neighbour is not Latin. An unmatched
+        -- guillemet is a plain neutral.
+        if open_cp ~= 0xAB then
+            local adj = (cp == open_cp) and cps[idx + 1] or cps[idx - 1]
+            if adj and ((adj >= 0x41 and adj <= 0x5A)
+                or (adj >= 0x61 and adj <= 0x7A)
+                or (adj >= 0x30 and adj <= 0x39)
+                or adj == 0x2B or adj == 0x2D or adj == 0x25) then
+                return "L"
+            end
         end
         return "N"
+    end
+    -- Persian comma / semicolon inside a bracket pair that holds only
+    -- Latin text ("(Key Bindings، Polestar)") belongs to that Latin
+    -- run. As an RTL character it split the pair in two and the
+    -- brackets, the quote before them and the list swapped places:
+    -- `"X" (Key Bindings، Polestar)` read `(Polestar ،X" (Key Bindings`.
+    if cp == 0x60C or cp == 0x61B then
+        if inside_latin_pair(cps, idx) then return "L" end
+        -- A Persian comma/semicolon BETWEEN two English names
+        -- ("Stormwind، Un'Goro", "Aged، Dying") belongs to the English
+        -- list, like the ASCII comma already does (UAX#9 N1: a neutral
+        -- between two Latin runs is Latin). As an Arabic-script
+        -- character it cut the list in two: the names swapped places and
+        -- the comma landed in FRONT of the name it follows
+        -- ("Un'Goro ،Stormwind"), which reads like a stray leading
+        -- comma in a tooltip. Before Persian text nothing changes.
+        local p = cps[idx - 1]
+        local j = idx + 1
+        if cps[j] == 0x20 then j = j + 1 end
+        local nx = cps[j]
+        local function letter(c)
+            return c ~= nil and ((c >= 0x41 and c <= 0x5A) or (c >= 0x61 and c <= 0x7A))
+        end
+        if (letter(p) or p == 0x29) and letter(nx) then return "L" end
     end
     if is_arabic(cp) then
         return "R"
@@ -486,6 +594,30 @@ function M.bidi(cps, cols)
                         end
                     end
                     if k == "R" then break end
+                end
+            end
+            -- A breadcrumb / menu-path arrow (" > ", " < ", " › ", " → ")
+            -- between two Latin names is a segment boundary too:
+            -- "تنظیمات > Discovery > Lookup" merged Discovery > Lookup
+            -- into one LTR block, so the path read Settings, Lookup,
+            -- Discovery. Resolved RTL each name is its own run, the
+            -- arrows mirror and point the way the line reads.
+            if k == "L" then
+                local arrow, plain = false, true
+                local first, last
+                for x = i, j - 1 do
+                    for _, cp in ipairs(runs[x].cps) do
+                        first = first or cp
+                        last = cp
+                        if cp == 0x3E or cp == 0x3C or cp == 0x203A or cp == 0x2192 then
+                            arrow = true
+                        elseif cp ~= 0x20 then
+                            plain = false
+                        end
+                    end
+                end
+                if arrow and plain and first == 0x20 and last == 0x20 then
+                    k = "R"
                 end
             end
             for x = i, j - 1 do

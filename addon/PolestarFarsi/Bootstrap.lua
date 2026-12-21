@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.40"
+local VERSION = "0.1.42"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -992,6 +992,15 @@ end
 local wrapState = setmetatable({}, { __mode = "k" })
 local restoringWrap = setmetatable({}, { __mode = "k" })
 local reflow -- assigned below; setter hooks reflow at the new state
+-- fs -> pre-wrap width a tooltip line is shaped at. A tooltip line's own
+-- width is not a measurement: before the client lays the frame out it is
+-- the natural width of the text, or whatever the previous (pooled) line
+-- left behind, so wrapping at GetWidth() made the same sentence wrap at
+-- 60px one time and 300px the next. fixTooltipLine decides the width
+-- (tooltipWrapWidth) and buildVisual uses exactly that, as a plain
+-- wrapping string (a tooltip line is never ellipsised or height-capped).
+local tipLayout = { forced = setmetatable({}, { __mode = "k" }) } -- one local: the chunk is near Lua's 200-local limit
+
 local function recordWrapState(fs, field, value)
 	if type(fs) ~= "table" and type(fs) ~= "userdata" then return end
 	local st = wrapState[fs]
@@ -1111,6 +1120,10 @@ local function buildVisual(fs, text, factor)
 	end
 	local wordWrap, maxLines, nonSpaceWrap = readWrapState(fs)
 	wordWrap, maxLines = healWrapState(fs, wordWrap, maxLines)
+	local forced = tipLayout.forced[fs]
+	if forced then
+		width, wordWrap, maxLines, nonSpaceWrap = forced, true, nil, nil
+	end
 	if not width or width <= 0 then
 		-- Width unresolved (not yet anchored/laid out, or autosize):
 		-- shape now, the next-frame recheck reflows at the settled
@@ -1148,7 +1161,7 @@ local function buildVisual(fs, text, factor)
 	end
 	local fkey, size = fontKeyOf(fs)
 	local height, justify = 0, ""
-	if fs.GetHeight then
+	if fs.GetHeight and not forced then
 		local ok, h = pcall(fs.GetHeight, fs)
 		if ok and type(h) == "number" and not isSecret(h) then height = h end
 	end
@@ -1157,7 +1170,7 @@ local function buildVisual(fs, text, factor)
 		if ok and type(j) == "string" then justify = j end
 	end
 	local points = ""
-	if fs.GetNumPoints and fs.GetPoint then
+	if fs.GetNumPoints and fs.GetPoint and not forced then
 		local ok, np = pcall(fs.GetNumPoints, fs)
 		if ok and type(np) == "number" then
 			for i = 1, np do
@@ -1167,7 +1180,8 @@ local function buildVisual(fs, text, factor)
 		end
 	end
 	local cacheKey = table.concat({ mode, width, height, justify, fkey, factor,
-		maxLines or 0, wordWrap and 1 or 0, nonSpaceWrap and 1 or 0, points, text }, "\0")
+		maxLines or 0, wordWrap and 1 or 0, nonSpaceWrap and 1 or 0, points,
+		forced and "tip" or "", text }, "\0")
 	local hit = visualCache[cacheKey]
 	if hit then return hit[1], hit[2], hit[3] end
 	-- 4% safety margin: measured width can read narrow against the
@@ -1550,7 +1564,7 @@ local function applyVisual(fs, text, startFactor)
 	-- and pooled-row reuse (overflow audit 0.1.9).
 	fs:SetText(visual)
 	local factor, tries = factor0, 0
-	while tries < 4 and clientRewrapped(fs, lineCount, visual) do
+	while tries < 4 and not tipLayout.forced[fs] and clientRewrapped(fs, lineCount, visual) do
 		factor = factor * 0.9
 		tries = tries + 1
 		visual, lineCount, prewrapped = buildVisual(fs, text, factor)
@@ -2086,7 +2100,8 @@ local function onSetText(fs)
 		-- verbatim instead of recomputing from factor 1, which
 		-- flipped full<->ellipsis every refresh. Only a real width
 		-- change (past hysteresis) recomputes.
-		if known and known.logical == text and known.visual then
+		if known and known.logical == text and known.visual
+			and not tipLayout.forced[fs] then
 			local w
 			if fs.GetWidth then
 				local wok, got = pcall(fs.GetWidth, fs)
@@ -2442,14 +2457,32 @@ end
 -- English lines get their original face/justify back. No Show, no resize.
 ---------------------------------------------------------------------------
 
-local tipBusy = setmetatable({}, { __mode = "k" })
+tipLayout.busy = setmetatable({}, { __mode = "k" })
 
-local function tooltipWrapWidth(tip, rightFs)
+local function tooltipWrapWidth(tip, rightFs, size)
 	-- The real box: tip width minus padding and the right half. No
 	-- 150px floor above a narrower box (that floor itself overflowed
-	-- small/double-line tooltips); unknown tip width keeps 220.
-	local w = 220
-	if tip.GetWidth then
+	-- small/double-line tooltips).
+	--
+	-- The client only resizes a tooltip in Show(), so while its lines are
+	-- still being added GetWidth() is the width of whatever tooltip was
+	-- on this frame LAST (a 90px "Hearthstone" tip, a 400px quest tip).
+	-- Trusting that made the same Persian sentence wrap at 60px one time
+	-- and at 300px the next, depending on what was hovered before. Only a
+	-- tooltip that is on screen right now has a real width; one that is
+	-- still being built wraps at a width derived from its font size, and
+	-- the client sizes the frame to our lines afterwards.
+	local w = 12
+	if type(size) == "number" and size > 0 then w = size end
+	w = math.floor(w * 20)
+	if w < 200 then w = 200 end
+	if w > 280 then w = 280 end
+	local shown = false
+	if tip.IsShown then
+		local sok, isShown = pcall(tip.IsShown, tip)
+		shown = sok and isShown and true or false
+	end
+	if shown and tip.GetWidth then
 		local ok, tw = pcall(tip.GetWidth, tip)
 		if ok and type(tw) == "number" and not isSecret(tw) and tw >= 80 then
 			w = tw - 30
@@ -2466,6 +2499,49 @@ local function tooltipWrapWidth(tip, rightFs)
 	if w < 24 then w = 24 end
 	if w > 300 then w = 300 end
 	return w
+end
+
+-- Remember the line's own width/wrap once, before we first change them,
+-- so ClearLines/SetOwner can hand the pooled line back as it was.
+function tipLayout.remember(fs)
+	if tipOrigLayout[fs] ~= nil then return end
+	local ow
+	if fs.GetWidth then
+		local wok, w = pcall(fs.GetWidth, fs)
+		if wok and type(w) == "number" and not isSecret(w) then ow = w end
+	end
+	tipOrigLayout[fs] = { ow, (readWrapState(fs)) }
+end
+
+-- After a Persian tooltip line got its visual lines: size the line box to
+-- the text. A pre-wrapped paragraph used to keep the full wrap width
+-- (200-280px) even when its widest line was far narrower (a long word
+-- ended a line early). The box then reached past the tooltip's right
+-- padding, and with RIGHT justify the text drew outside the frame.
+-- The box is the widest visual line plus a safety margin (4% + 4px) so
+-- the client never re-wraps our lines in visual order; wrapping stays on
+-- for the same reason it always was (explicit breaks render either way).
+-- A line that fits on one row keeps the client's own sizing.
+function tipLayout.settle(fs, fkey, size, wrapW)
+	if not (fs.GetText and fs.SetWidth) then return end
+	local ok, visual = pcall(fs.GetText, fs)
+	if not ok or type(visual) ~= "string" or isSecret(visual)
+		or not find(visual, "\n", 1, true) then
+		return
+	end
+	local widest = 0
+	for line in (visual .. "\n"):gmatch("([^\n]*)\n") do
+		if line ~= "" and line ~= " " then
+			local w = measureWidth(fs, line, fkey, size, true)
+			if w > widest then widest = w end
+		end
+	end
+	if widest <= 0 then return end
+	local box = math.ceil(widest * 1.04) + 4
+	if box > wrapW + 4 then box = math.floor(wrapW + 4) end
+	tipLayout.remember(fs)
+	pcall(fs.SetWidth, fs, box)
+	if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, true) end
 end
 
 -- Returns true when the line was changed (shaped/sized/restored), so
@@ -2535,26 +2611,17 @@ local function fixTooltipLine(tip, fs, rightFs)
 	text = normalizeText(text)
 	ensureFont(fs, text)
 	touchedTooltipFs[fs] = tip
-	-- Measure the SHAPED candidate, not the logical text still on
-	-- the string: presentation-form advance differs, and deciding
-	-- "fits" from logical width left long lines unwrapped.
-	local wrapW = tooltipWrapWidth(tip, rightFs)
+	-- The width this line is wrapped at is OUR decision, never the
+	-- font string's current width (stale/natural before the client's
+	-- layout, see tipLayout.forced). buildVisual wraps the logical text
+	-- at exactly that width and returns explicit visual lines.
 	local fkey, size = fontKeyOf(fs)
-	if measureWidth(fs, text, fkey, size) > wrapW then
-		if tipOrigLayout[fs] == nil then
-			local ow, owr
-			if fs.GetWidth then
-				local wok, w = pcall(fs.GetWidth, fs)
-				if wok and type(w) == "number" and not isSecret(w) then ow = w end
-			end
-			owr = readWrapState(fs)
-			tipOrigLayout[fs] = { ow, owr }
-		end
-		if fs.SetWidth then pcall(fs.SetWidth, fs, wrapW) end
-		if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, true) end
-	end
+	local wrapW = tooltipWrapWidth(tip, rightFs, size)
+	tipLayout.forced[fs] = wrapW
 	-- Through the FontString hook: shaping, justify, rememberShaped.
 	pcall(fs.SetText, fs, text)
+	tipLayout.forced[fs] = nil
+	tipLayout.settle(fs, fkey, size, wrapW)
 	return true
 end
 
@@ -2572,10 +2639,58 @@ local function restoreTooltipLines(tip)
 	end
 end
 
+-- Once a tooltip is on screen its frame has its final size: stretch our
+-- Persian lines to the inner width so RIGHT justify puts every line on the
+-- same right edge (inside the padding), whichever line made the tooltip
+-- as wide as it is. Without this a Persian paragraph narrower than an
+-- English title or a long item line sat at the left of the tooltip with
+-- its text ragged against nothing. Only lines we shaped, only
+-- "TextLeftN" lines whose right half is empty, only ever wider, never
+-- past a sane size; the original width is restored on ClearLines/SetOwner.
+function tipLayout.align(tip)
+	if type(tip) ~= "table" and type(tip) ~= "userdata" then return end
+	if not (tip.IsShown and tip.GetLeft and tip.GetRight and tip.GetName) then return end
+	local sok, shown = pcall(tip.IsShown, tip)
+	if not (sok and shown) then return end
+	local lok, tl = pcall(tip.GetLeft, tip)
+	local rok, tr = pcall(tip.GetRight, tip)
+	if not (lok and rok and type(tl) == "number" and type(tr) == "number")
+		or isSecret(tl) or isSecret(tr) then return end
+	local nok, name = pcall(tip.GetName, tip)
+	if not (nok and type(name) == "string" and not isSecret(name)) then return end
+	local prefix = name .. "TextLeft"
+	for fs, owner in pairs(touchedTooltipFs) do
+		if owner == tip and shapedByFs[fs] and fs.GetName and fs.GetLeft and fs.GetWidth
+			and fs.SetWidth then
+			pcall(function()
+				local fok, fname = pcall(fs.GetName, fs)
+				if not (fok and type(fname) == "string" and not isSecret(fname)
+					and fname:sub(1, #prefix) == prefix) then return end
+				local idx = tonumber(fname:sub(#prefix + 1))
+				if not idx then return end
+				local right = _G[name .. "TextRight" .. idx]
+				if right and right.GetText then
+					local gok, rt = pcall(right.GetText, right)
+					if gok and type(rt) == "string" and rt ~= "" then return end
+				end
+				local gl, fl = pcall(fs.GetLeft, fs)
+				if not (gl and type(fl) == "number" and not isSecret(fl)) then return end
+				local inner = tr - fl - (fl - tl)
+				local wok, cw = pcall(fs.GetWidth, fs)
+				if not (wok and type(cw) == "number" and not isSecret(cw)) then return end
+				if inner > cw + 1 and inner >= 40 and inner <= 700 then
+					tipLayout.remember(fs)
+					pcall(fs.SetWidth, fs, inner)
+				end
+			end)
+		end
+	end
+end
+
 local function fixTooltip(tip, fromLine)
 	if type(tip) ~= "table" and type(tip) ~= "userdata" then return end
-	if tipBusy[tip] then return end
-	tipBusy[tip] = true
+	if tipLayout.busy[tip] then return end
+	tipLayout.busy[tip] = true
 	local changed = false
 	local name, n
 	pcall(function()
@@ -2611,7 +2726,7 @@ local function fixTooltip(tip, fromLine)
 			end
 		end
 	end)
-	tipBusy[tip] = nil
+	tipLayout.busy[tip] = nil
 	-- Resize a shown tooltip whose lines we just changed: wrapping a
 	-- line after the client sized the frame leaves it clipped or
 	-- floating in empty space. Only with an owner (a cleared/hidden
@@ -2639,11 +2754,12 @@ local function fixTooltip(tip, fromLine)
 			pcall(tip.Show, tip)
 		end
 	end
+	tipLayout.align(tip)
 end
 
-local tooltipHookInstalled = false
+tipLayout.hooked = false
 local function installTooltipHook()
-	if tooltipHookInstalled or not hooksecurefunc then return end
+	if tipLayout.hooked or not hooksecurefunc then return end
 	local tip = GameTooltip or ItemRefTooltip
 	if not tip and CreateFrame then
 		local ok, made = pcall(CreateFrame, "GameTooltip", nil, UIParent,
@@ -2672,12 +2788,16 @@ local function installTooltipHook()
 			pcall(hooksecurefunc, index, method, fixOwnedTooltip)
 		end
 	end
+	-- Show: the frame has its final size now; align our lines to it.
+	if type(index.Show) == "function" then
+		pcall(hooksecurefunc, index, "Show", tipLayout.align)
+	end
 	for _, method in ipairs({ "ClearLines", "SetOwner" }) do
 		if type(index[method]) == "function" then
 			pcall(hooksecurefunc, index, method, restoreTooltipLines)
 		end
 	end
-	tooltipHookInstalled = true
+	tipLayout.hooked = true
 end
 
 -- Polestar's own tooltip entry points. Wrapping these (not the client's
@@ -4757,6 +4877,7 @@ PolestarFarsi = {
 	end,
 	normalizeText = normalizeText,
 	fixTooltip = fixTooltip,
+	alignTooltipLines = tipLayout.align,
 	isOwned = isOwned,
 	wowfaMode = wowfaMode,
 	setNameSetting = setNameSetting,
