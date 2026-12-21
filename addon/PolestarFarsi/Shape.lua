@@ -429,6 +429,22 @@ local function classify(cps, idx)
     -- `"X" (Key Bindings، Polestar)` read `(Polestar ،X" (Key Bindings`.
     if cp == 0x60C or cp == 0x61B then
         if inside_latin_pair(cps, idx) then return "L" end
+        -- A Persian comma/semicolon BETWEEN two English names
+        -- ("Stormwind، Un'Goro", "Aged، Dying") belongs to the English
+        -- list, like the ASCII comma already does (UAX#9 N1: a neutral
+        -- between two Latin runs is Latin). As an Arabic-script
+        -- character it cut the list in two: the names swapped places and
+        -- the comma landed in FRONT of the name it follows
+        -- ("Un'Goro ،Stormwind"), which reads like a stray leading
+        -- comma in a tooltip. Before Persian text nothing changes.
+        local p = cps[idx - 1]
+        local j = idx + 1
+        if cps[j] == 0x20 then j = j + 1 end
+        local nx = cps[j]
+        local function letter(c)
+            return c ~= nil and ((c >= 0x41 and c <= 0x5A) or (c >= 0x61 and c <= 0x7A))
+        end
+        if (letter(p) or p == 0x29) and letter(nx) then return "L" end
     end
     if is_arabic(cp) then
         return "R"

@@ -1794,6 +1794,68 @@ for _, staleWidth in ipairs({ 90, 500 }) do
 	check("fresh tooltip wraps at a stable width (stale " .. staleWidth .. ")",
 		firstLine ~= nil and lineWidthsFit(built, 300) and not lineWidthsFit(built, 150))
 end
+-- 0.1.42 tooltip structure.
+do
+	local FS = getmetatable(GameTooltipTextLeft1)
+	-- The client writes a line's text straight into its (pooled) font
+	-- string, then the owner's AddLine post-hook runs fixTooltip.
+	local function addLine(staleWidth, text)
+		GameTooltip:Hide()
+		GameTooltip.width = 0
+		GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+		GameTooltip:SetText("عنوان")
+		-- a pooled line that kept the width of a previous (tiny) tooltip
+		local pooled = setmetatable({ parent = GameTooltip, width = staleWidth,
+			fontPath = "Fonts\\FRIZQT__.TTF", justify = "LEFT", text = text,
+			wordWrap = false }, FS)
+		GameTooltip.lines[2] = { Left = pooled }
+		_G.GameTooltipTextLeft2 = pooled
+		_G.GameTooltipTextRight2 = nil
+		PolestarFarsi.fixTooltip(GameTooltip, 2)
+		return pooled
+	end
+	-- A sentence that fits the tooltip stays ONE line, whatever width the
+	-- pooled font string still carries from the previous tooltip.
+	for _, stale in ipairs({ 24, 40, 90 }) do
+		local line = addLine(stale, "برو به خانه و با فروشنده حرف بزن")
+		check("fitting tooltip sentence stays one line (stale " .. stale .. ")",
+			PolestarFarsi.hasPresentation(line:GetText() or "")
+			and (line:GetText() or ""):find("\n", 1, true) == nil
+			and (line:GetText() or ""):find("\226\128\166", 1, true) == nil)
+	end
+	-- A long paragraph wraps at the tooltip width, and its box hugs the
+	-- widest line instead of keeping the full wrap width.
+	local para = addLine(40, "راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و دان مورو و بسیاری جاهای دیگر")
+	local pv = para:GetText() or ""
+	local widest, rows = 0, 0
+	for ln in (pv .. "\n"):gmatch("([^\n]*)\n") do
+		rows = rows + 1
+		local _, chars = ln:gsub("[^\128-\191]", "")
+		if chars * 6 > widest then widest = chars * 6 end
+	end
+	check("long tooltip paragraph pre-wrapped", rows >= 2)
+	check("paragraph box hugs its widest line, not the full wrap width",
+		para:GetWidth() >= widest and para:GetWidth() <= widest * 1.04 + 5)
+	check("paragraph box within the wrap width", para:GetWidth() <= 284)
+	-- Shown: the line stretches to the tooltip's inner width, so RIGHT
+	-- justify gives one right edge; ClearLines gives the box back.
+	GameTooltip.GetLeft = function() return 100 end
+	GameTooltip.GetRight = function() return 420 end
+	para.GetLeft = function() return 110 end
+	para.GetName = function() return "GameTooltipTextLeft2" end
+	GameTooltip:Show()
+	eq("shown tooltip line stretched to inner width", para:GetWidth(), 300)
+	GameTooltip:ClearLines()
+	eq("ClearLines restores the line's own width", para:GetWidth(), 40)
+	GameTooltip.GetLeft, GameTooltip.GetRight = nil, nil
+	-- Persian comma between two English names stays in the English list.
+	local names = PolestarFarsi.shapeText("اول Stormwind، بعد Un'Goro و Alterac")
+	check("Persian comma between English names keeps list order",
+		names:find("Stormwind، Un'Goro", 1, true) == nil
+		and PolestarFarsi.shapeText("روی Aged، Dying یا Stormwind"):find("Aged، Dying", 1, true) ~= nil)
+	check("Persian comma before Persian text still follows its name",
+		PolestarFarsi.shapeText("اول Stormwind، و بعد"):find("،Stormwind", 1, true) ~= nil)
+end
 GameTooltip.width = 180
 GameTooltip.shown = true
 local boxBtn = CreateFrame("Button", nil, host)
@@ -2011,7 +2073,7 @@ for i = 1, GameTooltip:NumLines() do
 end
 check("narrow double-line left fits", renderedFit(narrowLeft, 36))
 
-eq("version 0.1.41", PolestarFarsi.version, "0.1.41")
+eq("version 0.1.42", PolestarFarsi.version, "0.1.42")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
