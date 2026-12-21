@@ -443,6 +443,13 @@ local function classify(cps, idx)
             return "L"
         end
         return "N"
+    elseif cp == 0x2F and nx and ((nx >= 0x41 and nx <= 0x5A) or (nx >= 0x61 and nx <= 0x7A))
+        and not (p and (is_alnum(p) or is_arabic(p))) then
+        -- Slash command ("/polestar help"): the slash opens the Latin
+        -- word, so it stays glued to it. As a neutral it resolved RTL
+        -- and drew on the far side ("polestar help/") unless the
+        -- command sat inside a bracket pair.
+        return "L"
     elseif GLUE_MID[cp] then -- 3.5  12:30  Zul'Aman  5-10
         return (is_alnum(p) and is_alnum(nx)) and "L" or "N"
     end

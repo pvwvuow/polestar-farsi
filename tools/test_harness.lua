@@ -257,6 +257,14 @@ function GameTooltipMT:IsForbidden() return false end
 function GameTooltipMT:GetName() return "GameTooltip" end
 function GameTooltipMT:GetOwner() return self.owner end
 function GameTooltipMT:GetItem() return self.itemName, self.itemLink end
+-- Retail-style tooltip data (type only) and a spell setter, so game
+-- tooltips (spell/talent/aura) can be told apart from Polestar's own.
+Enum = { TooltipDataType = { Item = 0, Spell = 1, Unit = 2 } }
+function GameTooltipMT:GetTooltipData() return self.data end
+function GameTooltipMT:SetSpellByID(id)
+	self.data = nil
+	self:SetText("Spell " .. tostring(id))
+end
 function GameTooltipMT:SetOwner(owner) self.owner = owner end
 function GameTooltipMT:GetWidth() return self.width or 0 end
 function GameTooltipMT:SetWidth(w) self.width = w end
@@ -318,7 +326,12 @@ function GameTooltipMT:Show()
 		for _, side in ipairs({ "Left", "Right" }) do
 			local fs = self.lines[i][side]
 			if fs and fs.text and fs.text ~= "" and not fs.hidden then
-				local w = fs:GetUnboundedStringWidth()
+				-- Widest explicit line, like the client's string width.
+				local w = 0
+				for line in (fs.text .. "\n"):gmatch("([^\n]*)\n") do
+					local probe = setmetatable({ text = line }, FontString)
+					w = math.max(w, probe:GetUnboundedStringWidth())
+				end
 				if fs.text:find("[\216-\219]") or fs.text:find("\239\173") then
 					if not (fs.fontPath or ""):find("Vazirmatn", 1, true) then
 						w = w * 0.4
@@ -1207,6 +1220,72 @@ eq("Polestar line not added to item tooltip",
 GameTooltip.itemName, GameTooltip.itemLink = nil, nil
 end
 
+-- 0.1.52: spell / talent tooltips are the game's own (Mohammad
+-- 2026-12-21). Only Polestar's Persian line is shaped; every game line
+-- keeps its text, font, box and wrap; the frame is not re-laid-out
+-- from unwrapped English widths.
+do
+local talentBtn = CreateFrame("Frame", "TalentButton1")
+local desc = "Hurls a fiery ball that causes 100 Fire damage and an additional 20 Fire damage over 8 sec to the target and keeps burning for a very long time indeed"
+local fa = "این تلنت در پلن شما سومین انتخاب است و باید قبل از بقیه برداشته شود تا دمیج بیشتری بگیری"
+for _, how in ipairs({ "data", "flag" }) do
+	GameTooltip:SetOwner(talentBtn)
+	if how == "data" then
+		GameTooltip.data = { type = Enum.TooltipDataType.Spell }
+		GameTooltip:SetText("Fireball")
+	else
+		GameTooltip.data = nil
+		GameTooltip:SetSpellByID(133)
+	end
+	GameTooltip:AddLine(desc, 1, 1, 1, true)
+	local descFs = GameTooltipTextLeft2
+	descFs.width, descFs.height = 230, 40
+	local titleFs = GameTooltipTextLeft1
+	local titleText = titleFs:GetText()
+	GameTooltip.width, GameTooltip.height = 250, 90
+	Polestar.Hooks.AddLine(GameTooltip, fa)
+	GameTooltip:Show()
+	local faFs = GameTooltipTextLeft3
+	local tag = "game tooltip (" .. how .. ") "
+	eq(tag .. "english description text", descFs:GetText(), desc)
+	eq(tag .. "english description box width", descFs.width, 230)
+	eq(tag .. "english description box height", descFs.height, 40)
+	check(tag .. "english description font untouched", descFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	eq(tag .. "title untouched", titleFs:GetText(), titleText)
+	check(tag .. "title font untouched", titleFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	check(tag .. "persian line shaped", PolestarFarsi.hasPresentation(faFs:GetText())
+		and not PolestarFarsi.hasLogical(faFs:GetText()))
+	check(tag .. "persian line Vazirmatn", (faFs.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
+	eq(tag .. "persian line right-justified", faFs:GetJustifyH(), "RIGHT")
+	check(tag .. "persian line prewrapped", faFs:GetText():find("\n", 1, true) ~= nil)
+	check(tag .. "persian box inside frame",
+		(faFs.width or 0) + 20 <= (GameTooltip.width or 0) + 1)
+	check(tag .. "persian box hugs frame content width",
+		math.abs((faFs.width or 0) + 20 - (GameTooltip.width or 0)) <= 2)
+	check(tag .. "frame not blown up by unwrapped english (got " .. tostring(GameTooltip.width) .. ")",
+		(GameTooltip.width or 0) < 340)
+	check(tag .. "persian box height covers its lines",
+		(faFs.height or 0) >= 2 * 12)
+	-- Reuse for the game's own text gives everything back.
+	GameTooltip:SetOwner(talentBtn)
+	GameTooltip:SetText("Frostbolt")
+	GameTooltip:AddLine("Plain english", 1, 1, 1, true)
+	GameTooltip:AddLine("Another english line", 1, 1, 1, true)
+	GameTooltip:Show()
+	check(tag .. "reused pooled line English font back",
+		GameTooltipTextLeft3.fontPath == "Fonts\\FRIZQT__.TTF")
+	eq(tag .. "reused pooled line English justify back",
+		GameTooltipTextLeft3:GetJustifyH(), "LEFT")
+end
+GameTooltip.data = nil
+GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
+-- Leave the pooled lines as a fresh client would.
+for _, row in pairs(GameTooltip.pool or {}) do
+	for _, fs in pairs(row) do fs.width, fs.height = nil, nil end
+end
+GameTooltip.width, GameTooltip.height = 0, nil
+end
+
 -- Coexistence: chat and WoWFA presentation text byte-identical; logical
 -- Persian on any non-chat surface shaped (Settings/WorldMap/unnamed).
 local chat = CreateFrame("Frame", "ChatFrame1")
@@ -1367,6 +1446,16 @@ do
 	-- Persian quotes around Persian text still mirror as a pair.
 	local fa = PolestarFarsi.shapeText("«خاک زهرآلود (بخش ۴)» را بگیر")
 	check("Persian guillemets around Persian still pair", at(fa, "«(۴") ~= nil or at(fa, "»(۴") ~= nil)
+	-- 0.1.52: a slash command keeps its slash on the left of the command
+	-- word ("/polestar help"), also mid-sentence and at line start; a
+	-- plain "5/10" and "A / B" are unchanged.
+	check("slash command mid-sentence keeps slash in front",
+		at(PolestarFarsi.shapeText("برای کمک /polestar help را بزن"), "/polestar help") ~= nil)
+	check("slash command at line start keeps slash in front",
+		at(PolestarFarsi.shapeText("/polestar perf: on یا off"), "/polestar perf: on") ~= nil)
+	check("fraction 5/10 unchanged", at(PolestarFarsi.shapeText("قیمت 5/10 است"), "5/10") ~= nil)
+	check("spaced slash between names unchanged",
+		at(PolestarFarsi.shapeText("برو به Stormwind / Ironforge"), "Stormwind / Ironforge") ~= nil)
 end
 
 
@@ -2410,7 +2499,7 @@ check("0.1.50 long line wraps readable full",
 	and not (longFs:GetText() or ""):find("\226\128\166", 1, true))
 check("0.1.50 long line height matches", math.abs((longFs:GetHeight() or 0) - (tipVisualLines(longFs) * 15 + (tipVisualLines(longFs) - 1) * (longFs.spacing or 0))) < 1.5)
 end
-eq("version 0.1.51", PolestarFarsi.version, "0.1.51")
+eq("version 0.1.52", PolestarFarsi.version, "0.1.52")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

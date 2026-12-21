@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.51"
+local VERSION = "0.1.52"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -2616,7 +2616,7 @@ end
 -- One half of one line, classified and measured from its text alone.
 -- kind: "logical" (ours to shape), "presentation" (already shaped),
 -- "english" (never touched), or nil (empty/hidden/missing half).
-local function tipHalf(tip, fs)
+local function tipHalf(tip, fs, lite)
 	if not fs or not tipShown(fs) then return nil end
 	local text = tipText(fs)
 	if not text or text == "" then return nil end
@@ -2649,7 +2649,7 @@ local function tipHalf(tip, fs)
 					measureWidth(fs, para, fkey, size))
 			end
 		end
-	else
+	elseif not lite then
 		for line in (text .. "\n"):gmatch("([^\n]*)\n") do
 			if line ~= "" then
 				measured = math.max(measured,
@@ -2804,6 +2804,205 @@ local function tipHalfHeight(half)
 	return tipLineHeight(fs, half.size, half.text)
 end
 
+-- ---------------------------------------------------------------------
+-- Geometry helpers (0.1.52). The frame size we compute can still be
+-- short of what the client really laid out (line gaps, wrapped
+-- English, client re-size at Show). After a pass, our own lines are
+-- measured in real screen coordinates and the frame only ever GROWS to
+-- hold them, so no Persian text can sit outside the tooltip box.
+-- ---------------------------------------------------------------------
+local TIP_LINE_GAP = 2 -- the client's gap between tooltip lines
+local TIP_EDGE = 10 -- the client's padding between line and frame edge
+local GAME_TIP_W = 250 -- a Persian line in a game tooltip wraps here at most
+
+local function tipNum(obj, method)
+	if not obj or type(obj[method]) ~= "function" then return nil end
+	local ok, v = pcall(obj[method], obj)
+	if ok and type(v) == "number" and not isSecret(v) then return v end
+	return nil
+end
+
+local function tipGrowToFit(tip, list)
+	local tl, tt = tipNum(tip, "GetLeft"), tipNum(tip, "GetTop")
+	local w, h = tipNum(tip, "GetWidth"), tipNum(tip, "GetHeight")
+	if not (tl and tt and w and h) then return end
+	local needW, needH = 0, 0
+	for _, fs in ipairs(list) do
+		local r, b = tipNum(fs, "GetRight"), tipNum(fs, "GetBottom")
+		if r then needW = math.max(needW, r - tl + TIP_EDGE) end
+		if b then needH = math.max(needH, tt - b + TIP_EDGE) end
+	end
+	-- Anchors we cannot trust (nothing laid out yet) give absurd
+	-- numbers; only believe a modest overflow.
+	if needW > w + 1 and needW < w + 400 and tip.SetWidth then
+		pcall(tip.SetWidth, tip, math.ceil(needW))
+	end
+	if needH > h + 1 and needH < h + 400 and tip.SetHeight then
+		pcall(tip.SetHeight, tip, math.ceil(needH))
+	end
+end
+
+-- Our touched, shaped lines of this tooltip.
+local function tipOursOf(tip, name, n)
+	local list = {}
+	for i = 1, n do
+		for _, side in ipairs({ "Left", "Right" }) do
+			local fs = _G[name .. "Text" .. side .. i]
+			if fs and touchedTooltipFs[fs] == tip
+				and tipOrigLayout.layout[fs] and tipShown(fs) then
+				list[#list + 1] = fs
+			end
+		end
+	end
+	return list
+end
+
+local function tipNameLines(tip)
+	local name, n
+	if tip.GetName then
+		local ok, got = pcall(tip.GetName, tip)
+		if ok and type(got) == "string" and not isSecret(got) then name = got end
+	end
+	n = tipNum(tip, "NumLines")
+	return name, n
+end
+
+-- ---------------------------------------------------------------------
+-- Game tooltips (0.1.52, Mohammad 2026-12-21: "spell and talent
+-- tooltips get interfered with"). A spell, talent, aura, action or
+-- mount tooltip is the game's own: long wrapped English description
+-- lines, its own width and height decisions. The whole-tooltip engine
+-- below counted those description lines at their UNWRAPPED width and
+-- sized the frame from that, then resized the frame by its own height
+-- sum, which wrecked them. For these tooltips we now do the least
+-- possible: only Polestar's own logical-Persian lines are shaped
+-- (Vazirmatn, wrapped to the frame the client already built, RIGHT
+-- justified, boxed to the frame's content width); every game line is
+-- left exactly as the client set it, and the frame is never resized
+-- except to GROW over an overflow of our own lines.
+-- ---------------------------------------------------------------------
+local gameFlag = setmetatable({}, { __mode = "k" })
+-- Data types that keep the full engine (short single-purpose lines).
+local FULL_ENGINE_TYPES = { Unit = true, Corpse = true, Object = true }
+
+local function tipOwnedByUs(tip)
+	if not tip.GetOwner then return false end
+	local ok, owner = pcall(tip.GetOwner, tip)
+	return ok and owner ~= nil and isOwned(owner) or false
+end
+
+local function tipDataTypeName(tip)
+	if not tip.GetTooltipData then return nil end
+	local ok, data = pcall(tip.GetTooltipData, tip)
+	if not ok or type(data) ~= "table" then return nil end
+	local tok, dt = pcall(function() return data.type end)
+	if not tok or type(dt) ~= "number" then return nil end
+	local T = Enum and Enum.TooltipDataType
+	if type(T) == "table" then
+		for k, v in pairs(T) do
+			if v == dt then return k end
+		end
+	end
+	return "Unknown"
+end
+
+local function tipGameMode(tip)
+	if mode == "off" then return false end
+	if tipOwnedByUs(tip) then return false end
+	if gameFlag[tip] then return true end
+	local dt = tipDataTypeName(tip)
+	if dt then return not FULL_ENGINE_TYPES[dt] end
+	if tip.GetSpell then
+		local ok, spellName, spellId = pcall(tip.GetSpell, tip)
+		if ok and (spellName ~= nil or spellId ~= nil) then return true end
+	end
+	return false
+end
+
+local function fixGameTip(tip, name, n)
+	if not name or not n or n < 1 then return end
+	if tip.IsForbidden then
+		local ok, forbidden = pcall(tip.IsForbidden, tip)
+		if ok and forbidden then return end
+	end
+	tipBusy[tip] = true
+	local ok, err = pcall(function()
+		local shown = false
+		if tip.IsShown then
+			local sok, s = pcall(tip.IsShown, tip)
+			shown = sok and s and true or false
+		end
+		local frameW = shown and tipNum(tip, "GetWidth") or nil
+		if frameW and frameW <= 0 then frameW = nil end
+		local changed = false
+		for i = 1, n do
+			local lfs = _G[name .. "TextLeft" .. i]
+			local rfs = _G[name .. "TextRight" .. i]
+			-- Only a double line needs its English half measured.
+			local double = false
+			if rfs and tipShown(rfs) then
+				local rt = tipText(rfs)
+				double = rt ~= nil and rt ~= ""
+			end
+			local l = tipHalf(tip, lfs, not double)
+			local r = tipHalf(tip, rfs, not double)
+			for _, pair in ipairs({ { l, r }, { r, l } }) do
+				local half, other = pair[1], pair[2]
+				if half and half.kind == "english"
+					and touchedTooltipFs[half.fs] == tip then
+					-- Pooled line we shaped earlier, reused for the
+					-- game's own text: give it back.
+					touchedTooltipFs[half.fs] = nil
+					restorePooled(half.fs)
+				elseif half and half.kind == "logical" then
+					local avail = frameW and (frameW - TIP_PAD) or nil
+					local natural = math.max(half.natural, 1)
+					local wrapW
+					if other then
+						local room = (avail or GAME_TIP_W)
+							- (other.natural or 0) - TIP_GAP
+						room = math.max(TIP_HALF_MIN, room)
+						wrapW = natural <= room and natural * 1.1 + 8 or room
+					else
+						local target = (avail and avail >= 200) and avail
+							or math.min(natural, GAME_TIP_W)
+						wrapW = natural <= target and natural * 1.1 + 8 or target
+					end
+					-- Minimal box (widest visual line); widened to the
+					-- frame's content width once the client has sized it.
+					tipShapeHalf(tip, half, wrapW, 1)
+					local lay = tipOrigLayout.layout[half.fs]
+					if lay then
+						lay.single = not other
+						lay.min = lay.w
+					end
+					changed = true
+				end
+			end
+		end
+		-- The client laid the frame out from the logical text; make it
+		-- lay out again from the shaped lines (guarded: no recursion).
+		if changed and shown and tip.Show then pcall(tip.Show, tip) end
+		local fw = tipNum(tip, "GetWidth")
+		local mine = tipOursOf(tip, name, n)
+		for _, fs in ipairs(mine) do
+			local lay = tipOrigLayout.layout[fs]
+			if lay and lay.single and fw and fw > TIP_PAD then
+				local target = math.max(lay.min or lay.w, fw - TIP_PAD)
+				if target ~= lay.w then
+					lay.w = target
+					if fs.SetWidth then pcall(fs.SetWidth, fs, target) end
+				end
+			end
+		end
+		tipGrowToFit(tip, mine)
+	end)
+	tipBusy[tip] = nil
+	if not ok and PolestarFarsiDB and PolestarFarsiDB.debug then
+		printLine("خطای تول‌تیپ:", tostring(err))
+	end
+end
+
 -- Lay out the whole tooltip in one pass. fromLine is accepted for
 -- the entry-point wrappers but layout always covers every line:
 -- content width is a property of the whole tooltip, and earlier
@@ -2825,6 +3024,12 @@ local function fixTooltip(tip, fromLine)
 	if tip.IsForbidden then
 		local ok, forbidden = pcall(tip.IsForbidden, tip)
 		if ok and forbidden then return end
+	end
+	-- Spell / talent / aura / action tooltips are the game's own:
+	-- minimal involvement, never a whole-tooltip re-layout.
+	if tipGameMode(tip) then
+		fixGameTip(tip, name, n)
+		return
 	end
 	tipBusy[tip] = true
 	local ok, err = pcall(function()
@@ -2954,7 +3159,9 @@ local function fixTooltip(tip, fromLine)
 			end
 		end
 		local frameW = math.ceil(contentW) + TIP_PAD
-		local frameH = math.ceil(needH) + TIP_PAD
+		-- The client leaves a gap between lines; without it the last
+		-- lines hung out of the bottom of the frame.
+		local frameH = math.ceil(needH) + (n - 1) * TIP_LINE_GAP + TIP_PAD
 		local prev = tipState[tip]
 		tipState[tip] = { n = n, frameW = frameW, frameH = frameH }
 		if tip.SetWidth then pcall(tip.SetWidth, tip, frameW) end
@@ -2975,6 +3182,8 @@ local function fixTooltip(tip, fromLine)
 				if tip.SetHeight then pcall(tip.SetHeight, tip, frameH) end
 			end
 		end
+		-- Real coordinates now: grow the frame over any overflow.
+		tipGrowToFit(tip, tipOursOf(tip, name, n))
 	end)
 	tipBusy[tip] = nil
 	if not ok and PolestarFarsiDB and PolestarFarsiDB.debug then
@@ -2987,6 +3196,11 @@ end
 -- only; if lines were added since, lay out again instead.
 local function fixTooltipShow(tip)
 	if tipBusy[tip] or tipOrigLayout.isItemTip(tip) then return end
+	if tipGameMode(tip) then
+		local gname, gn = tipNameLines(tip)
+		fixGameTip(tip, gname, gn)
+		return
+	end
 	local state = tipState[tip]
 	if not state then
 		fixTooltip(tip)
@@ -3003,6 +3217,8 @@ local function fixTooltipShow(tip)
 	end
 	if tip.SetWidth then pcall(tip.SetWidth, tip, state.frameW) end
 	if tip.SetHeight then pcall(tip.SetHeight, tip, state.frameH) end
+	local sname, sn = tipNameLines(tip)
+	if sname and sn then tipGrowToFit(tip, tipOursOf(tip, sname, sn)) end
 end
 
 -- ClearLines/SetOwner: the pooled tooltip goes back to the game or
@@ -3012,6 +3228,7 @@ end
 -- stale pooled values there clipped the item description (0.1.48).
 local function restoreTooltipLines(tip)
 	tipState[tip] = nil
+	gameFlag[tip] = nil
 	local item = tipOrigLayout.isItemTip(tip)
 	for fs, owner in pairs(touchedTooltipFs) do
 		if owner == tip then
@@ -3059,6 +3276,17 @@ installTooltipHook = function()
 	end
 	if type(index.Show) == "function" then
 		pcall(hooksecurefunc, index, "Show", fixTooltipShow)
+	end
+	-- Game-data setters flag the tooltip as the game's own (spell,
+	-- talent, aura, action ...), a fallback for clients without
+	-- tooltip data. Polestar's lines on it get minimal handling.
+	for _, method in ipairs({ "SetSpell", "SetSpellByID", "SetSpellBookItem",
+		"SetTalent", "SetPvpTalent", "SetAction", "SetUnitAura", "SetUnitBuff",
+		"SetUnitDebuff", "SetPetAction", "SetShapeshift", "SetTrackingSpell",
+		"SetMountBySpellID", "SetTotem", "SetTalentLink" }) do
+		if type(index[method]) == "function" then
+			pcall(hooksecurefunc, index, method, function(t) gameFlag[t] = true end)
+		end
 	end
 	for _, method in ipairs({ "ClearLines", "SetOwner" }) do
 		if type(index[method]) == "function" then
