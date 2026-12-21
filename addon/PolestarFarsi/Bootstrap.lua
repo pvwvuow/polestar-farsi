@@ -5193,6 +5193,12 @@ local function slash(msg)
 		else
 			printLine("تنظیم زبان Polestar در دسترس نیست.")
 		end
+	elseif cmd == "debug" then
+		-- Prints tooltip layout errors (خطای تول‌تیپ) instead of
+		-- swallowing them; for screenshots when a tooltip misbehaves.
+		PolestarFarsiDB = PolestarFarsiDB or {}
+		PolestarFarsiDB.debug = not PolestarFarsiDB.debug
+		printLine(PolestarFarsiDB.debug and "حالت دیباگ روشن شد." or "حالت دیباگ خاموش شد.")
 	elseif cmd == "guide" or cmd == "help" then
 		guideLines()
 	elseif cmd == "en" or cmd == "english" or cmd == "game" then
@@ -5202,7 +5208,7 @@ local function slash(msg)
 			printLine(("زبان روی %s تنظیم شد. برای اعمالش /reload تایپ کن."):format(name))
 		end
 	else
-		printLine("کاربرد: /pfa [status|guide|shape|manual|off|fa|en|game]")
+		printLine("کاربرد: /pfa [status|guide|shape|manual|off|fa|en|game|debug]")
 	end
 end
 

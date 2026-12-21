@@ -4,6 +4,7 @@
 - Fix: text hanging out of the bottom of Polestar's own tooltips. The frame height now includes the client's 2px gap between lines (the last lines of long tooltips sat outside the box).
 - Fix: overflow guard. After each layout pass, and after every Show, our lines are measured in real screen coordinates (`GetRight`/`GetBottom` against the frame); the frame only ever grows to hold them, so Persian text cannot sit outside the tooltip box whatever the client did at Show.
 - Fix (Persian order): a slash command inside a Persian sentence keeps its slash in front of the command word. `برای کمک /polestar help را بزن` drew as `polestar help/` (the slash resolved as an RTL neutral); only commands inside brackets were right. A slash opening a Latin word after a space/start/bracket now glues to it; `5/10` and `A / B` are unchanged. Checked against a UAX#9 reference over all 15,745 unique Persian strings: every remaining difference is a deliberate addon rule (English lists with Persian commas, menu paths, quotes, ranges, RLM).
+- New: `/pfa debug` toggles printing of tooltip layout errors (off by default), for screenshots when a tooltip misbehaves.
 - Tests: spell/talent tooltip scenarios (data-type and Set*-flag detection; game lines byte-identical; Persian box inside the frame; frame not blown up; pooled line handed back) and slash-command order. The headless Show model now measures the widest explicit line, like the client.
 
 # Polestar Farsi 0.1.51 (test, unpublished)
