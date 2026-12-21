@@ -97,6 +97,9 @@ function FontString:SetNonSpaceWrap(v) self.nonSpaceWrap = v end
 function FontString:GetFont() return self.fontPath or "Fonts\\FRIZQT__.TTF", self.fontSize or 12, "" end
 function FontString:SetFontObject(obj) self.fontPath = (obj and obj.path) or "Fonts\\FRIZQT__.TTF" end
 function FontString:SetMaxLines(v) self.maxLines = v end
+-- 1.60.1 dump getters (SimpleFontStringAPI): wrap is ON until set.
+function FontString:CanWordWrap() return self.wordWrap ~= false end
+function FontString:GetMaxLines() return self.maxLines or 0 end
 function FontString:SetPoint(point, ...) self.points = self.points or {}; self.points[#self.points + 1] = point end
 function FontString:ClearAllPoints() self.points = {} end
 function FontString:SetAllPoints() self.points = { "TOPLEFT", "BOTTOMRIGHT" } end
@@ -113,7 +116,8 @@ function FontString:GetUnboundedStringWidth()
 	local _, chars = t:gsub("[^\128-\191]", "")
 	return chars * 6
 end
-function FontString:SetHeight(h) self.height = h end
+-- Client: a height of 0 means "auto" (sized from the text), not a 0px box.
+function FontString:SetHeight(h) self.height = (type(h) == "number" and h > 0) and h or nil end
 function FontString:GetSpacing() return self.spacing or 0 end
 function FontString:SetSpacing(v) self.spacing = v end
 function FontString:GetJustifyV() return self.justifyV or "MIDDLE" end
@@ -995,6 +999,35 @@ check("first word ends first visual line", firstVisualLine:sub(-#WoWFA_Shape.lin
 check("wrap state not flipped by pre-wrap", true)
 eq("pre-wrapped right-justified", wrapped:GetJustifyH(), "RIGHT")
 
+-- 0.1.54 root cause: a string nobody called SetWordWrap on wraps in the
+-- client (default ON). Its wrap state read as "unknown", which the
+-- builder treated as single-line and truncated with an ellipsis where
+-- English wrapped in full ("one word, then ...", spell/quest text).
+do
+	local longFa = "راهنمای لول‌گیری برای همه نژادها از سطح یک تا شصت در وستفال و سپس در بارنز و کوه‌های بلند"
+	local plain = host:CreateFontString()
+	plain.width = 90
+	plain:SetText(longFa)
+	local shownPlain = plain:GetText()
+	local _, plainBreaks = shownPlain:gsub("\n", "\n")
+	check("default-wrap string wraps, no ellipsis (0.1.54)", not shownPlain:find("\226\128\166", 1, true))
+	check("default-wrap string takes several lines (0.1.54)", plainBreaks >= 2)
+	-- A string the client reports as single-line (CanWordWrap false,
+	-- set before our hooks could see it) still truncates like English.
+	local one = host:CreateFontString()
+	one.width = 90
+	one.wordWrap = false -- client state only; no setter seen by the hooks
+	one:SetText(longFa)
+	check("client single-line string still truncated (0.1.54)", one:GetText():find("\226\128\166", 1, true) ~= nil)
+	-- maxLines the client reports (no setter seen) is honoured too.
+	local two = host:CreateFontString()
+	two.width = 90
+	two.maxLines = 2
+	two:SetText(longFa)
+	local _, twoBreaks = two:GetText():gsub("\n", "\n")
+	check("client maxLines honoured without a setter (0.1.54)", twoBreaks <= 1)
+end
+
 -- Polestar sets a row's width after its text: the stored logical text
 -- reflows at the new width instead of the client wrapping visual lines.
 local narrowText = wrapped:GetText()
@@ -1247,7 +1280,11 @@ for _, how in ipairs({ "data", "flag" }) do
 	Polestar.Hooks.AddLine(GameTooltip, fa)
 	-- 0.1.53: we never size a foreign frame ourselves.
 	eq(tag .. "frame width not set by us", GameTooltip.width, 250)
-	eq(tag .. "frame height not set by us", GameTooltip.height, 90)
+	-- (0.1.54) The re-Show lets the CLIENT size the frame from the
+	-- lines; a stale one-line box pinned on the pooled Persian line
+	-- (0.1.53) made it read 15px tall for 3 lines, i.e. clipped.
+	check(tag .. "persian line has no pinned height", GameTooltipTextLeft3.height == nil)
+	check(tag .. "frame sized by the client for all lines", (GameTooltip.height or 0) >= 90)
 	GameTooltip:Show()
 	local faFs = GameTooltipTextLeft3
 	eq(tag .. "english description text", descFs:GetText(), desc)
@@ -1279,6 +1316,10 @@ for _, how in ipairs({ "data", "flag" }) do
 		GameTooltipTextLeft3.fontPath == "Fonts\\FRIZQT__.TTF")
 	eq(tag .. "reused pooled line English justify back",
 		GameTooltipTextLeft3:GetJustifyH(), "LEFT")
+	check(tag .. "reused pooled line height not pinned (0.1.54)",
+		GameTooltipTextLeft3.height == nil or GameTooltipTextLeft3.height == 0)
+	check(tag .. "reused pooled line has no maxLines cap (0.1.54)",
+		(GameTooltipTextLeft3.maxLines or 0) == 0)
 end
 GameTooltip.data = nil
 -- 0.1.53 regression (Evocation screenshot): a game tooltip with NO
@@ -1308,6 +1349,36 @@ do
 	GameTooltip:Show()
 	check("undetectable game tooltip show not re-asserted",
 		(GameTooltip.shows or 0) <= showsB + 1)
+end
+-- 0.1.54 hands-off audit: Polestar's own tables hold references to
+-- Blizzard frames (the world map, the quest log...). Those are the
+-- game's surfaces: WoWFA/English text on them keeps its font, spacing,
+-- box and text byte-for-byte, whatever Polestar references.
+do
+	local clock = 0
+	GetTime = function() clock = clock + 5; return clock end
+	local mapFrame = CreateFrame("Frame", "WorldMapFrame")
+	Polestar.__auditState = { view = { map = mapFrame, canvas = mapFrame } }
+	local mapFs = mapFrame:CreateFontString()
+	mapFs.width = 200
+	mapFs:SetFont("Fonts\\FRIZQT__.TTF", 12, "")
+	local quest = WoWFA_Shape.line("متن کوتاه کوئست روی نقشه که توسط وو‌اف‌ای ترجمه شده است و کمی بلند است")
+	mapFs:SetText(quest)
+	mapFs:SetWidth(210)
+	mapFs:SetJustifyH("LEFT")
+	mapFs:SetFont("Fonts\\FRIZQT__.TTF", 12, "")
+	eq("game map text untouched", mapFs:GetText(), quest)
+	check("game map font untouched", mapFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	eq("game map spacing untouched", mapFs.spacing, nil)
+	eq("game map height not pinned", mapFs.height, nil)
+	eq("game map justify untouched", mapFs:GetJustifyH(), "LEFT")
+	local engFs = mapFrame:CreateFontString()
+	engFs.width = 120
+	engFs:SetText("Kill ten boars near the farm and bring back their tusks to the farmer")
+	eq("game english text untouched", engFs:GetText(), "Kill ten boars near the farm and bring back their tusks to the farmer")
+	eq("game english wrap untouched", engFs.wordWrap, nil)
+	GetTime = nil
+	Polestar.__auditState = nil
 end
 GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
 -- Leave the pooled lines as a fresh client would.
@@ -2531,7 +2602,7 @@ check("0.1.50 long line wraps readable full",
 	and not (longFs:GetText() or ""):find("\226\128\166", 1, true))
 check("0.1.50 long line height matches", math.abs((longFs:GetHeight() or 0) - (tipVisualLines(longFs) * 15 + (tipVisualLines(longFs) - 1) * (longFs.spacing or 0))) < 1.5)
 end
-eq("version 0.1.53", PolestarFarsi.version, "0.1.53")
+eq("version 0.1.54", PolestarFarsi.version, "0.1.54")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)

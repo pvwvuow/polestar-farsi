@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.53"
+local VERSION = "0.1.54"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1007,22 +1007,42 @@ local function readWrapState(fs)
 	local wordWrap = st and st.wordWrap
 	local maxLines = st and st.maxLines
 	local nonSpaceWrap = st and st.nonSpaceWrap
-	if wordWrap == nil and fs.GetWordWrap then
-		local ok, ww = pcall(fs.GetWordWrap, fs)
-		if ok and not isSecret(ww) and (type(ww) == "boolean" or type(ww) == "number") then
-			wordWrap = ww == true or ww == 1
+	-- ROOT CAUSE of the "one word, then ..." ellipsis (0.1.54): the
+	-- tracked state only knows what a setter said AFTER our hooks were
+	-- installed. A string nobody called SetWordWrap on (the client's
+	-- own default is wrap ON, maxLines 0) read as wordWrap == nil, and
+	-- buildVisual treats "not wordWrap" as a single-line string and
+	-- truncates the text with an ellipsis -- where English wraps in
+	-- full. The Forever client does have getters, just not under the
+	-- classic names: CanWordWrap / CanNonSpaceWrap / GetMaxLines
+	-- (1.60.1 dump, SimpleFontStringAPI). Ask the client first, and
+	-- when nothing answers fall back to the client's own default
+	-- (wrap on) instead of "unknown means single line".
+	if wordWrap == nil then
+		for _, getter in ipairs({ "CanWordWrap", "GetWordWrap" }) do
+			if wordWrap == nil and fs[getter] then
+				local ok, ww = pcall(fs[getter], fs)
+				if ok and not isSecret(ww) and (type(ww) == "boolean" or type(ww) == "number") then
+					wordWrap = ww == true or ww == 1
+				end
+			end
 		end
 	end
 	if maxLines == nil and fs.GetMaxLines then
 		local ok, ml = pcall(fs.GetMaxLines, fs)
 		if ok and type(ml) == "number" and not isSecret(ml) then maxLines = ml end
 	end
-	if nonSpaceWrap == nil and fs.GetNonSpaceWrap then
-		local ok, nw = pcall(fs.GetNonSpaceWrap, fs)
-		if ok and not isSecret(nw) and (type(nw) == "boolean" or type(nw) == "number") then
-			nonSpaceWrap = nw == true or nw == 1
+	if nonSpaceWrap == nil then
+		for _, getter in ipairs({ "CanNonSpaceWrap", "GetNonSpaceWrap" }) do
+			if nonSpaceWrap == nil and fs[getter] then
+				local ok, nw = pcall(fs[getter], fs)
+				if ok and not isSecret(nw) and (type(nw) == "boolean" or type(nw) == "number") then
+					nonSpaceWrap = nw == true or nw == 1
+				end
+			end
 		end
 	end
+	if wordWrap == nil then wordWrap = true end
 	if maxLines ~= nil and maxLines <= 0 then maxLines = nil end
 	return wordWrap, maxLines, nonSpaceWrap
 end
@@ -1405,7 +1425,17 @@ local function collectRoots()
 				end)
 				if ok and type(kind) == "string" and kind ~= "FontString"
 					and kind ~= "Texture" then
-					ownedRoots[v] = true
+					-- Polestar's tables hold references to Blizzard
+					-- frames too (WorldMapFrame, GameTooltip, the quest
+					-- log, spell book...). A root with a global name
+					-- that is not ours is the GAME's surface: never
+					-- owned, or every WoWFA/English string under it
+					-- (spell text, map quest text) would be re-fonted,
+					-- re-spaced and re-wrapped as if it were ours.
+					local rname = frameName(v)
+					if not rname or rname:find("^Polestar") then
+						ownedRoots[v] = true
+					end
 				elseif tv == "table" then
 					walk(v, depth + 1)
 				end
@@ -1415,8 +1445,13 @@ local function collectRoots()
 	walk(ns, 1)
 end
 
-local function isOwned(obj)
-	if type(obj) ~= "table" and type(obj) ~= "userdata" then return false end
+-- One bottom-up pass. Returns true (ours), false (not ours) or nil
+-- (nothing decided: maybe a Polestar frame created since the last
+-- namespace scan). The FIRST named frame on the way up decides: a
+-- "Polestar..." name is ours, any other global name is the game's (or
+-- another addon's) and ends the walk, so a Polestar marker or root found
+-- ABOVE a Blizzard frame can never make that frame's strings ours.
+local function ownedWalk(obj)
 	local ns = Polestar
 	local cur, hops = obj, 0
 	while cur and hops < 40 do
@@ -1427,6 +1462,7 @@ local function isOwned(obj)
 				if name:find(pat) then return false end
 			end
 			if name:find("^Polestar") then return true end
+			return false
 		end
 		if ns and cur == ns.UIParent then return true end
 		if cur == _G.PolestarUIParent then return true end
@@ -1446,19 +1482,16 @@ local function isOwned(obj)
 		if not ok or not parent or parent == cur then break end
 		cur = parent
 	end
+	return nil
+end
+
+local function isOwned(obj)
+	if type(obj) ~= "table" and type(obj) ~= "userdata" then return false end
+	local r = ownedWalk(obj)
+	if r ~= nil then return r end
 	-- Maybe a Polestar frame created since the last namespace scan.
 	collectRoots()
-	cur, hops = obj, 0
-	while cur and hops < 40 do
-		hops = hops + 1
-		if ownedRoots[cur] then return true end
-		local ok, parent = pcall(function()
-			return cur.GetParent and cur:GetParent() or nil
-		end)
-		if not ok or not parent or parent == cur then break end
-		cur = parent
-	end
-	return false
+	return ownedWalk(obj) == true
 end
 
 ---------------------------------------------------------------------------
@@ -1792,8 +1825,13 @@ local function restoreLayout(fs)
 		if fs.SetWordWrap and origLayout[2] ~= nil then
 			pcall(fs.SetWordWrap, fs, origLayout[2])
 		end
-		if fs.SetHeight and origLayout[3] and origLayout[3] > 0 then
-			pcall(fs.SetHeight, fs, origLayout[3])
+		-- A tooltip line has no explicit height of its own: the
+		-- client sizes it from the text. Restoring the MEASURED height
+		-- pinned a one-line box on a pooled line that the next spell /
+		-- talent / quest description then drew inside, clipped to
+		-- "one word ..." (0.1.50-0.1.53). 0 = auto, the unpinned state.
+		if fs.SetHeight and origLayout[3] ~= nil then
+			pcall(fs.SetHeight, fs, 0)
 		end
 		if fs.SetNonSpaceWrap and origLayout[4] ~= nil then
 			pcall(fs.SetNonSpaceWrap, fs, origLayout[4])
@@ -3085,11 +3123,17 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 		if had then restorePooled(fs) end
 		return had and true or false
 	end
-	tooltipFs[fs] = true
 	if hasPresentation(text) and not hasLogical(text) then
+		-- Presentation forms are WoWFA's (a Persian spell/talent/item
+		-- description) unless this line is one we shaped. A line is
+		-- flagged as a tooltip line of ours ONLY when it is ours: the
+		-- flag makes every later SetWidth/SetFont/SetText on that
+		-- pooled line re-font and re-space whatever Arabic text lands
+		-- there next, WoWFA's game text included.
 		local entry = shapedByFs[fs]
 		if entry and entry.visual ~= text
 			and not (entry.visual and entry.visual:find(text, 1, true)) then
+			tooltipFs[fs] = true
 			shapedByFs[fs] = nil
 			restoreLayout(fs)
 			ensureFont(fs, text)
@@ -3102,6 +3146,7 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 			ours = ook and owner ~= nil and isOwned(owner)
 		end
 		if ours then
+			tooltipFs[fs] = true
 			ensureFont(fs, text)
 			touchedTooltipFs[fs] = tip
 			if leftDouble and not text:find("\n", 1, true)
@@ -3117,6 +3162,7 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 		return false
 	end
 	if not hasLogical(text) then return false end
+	tooltipFs[fs] = true
 	text = normalizeText(text)
 	ensureFont(fs, text)
 	touchedTooltipFs[fs] = tip
@@ -3125,17 +3171,14 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 	local pendingW
 	if measureWidth(fs, text, fkey, size) > wrapW then
 		if tipOrigLayout[fs] == nil then
-			local ow, owr, oh, onsw, oml
+			local ow, owr, onsw, oml
 			if fs.GetWidth then
 				local wok, w = pcall(fs.GetWidth, fs)
 				if wok and type(w) == "number" and not isSecret(w) then ow = w end
 			end
-			if fs.GetHeight then
-				local hok, h = pcall(fs.GetHeight, fs)
-				if hok and type(h) == "number" and not isSecret(h) then oh = h end
-			end
 			owr, oml, onsw = readWrapState(fs)
-			tipOrigLayout[fs] = { ow, owr, oh, onsw, oml }
+			-- No height: this path never sets one, so none is restored.
+			tipOrigLayout[fs] = { ow, owr, nil, onsw, oml }
 		end
 		if fs.SetWidth then pcall(fs.SetWidth, fs, wrapW) end
 		if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, true) end
@@ -4245,7 +4288,7 @@ local function patchTheme()
 				-- W.Text ends SetWordWrap(false); if that call ran
 				-- before any hook saw the string, seed the default
 				-- so a single-line label never reads as unknown.
-				if fs and readWrapState(fs) == nil then
+				if fs and not (wrapState[fs] and wrapState[fs].wordWrap ~= nil) then
 					recordWrapState(fs, "wordWrap", false)
 				end
 				return fs
