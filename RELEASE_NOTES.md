@@ -1,3 +1,8 @@
+# Polestar Farsi 0.1.55 (test, unpublished)
+
+- Fix (Mohammad 2026-12-22, Ice Armor spell tooltip: Persian description in a narrow column, one word per line): external tooltips are now hands-off, full stop. The legacy line-shaping pass ran on every foreign tooltip AddLine/SetText and could set width/wrap from the stale pooled line box, and the global FontString hook shaped logical Persian inside tooltip frames on content alone. Now the tooltip hooks return untouched for item/spell/talent/aura/unit/action tooltips; only the specific line(s) a Polestar entry point just added there (Hooks.AddLine / Widgets.TooltipLines) are shaped in place, and the full engine still runs only on Polestar's own pin/guide tooltips. The FontString hook, reflow and the login sweep bail inside tooltip frames unless the line carries a Polestar entry-point marker, presentation-form text is never re-fonted/re-shaped in the hook or the legacy path, and pooled lines hand back width/height 0 (auto) -- never a measured stale box -- on ClearLines/SetOwner, item tooltips included.
+- Tests: foreign spell tooltip with WoWFA presentation description and logical lines byte-identical (text/font/box/justify) after AddLine/SetText/Show and direct line SetText; Polestar's own added line on that tooltip still shaped; pooled line restored to width/height auto; pin/guide engine unchanged.
+
 # Polestar Farsi 0.1.54
 
 Cumulative release since 0.1.40: rewritten tooltip engine for Polestar's own pin/guide tooltips (Persian flush right, inside the box), Shape fixes for menu paths, quotes around English names and Persian commas in English parentheses, left-hand double-line labels (quest/location/level) left-justified, and the game-tooltip fixes below. Item tooltips remain completely untouched.

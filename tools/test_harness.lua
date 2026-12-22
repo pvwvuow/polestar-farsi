@@ -1116,14 +1116,19 @@ check("single-line Persian truncated logically", single:GetText():find("\226\128
 	and not PolestarFarsi.hasLogical(single:GetText()))
 check("size-change hook installed", single.scripts ~= nil and single.scripts.OnSizeChanged ~= nil)
 
--- 0.1.9 content scope: logical Persian is this pack's wherever it sits
--- (foreign-owner tooltip included); WoWFA presentation lines untouched.
+-- 0.1.55 (Ice Armor): inside a tooltip frame logical Persian alone
+-- is NOT ownership. A foreign-owner tooltip is hands-off entirely --
+-- logical, presentation and English lines byte-identical -- and only
+-- lines a Polestar entry point adds there are shaped (below).
 GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame"))
 GameTooltip:SetText("عنوان فارسی راهنما")
 local tipTitle = GameTooltipTextLeft1
-check("foreign-owner tooltip logical Persian shaped", PolestarFarsi.hasPresentation(tipTitle:GetText()) and not PolestarFarsi.hasLogical(tipTitle:GetText()))
-check("foreign-owner tooltip Vazirmatn", (tipTitle.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
-eq("foreign-owner tooltip right-justified", tipTitle:GetJustifyH(), "RIGHT")
+eq("foreign-owner tooltip logical Persian untouched (0.1.55)",
+	tipTitle:GetText(), "عنوان فارسی راهنما")
+check("foreign-owner tooltip font untouched (0.1.55)",
+	tipTitle.fontPath == "Fonts\\FRIZQT__.TTF")
+eq("foreign-owner tooltip justify untouched (0.1.55)",
+	tipTitle:GetJustifyH(), "LEFT")
 local wowfaLine = WoWFA_Shape.line("سلام دنیا")
 GameTooltip:AddLine(wowfaLine)
 eq("WoWFA tooltip line untouched", GameTooltipTextLeft2:GetText(), wowfaLine)
@@ -1349,6 +1354,69 @@ do
 	GameTooltip:Show()
 	check("undetectable game tooltip show not re-asserted",
 		(GameTooltip.shows or 0) <= showsB + 1)
+end
+-- 0.1.55 Ice Armor: a foreign spell tooltip is hands-off entirely.
+-- WoWFA presentation description, a logical-Persian line and English
+-- lines stay byte-identical (text/font/box/justify) through the
+-- game's AddLine/SetText/Show and direct line SetText/SetWidth; only
+-- the line Polestar itself adds is shaped, and its pooled line hands
+-- back width/height auto on SetOwner.
+do
+	local btn = CreateFrame("Frame", "ActionButton2")
+	local wowfaDesc = WoWFA_Shape.line("زره یخی شما را تقویت می کند و زره را به مقدار زیادی افزایش می دهد")
+	local logicalDesc = "زره یخی شما را تقویت می کند و این توضیح نباید دست بخورد"
+	GameTooltip:SetOwner(btn)
+	GameTooltip.data = { type = Enum.TooltipDataType.Spell }
+	GameTooltip:SetText("Ice Armor")
+	GameTooltip:AddLine(wowfaDesc, 1, 1, 1, true)
+	local descFs = GameTooltipTextLeft2
+	descFs.width = 230
+	GameTooltip:AddLine(logicalDesc, 1, 1, 1, true)
+	local logFs = GameTooltipTextLeft3
+	logFs.width = 230
+	GameTooltip:AddLine("30 min cooldown")
+	eq("ice armor wowfa desc untouched (0.1.55)", descFs:GetText(), wowfaDesc)
+	check("ice armor wowfa desc font untouched (0.1.55)",
+		descFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	eq("ice armor wowfa desc box untouched (0.1.55)", descFs.width, 230)
+	eq("ice armor wowfa desc justify untouched (0.1.55)",
+		descFs:GetJustifyH(), "LEFT")
+	eq("ice armor logical desc untouched (0.1.55)",
+		logFs:GetText(), logicalDesc)
+	check("ice armor logical desc font untouched (0.1.55)",
+		logFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	eq("ice armor logical desc box untouched (0.1.55)", logFs.width, 230)
+	eq("ice armor logical desc justify untouched (0.1.55)",
+		logFs:GetJustifyH(), "LEFT")
+	-- Direct line writes (another addon's SetText/SetWidth) too.
+	logFs:SetText(logicalDesc)
+	eq("ice armor direct SetText untouched (0.1.55)",
+		logFs:GetText(), logicalDesc)
+	logFs:SetWidth(80)
+	check("ice armor direct SetWidth no reflow/font (0.1.55)",
+		logFs:GetText() == logicalDesc
+		and logFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	descFs:SetText(wowfaDesc)
+	check("ice armor presentation SetText font untouched (0.1.55)",
+		descFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	-- Polestar's own added line on the same tooltip still shapes.
+	Polestar.Hooks.AddLine(GameTooltip, "این اسپل در پلن شما است")
+	local ownFs = GameTooltipTextLeft5
+	check("ice armor polestar line shaped (0.1.55)",
+		PolestarFarsi.hasPresentation(ownFs:GetText())
+		and not PolestarFarsi.hasLogical(ownFs:GetText()))
+	eq("ice armor desc still untouched after own line (0.1.55)",
+		descFs:GetText(), wowfaDesc)
+	eq("ice armor desc box still untouched (0.1.55)", descFs.width, 230)
+	-- Pooled hand-back: width/height auto, game font/justify back.
+	GameTooltip:SetOwner(btn)
+	eq("pooled line width auto after restore (0.1.55)", ownFs.width, 0)
+	check("pooled line height auto after restore (0.1.55)",
+		ownFs.height == nil or ownFs.height == 0)
+	eq("pooled line justify back (0.1.55)", ownFs:GetJustifyH(), "LEFT")
+	check("pooled line font back (0.1.55)",
+		ownFs.fontPath == "Fonts\\FRIZQT__.TTF")
+	GameTooltip.data = nil
 end
 -- 0.1.54 hands-off audit: Polestar's own tables hold references to
 -- Blizzard frames (the world map, the quest log...). Those are the
@@ -2602,7 +2670,7 @@ check("0.1.50 long line wraps readable full",
 	and not (longFs:GetText() or ""):find("\226\128\166", 1, true))
 check("0.1.50 long line height matches", math.abs((longFs:GetHeight() or 0) - (tipVisualLines(longFs) * 15 + (tipVisualLines(longFs) - 1) * (longFs.spacing or 0))) < 1.5)
 end
-eq("version 0.1.54", PolestarFarsi.version, "0.1.54")
+eq("version 0.1.55", PolestarFarsi.version, "0.1.55")
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
