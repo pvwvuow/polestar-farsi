@@ -2602,7 +2602,17 @@ check("0.1.50 long line wraps readable full",
 	and not (longFs:GetText() or ""):find("\226\128\166", 1, true))
 check("0.1.50 long line height matches", math.abs((longFs:GetHeight() or 0) - (tipVisualLines(longFs) * 15 + (tipVisualLines(longFs) - 1) * (longFs.spacing or 0))) < 1.5)
 end
-eq("version 0.1.54", PolestarFarsi.version, "0.1.54")
+-- Expected version comes from the TOC, never hard-coded here: a
+-- hard-coded copy broke every release bump (0.1.55 run #8).
+local tocVersion
+do
+	local f = assert(io.open(root .. "/addon/PolestarFarsi/PolestarFarsi.toc", "r"))
+	for line in f:lines() do
+		tocVersion = line:match("^## Version:%s*(%S+)") or tocVersion
+	end
+	f:close()
+end
+eq("version matches TOC " .. tostring(tocVersion), PolestarFarsi.version, tocVersion)
 -- Small fa toggle under the guide window.
 local faBtn = PolestarFarsi.faToggleButton()
 check("fa toggle button exists", faBtn ~= nil)
