@@ -1,3 +1,24 @@
+# Polestar Farsi 0.1.55
+
+Tooltip and label layout fixes on top of 0.1.54. Item tooltips remain completely untouched.
+
+- Fix: auto-sized labels that had all the room they needed were ellipsised or wrapped after losing 2px to a safety margin. A box at least as wide as its own logical text is no longer treated as too narrow.
+- Fix: single-line truncation now puts the ellipsis inside the measured cut instead of appending it after the overflow, so a maxLines=1 string with extra paragraphs truncates cleanly.
+- Fix: a cached shaped visual is only reused at a narrower width when every line still fits, so stale wide text no longer sticks out of a shrunk box.
+- Fix: pooled tooltip lines go back to auto width (0) instead of the previous line's measured width, which clipped later longer text down to a few words. Button word-wrap state is restored too.
+- Fix: a hidden tooltip no longer reports the previous owner's width when capping, and the tooltip frame grows to fit the shaped lines so nothing sticks out of the box.
+- Fix: hovering the same thing twice no longer skips the re-Show that sizes the frame, so the frame is never smaller than the shaped text.
+- Fix: short buttons (under 32px tall) no longer word-wrap their labels.
+
+## فارسی
+
+- رفع بریده‌شدن یا دوخطی‌شدن برچسب‌هایی که جا داشتند ولی بی‌دلیل با سه‌نقطه قطع می‌شدند.
+- تول‌تیپ باریک حالا خودش را پهن می‌کند تا متن فارسی از قاب بیرون نزند.
+- هاور دوم روی یک چیز دیگر قاب تول‌تیپ را کوچک نمی‌گذارد.
+- عرض قبلی خط‌های تول‌تیپ دیگر متن بعدی را نمی‌برد.
+- متن دکمه‌های کوتاه دیگر نمی‌پیچد.
+- تول‌تیپ آیتم‌ها همچنان کاملاً دست‌نخورده می‌ماند.
+
 # Polestar Farsi 0.1.54
 
 Cumulative release since 0.1.40: rewritten tooltip engine for Polestar's own pin/guide tooltips (Persian flush right, inside the box), Shape fixes for menu paths, quotes around English names and Persian commas in English parentheses, left-hand double-line labels (quest/location/level) left-justified, and the game-tooltip fixes below. Item tooltips remain completely untouched.

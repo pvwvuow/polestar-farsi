@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.54"
+local VERSION = "0.1.55"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1151,6 +1151,21 @@ local function buildVisual(fs, text, factor, widthOverride)
 		return visual, breaks + 1, false
 	end
 	factor = factor or 1
+	-- A box at least as wide as the logical text it still holds cannot be
+	-- too narrow for the shaped text. Without this, an auto-sized label
+	-- (box == its own text) lost 2px to the margin below and was
+	-- ellipsised or wrapped although it had all the room it wanted.
+	if not widthOverride and fs.GetUnboundedStringWidth and fs.GetText
+		and not find(text, "\n", 1, true) and not find(text, "|n", 1, true) then
+		local tok, cur = pcall(fs.GetText, fs)
+		local uok, natural = pcall(fs.GetUnboundedStringWidth, fs)
+		if tok and type(cur) == "string" and not isSecret(cur)
+			and uok and type(natural) == "number" and not isSecret(natural)
+			and natural > 0 and width >= natural - 0.5
+			and normalizeText(cur) == text then
+			return shapeText(text), 1, false
+		end
+	end
 	local paras, pipe = paragraphsOf(text)
 	if not wordWrap or maxLines == 1 then
 		-- Single-line string: the client truncates the VISUAL line, cutting
@@ -1161,20 +1176,20 @@ local function buildVisual(fs, text, factor, widthOverride)
 		local fkey, size = fontKeyOf(fs)
 		local fitWidth = math.max((width - 2) * factor, 4)
 		local out, truncated = {}, false
-		for _, para in ipairs(paras) do
+		local more = maxLines == 1 and #paras > 1
+		for index, para in ipairs(paras) do
+			if more and index > 1 then break end
 			if para == "" then
 				out[#out + 1] = " "
 			else
 				local withAtoms, atoms = extractAtoms(para, true)
-				local cut = truncateLine(fs, withAtoms, fitWidth, fkey, size, atoms)
+				local source = more and (withAtoms .. ELLIPSIS) or withAtoms
+				local cut = truncateLine(fs, source, fitWidth, fkey, size, atoms)
 				if cut then truncated = true end
-				out[#out + 1] = restoreAtoms(manualLine(cut or withAtoms, atoms), atoms)
+				out[#out + 1] = restoreAtoms(manualLine(cut or source, atoms), atoms)
 			end
 		end
-		if maxLines == 1 and #out > 1 then
-			out = { out[1] .. "…" }
-			truncated = true
-		end
+		if more then truncated = true end
 		return (table.concat(out, "\n"):gsub(pipe, "||")), #out, truncated
 	end
 	local fkey, size = fontKeyOf(fs)
@@ -1635,6 +1650,19 @@ local function adjustJustify(fs, text)
 	end
 end
 
+-- Does every line of an already shaped visual still fit this width?
+local function visualFits(fs, visual, width)
+	if type(visual) ~= "string" or not width or width <= 0 then return true end
+	local fkey, size = fontKeyOf(fs)
+	for line in (visual .. "\n"):gmatch("([^\n]*)\n") do
+		if line ~= "" and line ~= " "
+			and measureWidth(fs, line, fkey, size, true) > width + 1 then
+			return false
+		end
+	end
+	return true
+end
+
 -- startFactor: a string that already needed narrowing (client
 -- ellipsised the measured fit) must never restart at 1 on reflow or
 -- on an upstream refresh of the same logical text -- restarting
@@ -1821,7 +1849,10 @@ local function restoreLayout(fs)
 	tipOrigLayout.leftLabel[fs] = nil
 	local origLayout = tipOrigLayout[fs]
 	if origLayout then
-		if fs.SetWidth and origLayout[1] then pcall(fs.SetWidth, fs, origLayout[1]) end
+		-- 0 = auto. origLayout[1] is the MEASURED width of whatever the
+		-- pooled line showed before; pinning it cut later, longer text
+		-- down to "one two ...".
+		if fs.SetWidth and origLayout[1] then pcall(fs.SetWidth, fs, 0) end
 		if fs.SetWordWrap and origLayout[2] ~= nil then
 			pcall(fs.SetWordWrap, fs, origLayout[2])
 		end
@@ -1848,6 +1879,7 @@ local function restoreLayout(fs)
 			local ok, w = pcall(fs.GetWidth, fs)
 			if ok and w == bw[2] then pcall(fs.SetWidth, fs, bw[1] or 0) end
 		end
+		if bw[3] ~= nil and fs.SetWordWrap then pcall(fs.SetWordWrap, fs, bw[3]) end
 		buttonOrigWidth[fs] = nil
 	end
 end
@@ -2219,7 +2251,9 @@ local function onSetText(fs)
 			end
 			if (not w or not known.width or known.width <= 0
 				or math.abs(w - known.width) <= math.max(16, known.width * 0.15))
-				and layoutRest(layoutOf(fs)) == layoutRest(known.layout) then
+				and layoutRest(layoutOf(fs)) == layoutRest(known.layout)
+				and (not w or not known.width or w >= known.width
+					or visualFits(fs, known.visual, w)) then
 				ensureFont(fs, text)
 				fs:SetText(known.visual)
 				queueRecheck(fs)
@@ -2398,7 +2432,8 @@ reflow = function(fs)
 	-- flicker loop. Small width moves keep the settled visual.
 	if not forceRewrap and layout ~= entry.layout and width and entry.width and entry.width > 0
 		and math.abs(width - entry.width) <= math.max(12, entry.width * 0.12)
-		and layoutRest(layout) == layoutRest(entry.layout) then
+		and layoutRest(layout) == layoutRest(entry.layout)
+		and (width >= entry.width or visualFits(fs, entry.visual, width)) then
 		entry.layout = layout
 		return
 	end
@@ -2627,6 +2662,7 @@ end
 ---------------------------------------------------------------------------
 
 local installTooltipHook, patchTooltipEntryPoints
+local fixTooltip -- also exposed on PolestarFarsi, outside the block
 do
 local tipBusy = setmetatable({}, { __mode = "k" })
 -- tip -> { n, frameW, frameH } the size we decided, re-asserted at Show.
@@ -3093,7 +3129,14 @@ local function legacyWrapWidth(tip, rightFs)
 		end
 	end
 	if w < 24 then w = 24 end
-	if w > 300 then w = 300 end
+	-- A hidden tooltip still reports the previous owner's width.
+	local shown = false
+	if tip.IsShown then
+		local ok, v = pcall(tip.IsShown, tip)
+		shown = ok and v and true or false
+	end
+	local cap = shown and 300 or GAME_TIP_W
+	if w > cap then w = cap end
 	return w
 end
 
@@ -3266,13 +3309,29 @@ local function legacyFixTooltip(tip, fromLine)
 			pcall(tip.Show, tip)
 		end
 	end
+	-- Grow only, and only for lines we shaped: nothing may stick out.
+	if name and n and tipNum(tip, "GetWidth") then
+		local ok, shown = pcall(function() return tip:IsShown() end)
+		if ok and shown then
+			local list = {}
+			for i = 1, n do
+				for _, side in ipairs({ "Left", "Right" }) do
+					local fs = _G[name .. "Text" .. side .. i]
+					if fs and touchedTooltipFs[fs] == tip and tipShown(fs) then
+						list[#list + 1] = fs
+					end
+				end
+			end
+			tipGrowToFit(tip, list)
+		end
+	end
 end
 
 -- Lay out the whole tooltip in one pass. fromLine is accepted for
 -- the entry-point wrappers but layout always covers every line:
 -- content width is a property of the whole tooltip, and earlier
 -- English lines count toward it without being touched.
-local function fixTooltip(tip, fromLine, ownScope)
+function fixTooltip(tip, fromLine, ownScope)
 	if type(tip) ~= "table" and type(tip) ~= "userdata" then return end
 	if tipBusy[tip] then return end
 	if tipOrigLayout.isItemTip(tip) then return end
@@ -3490,6 +3549,9 @@ end
 -- Item tooltips: drop our state only, touch nothing -- restoring
 -- stale pooled values there clipped the item description (0.1.48).
 local function restoreTooltipLines(tip)
+	-- Otherwise hovering the same thing twice skipped the re-Show and the
+	-- frame stayed smaller than the shaped text.
+	tip._faIRShownSig = nil
 	tipState[tip] = nil
 	gameFlag[tip] = nil
 	local item = tipOrigLayout.isItemTip(tip)
@@ -3746,6 +3808,14 @@ local function installButtonHook()
 						buttonOrigWidth[fs] = { lw or 0, bw - 8 }
 					end
 					pcall(fs.SetWidth, fs, bw - 8)
+					local hok, bh = pcall(function() return button:GetHeight() end)
+					if hok and type(bh) == "number" and not isSecret(bh)
+						and bh > 0 and bh < 32 and fs.SetWordWrap then
+						if buttonOrigWidth[fs][3] == nil then
+							buttonOrigWidth[fs][3] = (readWrapState(fs))
+						end
+						pcall(fs.SetWordWrap, fs, false)
+					end
 				end
 			end
 			pcall(fs.SetText, fs, text)
