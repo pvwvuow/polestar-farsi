@@ -160,6 +160,11 @@ function FontString:IsTruncated()
 			local _, chars = t:gsub("[^\128-\191]", "")
 			if self.width and self.width > 0 and chars * 6 > self.width then return true end
 		end
+		-- Explicit breaks draw in full when the box height holds
+		-- them (tooltip lines); a one-line height ellipsises.
+		if n > 1 and self.height and self.height >= n * self:GetLineHeight() then
+			return false
+		end
 		return n > 1
 	end
 	if self.maxLines and self.maxLines > 0 and n > self.maxLines then return true end
@@ -466,6 +471,9 @@ Polestar = {
 		SetButtonText = function(b, text) b.Label:SetText(text) end,
 	},
 	Hooks = {
+		-- Upstream Core/Hooks.lua pin callbacks: no lines of their own
+		-- in the harness, the pin's tooltip function already ran.
+		PinTooltip = function(tooltip, layer, pin) return 0 end,
 		AddLine = function(tooltip, left, right)
 			if right ~= nil then tooltip:AddDoubleLine(left, right)
 			else tooltip:AddLine(left) end
@@ -1177,6 +1185,117 @@ GameTooltip.width, GameTooltip.height = 90, 30
 GameTooltip:Show()
 check("frame regrown after client shrink at Show", (GameTooltip.width or 0) >= 200)
 check("frame height regrown after shrink", (GameTooltip.height or 0) >= 45)
+-- 0.1.56: map target pin tooltip (Nav/Layers targetTooltip +
+-- Nav/Pins showTooltip, Mohammad screenshot 2026-12-27): yellow
+-- Persian title with "..." at the visual RIGHT (logical start cut),
+-- "304 yd" under it at the left. Exact upstream sequence: owner is
+-- an unnamed pin frame under the world map (foreign by ownership),
+-- SetText(label), AddLine(distance), Hooks.PinTooltip, Show. The
+-- title must never be client-truncated: full text, pre-wrapped
+-- logically when long, box at least as wide as every visual line.
+do
+	local wmFrame = CreateFrame("Frame", "WorldMapFrame")
+	local pinOwner = CreateFrame("Frame", nil, wmFrame)
+	local function pinTip(label)
+		GameTooltip:SetOwner(pinOwner)
+		GameTooltip.width, GameTooltip.height = 120, 40
+		GameTooltip:SetText(label)
+		GameTooltip:AddLine("304 yd", 1, 1, 1)
+		Polestar.Hooks.PinTooltip(GameTooltip, "nav.target", {})
+		GameTooltip:Show()
+		return GameTooltipTextLeft1
+	end
+	local function visualFits(fs)
+		for line in ((fs:GetText() or "") .. "\n"):gmatch("([^\n]*)\n") do
+			local probe = setmetatable({ text = line }, FontString)
+			if probe:GetUnboundedStringWidth() > (fs.width or 0) + 0.5 then
+				return false
+			end
+		end
+		return true
+	end
+	-- Long label: wraps, nothing lost, no ellipsis anywhere.
+	local longLabel = "بکش گرگ وحشتاک هار را در نقطه دوازده از سی و یک و بعد اینجا را بگرد و برگرد"
+	local lt = pinTip(longLabel)
+	check("pin target title shaped", PolestarFarsi.hasPresentation(lt:GetText())
+		and not PolestarFarsi.hasLogical(lt:GetText()))
+	check("pin target title not truncated", not lt:IsTruncated())
+	check("pin target title visual lines fit box", visualFits(lt))
+	check("pin target title no ellipsis", lt:GetText():find("\226\128\166", 1, true) == nil
+		and lt:GetText():find("%.%.%.") == nil)
+	check("pin target frame fits title box",
+		(GameTooltip.width or 0) >= (lt.width or 0) + 20)
+	check("pin target title not locked in stale narrow column",
+		(lt.width or 0) >= 200
+		and select(2, lt:GetText():gsub("\n", "")) <= 2)
+	eq("pin target distance line untouched", GameTooltipTextLeft2:GetText(), "304 yd")
+	-- Medium label (fits one line under the wrap cap): still full.
+	local mt = pinTip("بکش نگهبان کوهستان ستن در دان مورو")
+	check("pin target medium title not truncated", not mt:IsTruncated())
+	check("pin target medium title fits box", visualFits(mt))
+	check("pin target medium frame fits",
+		(GameTooltip.width or 0) >= (mt.width or 0) + 20)
+	check("pin target medium title one line",
+		mt:GetText():find("\n", 1, true) == nil)
+	-- Mixed English name + numbers inside the Persian title.
+	local xt = pinTip("برو به Algaz Station و با نگهبان 12 صحبت کن و برگرد اینجا")
+	check("pin target mixed title not truncated", not xt:IsTruncated())
+	check("pin target mixed title fits box", visualFits(xt))
+	check("pin target mixed name kept", xt:GetText():find("Algaz", 1, true) ~= nil)
+end
+-- 0.1.57 regression (Mohammad screenshot 2026-12-27 evening, guide
+-- quest row tooltip): the 0.1.56 re-shape turned every double-line
+-- label/value logical, and pass 2 boxed a short label at the
+-- 130px half minimum while allocating the value room from the
+-- label's NATURAL width, so each double row's boxes summed past
+-- the content width, contentW grew, and every later row allocated
+-- from the grown width -- a screen-wide frame, labels stranded at
+-- the left, values at the right, singles in the middle. Exact
+-- upstream sequence (GuideFrame goalTooltip via W.Tooltip): title,
+-- distance detail, Quest/NPC/Location/Level/Leads-to double lines
+-- with empty-left follow-ups, click help singles. Frame must stay
+-- tooltip-sized, label/value boxes adjacent inside it.
+do
+	GameTooltip:SetOwner(host)
+	GameTooltip.width, GameTooltip.height = 120, 40
+	GameTooltip:SetText("قبول کن «شکار شکارچیان»")
+	GameTooltip:AddLine("517 yd")
+	GameTooltip:AddDoubleLine("کوئست", "قبول کن «تجارت پوست»  |cff808080#94925|r")
+	GameTooltip:AddLine("از دیدبان کورتنیوس تجارت پوست می‌شود")
+	GameTooltip:AddDoubleLine("NPC", "دیدبان کورتنیوس  |cff808080#259352|r")
+	GameTooltip:AddDoubleLine("مکان", "Riverglades 59.4, 63.9")
+	GameTooltip:AddDoubleLine("لول", "لول 36 لازم است")
+	GameTooltip:AddDoubleLine("منجر می‌شود به", "«چند پوست برای فریز»")
+	GameTooltip:AddDoubleLine(" ", "«نیازمند یاری»")
+	GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد", 1, 0.82, 0.25, true)
+	GameTooltip:AddLine("کلیک وسط: نمایش در لاگ کوئست. Shift-کلیک: لینک در چت.", 1, 1, 1, true)
+	GameTooltip:AddLine("برای تیک زدن انجام‌شده یا رد کردن این کوئست راست‌کلیک کن", 1, 0.82, 0.25, true)
+	GameTooltip:Show()
+	local frameW = GameTooltip.width or 0
+	check("quest tooltip frame not screen-wide (got " .. frameW .. ")",
+		frameW >= 200 and frameW <= 380)
+	check("quest tooltip frame height bounded",
+		(GameTooltip.height or 0) <= 12 * 45 + 20)
+	local adjacent = true
+	for i = 3, 9 do
+		local l = _G["GameTooltipTextLeft" .. i]
+		local r = _G["GameTooltipTextRight" .. i]
+		if l and r and r.text and r.text ~= "" and not r.hidden then
+			if (l.width or 0) + (r.width or 0) + 24 > frameW - 20 + 2 then
+				adjacent = false
+			end
+		end
+	end
+	check("quest tooltip label/value boxes adjacent inside frame", adjacent)
+	check("quest tooltip short labels not boxed at half minimum",
+		(GameTooltipTextLeft3.width or 0) < 130
+		and (GameTooltipTextLeft7.width or 0) < 130)
+	local title = GameTooltipTextLeft1
+	check("quest tooltip title full, no ellipsis",
+		title:GetText():find("\226\128\166", 1, true) == nil
+		and not title:IsTruncated())
+	eq("quest tooltip distance untouched", GameTooltipTextLeft2:GetText(), "517 yd")
+end
 -- 0.1.46: single Persian lines share one content width so their
 -- RIGHT edges line up (ragged screenshot 2026-12-20), and item
 -- tooltips are not touched at all.
