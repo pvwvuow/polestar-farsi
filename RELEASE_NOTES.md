@@ -1,3 +1,21 @@
+# Polestar Farsi 0.1.57
+
+- Regression fix (Mohammad 2026-12-27 evening, guide quest row tooltip became a giant screen-wide box, labels stranded left, values right, singles in the middle): the 0.1.56 re-shape made every double-line label/value logical, and the layout boxed a short label (Quest / Level) at the 130px half minimum while allocating the value's room from the label's natural width. Each double row's boxes summed past the content width, the content width grew, and every later row allocated from the grown width, ratcheting a many-row tooltip to over 1000px wide. A double half's box is now its own text (or its wrap room when longer), never the whole room. The 0.1.56 map pin title fix is kept. Item, spell and talent tooltips remain completely untouched.
+- Tests: exact multi-section quest tooltip sequence (title, distance, Quest/NPC/Location/Level/Leads-to double lines with empty-left follow-ups, click help singles) reproduced a 1066px frame before the fix and a bounded tooltip frame after it, label/value boxes adjacent inside the frame, short labels not boxed at the half minimum, title full with no ellipsis, distance line untouched.
+
+## فارسی
+
+- رفع غول‌پیکرشدن تول‌تیپ کوئست که قابش کل صفحه را می‌گرفت و برچسب‌ها و مقدارها از هم جدا می‌افتادند. تول‌تیپ آیتم و اسپل و تلنت همچنان کاملاً دست‌نخورده می‌مانند.
+
+## Included from 0.1.56 (never released)
+
+- Fix (Mohammad 2026-12-27, map target pin tooltip: yellow Persian title cut with "..." at the visual right, the logical start lost, distance line under it): a pin tooltip line was first shaped by the legacy pass at the pooled tooltip's stale width, then the whole-tooltip pass treated that shaped text as final and locked its narrow box, so the client cut the visual line. Lines this addon shaped itself are now re-shaped from their logical text at the tooltip's real allocation. Item, spell and talent tooltips remain completely untouched, and WoWFA lines are never re-shaped.
+- Tests: exact map pin sequence (foreign pin owner, SetText title, AddLine distance, PinTooltip, Show) with long, medium and mixed English-name Persian titles. Full text, no ellipsis, no stale narrow column, frame fits the title box, distance line untouched.
+
+## فارسی
+
+- رفع بریده‌شدن عنوان فارسی تول‌تیپ پین نقشه با سه‌نقطه و گم‌شدن ابتدای جمله. تول‌تیپ آیتم و اسپل و تلنت همچنان کاملاً دست‌نخورده می‌مانند.
+
 # Polestar Farsi 0.1.55
 
 Tooltip and label layout fixes on top of 0.1.54. Item tooltips remain completely untouched.
