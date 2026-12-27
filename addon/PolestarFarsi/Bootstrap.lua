@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.55"
+local VERSION = "0.1.57"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -3370,6 +3370,41 @@ function fixTooltip(tip, fromLine, ownScope)
 		for i = 1, n do
 			local left = tipHalf(tip, _G[name .. "TextLeft" .. i])
 			local right = tipHalf(tip, _G[name .. "TextRight" .. i])
+			-- A line WE shaped earlier in this same tooltip build
+			-- (the SetText/AddLine hooks run the legacy pass first:
+			-- a map pin's owner is foreign by ownership, so its
+			-- title was shaped at the pooled tooltip's STALE width)
+			-- must not be presentation-locked at that width. The
+			-- stale box could be a narrow column, or narrower than
+			-- the single visual line, which the client then cuts
+			-- in visual order -- "..." at the visual right, the
+			-- logical start lost (map target pin, Mohammad
+			-- 2026-12-27: Persian title, "304 yd" under it).
+			-- Re-shape it here from its stored logical text at
+			-- this pass's real allocation. WoWFA presentation
+			-- lines have no shapedByFs entry and stay untouched.
+			for _, half in ipairs({ left, right }) do
+				if half and half.kind == "presentation"
+					and touchedTooltipFs[half.fs] == tip then
+					local entry = shapedByFs[half.fs]
+					if entry and entry.logical and entry.visual == half.text
+						and hasLogical(entry.logical) then
+						half.kind = "logical"
+						half.text = normalizeText(entry.logical)
+						ensureFont(half.fs, half.text)
+						half.fkey, half.size = fontKeyOf(half.fs)
+						local measured = 0
+						for _, para in ipairs(paragraphsOf(half.text)) do
+							if para ~= "" then
+								measured = math.max(measured,
+									measureWidth(half.fs, para,
+										half.fkey, half.size))
+							end
+						end
+						half.natural = math.ceil(measured)
+					end
+				end
+			end
 			rows[i] = { left = left, right = right }
 			for _, half in ipairs({ left, right }) do
 				if half and (half.kind == "logical"
@@ -3451,10 +3486,23 @@ function fixTooltip(tip, fromLine, ownScope)
 				end
 				return room
 			end
+			-- A double half's box is its own text (or its wrap room
+			-- when the text is longer), never the whole room: alloc
+			-- floors room at TIP_HALF_MIN, so boxing a short label
+			-- (کوئست / لول) at room gave it a 130px box while the
+			-- value's room was computed from the label's natural
+			-- width -- the boxes summed past contentW, contentW
+			-- grew, and every later row allocated from the grown
+			-- width, ratcheting a many-row quest tooltip to a
+			-- screen-wide frame (Mohammad 2026-12-27, 0.1.56: the
+			-- re-shape made every label/value logical and exposed
+			-- it; presentation halves had kept natural boxes).
+			-- tipShapeHalf still widens the box to the widest
+			-- visual line, so nothing spills.
 			if l and l.kind == "logical" then
 				local room = alloc(l, r)
 				tipShapeHalf(tip, l, wrapFor(l, room),
-					r and math.min(room, contentW) or contentW, r ~= nil)
+					r and math.min(room, l.natural) or contentW, r ~= nil)
 			elseif l and l.kind == "presentation" then
 				tipPresentationHalf(tip, l, not r and contentW or nil, r ~= nil)
 			end
@@ -3462,7 +3510,8 @@ function fixTooltip(tip, fromLine, ownScope)
 				local room = alloc(r, l)
 				-- Right half hugs the frame's right edge by its own
 				-- box; no need to stretch it across the gap.
-				tipShapeHalf(tip, r, wrapFor(r, room), math.min(room, contentW))
+				tipShapeHalf(tip, r, wrapFor(r, room),
+					math.min(room, r.natural))
 			elseif r and r.kind == "presentation" then
 				tipPresentationHalf(tip, r, nil)
 			end
