@@ -765,7 +765,7 @@
     "group": "Quests/QuestLogLink.lua",
     "en": "Middle-click: show in quest log. Shift-click: link in chat.",
     "tr": "Orta tık: görev günlüğünde göster. Shift-tık: sohbette bağlantı ver.",
-    "fa": "کلیک وسط: نمایش در لاگ کوئست. ‏Shift-کلیک: لینک در چت."
+    "fa": "کلیک وسط: نمایش در لاگ کوئست.\n‏Shift-کلیک: لینک در چت."
   },
   {
     "group": "Quests/QuestLogLink.lua",

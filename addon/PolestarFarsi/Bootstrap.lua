@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.57"
+local VERSION = "0.1.59"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1553,8 +1553,9 @@ tipOrigLayout.pending = setmetatable({}, { __mode = "k" })
 -- fs -> true for a single-line left half of a double line (a label):
 -- LEFT-justified, and adjustJustify/reflow must not flip it RIGHT.
 tipOrigLayout.leftLabel = setmetatable({}, { __mode = "k" })
--- True when fs sits in an item tooltip: hands-off completely
--- (Mohammad 2026-12-20), every hook path checks this first.
+-- True when fs sits in an item tooltip: hands-off except logical
+-- Persian quest-section lines (0.1.58, tofu boxes 2026-12-27);
+-- every hook path checks this first.
 -- Is this tooltip showing an item? Every signal the client offers:
 -- dedicated frame names, the tooltip-data type, the displayed item,
 -- and GetItem. GetItem alone missed builds where the data processor
@@ -1844,6 +1845,7 @@ end
 -- reused for already-shaped (WoWFA) text, which still needs Vazirmatn
 -- and RIGHT justify but not our wrap box.
 local function restoreLayout(fs)
+	if tipOrigLayout.restoreAnchor then tipOrigLayout.restoreAnchor(fs) end
 	tipOrigLayout.layout[fs] = nil
 	tipOrigLayout.pending[fs] = nil
 	tipOrigLayout.leftLabel[fs] = nil
@@ -1893,6 +1895,7 @@ local function restorePooled(fs)
 		if fs.GetJustifyH and fs.SetJustifyH then
 			local ok, current = pcall(fs.GetJustifyH, fs)
 			if ok and (current == "RIGHT"
+				or (tipOrigLayout.mirrored and tipOrigLayout.mirrored[fs])
 				or (buttonLabelFs[fs] and current == "CENTER")) then
 				pcall(fs.SetJustifyH, fs, origJustify[fs])
 			end
@@ -2142,6 +2145,7 @@ end
 -- font repair on strings we shaped ourselves. Chat and edit boxes are the
 -- player's own text and are never touched.
 local function isPlayerText(fs, text)
+	if fs.wfaBubble then return true end -- WoWFA speech bubble (1194)
 	local cur, hops = fs, 0
 	while cur and hops < 40 do
 		hops = hops + 1
@@ -2197,7 +2201,9 @@ local function queueRecheck(fs)
 		for _, f in ipairs(batch) do
 			pcall(function()
 				if busy[f] or not f.GetText then return end
-				if tipOrigLayout.inItemTooltip(f) then return end
+				-- Item tooltip lines we shaped (quest section, 0.1.58)
+				-- still get font repair here; the branches below only
+				-- ever touch our shaped/logical text.
 				local ok, text = pcall(f.GetText, f)
 				if not ok or type(text) ~= "string" or isSecret(text) then return end
 				local entry = shapedByFs[f]
@@ -2230,11 +2236,20 @@ local function onSetText(fs)
 			local tok, kind = pcall(fs.GetObjectType, fs)
 			if tok and kind ~= "FontString" then return end
 		end
-		if tipOrigLayout.inItemTooltip(fs) then return end
 		if not fs.GetText then return end
 		local gok, text = pcall(fs.GetText, fs)
 		if not gok or isSecret(text) then return end
 		if type(text) ~= "string" then shapedByFs[fs] = nil; return end
+		-- Item tooltips are hands-off EXCEPT logical Persian (only
+		-- this pack writes it; the quest section under an item drew
+		-- as tofu boxes, Mohammad 2026-12-27) and re-sets of a
+		-- visual we shaped there. English item text and WoWFA
+		-- presentation text stay byte-identical.
+		if tipOrigLayout.inItemTooltip(fs)
+			and not (hasLogical(text) and not hasPresentation(text))
+			and not (shapedByFs[fs] and shapedByFs[fs].visual == text) then
+			return
+		end
 		markButtonLabel(fs)
 		local known = shapedByFs[fs]
 		if known and known.visual == text then ensureFont(fs, text); return end
@@ -2344,7 +2359,9 @@ local function onSetText(fs)
 end
 
 reflow = function(fs)
-	if tipOrigLayout.inItemTooltip(fs) then return end
+	-- Item tooltip: only a line WE shaped there (quest section)
+	-- gets font repair; everything else is the game's own.
+	if tipOrigLayout.inItemTooltip(fs) and not shapedByFs[fs] then return end
 	if busy[fs] then queueRecheck(fs) return end
 	-- Only strings we shaped ourselves, on Polestar-owned surfaces.
 	-- Foreign strings (chat, nameplates, WoWFA's) are never touched, not
@@ -2622,10 +2639,10 @@ end
 -- pass, re-Show pass, sig guard). This engine decides the WHOLE
 -- tooltip in one deterministic pass and then only re-asserts it:
 --
---   1. Scope. Item tooltips: zero involvement, ever (see
---      patchTooltipEntryPoints: upstream's item additions are
---      deregistered so no Persian line lands there to draw as
---      squares, and every hook below returns before touching one).
+--   1. Scope. Item tooltips: upstream's item additions stay
+--      deregistered (patchTooltipEntryPoints), and the item lines
+--      are never touched; only logical-Persian quest-section
+--      lines there are shaped in place (0.1.58).
 --      English and WoWFA presentation lines are never modified.
 --      Only logical Persian -- which can only be this pack's -- is
 --      shaped, plus restoring a pooled line we ourselves touched
@@ -2738,7 +2755,8 @@ local function tipHalf(tip, fs, lite)
 		-- A line we already sized keeps its box width in the total,
 		-- even if the text now measures narrower.
 		local lay = tipOrigLayout.layout[fs]
-		if lay and lay.w > measured then measured = lay.w end
+		local had = lay and (lay.textW or lay.w)
+		if had and had > measured then measured = had end
 	end
 	half.natural = math.ceil(measured)
 	return half
@@ -2778,6 +2796,99 @@ local function tipLineHeight(fs, size, visual)
 		end
 	end
 	return math.ceil(lines * lineH + (lines - 1) * spacing), lines
+end
+
+local function tipNum(obj, method)
+	if not obj or type(obj[method]) ~= "function" then return nil end
+	local ok, v = pcall(obj[method], obj)
+	if ok and type(v) == "number" and not isSecret(v) then return v end
+	return nil
+end
+
+-- ---------------------------------------------------------------------
+-- Right-to-left rows. A double line in a Persian tooltip reads label on
+-- the RIGHT, value on the LEFT. The client places a right half from the
+-- widths IT measured, not from the frame we size, so values floated in
+-- the middle or hung outside the frame (2026-12-28 screenshots). We
+-- anchor the right half to the left half's box instead: both then sit
+-- inside one box of the content width.
+-- ---------------------------------------------------------------------
+tipOrigLayout.anchor = setmetatable({}, { __mode = "k" })
+tipOrigLayout.mirrored = setmetatable({}, { __mode = "k" })
+
+local function tipAnchorLeft(fs, leftFs)
+	if not (fs.ClearAllPoints and fs.SetPoint) then return end
+	if not tipOrigLayout.anchor[fs] then
+		local saved = { left = leftFs }
+		local count = tipNum(fs, "GetNumPoints") or 0
+		for i = 1, count do
+			local got = { pcall(fs.GetPoint, fs, i) }
+			if got[1] and got[2] then
+				saved[#saved + 1] = { got[2], got[3], got[4], got[5], got[6] }
+			end
+		end
+		tipOrigLayout.anchor[fs] = saved
+	end
+	pcall(fs.ClearAllPoints, fs)
+	pcall(fs.SetPoint, fs, "TOPLEFT", leftFs, "TOPLEFT", 0, 0)
+end
+
+tipOrigLayout.restoreAnchor = function(fs)
+	tipOrigLayout.mirrored[fs] = nil
+	local saved = tipOrigLayout.anchor[fs]
+	if not saved then return end
+	tipOrigLayout.anchor[fs] = nil
+	pcall(fs.ClearAllPoints, fs)
+	if #saved == 0 then
+		-- GameTooltipTemplate's own anchor for a right half.
+		pcall(fs.SetPoint, fs, "RIGHT", saved.left, "LEFT", 40, 0)
+		return
+	end
+	for _, p in ipairs(saved) do
+		if p[2] ~= nil then
+			pcall(fs.SetPoint, fs, p[1], p[2], p[3], p[4] or 0, p[5] or 0)
+		else
+			pcall(fs.SetPoint, fs, p[1], p[4] or 0, p[5] or 0)
+		end
+	end
+end
+
+local function tipJustify(fs, want)
+	if not (fs.GetJustifyH and fs.SetJustifyH) then return end
+	local ok, cur = pcall(fs.GetJustifyH, fs)
+	if ok and cur ~= want then
+		if origJustify[fs] == nil then origJustify[fs] = cur end
+		pcall(fs.SetJustifyH, fs, want)
+	end
+end
+
+-- The left half of a mirrored row (or a single English line of a
+-- Persian tooltip): a box of the whole content width, text on the right.
+local function tipStretchRight(tip, half, width)
+	local fs = half.fs
+	touchedTooltipFs[fs] = tip
+	tipOrigLayout.mirrored[fs] = true
+	tipOrigLayout.leftLabel[fs] = nil
+	tipJustify(fs, "RIGHT")
+	local lay = tipOrigLayout.layout[fs]
+	if lay then
+		lay.textW = lay.textW or half.natural
+		lay.w = width
+	else
+		tipSaveOrig(fs)
+	end
+	half.boxW = width
+	if fs.SetWidth then pcall(fs.SetWidth, fs, width) end
+end
+
+local function tipMirrorRow(tip, l, r, width)
+	tipStretchRight(tip, l, width)
+	local fs = r.fs
+	touchedTooltipFs[fs] = tip
+	tipOrigLayout.mirrored[fs] = true
+	tipOrigLayout.leftLabel[fs] = nil
+	tipJustify(fs, r.kind == "english" and "LEFT" or "RIGHT")
+	tipAnchorLeft(fs, l.fs)
 end
 
 -- Shape one logical half at wrapW and box it at boxW. Returns height.
@@ -2827,7 +2938,15 @@ local function tipShapeHalf(tip, half, wrapW, boxW, leftDouble)
 				measureWidth(fs, line, half.fkey, half.size, true))
 		end
 	end
-	boxW = math.max(boxW, math.ceil(visualW) + 2)
+	-- The measuring string does not share the line's effective scale,
+	-- so it can read a few px narrow and the client then ellipsises
+	-- the line ("... تب راست‌کلیک کن", 2026-12-28). Ask the live line
+	-- too and leave a margin.
+	if not visual:find("\n", 1, true) then
+		local live = tipNum(fs, "GetUnboundedStringWidth")
+		if live and live > visualW then visualW = live end
+	end
+	boxW = math.max(boxW, math.ceil(visualW * 1.04) + 6)
 	-- Visual lines are pre-wrapped; wordWrap off so a later client
 	-- font/box change cannot re-wrap presentation order scrambled.
 	if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, false) end
@@ -2908,12 +3027,6 @@ local TIP_LINE_GAP = 2 -- the client's gap between tooltip lines
 local TIP_EDGE = 10 -- the client's padding between line and frame edge
 local GAME_TIP_W = 250 -- a Persian line in a game tooltip wraps here at most
 
-local function tipNum(obj, method)
-	if not obj or type(obj[method]) ~= "function" then return nil end
-	local ok, v = pcall(obj[method], obj)
-	if ok and type(v) == "number" and not isSecret(v) then return v end
-	return nil
-end
 
 local function tipGrowToFit(tip, list)
 	local tl, tt = tipNum(tip, "GetLeft"), tipNum(tip, "GetTop")
@@ -3140,7 +3253,12 @@ local function legacyWrapWidth(tip, rightFs)
 	return w
 end
 
-local function legacyTipLine(tip, fs, rightFs, leftDouble)
+-- itemOnly (0.1.58): an item tooltip's quest section. Only
+-- logical Persian -- which can only be this pack's -- is shaped
+-- in place; English item lines are never restored/re-fonted and
+-- WoWFA presentation lines are never touched, so the item part
+-- of the tooltip stays exactly the game's own.
+local function legacyTipLine(tip, fs, rightFs, leftDouble, itemOnly)
 	if not fs then return false end
 	if fs.IsForbidden then
 		local ok, forbidden = pcall(fs.IsForbidden, fs)
@@ -3149,6 +3267,9 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 	if not fs.GetText then return false end
 	local ok, text = pcall(fs.GetText, fs)
 	if not ok or type(text) ~= "string" or isSecret(text) then return false end
+	if itemOnly and not (hasLogical(text) and not hasPresentation(text)) then
+		return false
+	end
 	if mode ~= "off" and text ~= "" and not hasArabicScript(text)
 		and tip.GetOwner then
 		local ook, owner = pcall(tip.GetOwner, tip)
@@ -3212,7 +3333,10 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 	local wrapW = legacyWrapWidth(tip, rightFs)
 	local fkey, size = fontKeyOf(fs)
 	local pendingW
-	if measureWidth(fs, text, fkey, size) > wrapW then
+	-- Item lines always take the wrap box: a pooled line's stale
+	-- narrow width otherwise ellipsises the shaped text to
+	-- "Alt-click: ..." even when it fits the tooltip (0.1.58).
+	if itemOnly or measureWidth(fs, text, fkey, size) > wrapW then
 		if tipOrigLayout[fs] == nil then
 			local ow, owr, onsw, oml
 			if fs.GetWidth then
@@ -3246,7 +3370,7 @@ local function legacyTipLine(tip, fs, rightFs, leftDouble)
 	return true
 end
 
-local function legacyFixTooltip(tip, fromLine)
+local function legacyFixTooltip(tip, fromLine, itemOnly)
 	if tipBusy[tip] then return end
 	tipBusy[tip] = true
 	local changed = false
@@ -3266,8 +3390,8 @@ local function legacyFixTooltip(tip, fromLine)
 					local rt = tipText(right)
 					double = rt ~= nil and rt ~= ""
 				end
-				if legacyTipLine(tip, right, nil, false) then changed = true end
-				if legacyTipLine(tip, left, double and right or nil, double) then
+				if legacyTipLine(tip, right, nil, false, itemOnly) then changed = true end
+				if legacyTipLine(tip, left, double and right or nil, double, itemOnly) then
 					changed = true
 				end
 			end
@@ -3279,7 +3403,7 @@ local function legacyFixTooltip(tip, fromLine)
 						return region.GetObjectType and region:GetObjectType()
 					end)
 					if rok and kind == "FontString"
-						and legacyTipLine(tip, region, nil, false) then
+						and legacyTipLine(tip, region, nil, false, itemOnly) then
 						changed = true
 					end
 				end
@@ -3310,7 +3434,9 @@ local function legacyFixTooltip(tip, fromLine)
 		end
 	end
 	-- Grow only, and only for lines we shaped: nothing may stick out.
-	if name and n and tipNum(tip, "GetWidth") then
+	-- Never on an item tooltip: its frame is the client's own; the
+	-- re-Show above already lets the client re-size it.
+	if not itemOnly and name and n and tipNum(tip, "GetWidth") then
 		local ok, shown = pcall(function() return tip:IsShown() end)
 		if ok and shown then
 			local list = {}
@@ -3334,7 +3460,15 @@ end
 function fixTooltip(tip, fromLine, ownScope)
 	if type(tip) ~= "table" and type(tip) ~= "userdata" then return end
 	if tipBusy[tip] then return end
-	if tipOrigLayout.isItemTip(tip) then return end
+	if tipOrigLayout.isItemTip(tip) then
+		-- Item tooltip: the item lines are the game's own, but the
+		-- quest section under them can carry logical Persian,
+		-- which only this pack writes; left alone it drew as tofu
+		-- boxes in the game face (Field Marshal's Log, Mohammad
+		-- 2026-12-27). Shape only those lines, in place.
+		if mode ~= "off" then legacyFixTooltip(tip, nil, true) end
+		return
+	end
 	local name, n
 	if tip.GetName then
 		local ok, got = pcall(tip.GetName, tip)
@@ -3524,14 +3658,38 @@ function fixTooltip(tip, fromLine, ownScope)
 			needH = needH + math.max(tipHalfHeight(l), tipHalfHeight(r))
 		end
 		-- Single Persian lines stretch to the final content width
-		-- (a later line may have widened it past the plan).
+		-- (a later line may have widened it past the plan). A tooltip
+		-- headed in Persian, or Polestar's own, reads right to left:
+		-- English lines hug the right edge too and rows are mirrored.
+		local head = rows[1].left
+		local rtl = ownedTip or (head ~= nil and head.kind ~= "english")
+		local mirrors = {}
 		for i = 1, n do
 			local l, r = rows[i].left, rows[i].right
-			if l and not r and l.boxW and l.boxW < contentW then
-				l.boxW = contentW
-				local lay = tipOrigLayout.layout[l.fs]
-				if lay then lay.w = contentW end
-				if l.fs.SetWidth then pcall(l.fs.SetWidth, l.fs, contentW) end
+			local rightFs = _G[name .. "TextRight" .. i]
+			if rtl and l and r then
+				tipMirrorRow(tip, l, r, contentW)
+				mirrors[#mirrors + 1] = { r.fs, l.fs }
+				-- The next line hangs under the LEFT half's box.
+				local h = tipHalfHeight(r)
+				if h > tipHalfHeight(l) and l.fs.SetHeight then
+					local lay = tipOrigLayout.layout[l.fs]
+					if lay then lay.h = h end
+					pcall(l.fs.SetHeight, l.fs, h)
+				end
+			else
+				if rightFs then tipOrigLayout.restoreAnchor(rightFs) end
+				if l and not r and l.kind == "english" then
+					if rtl then tipStretchRight(tip, l, contentW) end
+				elseif l and not r and l.boxW then
+					l.boxW = math.max(l.boxW, contentW)
+					local lay = tipOrigLayout.layout[l.fs]
+					if lay then
+						lay.textW = lay.textW or l.natural
+						lay.w = l.boxW
+					end
+					if l.fs.SetWidth then pcall(l.fs.SetWidth, l.fs, l.boxW) end
+				end
 			end
 		end
 		local frameW = math.ceil(contentW) + TIP_PAD
@@ -3539,7 +3697,8 @@ function fixTooltip(tip, fromLine, ownScope)
 		-- lines hung out of the bottom of the frame.
 		local frameH = math.ceil(needH) + (n - 1) * TIP_LINE_GAP + TIP_PAD
 		local prev = tipState[tip]
-		tipState[tip] = { n = n, frameW = frameW, frameH = frameH }
+		tipState[tip] = { n = n, frameW = frameW, frameH = frameH,
+			mirrors = mirrors }
 		if tip.SetWidth then pcall(tip.SetWidth, tip, frameW) end
 		if tip.SetHeight then pcall(tip.SetHeight, tip, frameH) end
 		-- A shown tooltip whose size really changed gets one
@@ -3556,6 +3715,7 @@ function fixTooltip(tip, fromLine, ownScope)
 				-- was busy-guarded out; assert the decided size again.
 				if tip.SetWidth then pcall(tip.SetWidth, tip, frameW) end
 				if tip.SetHeight then pcall(tip.SetHeight, tip, frameH) end
+				for _, m in ipairs(mirrors) do tipAnchorLeft(m[1], m[2]) end
 			end
 		end
 		-- Real coordinates now: grow the frame over any overflow.
@@ -3588,6 +3748,7 @@ local function fixTooltipShow(tip)
 	end
 	if tip.SetWidth then pcall(tip.SetWidth, tip, state.frameW) end
 	if tip.SetHeight then pcall(tip.SetHeight, tip, state.frameH) end
+	for _, m in ipairs(state.mirrors or {}) do tipAnchorLeft(m[1], m[2]) end
 	local sname, sn = tipNameLines(tip)
 	if sname and sn then tipGrowToFit(tip, tipOursOf(tip, sname, sn)) end
 end
@@ -3609,6 +3770,7 @@ local function restoreTooltipLines(tip)
 			touchedTooltipFs[fs] = nil
 			tooltipFs[fs] = nil
 			if item then
+				tipOrigLayout.restoreAnchor(fs)
 				shapedByFs[fs] = nil
 				origJustify[fs] = nil
 				origFont[fs] = nil
@@ -3678,14 +3840,13 @@ local entryPointsPatched = false
 patchTooltipEntryPoints = function()
 	local ns = Polestar
 	if not ns then return end
-	-- Item tooltips: NO involvement at all (Mohammad 2026-12-20).
-	-- Upstream Polestar's own item additions (Gear, lookup,
-	-- disenchant, keep, marks, quest leftovers, quest item lines)
-	-- are Persian under faIR and would draw as squares in the game
-	-- face once we rightly refuse to shape item lines -- so they
-	-- do not get added at all. Deregister every known owner and
-	-- make future registrations (settings toggles) no-ops. The
-	-- item tooltip stays exactly the game's own, full text.
+	-- Item tooltips: upstream Polestar's own item additions (Gear,
+	-- lookup, disenchant, keep, marks, quest leftovers, quest item
+	-- lines) do not get added at all (Mohammad 2026-12-20).
+	-- Deregister every known owner and make future registrations
+	-- (settings toggles) no-ops. The item lines stay exactly the
+	-- game's own; logical Persian in the quest section under them
+	-- is shaped by fixTooltip's item pass (0.1.58).
 	local Hooks0 = ns.Hooks
 	if type(Hooks0) == "table" and type(Hooks0.ItemLines) == "function"
 		and not Hooks0._faIRItemLinesOff then

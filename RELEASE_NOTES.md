@@ -1,3 +1,16 @@
+# Polestar Farsi 0.1.59
+
+- Polestar's own Persian tooltips now read right to left: the Persian label sits on the right and its value on the left, inside one content-width box, so values no longer float in the middle or hang outside the frame. English title lines in those tooltips hug the right edge too.
+- A wider safety margin stops the client from ellipsising a line that measured as an exact fit.
+- The quest-log help line breaks before "Shift-click".
+- Persian quest lines under an item tooltip are shaped instead of showing as boxes (same fix as the copy built into WoWFA).
+
+## فارسی
+
+- تول‌تیپ‌های فارسی Polestar راست‌به‌چپ شدند: برچسب سمت راست و مقدار سمت چپ، و همه داخل کادر.
+- جلوی بریده‌شدن خط با سه‌نقطه گرفته شد.
+- خط‌های فارسی کوئست زیر تول‌تیپ آیتم دیگر مربع‌مربع نمی‌شوند.
+
 # Polestar Farsi 0.1.57
 
 - Regression fix (Mohammad 2026-12-27 evening, guide quest row tooltip became a giant screen-wide box, labels stranded left, values right, singles in the middle): the 0.1.56 re-shape made every double-line label/value logical, and the layout boxed a short label (Quest / Level) at the 130px half minimum while allocating the value's room from the label's natural width. Each double row's boxes summed past the content width, the content width grew, and every later row allocated from the grown width, ratcheting a many-row tooltip to over 1000px wide. A double half's box is now its own text (or its wrap room when longer), never the whole room. The 0.1.56 map pin title fix is kept. Item, spell and talent tooltips remain completely untouched.
