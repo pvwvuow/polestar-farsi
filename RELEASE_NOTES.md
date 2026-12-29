@@ -1,3 +1,13 @@
+# Polestar Farsi 0.1.61
+
+- Fixed small Polestar tooltips: coordinates no longer spill outside the frame and the click help line is no longer cut off.
+- Persian tooltips are readable again after the 0.1.59 layout problem.
+
+## فارسی
+
+- تول‌تیپ‌های کوچک درست شدند: مختصات از کادر بیرون نمی‌زند و خط راهنمای کلیک بریده نمی‌شود.
+- تول‌تیپ‌های فارسی دوباره خوانا شدند.
+
 # Polestar Farsi 0.1.60
 
 - Hotfix: Polestar tooltips in 0.1.59 could show unshaped Persian (empty boxes). The 0.1.59 right-to-left tooltip layout is removed and the previous layout is back. The item-tooltip quest line fix stays.

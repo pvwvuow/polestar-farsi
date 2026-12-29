@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.60"
+local VERSION = "0.1.61"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -2951,13 +2951,16 @@ local function tipGrowToFit(tip, list)
 end
 
 -- Our touched, shaped lines of this tooltip.
-local function tipOursOf(tip, name, n)
+local function tipOursOf(tip, name, n, withRight)
 	local list = {}
 	for i = 1, n do
 		for _, side in ipairs({ "Left", "Right" }) do
 			local fs = _G[name .. "Text" .. side .. i]
-			if fs and touchedTooltipFs[fs] == tip
-				and tipOrigLayout.layout[fs] and tipShown(fs) then
+			-- withRight: untouched English right values count too,
+			-- or the frame never grows over them.
+			if fs and tipShown(fs) and ((withRight and side == "Right")
+				or (touchedTooltipFs[fs] == tip
+					and tipOrigLayout.layout[fs])) then
 				list[#list + 1] = fs
 			end
 		end
@@ -3486,8 +3489,10 @@ function fixTooltip(tip, fromLine, ownScope)
 				end
 				total = math.min(lw + rw + TIP_GAP, cap)
 			elseif l then
+				-- A few px of slack: an exact-width box lets the
+				-- client cut the line with "...".
 				total = l.kind == "logical"
-					and math.min(lw, TIP_SINGLE_W) or lw
+					and math.min(math.ceil(lw * 1.04) + 6, TIP_SINGLE_W) or lw
 			elseif r then
 				total = r.kind == "logical"
 					and math.min(rw, TIP_SINGLE_W) or rw
@@ -3592,10 +3597,16 @@ function fixTooltip(tip, fromLine, ownScope)
 				-- was busy-guarded out; assert the decided size again.
 				if tip.SetWidth then pcall(tip.SetWidth, tip, frameW) end
 				if tip.SetHeight then pcall(tip.SetHeight, tip, frameH) end
+				-- Show may also re-size the line boxes; put ours back.
+				for _, fs in ipairs(tipOursOf(tip, name, n)) do
+					local lay = tipOrigLayout.layout[fs]
+					if fs.SetWidth then pcall(fs.SetWidth, fs, lay.w) end
+					if fs.SetHeight then pcall(fs.SetHeight, fs, lay.h) end
+				end
 			end
 		end
 		-- Real coordinates now: grow the frame over any overflow.
-		tipGrowToFit(tip, tipOursOf(tip, name, n))
+		tipGrowToFit(tip, tipOursOf(tip, name, n, true))
 	end)
 	tipBusy[tip] = nil
 	if not ok and PolestarFarsiDB and PolestarFarsiDB.debug then
@@ -3625,7 +3636,7 @@ local function fixTooltipShow(tip)
 	if tip.SetWidth then pcall(tip.SetWidth, tip, state.frameW) end
 	if tip.SetHeight then pcall(tip.SetHeight, tip, state.frameH) end
 	local sname, sn = tipNameLines(tip)
-	if sname and sn then tipGrowToFit(tip, tipOursOf(tip, sname, sn)) end
+	if sname and sn then tipGrowToFit(tip, tipOursOf(tip, sname, sn, true)) end
 end
 
 -- ClearLines/SetOwner: the pooled tooltip goes back to the game or
