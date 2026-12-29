@@ -1,3 +1,11 @@
+# Polestar Farsi 0.1.60
+
+- Hotfix: Polestar tooltips in 0.1.59 could show unshaped Persian (empty boxes). The 0.1.59 right-to-left tooltip layout is removed and the previous layout is back. The item-tooltip quest line fix stays.
+
+## فارسی
+
+- رفع فوری: در 0.1.59 بعضی تول‌تیپ‌ها مربع‌مربع می‌شدند. چیدمان قبلی برگشت.
+
 # Polestar Farsi 0.1.59
 
 - Polestar's own Persian tooltips now read right to left: the Persian label sits on the right and its value on the left, inside one content-width box, so values no longer float in the middle or hang outside the frame. English title lines in those tooltips hug the right edge too.

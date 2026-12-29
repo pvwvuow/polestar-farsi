@@ -52,7 +52,7 @@
 
 local ADDON = ...
 
-local VERSION = "0.1.59"
+local VERSION = "0.1.60"
 local LOCALE = "faIR"
 local PACK = "Polestar_faIR"
 local FONT = "Interface\\AddOns\\PolestarFarsi\\Fonts\\Vazirmatn.ttf"
@@ -1845,7 +1845,6 @@ end
 -- reused for already-shaped (WoWFA) text, which still needs Vazirmatn
 -- and RIGHT justify but not our wrap box.
 local function restoreLayout(fs)
-	if tipOrigLayout.restoreAnchor then tipOrigLayout.restoreAnchor(fs) end
 	tipOrigLayout.layout[fs] = nil
 	tipOrigLayout.pending[fs] = nil
 	tipOrigLayout.leftLabel[fs] = nil
@@ -1895,7 +1894,6 @@ local function restorePooled(fs)
 		if fs.GetJustifyH and fs.SetJustifyH then
 			local ok, current = pcall(fs.GetJustifyH, fs)
 			if ok and (current == "RIGHT"
-				or (tipOrigLayout.mirrored and tipOrigLayout.mirrored[fs])
 				or (buttonLabelFs[fs] and current == "CENTER")) then
 				pcall(fs.SetJustifyH, fs, origJustify[fs])
 			end
@@ -2755,8 +2753,7 @@ local function tipHalf(tip, fs, lite)
 		-- A line we already sized keeps its box width in the total,
 		-- even if the text now measures narrower.
 		local lay = tipOrigLayout.layout[fs]
-		local had = lay and (lay.textW or lay.w)
-		if had and had > measured then measured = had end
+		if lay and lay.w > measured then measured = lay.w end
 	end
 	half.natural = math.ceil(measured)
 	return half
@@ -2796,99 +2793,6 @@ local function tipLineHeight(fs, size, visual)
 		end
 	end
 	return math.ceil(lines * lineH + (lines - 1) * spacing), lines
-end
-
-local function tipNum(obj, method)
-	if not obj or type(obj[method]) ~= "function" then return nil end
-	local ok, v = pcall(obj[method], obj)
-	if ok and type(v) == "number" and not isSecret(v) then return v end
-	return nil
-end
-
--- ---------------------------------------------------------------------
--- Right-to-left rows. A double line in a Persian tooltip reads label on
--- the RIGHT, value on the LEFT. The client places a right half from the
--- widths IT measured, not from the frame we size, so values floated in
--- the middle or hung outside the frame (2026-12-28 screenshots). We
--- anchor the right half to the left half's box instead: both then sit
--- inside one box of the content width.
--- ---------------------------------------------------------------------
-tipOrigLayout.anchor = setmetatable({}, { __mode = "k" })
-tipOrigLayout.mirrored = setmetatable({}, { __mode = "k" })
-
-local function tipAnchorLeft(fs, leftFs)
-	if not (fs.ClearAllPoints and fs.SetPoint) then return end
-	if not tipOrigLayout.anchor[fs] then
-		local saved = { left = leftFs }
-		local count = tipNum(fs, "GetNumPoints") or 0
-		for i = 1, count do
-			local got = { pcall(fs.GetPoint, fs, i) }
-			if got[1] and got[2] then
-				saved[#saved + 1] = { got[2], got[3], got[4], got[5], got[6] }
-			end
-		end
-		tipOrigLayout.anchor[fs] = saved
-	end
-	pcall(fs.ClearAllPoints, fs)
-	pcall(fs.SetPoint, fs, "TOPLEFT", leftFs, "TOPLEFT", 0, 0)
-end
-
-tipOrigLayout.restoreAnchor = function(fs)
-	tipOrigLayout.mirrored[fs] = nil
-	local saved = tipOrigLayout.anchor[fs]
-	if not saved then return end
-	tipOrigLayout.anchor[fs] = nil
-	pcall(fs.ClearAllPoints, fs)
-	if #saved == 0 then
-		-- GameTooltipTemplate's own anchor for a right half.
-		pcall(fs.SetPoint, fs, "RIGHT", saved.left, "LEFT", 40, 0)
-		return
-	end
-	for _, p in ipairs(saved) do
-		if p[2] ~= nil then
-			pcall(fs.SetPoint, fs, p[1], p[2], p[3], p[4] or 0, p[5] or 0)
-		else
-			pcall(fs.SetPoint, fs, p[1], p[4] or 0, p[5] or 0)
-		end
-	end
-end
-
-local function tipJustify(fs, want)
-	if not (fs.GetJustifyH and fs.SetJustifyH) then return end
-	local ok, cur = pcall(fs.GetJustifyH, fs)
-	if ok and cur ~= want then
-		if origJustify[fs] == nil then origJustify[fs] = cur end
-		pcall(fs.SetJustifyH, fs, want)
-	end
-end
-
--- The left half of a mirrored row (or a single English line of a
--- Persian tooltip): a box of the whole content width, text on the right.
-local function tipStretchRight(tip, half, width)
-	local fs = half.fs
-	touchedTooltipFs[fs] = tip
-	tipOrigLayout.mirrored[fs] = true
-	tipOrigLayout.leftLabel[fs] = nil
-	tipJustify(fs, "RIGHT")
-	local lay = tipOrigLayout.layout[fs]
-	if lay then
-		lay.textW = lay.textW or half.natural
-		lay.w = width
-	else
-		tipSaveOrig(fs)
-	end
-	half.boxW = width
-	if fs.SetWidth then pcall(fs.SetWidth, fs, width) end
-end
-
-local function tipMirrorRow(tip, l, r, width)
-	tipStretchRight(tip, l, width)
-	local fs = r.fs
-	touchedTooltipFs[fs] = tip
-	tipOrigLayout.mirrored[fs] = true
-	tipOrigLayout.leftLabel[fs] = nil
-	tipJustify(fs, r.kind == "english" and "LEFT" or "RIGHT")
-	tipAnchorLeft(fs, l.fs)
 end
 
 -- Shape one logical half at wrapW and box it at boxW. Returns height.
@@ -2938,15 +2842,7 @@ local function tipShapeHalf(tip, half, wrapW, boxW, leftDouble)
 				measureWidth(fs, line, half.fkey, half.size, true))
 		end
 	end
-	-- The measuring string does not share the line's effective scale,
-	-- so it can read a few px narrow and the client then ellipsises
-	-- the line ("... تب راست‌کلیک کن", 2026-12-28). Ask the live line
-	-- too and leave a margin.
-	if not visual:find("\n", 1, true) then
-		local live = tipNum(fs, "GetUnboundedStringWidth")
-		if live and live > visualW then visualW = live end
-	end
-	boxW = math.max(boxW, math.ceil(visualW * 1.04) + 6)
+	boxW = math.max(boxW, math.ceil(visualW) + 2)
 	-- Visual lines are pre-wrapped; wordWrap off so a later client
 	-- font/box change cannot re-wrap presentation order scrambled.
 	if fs.SetWordWrap then pcall(fs.SetWordWrap, fs, false) end
@@ -3027,6 +2923,12 @@ local TIP_LINE_GAP = 2 -- the client's gap between tooltip lines
 local TIP_EDGE = 10 -- the client's padding between line and frame edge
 local GAME_TIP_W = 250 -- a Persian line in a game tooltip wraps here at most
 
+local function tipNum(obj, method)
+	if not obj or type(obj[method]) ~= "function" then return nil end
+	local ok, v = pcall(obj[method], obj)
+	if ok and type(v) == "number" and not isSecret(v) then return v end
+	return nil
+end
 
 local function tipGrowToFit(tip, list)
 	local tl, tt = tipNum(tip, "GetLeft"), tipNum(tip, "GetTop")
@@ -3658,38 +3560,14 @@ function fixTooltip(tip, fromLine, ownScope)
 			needH = needH + math.max(tipHalfHeight(l), tipHalfHeight(r))
 		end
 		-- Single Persian lines stretch to the final content width
-		-- (a later line may have widened it past the plan). A tooltip
-		-- headed in Persian, or Polestar's own, reads right to left:
-		-- English lines hug the right edge too and rows are mirrored.
-		local head = rows[1].left
-		local rtl = ownedTip or (head ~= nil and head.kind ~= "english")
-		local mirrors = {}
+		-- (a later line may have widened it past the plan).
 		for i = 1, n do
 			local l, r = rows[i].left, rows[i].right
-			local rightFs = _G[name .. "TextRight" .. i]
-			if rtl and l and r then
-				tipMirrorRow(tip, l, r, contentW)
-				mirrors[#mirrors + 1] = { r.fs, l.fs }
-				-- The next line hangs under the LEFT half's box.
-				local h = tipHalfHeight(r)
-				if h > tipHalfHeight(l) and l.fs.SetHeight then
-					local lay = tipOrigLayout.layout[l.fs]
-					if lay then lay.h = h end
-					pcall(l.fs.SetHeight, l.fs, h)
-				end
-			else
-				if rightFs then tipOrigLayout.restoreAnchor(rightFs) end
-				if l and not r and l.kind == "english" then
-					if rtl then tipStretchRight(tip, l, contentW) end
-				elseif l and not r and l.boxW then
-					l.boxW = math.max(l.boxW, contentW)
-					local lay = tipOrigLayout.layout[l.fs]
-					if lay then
-						lay.textW = lay.textW or l.natural
-						lay.w = l.boxW
-					end
-					if l.fs.SetWidth then pcall(l.fs.SetWidth, l.fs, l.boxW) end
-				end
+			if l and not r and l.boxW and l.boxW < contentW then
+				l.boxW = contentW
+				local lay = tipOrigLayout.layout[l.fs]
+				if lay then lay.w = contentW end
+				if l.fs.SetWidth then pcall(l.fs.SetWidth, l.fs, contentW) end
 			end
 		end
 		local frameW = math.ceil(contentW) + TIP_PAD
@@ -3697,8 +3575,7 @@ function fixTooltip(tip, fromLine, ownScope)
 		-- lines hung out of the bottom of the frame.
 		local frameH = math.ceil(needH) + (n - 1) * TIP_LINE_GAP + TIP_PAD
 		local prev = tipState[tip]
-		tipState[tip] = { n = n, frameW = frameW, frameH = frameH,
-			mirrors = mirrors }
+		tipState[tip] = { n = n, frameW = frameW, frameH = frameH }
 		if tip.SetWidth then pcall(tip.SetWidth, tip, frameW) end
 		if tip.SetHeight then pcall(tip.SetHeight, tip, frameH) end
 		-- A shown tooltip whose size really changed gets one
@@ -3715,7 +3592,6 @@ function fixTooltip(tip, fromLine, ownScope)
 				-- was busy-guarded out; assert the decided size again.
 				if tip.SetWidth then pcall(tip.SetWidth, tip, frameW) end
 				if tip.SetHeight then pcall(tip.SetHeight, tip, frameH) end
-				for _, m in ipairs(mirrors) do tipAnchorLeft(m[1], m[2]) end
 			end
 		end
 		-- Real coordinates now: grow the frame over any overflow.
@@ -3748,7 +3624,6 @@ local function fixTooltipShow(tip)
 	end
 	if tip.SetWidth then pcall(tip.SetWidth, tip, state.frameW) end
 	if tip.SetHeight then pcall(tip.SetHeight, tip, state.frameH) end
-	for _, m in ipairs(state.mirrors or {}) do tipAnchorLeft(m[1], m[2]) end
 	local sname, sn = tipNameLines(tip)
 	if sname and sn then tipGrowToFit(tip, tipOursOf(tip, sname, sn)) end
 end
@@ -3770,7 +3645,6 @@ local function restoreTooltipLines(tip)
 			touchedTooltipFs[fs] = nil
 			tooltipFs[fs] = nil
 			if item then
-				tipOrigLayout.restoreAnchor(fs)
 				shapedByFs[fs] = nil
 				origJustify[fs] = nil
 				origFont[fs] = nil

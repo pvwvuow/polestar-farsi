@@ -100,17 +100,11 @@ function FontString:SetMaxLines(v) self.maxLines = v end
 -- 1.60.1 dump getters (SimpleFontStringAPI): wrap is ON until set.
 function FontString:CanWordWrap() return self.wordWrap ~= false end
 function FontString:GetMaxLines() return self.maxLines or 0 end
-function FontString:SetPoint(point, ...)
-	self.points = self.points or {}; self.points[#self.points + 1] = point
-	self.anchors = self.anchors or {}; self.anchors[point] = (...)
-end
-function FontString:ClearAllPoints() self.points = {}; self.anchors = {} end
+function FontString:SetPoint(point, ...) self.points = self.points or {}; self.points[#self.points + 1] = point end
+function FontString:ClearAllPoints() self.points = {} end
 function FontString:SetAllPoints() self.points = { "TOPLEFT", "BOTTOMRIGHT" } end
 function FontString:GetNumPoints() return #(self.points or {}) end
-function FontString:GetPoint(i)
-	local point = (self.points or {})[i]
-	return point, point and self.anchors and self.anchors[point] or nil
-end
+function FontString:GetPoint(i) return (self.points or {})[i] end
 function FontString:SetSize(w, h) self.width, self.height = w, h end
 function FontString:SetParent(p) self.parent = p end
 function FontString:SetScale() end
@@ -1282,21 +1276,20 @@ do
 		frameW >= 200 and frameW <= 380)
 	check("quest tooltip frame height bounded",
 		(GameTooltip.height or 0) <= 12 * 45 + 20)
-	local mirrored = true
+	local adjacent = true
 	for i = 3, 9 do
 		local l = _G["GameTooltipTextLeft" .. i]
 		local r = _G["GameTooltipTextRight" .. i]
 		if l and r and r.text and r.text ~= "" and not r.hidden then
-			-- label box spans the content and reads from the right;
-			-- the value hangs from that box's left edge, inside it
-			if l:GetJustifyH() ~= "RIGHT" or l.width ~= frameW - 20
-				or (r.anchors or {}).TOPLEFT ~= l
-				or (r.width or 0) > (l.width or 0) then
-				mirrored = false
+			if (l.width or 0) + (r.width or 0) + 24 > frameW - 20 + 2 then
+				adjacent = false
 			end
 		end
 	end
-	check("quest tooltip rows right-to-left inside frame", mirrored)
+	check("quest tooltip label/value boxes adjacent inside frame", adjacent)
+	check("quest tooltip short labels not boxed at half minimum",
+		(GameTooltipTextLeft3.width or 0) < 130
+		and (GameTooltipTextLeft7.width or 0) < 130)
 	local title = GameTooltipTextLeft1
 	check("quest tooltip title full, no ellipsis",
 		title:GetText():find("\226\128\166", 1, true) == nil
@@ -1341,13 +1334,11 @@ GameTooltip:AddDoubleLine("نگهبان کوهستان ستن",
 GameTooltip:AddLine("کلیک کن تا فلش اینجا را نشانه بگیرد")
 local outL, outR, outS = GameTooltipTextLeft2, GameTooltipTextRight2,
 	GameTooltipTextLeft3
-check("double label box shares the content width",
-	outL.width == outS.width and outL:GetJustifyH() == "RIGHT")
-check("frame fits label and value side by side",
-	(outL.width or 0) >= outL:GetStringWidth() / 2
-		+ (outR:GetStringWidth() or 0) + 24)
-check("english value anchored to the left of its row",
-	(outR.anchors or {}).TOPLEFT == outL and outR:GetJustifyH() == "LEFT")
+check("double left half not stretched to shared width",
+	(outL.width or 0) < (outS.width or 0))
+check("frame fits double line boxes",
+	(GameTooltip.width or 0) >= (outL.width or 0)
+		+ (outR:GetStringWidth() or 0) + 44)
 check("frame fits single line box hug right",
 	math.abs((GameTooltip.width or 0) - ((outS.width or 0) + 20)) <= 2)
 GameTooltip.itemName, GameTooltip.itemLink = "Silk Cloth",
@@ -1355,8 +1346,7 @@ GameTooltip.itemName, GameTooltip.itemLink = "Silk Cloth",
 GameTooltip:SetText("Silk Cloth")
 GameTooltip:AddLine("Alt-click: راهنمایی‌ام کن")
 local itemFa = GameTooltipTextLeft2
--- 0.1.58: item lines stay the game's own; only a logical-Persian
--- quest-section line there is shaped (it drew as boxes otherwise).
+-- 0.1.58: a logical-Persian quest line on an item tooltip is shaped.
 check("item tooltip persian line shaped",
 	PolestarFarsi.hasPresentation(itemFa:GetText())
 	and not PolestarFarsi.hasLogical(itemFa:GetText()))
@@ -1379,36 +1369,6 @@ Polestar.Hooks.AddLine(GameTooltip, "خط فارسی پولستار")
 eq("Polestar line not added to item tooltip",
 	GameTooltip:NumLines(), itemLinesBefore)
 GameTooltip.itemName, GameTooltip.itemLink = nil, nil
-end
-
--- 2026-12-28 screenshots: English title of a Polestar tab hugged the
--- left while Persian hugged the right; values hung outside the frame.
-do
-	local tab = CreateFrame("Frame", nil, polestarLayer)
-	GameTooltip:SetOwner(tab)
-	GameTooltip:ClearLines()
-	GameTooltip:SetText("Riverglades")
-	GameTooltip:AddDoubleLine("مکان", "Alterac Mountains 17.8, 66.0")
-	GameTooltip:AddLine("برای گزینه‌های تب راست‌کلیک کن")
-	GameTooltip:Show()
-	local title, label = GameTooltipTextLeft1, GameTooltipTextLeft2
-	local value = GameTooltipTextRight2
-	eq("rtl: english title hugs right", title:GetJustifyH(), "RIGHT")
-	eq("rtl: english title spans content", title.width, label.width)
-	check("rtl: value anchored to the label box",
-		(value.anchors or {}).TOPLEFT == label)
-	eq("rtl: frame is content plus padding",
-		GameTooltip.width, label.width + 20)
-	GameTooltip:Show()
-	check("rtl: anchor survives a re-Show",
-		(value.anchors or {}).TOPLEFT == label)
-	GameTooltip:SetOwner(CreateFrame("Frame", "TargetFrame2"))
-	GameTooltip:ClearLines()
-	check("rtl: anchor given back on reuse",
-		(value.anchors or {}).TOPLEFT == nil
-		and (value.anchors or {}).RIGHT == label)
-	eq("rtl: title justify given back", title:GetJustifyH(), "LEFT")
-	eq("rtl: value justify given back", value:GetJustifyH(), "RIGHT")
 end
 
 -- 0.1.52: spell / talent tooltips are the game's own (Mohammad
@@ -2592,7 +2552,7 @@ GameTooltip:AddDoubleLine("تحویل بده «تحویل برای اسون»", 
 local turnDouble = GameTooltipTextLeft1
 check("turn-in double half readable", tipVisualLines(turnDouble) <= 2
 	and (turnDouble:GetWidth() or 0) >= 140)
-checkTipBox("turn-in double", turnDouble)
+checkTipBox("turn-in double", turnDouble, "LEFT")
 eq("turn-in double english half untouched",
 	GameTooltipTextRight1:GetText(), "141 yd")
 -- Screenshot 4: target-button tooltip. Title with a count, then the
@@ -2628,9 +2588,9 @@ check("big title not column-broken", tipVisualLines(bigTitle) <= 2
 	and (bigTitle:GetWidth() or 0) >= 170)
 checkTipBox("big title", bigTitle)
 GameTooltip:AddDoubleLine("انتقام اسون", "#95")
-checkTipBox("big double quest", GameTooltipTextLeft2)
+checkTipBox("big double quest", GameTooltipTextLeft2, "LEFT")
 GameTooltip:AddDoubleLine("سون یورگن", "#311")
-checkTipBox("big double npc", GameTooltipTextLeft3)
+checkTipBox("big double npc", GameTooltipTextLeft3, "LEFT")
 GameTooltip:AddDoubleLine("NPC", "Duskwood 7.9, 34.1")
 eq("big coords english untouched",
 	GameTooltipTextRight4:GetText(), "Duskwood 7.9, 34.1")
@@ -2662,9 +2622,7 @@ GameTooltip:AddDoubleLine("راهنمای لول‌گیری برای همه نژ
 local bothL, bothR = GameTooltipTextLeft1, GameTooltipTextRight1
 check("both-persian double halves readable",
 	(bothL:GetWidth() or 0) >= 130 and (bothR:GetWidth() or 0) >= 130
-	and (bothL:GetWidth() or 0) <= 380
-	and tipWidest(bothL) + (bothR:GetWidth() or 0) + 24
-		<= (bothL:GetWidth() or 0))
+	and (bothL:GetWidth() or 0) + (bothR:GetWidth() or 0) <= 348)
 checkTipBox("both-persian left", bothL)
 checkTipBox("both-persian right", bothR)
 -- ClearLines gives the pooled line its original box back.
@@ -2719,7 +2677,7 @@ check("0.1.50 pin singles hug right one width", pinHug)
 check("0.1.50 pin frame contains content",
 	GameTooltip.width >= pinW + 20
 	and GameTooltip.width <= pinW + 24)
-eq("pin label reads from the right", GameTooltipTextLeft4:GetJustifyH(), "RIGHT")
+eq("0.1.53 pin left label left-justified", GameTooltipTextLeft4:GetJustifyH(), "LEFT")
 check("0.1.50 pin english half untouched",
 	GameTooltipTextLeft3:GetText() == "NPC"
 	and GameTooltipTextRight4:GetText() == "Dun Morogh 95.3, 46.4")
@@ -2749,8 +2707,6 @@ local itemFs = GameTooltipTextLeft2
 check("item tooltip: persian quest line shaped",
 	PolestarFarsi.hasPresentation(itemFs:GetText())
 	and (itemFs.fontPath or ""):find("Vazirmatn", 1, true) ~= nil)
-eq("item tooltip: english name untouched",
-	GameTooltipTextLeft1:GetText(), "Silk Cloth")
 GameTooltip.itemName, GameTooltip.itemLink = nil, nil
 GameTooltip:ClearLines()
 -- Long single Persian line wraps readable, never column/truncate.
